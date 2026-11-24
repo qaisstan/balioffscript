@@ -8,6 +8,11 @@ risk: critical
 regulation: Basic Agrarian Law No. 5 of 1960; Hak Milik reserved to Indonesian citizens; Government Regulation 18/2021 on land rights; Hak Sewa is a contract and is not registered at BPN; Perda Bali 4/2026 on nominee arrangements.
 applies: Every foreign buyer, before anything else
 verified: 2026-10-08
+youtube: B1ACERe-VW0
+youtube_title: Can a Foreigner Own Property in Bali? The 80-Year Lease That's Really 30
+youtube_date: 2026-11-24T11:12:53+08:00
+youtube_duration: PT5M20S
+youtube_chapters: 0:00 80 years, really 30|0:28 Freehold isn't on the menu|1:08 What a foreigner can own|1:44 The part nobody explains|2:33 The sum|3:26 The 80-year lease|4:15 The two words
 ---
 
 This is the first question almost every foreign buyer asks, and it contains a false premise. Once you see the premise, the rest of the decision becomes straightforward.
