@@ -8,6 +8,11 @@ risk: high
 regulation: Market observation, September 2026. Regulatory positions: BPS 7/2025 (KBLI 2025); Bali PMA villa/homestay closure 22 July 2026; Perda Bali 4/2026.
 applies: Anyone deciding whether to buy now
 verified: 2026-09-21
+youtube: B1Ktxh5dGYw
+youtube_title: Hundreds of Bali Villas For Sale. Which One Should You Buy?
+youtube_date: 2026-11-25T14:14:26+08:00
+youtube_duration: PT9M4S
+youtube_chapters: 0:00 Hundreds of villas for sale|0:34 The tourists didn't leave|0:59 Too many of the same villa|1:49 The four sellers|4:21 This isn't a crash|4:53 Two markets|6:06 Where to buy|6:56 Send me the listing|7:12 The villa I'd buy
 ---
 
 The short version: land in well-zoned coastal locations is holding and rising. The standardised villa rental business built on top of it is where the pressure actually is. Those two things are frequently confused.
