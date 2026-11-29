@@ -10,9 +10,9 @@ applies: US citizens and US tax residents considering Bali property
 verified: 2026-10-08
 ---
 
-Yes, Americans can buy property in Bali, on exactly the same terms as every other foreigner. You cannot hold **Hak Milik**, Indonesian freehold. You can hold a **leasehold**, **Hak Pakai** if you hold an Indonesian residence permit, or **HGB** through your own foreign-owned company. Nothing about a US passport changes that, and nothing about it makes it harder.
+Yes, Americans can buy property in Bali, on exactly the same terms as every other foreigner. You can't hold **Hak Milik**, Indonesian freehold. You can hold a **leasehold**, **Hak Pakai** if you hold an Indonesian residence permit, or **HGB** through your own foreign-owned company. Nothing about a US passport changes that, and nothing about it makes it harder.
 
-What is different for Americans is the home side: the US taxes its citizens on worldwide income wherever they live, and it has reporting rules that catch people who did not know they existed.
+What's different for Americans is the home side: the US taxes its citizens on worldwide income wherever they live, and it has reporting rules that catch people who didn't know they existed.
 
 ## What you can own
 
@@ -28,7 +28,7 @@ Anything offered as freehold for foreigners is a nominee arrangement, which is v
 
 **1. Expecting a title company, escrow and title insurance.** There is no title insurance, and no title company running the closing for you. Your protection is the checks your own notary runs before you pay: the certificate verified at the land office, the seller's authority, zoning, permits and the lease wording. See [the buying process](/ownership/buying-process-bali-step-by-step/).
 
-**2. Assuming the agent works for you.** In Bali the agent is almost always paid by the seller. There is no buyer's agent duty in the US sense. Engage your own notary and, for anything significant, your own lawyer. See [agents, managers and who works for you](/rental/property-manager-vs-agent-bali/).
+**2. Assuming the agent works for you.** In Bali the agent is almost always paid by the seller. There's no buyer's agent duty in the US sense. Engage your own notary and, for anything significant, your own lawyer. See [agents, managers and who works for you](/rental/property-manager-vs-agent-bali/).
 
 **3. Thinking of the villa as an asset you keep.** A lease ends, and at the end the land and building generally go back to the landowner. A US home appreciates on land you own; a Bali lease runs down every year. Price the term, and read the [extension clause](/ownership/leasehold-extension-clause/) before anything else.
 
@@ -37,7 +37,7 @@ Anything offered as freehold for foreigners is a nominee arrangement, which is v
 This is general information, not tax advice. Talk to a US tax adviser who handles foreign property before you buy.
 
 - **The US taxes citizens on worldwide income.** Rental income from a Bali villa goes on your US return, whether or not you bring the money home.
-- **Indonesian tax paid can usually be credited** against US tax on the same income, so you are not simply taxed twice. Indonesia and the US have a tax treaty.
+- **Indonesian tax paid can usually be credited** against US tax on the same income, so you aren't simply taxed twice. Indonesia and the US have a tax treaty.
 - **Foreign bank accounts.** If your foreign accounts together go above USD 10,000 at any point in the year, you file an FBAR. An Indonesian bank account used for the villa counts.
 - **Owning a company abroad brings its own US forms.** If you hold a PT PMA, expect extra US reporting for foreign companies. This is where most Americans need an adviser most.
 - **Selling.** A gain on selling the lease may be taxable in the US as well as in Indonesia, again usually with a credit for Indonesian tax.
@@ -46,13 +46,13 @@ On the Indonesian side, see [rental income tax](/tax/rental-income-tax-bali/) an
 
 ## Money, financing and currency
 
-**No Indonesian bank will lend against a Bali lease**, because there is no registered interest to secure. Americans who borrow usually do it at home, against US property. See [financing property in Bali](/ownership/financing-property-bali/).
+**No Indonesian bank will lend against a Bali lease**, because there's no registered interest to secure. Americans who borrow usually do it at home, against US property. See [financing property in Bali](/ownership/financing-property-bali/).
 
 **Prices are often quoted in US dollars**, but contracts, taxes and running costs are in rupiah. Your return in dollars depends on the exchange rate, and moving a large sum through a bank at a 2 percent spread costs real money. See [paying for Bali property](/ownership/paying-for-bali-property/) and [currency risk](/tax/currency-risk-bali-property/).
 
 ## Living here, or just visiting
 
-Buying property does not give you a visa. Americans usually come on a visa on arrival for shorter stays, and longer stays need a proper permit. See [does buying property give you a visa](/visas/does-buying-property-bali-give-visa/) and [the Second Home Visa](/visas/second-home-visa-indonesia/).
+Buying property doesn't give you a visa. Americans usually come on a visa on arrival for shorter stays, and longer stays need a proper permit. See [does buying property give you a visa](/visas/does-buying-property-bali-give-visa/) and [the Second Home Visa](/visas/second-home-visa-indonesia/).
 
 There are no nonstop flights from the US to Bali. Most routes connect through Asia or the Middle East, so most American owners visit less often than Australians, which makes a good manager more important. See [self-managing vs hiring a manager](/rental/self-manage-vs-villa-manager/).
 
@@ -63,7 +63,7 @@ The same as for anyone: advertised gross yields of 8 to 15 percent usually land 
 ## Common questions
 
 ### Can a US citizen own property in Bali?
-A US citizen cannot hold Indonesian freehold, Hak Milik. You can hold a leasehold in your own name, Hak Pakai if you have an Indonesian residence permit, or HGB through your own foreign-owned company.
+A US citizen can't hold Indonesian freehold, Hak Milik. You can hold a leasehold in your own name, Hak Pakai if you have an Indonesian residence permit, or HGB through your own foreign-owned company.
 
 ### Do Americans pay US tax on Bali rental income?
 Yes. The US taxes citizens on worldwide income, so Bali rental income goes on your US return. Indonesian tax paid can usually be credited against the US tax on the same income.
@@ -78,4 +78,4 @@ Not from an Indonesian bank on a lease. Americans who borrow usually do it at ho
 No. Your protection is the checks your own notary runs before you pay, which is why using the seller's notary is the most expensive shortcut in the market.
 
 ### Does buying property in Bali give an American a visa?
-No. Property does not come with a visa. Longer stays need a separate permit, such as a KITAS or the Second Home Visa.
+No. Property doesn't come with a visa. Longer stays need a separate permit, such as a KITAS or the Second Home Visa.

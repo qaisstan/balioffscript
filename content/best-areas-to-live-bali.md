@@ -10,11 +10,11 @@ applies: Anyone relocating
 verified: 2026-08-16
 ---
 
-People research where to buy and assume the same answer applies to where to live. It usually does not. The best rental areas are frequently the worst places to actually be.
+People research where to buy and assume the same answer applies to where to live. It usually doesn't. The best rental areas are frequently the worst places to actually be.
 
 ## Canggu and Berawa
 
-The most foreigners, the most cafés, the easiest social life if you are arriving alone. Also the worst traffic on the island and getting worse.
+The most foreigners, the most cafés, the easiest social life if you're arriving alone. Also the worst traffic on the island and getting worse.
 
 Good for: first year, under 35, building a network fast.
 Bad for: anyone who values quiet, or drives daily.
@@ -28,14 +28,14 @@ Bad for: anyone who wants everything within five minutes.
 
 ## Uluwatu and the Bukit
 
-Spread out, dramatic, surf-driven. You need a car or you will feel stuck. The community is smaller and tighter.
+Spread out, dramatic, surf-driven. You need a car or you'll feel stuck. The community is smaller and tighter.
 
 Good for: surfers, people who want space.
 Bad for: families needing schools, anyone without transport.
 
 ## Sanur
 
-Calmer water, older demographic, families. Denpasar's amenities and hospitals are close. Genuinely underrated for daily life and the [permits move faster here](/areas/sanur-denpasar-property/) if you build.
+Calmer water, older demographic, families. Denpasar's amenities and hospitals are close. Really underrated for daily life and the [permits move faster here](/areas/sanur-denpasar-property/) if you build.
 
 Good for: families, retirees, anyone tired of the west coast.
 Bad for: nightlife, and anyone who wants a scene.
@@ -51,7 +51,7 @@ Bad for: beach access, and anyone who finds the wellness scene tiring.
 
 **Schools.** If you have children, school location decides everything else. Pick the school, then live near it.
 
-**Hospital distance.** Serious care is in Denpasar. Being ninety minutes away matters more at 3am than it does when you are choosing.
+**Hospital distance.** Serious care is in Denpasar. Being ninety minutes away matters more at 3am than it does when you're choosing.
 
 **Traffic at the hour you actually travel.** Visit at 8am and 6pm, not at midday.
 
@@ -85,7 +85,7 @@ Choose the school, then live near it. The international schools cluster in the C
 
 ## If you are over sixty, the hospital comes first
 
-Sanur, for proximity to Denpasar hospitals and Bali International Hospital. This becomes obvious the first time somebody needs a doctor at short notice, and it is worth being obvious to you beforehand.
+Sanur, for proximity to Denpasar hospitals and Bali International Hospital. This becomes obvious the first time somebody needs a doctor at short notice, and it's worth being obvious to you beforehand.
 
 ## Rent before you buy
 
@@ -97,7 +97,7 @@ People who buy after a two-week high-season visit consistently choose differentl
 
 The social circle is transient. People arrive, stay eighteen months, and leave. Areas with the most active expat scenes have the highest turnover, which means rebuilding your friendships repeatedly.
 
-Sanur and Ubud hold longer-term residents. Canggu does not, and that is worth knowing before you organise your life around it.
+Sanur and Ubud hold longer-term residents. Canggu doesn't, and that's worth knowing before you organise your life around it.
 
 ## Common questions
 

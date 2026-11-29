@@ -27,19 +27,19 @@ Zoning tells you **if**. KDB and KLB tell you **how much**.
 | Green zone villa plot | 500 m² | 10% | **50 m²** |
 | Pink zone hotel plot | 2,000 m² | 60% | 1,200 m² |
 
-A 500 m² plot with a 10% KDB permits a 50 m² footprint. That is a studio, not a rental villa. The plot may be entirely legal, correctly zoned, and conditionally permitted for agro-tourism, and still incapable of supporting the business it is being sold for.
+A 500 m² plot with a 10% KDB permits a 50 m² footprint. That's a studio, not a rental villa. The plot may be entirely legal, correctly zoned, and conditionally permitted for agro-tourism, and still incapable of supporting the business it is being sold for.
 
-> A "conditionally permitted" green zone plot with a 10% KDB and a KLB of 0.2 is not an opportunity. It is a very expensive garden.
+> A "conditionally permitted" green zone plot with a 10% KDB and a KLB of 0.2 isn't an opportunity. It's a very expensive garden.
 
 ## Why the sales pitch skips this
 
-Zone colour is easy to say and sounds authoritative. KDB and KLB require pulling the actual RDTR entry for the specific parcel, and they are the numbers that kill deals.
+Zone colour is easy to say and sounds authoritative. KDB and KLB require pulling the actual RDTR entry for the specific parcel, and they're the numbers that kill deals.
 
-If an agent can tell you the colour but not the KDB, they have not checked the parcel.
+If an agent can tell you the colour but not the KDB, they haven't checked the parcel.
 
 ## The colour is not portable between regencies
 
-A yellow designation in Gianyar is not a yellow designation in Badung. District spatial rules and RDTR differ, and the same colour carries different permitted uses and different ratios.
+A yellow designation in Gianyar isn't a yellow designation in Badung. District spatial rules and RDTR differ, and the same colour carries different permitted uses and different ratios.
 
 | Regency | Yellow in practice | Green in practice |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ Height is capped separately, traditionally referenced to the coconut palm rule a
 
 KDB limits how much of the plot you cover. KLB limits how much you build in total across all floors. KDH forces you to leave a proportion planted.
 
-The binding constraint is whichever bites first. On a small plot with a generous KLB but a tight KDB, you cannot spread out and the height cap stops you going up, so the design is decided for you before an architect is involved.
+The binding constraint is whichever bites first. On a small plot with a generous KLB but a tight KDB, you can't spread out and the height cap stops you going up, so the design is decided for you before an architect is involved.
 
 ## Run the numbers before you buy the plot
 
@@ -87,7 +87,7 @@ What remains is what you can actually build. Compare it to the villa you have in
 
 ## Where buyers get caught
 
-A plot marketed as suitable for a four-bedroom villa with a pool, which after coverage limits, green area and setbacks supports a considerably smaller building. The seller is not necessarily lying; they are quoting the plot size, and the plot size is not the buildable area.
+A plot marketed as suitable for a four-bedroom villa with a pool, which after coverage limits, green area and setbacks supports a considerably smaller building. The seller isn't necessarily lying; they're quoting the plot size, and the plot size isn't the buildable area.
 
 Pool, parking, staff quarters and covered outdoor living all consume footprint. On a constrained plot, a pool can be the element that forces the house smaller.
 
@@ -98,7 +98,7 @@ Ratios vary by zone and by regency across Bali. A figure that applied to a frien
 ## Common questions
 
 ### What is KDB in Bali building rules?
-Koefisien Dasar Bangunan is the building coverage ratio: the maximum proportion of the plot the building footprint may occupy. It is the constraint that most often shrinks a design.
+Koefisien Dasar Bangunan is the building coverage ratio: the maximum proportion of the plot the building footprint may occupy. It's the constraint that most often shrinks a design.
 
 ### What is KLB?
 Koefisien Lantai Bangunan is the floor area ratio, capping total built floor area relative to plot size. Together with KDB it decides how much villa a plot can hold.
@@ -107,4 +107,4 @@ Koefisien Lantai Bangunan is the floor area ratio, capping total built floor are
 Height is capped, traditionally referenced to the coconut palm rule, and enforced through the spatial plan. Assume a low-rise limit and verify the figure for your specific zone.
 
 ### How do KDB and KLB affect what you can build?
-They set the ceiling on the villa before any design work starts. Running the numbers on the plot first prevents paying an architect to draw something that cannot be permitted.
+They set the ceiling on the villa before any design work starts. Running the numbers on the plot first prevents paying an architect to draw something that can't be permitted.

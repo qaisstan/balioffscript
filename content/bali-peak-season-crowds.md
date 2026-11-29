@@ -96,7 +96,7 @@ August, followed by July, then the fortnight around Christmas and New Year.
 February, then late January and early March, with villa rates 30 to 50 per cent below peak.
 
 ### Is Bali crowded in September?
-Much less so after the first fortnight. The weather is still dry and it is one of the best months of the year.
+Much less so after the first fortnight. The weather is still dry and it's one of the best months of the year.
 
 ### Does Bali get busy at Chinese New Year?
 Yes, for roughly a week, with a significant wave of regional visitors.

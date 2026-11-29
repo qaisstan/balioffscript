@@ -10,7 +10,7 @@ applies: Anyone working out what is expected
 verified: 2026-09-25
 ---
 
-Tipping is not built into Indonesian wages the way it is in North America, and it is not resented the way it is in parts of Europe. It sits in between: a normal gesture, genuinely appreciated, and never demanded.
+Tipping isn't built into Indonesian wages the way it is in North America, and it isn't resented the way it is in parts of Europe. It sits in between: a normal gesture, really appreciated, and never demanded.
 
 ## The bill first
 
@@ -26,7 +26,7 @@ Check the bottom of the menu. It should say whether prices include tax and servi
 
 **Airport transfers and app rides.** Rounding up, or 10,000 to 20,000 rupiah.
 
-**Spa and massage.** 20,000 to 50,000 rupiah for an hour's treatment at a local spa, more at a resort. This is one of the most genuinely appreciated tips because the therapist's share of the price is small.
+**Spa and massage.** 20,000 to 50,000 rupiah for an hour's treatment at a local spa, more at a resort. This is one of the most really appreciated tips because the therapist's share of the price is small.
 
 **Guides.** 100,000 to 200,000 rupiah per group for a half day, more for a trek. On a Batur or Rinjani trek, tip guides and porters separately and generously; the porters do the hard work.
 
@@ -40,7 +40,7 @@ Check the bottom of the menu. It should say whether prices include tax and servi
 
 ## How to do it well
 
-**Cash, in rupiah, in hand or in an envelope.** Adding a tip on a card machine often does not reach the staff.
+**Cash, in rupiah, in hand or in an envelope.** Adding a tip on a card machine often doesn't reach the staff.
 
 **Small notes.** Carry 10,000, 20,000 and 50,000 notes for this.
 
@@ -50,21 +50,21 @@ Check the bottom of the menu. It should say whether prices include tax and servi
 
 ## What not to do
 
-**Do not tip in foreign currency.** Coins in particular are worthless here; nobody can change them.
+**Don't tip in foreign currency.** Coins in particular are worthless here; nobody can change them.
 
-**Do not over-tip theatrically.** Handing someone a month's wage for carrying a bag distorts local expectations and does the next visitor no favours. Generous and proportionate is the aim.
+**Don't over-tip theatrically.** Handing someone a month's wage for carrying a bag distorts local expectations and does the next visitor no favours. Generous and proportionate is the aim.
 
-**Do not feel obliged.** Nobody will chase you, and service does not depend on it.
+**Don't feel obliged.** Nobody will chase you, and service doesn't depend on it.
 
 ## The wider context
 
-Wages in tourism here are low by the standards of the people spending money in it, and a driver who has given you a genuinely good day for 700,000 rupiah has earned the 100,000. At the same time, tipping is not a fix for structural pay, and the better lever is choosing operators who pay and equip their staff properly, especially for treks and dive trips.
+Wages in tourism here are low by the standards of the people spending money in it, and a driver who has given you a really good day for 700,000 rupiah has earned the 100,000. At the same time, tipping isn't a fix for structural pay, and the better lever is choosing operators who pay and equip their staff properly, especially for treks and dive trips.
 
 ## Bargaining is not tipping
 
 Two different customs, often confused. At a market you negotiate, cheerfully, and settle somewhere fair. In a restaurant, a spa or a car, the price is the price and the tip is discretionary on top.
 
-What does not work is grinding a market seller down over 20,000 rupiah and then tipping the driver 200,000 to feel generous. Pay fairly at the point of sale and tip where the work was done.
+What doesn't work is grinding a market seller down over 20,000 rupiah and then tipping the driver 200,000 to feel generous. Pay fairly at the point of sale and tip where the work was done.
 
 ## Tipping on the islands and in the mountains
 
@@ -85,4 +85,4 @@ Not expected, and widely appreciated. Many bills already include tax and a servi
 Yes, at the end of the stay: roughly 50,000 to 100,000 rupiah per staff member per day, shared or in individual envelopes.
 
 ### Can you tip with a credit card in Bali?
-You can, and cash is better. Card tips often do not reach the staff who served you.
+You can, and cash is better. Card tips often don't reach the staff who served you.

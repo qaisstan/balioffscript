@@ -21,14 +21,14 @@ This is the first question almost every foreign buyer asks, and it contains a fa
 
 - **Freehold (Hak Milik) is only for Indonesian citizens.** Not for foreigners with residency, not through marriage, not through a company.
 - **What a foreigner can hold:** a **leasehold** contract, **Hak Pakai** in your own name if you hold residency, or **HGB** through your own foreign-owned company (PT PMA).
-- **Most foreign buyers hold leasehold.** It needs no visa, no company and no minimum value, and it is fine when it is drafted well.
+- **Most foreign buyers hold leasehold.** It needs no visa, no company and no minimum value, and it's fine when it's drafted well.
 - **Anything sold to a foreigner as "freehold"** is a lease described wrongly, a company holding HGB, or a nominee arrangement that gives you nothing enforceable.
 
 ## Freehold is not on the menu
 
-**Hak Milik**, Indonesian freehold, may only be held by Indonesian citizens. This is not a policy that changes with the government of the day. It sits in the Basic Agrarian Law of 1960, which reserves the strongest land right in the country to citizens, and it has survived every reform since.
+**Hak Milik**, Indonesian freehold, may only be held by Indonesian citizens. This isn't a policy that changes with the government of the day. It sits in the Basic Agrarian Law of 1960, which reserves the strongest land right in the country to citizens, and it has survived every reform since.
 
-So leasehold versus freehold is not a choice you get to make. The dangerous version of "freehold for foreigners" is the **nominee arrangement**: the land goes into an Indonesian person's name with a stack of side agreements (a loan, a mortgage, a power of attorney, a statement of trust) meant to give you control in practice. Indonesian courts have consistently held that agreements designed to get around the foreign ownership rule are void, and a Denpasar court annulled one in Decision No. 274/Pdt.G/2020/PN Dps. Since **Perda Bali 4/2026**, nominee arrangements are also criminal in Bali, with up to five years and a fine of one billion rupiah, and the liability falls on **both** sides. You are relying entirely on the goodwill of the person whose name is on the certificate. See [why nominee deals fail](/ownership/nominee-structure-bali/).
+So leasehold versus freehold isn't a choice you get to make. The dangerous version of "freehold for foreigners" is the **nominee arrangement**: the land goes into an Indonesian person's name with a stack of side agreements (a loan, a mortgage, a power of attorney, a statement of trust) meant to give you control in practice. Indonesian courts have consistently held that agreements designed to get around the foreign ownership rule are void, and a Denpasar court annulled one in Decision No. 274/Pdt.G/2020/PN Dps. Since **Perda Bali 4/2026**, nominee arrangements are also criminal in Bali, with up to five years and a fine of one billion rupiah, and the liability falls on **both** sides. You're relying entirely on the goodwill of the person whose name is on the certificate. See [why nominee deals fail](/ownership/nominee-structure-bali/).
 
 ## The real comparison: leasehold, Hak Pakai and HGB
 
@@ -49,30 +49,30 @@ So leasehold versus freehold is not a choice you get to make. The dangerous vers
 
 **Hak Sewa**, leasehold, is a right to use land for a set period in exchange for payment, created by a contract between you and the landowner and signed as a notarial deed. Most Bali leases are paid as one sum at the start for the whole term.
 
-It is not a land right in the way Hak Milik, HGB and Hak Pakai are. Those are registered at the land office and appear on a certificate. Hak Sewa is not registered and appears on no certificate. Three things follow, and they are the whole subject:
+It isn't a land right in the way Hak Milik, HGB and Hak Pakai are. Those are registered at the land office and appear on a certificate. Hak Sewa isn't registered and appears on no certificate. Three things follow, and they're the whole subject:
 
 **You have no registered interest.** Anyone inspecting the title sees the landowner and no trace of you. Your evidence is the deed in your possession.
 
 **No bank will lend against it.** There is no registered interest to take security over. This is the main reason Bali is a cash market.
 
-**Your protection is contractual, not proprietary.** The quality of the drafting is not a detail of the purchase. It is the purchase.
+**Your protection is contractual, not proprietary.** The quality of the drafting isn't a detail of the purchase. It's the purchase.
 
-None of this makes leasehold unusable. Most foreign-held property in Bali is leasehold and most of it is fine. Any foreigner on any visa can sign one, and it is the fastest and cheapest lawful way into the market. See [why a Bali lease is not registered](/ownership/hak-sewa-not-registered/).
+None of this makes leasehold unusable. Most foreign-held property in Bali is leasehold and most of it is fine. Any foreigner on any visa can sign one, and it's the fastest and cheapest lawful way into the market. See [why a Bali lease isn't registered](/ownership/hak-sewa-not-registered/).
 
 ## What makes one lease good and another worthless
 
-**1. The extension clause.** Indonesian practice separates two things that sound alike in English and are not alike at all:
+**1. The extension clause.** Indonesian practice separates two things that sound alike in English and aren't alike at all:
 
 - **Jaminan perpanjangan**: a guaranteed extension. The landowner is bound to extend, on terms already agreed.
-- **Prioritas perpanjangan**: a priority to extend. You get first refusal, at whatever price is then demanded. This is worth very little, and it is what most leases actually contain.
+- **Prioritas perpanjangan**: a priority to extend. You get first refusal, at whatever price is then demanded. This is worth very little, and it's what most leases actually contain.
 
 What you want written in: a stated extension term, a fixed price or a formula tied to a published index, a defined window to exercise it, language binding the landowner's heirs and successors, and a named remedy if they refuse. On a thirty-year lease this clause is worth more than everything else in the contract combined. See [extension clauses explained](/ownership/leasehold-extension-clause/).
 
 **2. Binding on heirs and successors.** If the landowner dies or sells the land, the new owner must honour your lease only if the deed says so in terms that survive. Without it, your counterparty can change to someone with no interest in your position.
 
-**3. A right to assign or sublease.** Without it you cannot sell and you cannot rent, which removes your exit and your income in one clause. See [transferring a Bali lease](/ownership/transferring-bali-lease/).
+**3. A right to assign or sublease.** Without it you can't sell and you can't rent, which removes your exit and your income in one clause. See [transferring a Bali lease](/ownership/transferring-bali-lease/).
 
-**4. A right to build, if you plan to.** With an obligation on the landowner to sign every permit application within a set time and without further payment, plus a power of attorney so you are not waiting on them at each step.
+**4. A right to build, if you plan to.** With an obligation on the landowner to sign every permit application within a set time and without further payment, plus a power of attorney so you aren't waiting on them at each step.
 
 **5. Full payment recorded.** The deed must record that the whole term is paid, or you leave room for a later claim of arrears.
 
@@ -84,7 +84,7 @@ What you want written in: a stated extension term, a fixed price or a formula ti
 
 Twenty-five to thirty years is standard, often with an agreed extension taking it to fifty or more.
 
-Leases advertised at eighty years are almost never one eighty-year term. They are built as an initial period plus contractually agreed extensions, typically 30 plus 25 plus 25, because Indonesian notaries generally decline to sign a single term far beyond thirty years. That structure is workable and serious buyers use it. What you must check is whether the extensions are guaranteed or only promised, and at what price. An eighty-year headline built on two prioritas clauses is a thirty-year lease with marketing attached.
+Leases advertised at eighty years are almost never one eighty-year term. They're built as an initial period plus contractually agreed extensions, typically 30 plus 25 plus 25, because Indonesian notaries generally decline to sign a single term far beyond thirty years. That structure is workable and serious buyers use it. What you must check is whether the extensions are guaranteed or only promised, and at what price. An eighty-year headline built on two prioritas clauses is a thirty-year lease with marketing attached.
 
 ## What happens to the building at the end
 
@@ -94,11 +94,11 @@ This is why a leasehold is a **wasting asset**. Each year removes a year of use 
 
 ## Hak Pakai: the registered option for residents
 
-**Hak Pakai** is a registered right of use in your own name at the land office. It needs a KITAS or KITAP and a minimum property value that varies by region and property type. For a resident buying a home, it is the only route that puts a registered right in your own name. See [Hak Pakai explained](/ownership/hak-pakai-explained/) and [PT PMA vs Hak Pakai](/company/pt-pma-vs-hak-pakai/).
+**Hak Pakai** is a registered right of use in your own name at the land office. It needs a KITAS or KITAP and a minimum property value that varies by region and property type. For a resident buying a home, it's the only route that puts a registered right in your own name. See [Hak Pakai explained](/ownership/hak-pakai-explained/) and [PT PMA vs Hak Pakai](/company/pt-pma-vs-hak-pakai/).
 
 ## HGB through a PT PMA: the company route
 
-A foreign-owned company can hold **HGB**, a registered building right with a defined, extendable term. It suits a genuine business or development, with capital requirements and permanent yearly compliance. It is still not freehold. On **22 July 2026** Bali closed the villa and homestay classifications to **new** foreign-owned companies, which matters if the plan was short-let rental. See [HGB vs leasehold](/ownership/hgb-vs-leasehold-bali/) and [the KBLI closure](/company/pt-pma-kbli-closure-bali/).
+A foreign-owned company can hold **HGB**, a registered building right with a defined, extendable term. It suits a genuine business or development, with capital requirements and permanent yearly compliance. It's still not freehold. On **22 July 2026** Bali closed the villa and homestay classifications to **new** foreign-owned companies, which matters if the plan was short-let rental. See [HGB vs leasehold](/ownership/hgb-vs-leasehold-bali/) and [the KBLI closure](/company/pt-pma-kbli-closure-bali/).
 
 ## How to choose
 
@@ -116,7 +116,7 @@ A foreign-owned company can hold **HGB**, a registered building right with a def
 
 - Verify the certificate at the land office, not from a copy handed to you.
 - Confirm the landowner on the certificate is the person signing, and that a married landowner's spouse consents.
-- Read the extension clause and establish whether it is jaminan or prioritas.
+- Read the extension clause and establish whether it's jaminan or prioritas.
 - Check that the lease binds heirs and successors and permits assignment.
 - Confirm the zoning allows what you plan to do. See [zoning colours](/building/bali-zoning-colours/).
 - Get a sworn translation, and have the Indonesian version reviewed by a notary **you** engaged, not one the agent introduced. See [notary and PPAT](/ownership/notary-ppat-bali/).
@@ -129,22 +129,22 @@ Every one of those is cheap now and expensive later. For the full order of steps
 No. Hak Milik is reserved for Indonesian citizens under the Basic Agrarian Law, and no structure changes that. Anything sold to a foreigner as freehold is something else.
 
 ### Is leasehold or freehold better in Bali?
-The choice is not available to a foreigner. Compare leasehold against Hak Pakai and HGB through a company, which are the three lawful routes.
+The choice isn't available to a foreigner. Compare leasehold against Hak Pakai and HGB through a company, which are the three lawful routes.
 
 ### What is a leasehold in Bali?
-A notarised contract that gives you the right to use land, and usually the building on it, for a set term, typically 25 to 30 years, paid up front. It is not registered at the land office and appears on no certificate.
+A notarised contract that gives you the right to use land, and usually the building on it, for a set term, typically 25 to 30 years, paid up front. It isn't registered at the land office and appears on no certificate.
 
 ### Can a foreigner hold leasehold in Indonesia?
 Yes. Any foreigner on any visa can sign a lease in their own name. It needs no residency, no company and no minimum value.
 
 ### Can a foreign investor get Hak Pakai?
-Hak Pakai needs residency, a KITAS or KITAP, and a minimum property value. A foreign investor without residency usually holds leasehold, or HGB through a PT PMA if it is a genuine business.
+Hak Pakai needs residency, a KITAS or KITAP, and a minimum property value. A foreign investor without residency usually holds leasehold, or HGB through a PT PMA if it's a genuine business.
 
 ### How long is leasehold in Bali?
 Commonly 25 to 30 years, often with agreed extensions. Eighty-year leases are built as an initial term plus extensions, because notaries generally decline a single term far beyond thirty years.
 
 ### Can I get a mortgage on a Bali leasehold?
-No. There is no registered interest for a bank to take security over, which is why almost all Bali purchases are paid in cash or with money borrowed abroad.
+No. There's no registered interest for a bank to take security over, which is why almost all Bali purchases are paid in cash or with money borrowed abroad.
 
 ### Who owns the villa at the end of a Bali lease?
 Generally the landowner, because the building follows the land unless the contract says otherwise. This is why the extension clause carries the value.
@@ -153,7 +153,7 @@ Generally the landowner, because the building follows the land unless the contra
 Only if the deed allows assignment, and only for the years remaining. Check whether the landowner's consent is needed, and on what terms, before you buy.
 
 ### Does a PT PMA give me freehold?
-No. A PT PMA holds HGB, a registered building right with a defined term. It is not Hak Milik.
+No. A PT PMA holds HGB, a registered building right with a defined term. It isn't Hak Milik.
 
 ### Is a nominee arrangement legal in Bali?
 No. Courts have consistently held these agreements void, and since Perda Bali 4/2026 they are criminal in Bali for both parties.

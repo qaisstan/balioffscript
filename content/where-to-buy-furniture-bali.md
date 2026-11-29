@@ -10,29 +10,29 @@ applies: Anyone furnishing a home or a rental villa
 verified: 2026-09-21
 ---
 
-Furniture is one of the genuine advantages of living in Bali. Solid timber made to your specification costs less than flat-pack does at home, and it is better.
+Furniture is one of the genuine advantages of living in Bali. Solid timber made to your specification costs less than flat-pack does at home, and it's better.
 
 ## The makers
 
-**Jepara**, in Central Java, is Indonesia's furniture manufacturing centre, and a large share of what is sold in Bali is made there. Ordering through a Bali workshop that manufactures in Jepara is common and it is where the price advantage comes from.
+**Jepara**, in Central Java, is Indonesia's furniture manufacturing centre, and a large share of what is sold in Bali is made there. Ordering through a Bali workshop that manufactures in Jepara is common and it's where the price advantage comes from.
 
 **Bali workshops** across Kerobokan, Denpasar and the Gianyar corridor produce to order, in teak, suar, mahogany and reclaimed timber.
 
 **Seminyak and Kerobokan showrooms** carry finished pieces at retail prices, which is the convenient and expensive end.
 
-**Gianyar and Sukawati**, inland toward Ubud, are the traditional craft areas — carving, stone, textiles — and prices are lower than the tourist-facing south.
+**Gianyar and Sukawati**, inland toward Ubud, are the traditional craft areas (carving, stone, textiles) and prices are lower than the tourist-facing south.
 
 ## Made to order versus off the shelf
 
 **Made to order** is the reason to furnish here. You specify dimensions, timber, finish and detail, and it costs surprisingly little more than buying something that nearly fits.
 
-For a villa with awkward dimensions, a specific aesthetic or built-in requirements, this is transformative. Custom joinery — wardrobes, kitchens, bedheads, shelving — built to fit costs a fraction of what it would elsewhere and looks considerably better than assembled furniture.
+For a villa with awkward dimensions, a specific aesthetic or built-in requirements, this is transformative. Custom joinery (wardrobes, kitchens, bedheads, shelving) built to fit costs a fraction of what it would elsewhere and looks considerably better than assembled furniture.
 
 **Allow time.** Custom work takes weeks and makers are busy, particularly ahead of the season. Ordering furniture after a build completes delays your first booking by a month or more, during which the property costs money and earns nothing.
 
 ## What is genuinely good value
 
-**Solid timber** — teak, suar, mahogany, reclaimed. Excellent, cheap by international standards and suited to the climate if properly treated.
+**Solid timber**: teak, suar, mahogany, reclaimed. Excellent, cheap by international standards and suited to the climate if properly treated.
 
 **Rattan and natural fibre**, which suits the setting and costs little.
 
@@ -60,7 +60,7 @@ For a villa with awkward dimensions, a specific aesthetic or built-in requiremen
 
 Humidity, salt near the coast and constant use are hard on furniture.
 
-**Solid timber survives** if treated and maintained. **Particle board does not** — it swells and delaminates. **Foam and fabric degrade.** **Metal rusts**, particularly near the sea.
+**Solid timber survives** if treated and maintained. **Particle board doesn't**: it swells and delaminates. **Foam and fabric degrade.** **Metal rusts**, particularly near the sea.
 
 Buy timber and natural materials. Avoid anything with a laminated composite core. Specify marine-grade fixings near the coast.
 
@@ -68,11 +68,11 @@ Buy timber and natural materials. Avoid anything with a laminated composite core
 
 A three-bedroom furnished to a standard that rents and photographs well runs **USD 25,000 to USD 50,000**. One bedroom from around USD 12,000; four bedrooms up to USD 70,000.
 
-It is almost never included in a build quote.
+It's almost never included in a build quote.
 
 **Replacement is an operating cost**, not a surprise. Soft furnishings look tired in two to three years and outdoor pieces faster. Roughly ten to fifteen percent of the original fit-out value per year is a working figure for a busy villa, held in the capital reserve.
 
-Cheap furniture is not cheap. It is replaced twice as often and photographs worse throughout.
+Cheap furniture isn't cheap. It's replaced twice as often and photographs worse throughout.
 
 ## Practical advice
 
@@ -86,7 +86,7 @@ Cheap furniture is not cheap. It is replaced twice as often and photographs wors
 
 **Buy with the photographs in mind.** Which pieces appear in the cover image, what colour they are, and how the outdoor setting reads. A villa is sold by images.
 
-**Do not over-furnish.** Space photographs well; a cluttered room reads smaller.
+**Don't over-furnish.** Space photographs well; a cluttered room reads smaller.
 
 **Keep spares** of linen, glassware and crockery, because replacing by ones and twos is inefficient and things break constantly.
 
@@ -105,4 +105,4 @@ Anything with a particle board or laminated composite core, which swells in the 
 Weeks, and makers are busy ahead of the season. Ordering after a build completes can delay a first booking by a month or more.
 
 ### How much does it cost to furnish a Bali villa?
-USD 25,000 to USD 50,000 for a three bedroom to a rentable standard, from around USD 12,000 for one bedroom, and it is almost never included in a build quote.
+USD 25,000 to USD 50,000 for a three bedroom to a rentable standard, from around USD 12,000 for one bedroom, and it's almost never included in a build quote.

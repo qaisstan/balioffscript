@@ -10,7 +10,7 @@ applies: Anyone basing themselves in south Lombok
 verified: 2026-09-25
 ---
 
-Kuta Lombok has nothing in common with Kuta Bali except the name. It is a village on the south coast that has grown into a low-rise travellers' town, surrounded by some of the best beaches in Indonesia.
+Kuta Lombok has nothing in common with Kuta Bali except the name. It's a village on the south coast that has grown into a low-rise travellers' town, surrounded by some of the best beaches in Indonesia.
 
 ## The town
 
@@ -60,11 +60,11 @@ Whether that development is good for the area is a live local argument, and land
 
 **Alcohol:** available in tourist places, less so elsewhere.
 
-**Dress:** beachwear at the beach, cover up in the village and inland. It is a Muslim area and the courtesy is noticed.
+**Dress:** beachwear at the beach, cover up in the village and inland. It's a Muslim area and the courtesy is noticed.
 
 ## How long to stay
 
-Four to five nights. Enough for the beach circuit, a couple of surf sessions, sunset at Merese and a day trip east or inland. It is also the sort of place people book for three nights and stay for ten.
+Four to five nights. Enough for the beach circuit, a couple of surf sessions, sunset at Merese and a day trip east or inland. It's also the sort of place people book for three nights and stay for ten.
 
 ## A four-day plan
 
@@ -87,7 +87,7 @@ Prices are meaningfully below Bali for the same standard, and the good small hot
 ## Common questions
 
 ### Is Kuta Lombok worth visiting?
-Yes, for the beaches and surf. It is the best base in south Lombok and far quieter than anywhere comparable in Bali.
+Yes, for the beaches and surf. It's the best base in south Lombok and far quieter than anywhere comparable in Bali.
 
 ### Is Kuta Lombok good for beginners to surf?
 Yes. Selong Belanak and the inside at Gerupuk are among the best beginner waves in Indonesia.

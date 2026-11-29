@@ -10,7 +10,7 @@ applies: Anyone planning a day inland
 verified: 2026-09-25
 ---
 
-Bali's waterfalls are clustered in the highlands and the north, which means most of them are one to two hours from the southern beaches. Choose by region rather than by photograph, because the driving is what costs you the day.
+Bali's waterfalls are clustered in the highlands and the north, which means most of them are one to two hours from the southern beaches. Choose by region, not by photograph, because the driving is what costs you the day.
 
 ## The ones worth the drive
 
@@ -28,7 +28,7 @@ Bali's waterfalls are clustered in the highlands and the north, which means most
 
 **Kanto Lampo**, near Gianyar. A wide cascade over tiered rock that photographs beautifully, and is therefore queued for photographs.
 
-**Tukad Cepung**, near Bangli. The one inside a cave, where a beam of light falls through the rock opening onto the water. Go between about 10am and noon on a sunny day or the beam is not there, and expect a queue for the spot.
+**Tukad Cepung**, near Bangli. The one inside a cave, where a beam of light falls through the rock opening onto the water. Go between about 10am and noon on a sunny day or the beam isn't there, and expect a queue for the spot.
 
 **Gitgit**, on the north road, easy access and often busy with tour groups.
 
@@ -38,11 +38,11 @@ Bali's waterfalls are clustered in the highlands and the north, which means most
 
 **Most of them charge.** Entry is typically 20,000 to 50,000 rupiah per person, plus parking, collected by the village. Bring cash in small notes.
 
-**The walk down is not the problem.** The climb back is, in 30-degree heat with humidity, sometimes 400 or 500 steps.
+**The walk down isn't the problem.** The climb back is, in 30-degree heat with humidity, sometimes 400 or 500 steps.
 
-**They are seasonal.** In wet season they are at full volume, brown with sediment, and sometimes closed for safety. In late dry season some are a trickle.
+**They're seasonal.** In wet season they are at full volume, brown with sediment, and sometimes closed for safety. In late dry season some are a trickle.
 
-**Flash floods are real.** Rivers here rise fast when it rains upstream even if it is dry where you are. If a guide says get out of the water, get out.
+**Flash floods are real.** Rivers here rise fast when it rains upstream even if it's dry where you are. If a guide says get out of the water, get out.
 
 **Shoes.** The steps are wet stone, concrete and mud. Flip-flops are how people fall.
 
@@ -54,11 +54,11 @@ Bali's waterfalls are clustered in the highlands and the north, which means most
 - **From Ubud, full day:** Nungnung and Jatiluwih, or a Munduk loop with Banyumala and the twin lakes.
 - **From Munduk:** Banyumala, Munduk, Melanting, all in a morning.
 - **From Lovina:** Sekumpul and Aling-Aling in one long day.
-- **From the south:** honestly, take a driver and accept that it is a full day. Waterfalls are not a Canggu afternoon.
+- **From the south:** honestly, take a driver and accept that it's a full day. Waterfalls aren't a Canggu afternoon.
 
 ## The photograph problem
 
-Several of these are famous for a single image taken from a single spot, and the queue for that spot can be an hour. Tukad Cepung's light beam and Tegalalang's swing are the clearest cases. If the photograph matters, arrive at opening time. If it does not, the less famous falls have more water and nobody in them.
+Several of these are famous for a single image taken from a single spot, and the queue for that spot can be an hour. Tukad Cepung's light beam and Tegalalang's swing are the clearest cases. If the photograph matters, arrive at opening time. If it doesn't, the less famous falls have more water and nobody in them.
 
 ## Common questions
 

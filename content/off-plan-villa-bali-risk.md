@@ -10,24 +10,24 @@ applies: Anyone buying pre-construction or under-construction
 verified: 2026-08-14
 ---
 
-Off-plan is sold on a discount to completed stock and a projected yield. Both are real. So is the fact that you are funding construction against promises.
+Off-plan is sold on a discount to completed stock and a projected yield. Both are real. So is the fact that you're funding construction against promises.
 
 ## "The permits are coming"
 
-This is the single most common sentence in Bali off-plan, and it is not a status.
+This is the single most common sentence in Bali off-plan, and it isn't a status.
 
 **PBG** is the building approval. **SLF** confirms the building is fit for use once complete. A developer telling you these will be processed later is describing an intention, not an approval.
 
-> Ask for the application receipt and the permit numbers. An application that has been submitted has a paper trail. One that has not been submitted does not.
+> Ask for the application receipt and the permit numbers. An application that has been submitted has a paper trail. One that hasn't been submitted doesn't.
 
 What to establish before any money moves:
 
 - Has a PBG actually been issued, or merely applied for?
 - Does the approved design match what is being marketed to you?
 - Is the plot's zoning consistent with the completed building's intended use?
-- If it is an existing structure being extended, does the existing part have its own PBG?
+- If it's an existing structure being extended, does the existing part have its own PBG?
 
-A completed building is not proof of a legal building. An unbuilt one is not even that.
+A completed building isn't proof of a legal building. An unbuilt one isn't even that.
 
 ## The licence risk that is new
 
@@ -35,7 +35,7 @@ Since 22 July 2026, several accommodation classifications are [closed to new for
 
 That matters enormously off-plan. A project marketed in 2025 on the basis that buyers would operate nightly rentals through their own PT PMA may no longer have a route to do so. The building can complete exactly as promised and the income model still fail.
 
-Ask which classification the operating entity will use, and whether it is open for new registration today.
+Ask which classification the operating entity will use, and whether it's open for new registration today.
 
 ## Who holds the land while you wait
 
@@ -46,7 +46,7 @@ Establish what you actually acquire and when:
 - Are payments staged against verified construction milestones, or against dates?
 - Is your interest registered anywhere, or is it purely contractual?
 
-If your only protection is a contract with a company that owns nothing, that is the risk in one sentence.
+If your only protection is a contract with a company that owns nothing, that's the risk in one sentence.
 
 ## The completion promise
 
@@ -55,25 +55,25 @@ Bali construction timelines slip. Assume they will and ask what happens when the
 - Is there a longstop date after which you can walk away with your money?
 - Are there penalties on the developer, and are they meaningful relative to your deposit?
 - Who carries the cost if permits force a design change?
-- What specification is guaranteed, and what is "or similar"?
+- What specification is guaranteed, and what's "or similar"?
 
 ## The yield projection
 
 Every off-plan sale comes with one. Put it through the [calculator](/calculator/) with your own occupancy assumption and the actual lease term.
 
-Projections routinely omit platform commission, PB1, refurbishment reserve, and, on leasehold, the amortisation of the premium. A projection that cannot survive being typed into a spreadsheet was not built to.
+Projections routinely omit platform commission, PB1, refurbishment reserve, and, on leasehold, the amortisation of the premium. A projection that can't survive being typed into a spreadsheet wasn't built to.
 
 ## The order of operations
 
 Land → owner → agreement → zoning → permitted use → classification → PBG → SLF → operating licence.
 
-Off-plan asks you to pay at the start of that chain and trust the rest. That can be a reasonable trade at the right discount, with the right developer, on a plot where the chain demonstrably works. It is not reasonable on assurances.
+Off-plan asks you to pay at the start of that chain and trust the rest. That can be a reasonable trade at the right discount, with the right developer, on a plot where the chain demonstrably works. It isn't reasonable on assurances.
 
 ## What you are actually signing
 
-Off-plan means paying today for a building that does not exist, on land you do not control, on the strength of a contract with an entity whose capacity to perform you may not have verified.
+Off-plan means paying today for a building that doesn't exist, on land you don't control, on the strength of a contract with an entity whose capacity to perform you may not have verified.
 
-Every risk in Bali property is present, plus construction risk, plus counterparty risk. It is the highest-risk configuration available in this market, and it is marketed as the most attractive.
+Every risk in Bali property is present, plus construction risk, plus counterparty risk. It's the highest-risk configuration available in this market, and it's marketed as the most attractive.
 
 ## The failure modes
 
@@ -82,8 +82,8 @@ Every risk in Bali property is present, plus construction risk, plus counterpart
 | Non-completion | Funds spent, structure unfinished, developer unable to continue |
 | Specification downgrade | Delivered finishes below what was shown |
 | Delay | Handover slipping by quarters, with no compensation mechanism |
-| Permits never obtained | The building cannot lawfully be used or licensed |
-| Title problems | The land right is not what was represented |
+| Permits never obtained | The building can't lawfully be used or licensed |
+| Title problems | The land right isn't what was represented |
 | Yield shortfall | Guaranteed returns that stop being paid |
 | Counterparty failure | A newly formed company with no assets behind its promises |
 
@@ -98,7 +98,7 @@ Ask who is guaranteeing it, what they hold, and what happens if the project unde
 - Confirm the land title exists and is held by the entity you are contracting with, before any deposit
 - Confirm PBG has been issued for the design being sold
 - Look at what the developer has **completed** before, under the same company name, and visit it
-- Speak to buyers from a previous project the developer did not select for you
+- Speak to buyers from a previous project the developer didn't select for you
 - Check who the shareholders and directors actually are
 
 ## Structure the payments
@@ -114,7 +114,7 @@ Off-plan works when the developer is established, the land and permits are verif
 ## Common questions
 
 ### Is buying off-plan in Bali safe?
-It carries the highest risk profile in this market. You are paying now for a building that does not exist, on land you do not control, from a developer whose track record you may not be able to verify.
+It carries the highest risk profile in this market. You're paying now for a building that doesn't exist, on land you don't control, from a developer whose track record you may not be able to verify.
 
 ### What are the risks of off-plan property in Bali?
 Non-completion, specification downgrades, delayed handover, permits never obtained, and a developer who is a newly formed company with no assets if the project fails.
@@ -123,4 +123,4 @@ Non-completion, specification downgrades, delayed handover, permits never obtain
 Tie payments to independently inspected construction milestones, confirm the land title and PBG exist before any deposit, and check what the developer has actually completed before.
 
 ### What happens if a Bali developer does not finish the project?
-Your remedy is whatever the contract gives you against an entity that may hold nothing. That is why the counterparty matters more than the renders.
+Your remedy is whatever the contract gives you against an entity that may hold nothing. That's why the counterparty matters more than the renders.

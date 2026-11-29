@@ -10,7 +10,7 @@ applies: Anyone living here, especially families and over-50s
 verified: 2026-08-16
 ---
 
-Routine healthcare in Bali is better than most people expect and cheap by Western standards. Serious healthcare is where the real financial exposure sits, and it is the thing almost nobody plans for properly.
+Routine healthcare in Bali is better than most people expect and cheap by Western standards. Serious healthcare is where the real financial exposure sits, and it's the thing almost nobody plans for properly.
 
 ## The hospitals foreigners use
 
@@ -18,7 +18,7 @@ Routine healthcare in Bali is better than most people expect and cheap by Wester
 
 **Siloam**, several locations. The common choice for expat families who want good care without BIMC pricing.
 
-**Bali International Hospital**, opened in 2024 inside the Sanur special economic zone. This is the most significant change to healthcare here in years. It was built specifically so that complex cases would not all have to fly to Singapore or Australia.
+**Bali International Hospital**, opened in 2024 inside the Sanur special economic zone. This is the most significant change to healthcare here in years. It was built specifically so that complex cases wouldn't all have to fly to Singapore or Australia.
 
 English is spoken at all three.
 
@@ -38,13 +38,13 @@ Without insurance, a standard emergency case runs **USD 5,000 to 25,000**.
 
 **Medical evacuation to Singapore costs USD 55,000 to 100,000.**
 
-That is the figure that determines whether an accident is a bad week or a life-altering financial event. If local care cannot handle your case, that flight is the difference, and nobody has that sitting in a current account.
+That's the figure that determines whether an accident is a bad week or a life-altering financial event. If local care can't handle your case, that flight is the difference, and nobody has that sitting in a current account.
 
 ## What your insurance actually needs
 
 **At least USD 100,000 to 250,000 of medical evacuation cover.** Not general medical cover. Evacuation specifically, named in the policy.
 
-**Direct billing agreements with Bali hospitals.** Without this you pay up front and claim it back later, and private hospitals here will ask for payment or a deposit before treating a serious case. Being right about your entitlement does not help you at 2am.
+**Direct billing agreements with Bali hospitals.** Without this you pay up front and claim it back later, and private hospitals here will ask for payment or a deposit before treating a serious case. Being right about your entitlement doesn't help you at 2am.
 
 **Scooter cover, with the licence condition checked.** Many policies exclude motorbike accidents unless you hold the correct licence for the engine size. Given that [the roads are the main risk here](/living/is-bali-safe/), an exclusion on that one line makes the policy close to worthless.
 
@@ -54,13 +54,13 @@ That is the figure that determines whether an accident is a bad week or a life-a
 2. Confirm evacuation cover in writing, with the limit
 3. Confirm the insurer bills your chosen hospital directly
 4. Check the scooter clause and the licence requirement inside it
-5. If you are over a certain age, check the policy's age limits and how they change at renewal
+5. If you're over a certain age, check the policy's age limits and how they change at renewal
 
 ## The honest read
 
 For everyday life, healthcare here is a non-issue and often better value than home.
 
-For the one bad day, you are underinsured unless you deliberately arranged not to be. That is the whole calculation.
+For the one bad day, you're underinsured unless you deliberately arranged not to be. That's the whole calculation.
 
 ## What the system looks like
 
@@ -83,21 +83,21 @@ For the one bad day, you are underinsured unless you deliberately arranged not t
 | Standard emergency case, total | 5,000 to 25,000 |
 | Medical evacuation to Singapore | 55,000 to 100,000 |
 
-Those last two lines are why insurance is not optional here.
+Those last two lines are why insurance isn't optional here.
 
 ## What your policy must include
 
 - **Evacuation cover of at least USD 100,000 to 250,000**, named explicitly, not implied
-- **Direct billing** with local hospitals, so you are not paying up front and reclaiming
+- **Direct billing** with local hospitals, so you aren't paying up front and reclaiming
 - **Explicit cover for motorbike accidents**, which many policies exclude entirely, and most of the rest exclude unless you hold the correct licence endorsement
 - Adequate limits for children, which are sometimes lower than adult figures
 - Clarity on pre-existing conditions, particularly for older applicants
 
-The motorbike clause is the one that catches people. Scooter accidents are the leading cause of serious injury to foreigners in Bali, and they are the injury most policies are written to avoid covering.
+The motorbike clause is the one that catches people. Scooter accidents are the leading cause of serious injury to foreigners in Bali, and they're the injury most policies are written to avoid covering.
 
 ## What Bali does well
 
-Routine and everyday medicine. Consultations are fast, cheap and English-speaking at the private hospitals. Dentistry, physiotherapy, diagnostics and minor procedures are good value, and many residents deliberately handle these here rather than at home.
+Routine and everyday medicine. Consultations are fast, cheap and English-speaking at the private hospitals. Dentistry, physiotherapy, diagnostics and minor procedures are good value, and many residents deliberately handle these here, not at home.
 
 ## What it does less well
 
@@ -107,7 +107,7 @@ Complex surgery, oncology, cardiac intervention and specialist paediatrics. Bali
 
 Register with a hospital before you need one. Know which one you would go to at 2am, know how you would get there, and keep your policy details somewhere you or someone with you can find them quickly.
 
-For anyone older, or with a family, hospital proximity should factor into where you choose to live. It is a large part of why Sanur suits retirees and families.
+For anyone older, or with a family, hospital proximity should factor into where you choose to live. It's a large part of why Sanur suits retirees and families.
 
 ## Common questions
 
@@ -124,4 +124,4 @@ BIMC in Nusa Dua and Kuta for international-standard care, Siloam for good care 
 USD 55,000 to 100,000 to Singapore. Your policy should carry at least USD 100,000 to 250,000 of evacuation cover, named explicitly.
 
 ### Do you need health insurance in Bali?
-Yes, and it should include evacuation cover, direct billing with local hospitals so you are not paying up front, and explicit cover for scooter accidents.
+Yes, and it should include evacuation cover, direct billing with local hospitals so you aren't paying up front, and explicit cover for scooter accidents.

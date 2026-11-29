@@ -20,7 +20,7 @@ Three crater lakes at the summit of a volcano near Moni, each a different colour
 
 **Local belief** holds the lakes as the resting place of departed souls, divided by age and character. Respect the site accordingly.
 
-**Moni**, the village below, has simple guesthouses and warungs, hot springs and waterfalls nearby. It is a small place and it exists largely for Kelimutu.
+**Moni**, the village below, has simple guesthouses and warungs, hot springs and waterfalls nearby. It's a small place and it exists largely for Kelimutu.
 
 ## The Trans-Flores road
 
@@ -48,7 +48,7 @@ Flights connect Labuan Bajo, Ende and Maumere to Bali and Jakarta, and flying ba
 
 ## Practical notes
 
-**Flores is predominantly Catholic**, which makes it culturally distinct from most of Indonesia. Sunday is genuinely observed in the villages.
+**Flores is predominantly Catholic**, which makes it culturally distinct from most of Indonesia. Sunday is really observed in the villages.
 
 **Facilities are basic** outside Labuan Bajo: simple guesthouses, warungs, limited ATMs, patchy mobile coverage in the mountains.
 
@@ -64,11 +64,11 @@ Five to seven days for the full route from Labuan Bajo to Maumere with the main 
 
 ## Who it suits
 
-Travellers with time who want the version of Indonesia that has almost no tourism infrastructure, and who are comfortable with long days on winding roads and simple accommodation. It is not a holiday; it is a journey, and it is one of the best in the country.
+Travellers with time who want the version of Indonesia that has almost no tourism infrastructure, and who are comfortable with long days on winding roads and simple accommodation. It isn't a holiday; it's a journey, and it's one of the best in the country.
 
 ## Doing it as a short trip
 
-If the full overland route is too much, there is a three-day version: fly into **Maumere** or **Ende**, drive to **Moni** the same day, do Kelimutu at sunrise, spend the afternoon at the hot springs or Murundao waterfall, and fly out the next day. It is a long way for one sunrise and people still say it was worth it.
+If the full overland route is too much, there's a three-day version: fly into **Maumere** or **Ende**, drive to **Moni** the same day, do Kelimutu at sunrise, spend the afternoon at the hot springs or Murundao waterfall, and fly out the next day. It's a long way for one sunrise and people still say it was worth it.
 
 The reverse also works: fly into Labuan Bajo, spend two days on the water in Komodo, then drive east for three or four days and fly home from Maumere. That combination is the best week in eastern Indonesia for most travellers.
 

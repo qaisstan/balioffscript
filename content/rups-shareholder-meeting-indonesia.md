@@ -10,7 +10,7 @@ applies: Anyone running a PT PMA
 verified: 2026-09-21
 ---
 
-The **RUPS** — *Rapat Umum Pemegang Saham* — is the general meeting of shareholders, and it is a company law requirement rather than a tax one. That is why it gets missed.
+The **RUPS** (*Rapat Umum Pemegang Saham*) is the general meeting of shareholders, and it's a company law requirement, not a tax one. That's why it gets missed.
 
 ## What the law requires
 
@@ -24,7 +24,7 @@ The meeting is **minuted in a notarial deed** or otherwise properly recorded, an
 
 If you own all the shares, the idea of holding a meeting with yourself feels absurd, and people skip it.
 
-The requirement is not about the ceremony. It is about creating a **documented corporate record** showing that the company's accounts were approved, decisions were authorised, and the entity was properly administered.
+The requirement isn't about the ceremony. It's about creating a **documented corporate record** showing that the company's accounts were approved, decisions were authorised, and the entity was properly administered.
 
 A company with a decade of filings and no resolutions has been operating without its own paper trail.
 
@@ -50,19 +50,19 @@ Each of these requires a properly convened and minuted meeting, and several requ
 
 **Selling the company.** A buyer's lawyer reviews the corporate record. Missing resolutions, unauthorised appointments and unapproved accounts are findings, and findings become discounts or dead transactions.
 
-If your exit strategy is selling the PT PMA with the property inside it — which is frequently the cleaner route — the corporate record is part of what you are selling.
+If your exit strategy is selling the PT PMA with the property inside it, which is frequently the cleaner route, the corporate record is part of what you're selling.
 
-**Distributing profit.** A dividend requires the accounts to support it and a shareholder resolution authorising it. A director transferring company funds to a personal account abroad is not a distribution, and it creates problems at audit, at a tax review and at sale.
+**Distributing profit.** A dividend requires the accounts to support it and a shareholder resolution authorising it. A director transferring company funds to a personal account abroad isn't a distribution, and it creates problems at audit, at a tax review and at sale.
 
-**Changing anything.** Appointing a new director, changing the address, amending the activity. All require resolutions, and a company whose record does not support the current position has a gap to fix before it can do anything else.
+**Changing anything.** Appointing a new director, changing the address, amending the activity. All require resolutions, and a company whose record doesn't support the current position has a gap to fix before it can do anything else.
 
 **Bank and licensing matters.** Banks and authorities ask for the resolutions evidencing who is authorised.
 
 ## The related obligations people also forget
 
-**LKPM**, the quarterly investment activity report required of PMA companies, which is separate from tax and genuinely enforced.
+**LKPM**, the quarterly investment activity report required of PMA companies, which is separate from tax and really enforced.
 
-**OSS record accuracy.** Any change — activity, address, shareholder, director — has to be reflected. A company whose OSS record does not match reality has a problem waiting.
+**OSS record accuracy.** Any change (activity, address, shareholder, director) has to be reflected. A company whose OSS record doesn't match reality has a problem waiting.
 
 **NITKU**, the business unit identifier issued per registered place of business, which companies registered before the change frequently lack.
 
@@ -72,11 +72,11 @@ Together with the RUPS these form the corporate housekeeping that costs little t
 
 **Diarise it.** An annual date, after the financial statements are prepared.
 
-**Ask your corporate service provider whether it is in scope.** Many handle tax filings and not corporate secretarial work, and "we handle your company" does not necessarily include the resolutions. Ask directly.
+**Ask your corporate service provider whether it's in scope.** Many handle tax filings and not corporate secretarial work, and "we handle your company" doesn't necessarily include the resolutions. Ask directly.
 
-**Keep the record together** — resolutions, deeds, accounts, filings — somewhere reachable from another country.
+**Keep the record together** (resolutions, deeds, accounts, filings) somewhere reachable from another country.
 
-**Fix gaps now rather than at sale.** Reconstructing a corporate record under a buyer's deadline is expensive and sometimes not possible.
+**Fix gaps now, not at sale.** Reconstructing a corporate record under a buyer's deadline is expensive and sometimes not possible.
 
 ## Common questions
 
@@ -93,4 +93,4 @@ Amending the articles, changing capital or shares, appointing or removing direct
 A buyer's lawyer reviews it. Missing resolutions, unauthorised appointments and unapproved accounts become discounts or a dead transaction.
 
 ### How do I take profit out of a PT PMA properly?
-As a dividend supported by the accounts and authorised by a shareholder resolution, with withholding tax applied. A director transferring funds personally is not a distribution.
+As a dividend supported by the accounts and authorised by a shareholder resolution, with withholding tax applied. A director transferring funds personally isn't a distribution.

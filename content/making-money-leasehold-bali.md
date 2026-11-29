@@ -10,21 +10,21 @@ applies: Anyone treating a leasehold as an investment
 verified: 2026-09-21
 ---
 
-A leasehold loses value every year by design. Making money on one means the income has to outrun the decay, and that is a single calculation most buyers never run.
+A leasehold loses value every year by design. Making money on one means the income has to outrun the decay, and that's a single calculation most buyers never run.
 
 ## The decay is the whole problem
 
-You are not buying a property. You are buying a **defined number of years of use**, and each year that passes removes one.
+You aren't buying a property. You're buying a **defined number of years of use**, and each year that passes removes one.
 
-On a thirty year lease over a USD 300,000 property, the term alone costs you roughly USD 10,000 a year in value. It appears on no statement, no invoice and no management report. It is the largest cost of ownership and it is invisible.
+On a thirty year lease over a USD 300,000 property, the term alone costs you roughly USD 10,000 a year in value. It appears on no statement, no invoice and no management report. It's the largest cost of ownership and it's invisible.
 
-And the decline is not linear. It accelerates toward the end, because the pool of buyers willing to take a short remainder collapses. A villa with thirty years has a deep market. The same villa with eight has almost none.
+And the decline isn't linear. It accelerates toward the end, because the pool of buyers willing to take a short remainder collapses. A villa with thirty years has a deep market. The same villa with eight has almost none.
 
 ## The calculation
 
 **Over the years you actually hold, does the net income plus any use value exceed what you paid, with a margin?**
 
-That is it. Everything else is detail.
+That's it. Everything else is detail.
 
 Worked through on a real example:
 
@@ -34,7 +34,7 @@ Realistic net income after management at twenty percent, maintenance, staff, uti
 
 Over twenty-five years: USD 650,000, against USD 297,000 in. You recover your capital in **eleven and a half years** and the remaining thirteen and a half years are return.
 
-That works, and it is not exciting, which is the point.
+That works, and it isn't exciting, which is the point.
 
 Now the same money on a fifteen year remainder in a better area, netting USD 31,000 because the location is stronger:
 
@@ -50,11 +50,11 @@ Higher annual income, dramatically less total return, and at the end you have no
 
 **A price the income supports.** Not a price the area justifies.
 
-**A guaranteed extension** — *jaminan*, at a price fixed now. An extension converts a building you were about to lose into one you keep using, which is the single largest value event in the life of a Bali leasehold. A *prioritas* clause, a right of first refusal at a price set later, is worth very little and should be priced as such.
+**A guaranteed extension**: *jaminan*, at a price fixed now. An extension converts a building you were about to lose into one you keep using, which is the single largest value event in the life of a Bali leasehold. A *prioritas* clause, a right of first refusal at a price set later, is worth very little and should be priced as such.
 
 **Operational quality.** The gap between good and mediocre management in the same street is fifteen to twenty-five percent of revenue. Over twenty-five years that is enormous.
 
-**Not overpaying at entry**, because you cannot recover it through appreciation. You do not own the land and you do not capture its appreciation.
+**Not overpaying at entry**, because you can't recover it through appreciation. You don't own the land and you don't capture its appreciation.
 
 ## The three ways it fails
 
@@ -62,7 +62,7 @@ Higher annual income, dramatically less total return, and at the end you have no
 
 **Underwriting to gross yield.** A quoted fourteen percent nets seven to nine. Modelling the gross figure across the term produces a number that never arrives.
 
-**Assuming an extension that is not guaranteed.** An eighty year headline built on two prioritas clauses is a thirty year lease, and it should have been bought at a thirty year price.
+**Assuming an extension that isn't guaranteed.** An eighty year headline built on two prioritas clauses is a thirty year lease, and it should have been bought at a thirty year price.
 
 ## Running it to expiry, which is underused
 
@@ -70,7 +70,7 @@ A completely legitimate plan: buy a shorter lease cheaply enough that the net in
 
 Nobody buys it from you. You never need them to. The exit risk, which is the hardest part of Bali property, disappears entirely.
 
-This requires the purchase price to be genuinely right, which is why term and price matter so much more than the building.
+This requires the purchase price to be really right, which is why term and price matter so much more than the building.
 
 ## What does not make money
 

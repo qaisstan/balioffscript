@@ -10,7 +10,7 @@ applies: Anyone comparing Asian markets before buying
 verified: 2026-09-21
 ---
 
-Asia's foreign ownership rules are not uniform and the differences are structural rather than cosmetic. Here is where a foreigner can actually hold something registered in their own name.
+Asia's foreign ownership rules aren't uniform and the differences are structural rather than cosmetic. Here's where a foreigner can actually hold something registered in their own name.
 
 ## Where you can own freehold
 
@@ -20,11 +20,11 @@ Asia's foreign ownership rules are not uniform and the differences are structura
 
 **South Korea and Taiwan** permit foreign ownership subject to reciprocity and approval requirements.
 
-**Cambodia.** Freehold of apartments above the ground floor, subject to a building quota. Land cannot be foreign-owned.
+**Cambodia.** Freehold of apartments above the ground floor, subject to a building quota. Land can't be foreign-owned.
 
 ## Where you can own a unit but not land
 
-**Thailand.** Condominium units freehold in your own name, subject to the building's forty-nine percent foreign quota. Land generally cannot be foreign-owned; the alternatives are a registered thirty year lease or a Thai company, and nominee shareholder arrangements are prosecuted.
+**Thailand.** Condominium units freehold in your own name, subject to the building's forty-nine percent foreign quota. Land generally can't be foreign-owned; the alternatives are a registered thirty year lease or a Thai company, and nominee shareholder arrangements are prosecuted.
 
 **Philippines.** Condominium units, subject to the forty percent foreign ownership cap on the building. Land is constitutionally reserved to Filipino citizens and corporations at least sixty percent Filipino-owned.
 
@@ -40,9 +40,9 @@ Asia's foreign ownership rules are not uniform and the differences are structura
 
 ## What the pattern tells you
 
-The countries that permit foreign land ownership are those with either abundant land relative to demand, like Japan, or a deliberate policy of attracting foreign capital, like Malaysia. The countries that restrict it most tightly are those where land is scarce, culturally significant, or politically sensitive — which describes Indonesia, Thailand and the Philippines.
+The countries that permit foreign land ownership are those with either abundant land relative to demand, like Japan, or a deliberate policy of attracting foreign capital, like Malaysia. The countries that restrict it most tightly are those where land is scarce, culturally significant, or politically sensitive, which describes Indonesia, Thailand and the Philippines.
 
-That is not going to change. Anyone waiting for Indonesia to permit foreign freehold is waiting for a constitutional shift, not a policy adjustment.
+That isn't going to change. Anyone waiting for Indonesia to permit foreign freehold is waiting for a constitutional shift, not a policy adjustment.
 
 ## The workaround question
 
@@ -50,7 +50,7 @@ Every restricted country has a workaround, and every restricted country has been
 
 Thailand prosecutes nominee shareholder structures holding land. Indonesian courts treat nominee arrangements as void and Perda Bali 4/2026 prohibits facilitating them. The Philippines enforces the sixty-forty corporate rule.
 
-The pattern across the region is clear and one-directional. A structure that works because nobody has looked is not a structure.
+The pattern across the region is clear and one-directional. A structure that works because nobody has looked isn't a structure.
 
 ## Which markets suit which buyer
 
@@ -58,7 +58,7 @@ The pattern across the region is clear and one-directional. A structure that wor
 
 **A condominium in a mature market:** Thailand or Singapore, accepting the quota in one and the stamp duty in the other.
 
-**Yield from a property you will also use:** Indonesia, specifically Bali, accepting that you hold a term rather than a title.
+**Yield from a property you will also use:** Indonesia, specifically Bali, accepting that you hold a term, not a title.
 
 **Frontier upside with real risk:** Vietnam, Cambodia, and the less developed Indonesian islands.
 
@@ -70,7 +70,7 @@ The honest summary is that Bali offers the best net yield and the weakest owners
 Malaysia and Japan are the most open, both permitting freehold ownership of land and buildings by foreigners subject to thresholds and approvals in Malaysia's case.
 
 ### Can foreigners own property in Thailand?
-Condominium units freehold, within the building's forty-nine percent foreign quota. Land generally cannot be foreign-owned.
+Condominium units freehold, within the building's forty-nine percent foreign quota. Land generally can't be foreign-owned.
 
 ### Can foreigners own property in the Philippines?
 Condominium units within a forty percent foreign cap. Land is constitutionally reserved to Filipino citizens and majority-Filipino corporations.
@@ -79,4 +79,4 @@ Condominium units within a forty percent foreign cap. Land is constitutionally r
 Commonly fifty years in eligible projects, renewable subject to approval, with quotas limiting the foreign share of any development.
 
 ### Why can't foreigners own land in Indonesia?
-The Basic Agrarian Law of 1960 reserves Hak Milik, freehold, to Indonesian citizens. It is foundational rather than a policy setting, and it has survived every reform since.
+The Basic Agrarian Law of 1960 reserves Hak Milik, freehold, to Indonesian citizens. It's foundational, not a policy setting, and it has survived every reform since.

@@ -34,23 +34,23 @@ An association with mass tourism and transit rather than lifestyle.
 
 The Bukit is forty-five to ninety minutes from the terminal. Canggu is similar and worsening. A guest arriving at 11pm after a long flight, or leaving on a 6am departure, values fifteen minutes enormously.
 
-That produces a specific and uncontested market: **first and last night stays**, crew and business travellers, and anyone on a short stopover. Nobody in Canggu competes for it because they cannot.
+That produces a specific and uncontested market: **first and last night stays**, crew and business travellers, and anyone on a short stopover. Nobody in Canggu competes for it because they can't.
 
 **Volume over rate.** The product that works here is mid-market accommodation, apartments and small hotels serving consistent volume at a modest nightly rate. Not premium villas.
 
 **Commercial property.** High-footfall retail and food and beverage on the Tuban strip serving a large hotel population.
 
-**Long-term rental** to the substantial workforce employed in the airport, hotel and tourism industries, which is year-round and does not care about the season.
+**Long-term rental** to the substantial workforce employed in the airport, hotel and tourism industries, which is year-round and doesn't care about the season.
 
 ## The noise question, honestly
 
 **It varies sharply by location**, and this is the single most important local check.
 
-Parts of Tuban sit directly under the approach and it is significant. Move a few hundred metres and it changes materially. Benoa's exposure differs again depending on runway use.
+Parts of Tuban sit directly under the approach and it's significant. Move a few hundred metres and it changes materially. Benoa's exposure differs again depending on runway use.
 
-**Visit at different times of day**, including early morning and evening, before deciding anything. Do not accept a general statement about the area — it is a street-level and even parcel-level question, and it directly affects both reviews and resale.
+**Visit at different times of day**, including early morning and evening, before deciding anything. Don't accept a general statement about the area. It's a street-level and even parcel-level question, and it directly affects both reviews and resale.
 
-A property away from the flight path in this corridor gets the airport proximity without the noise, and that is the position worth finding.
+A property away from the flight path in this corridor gets the airport proximity without the noise, and that's the position worth finding.
 
 ## Price
 
@@ -80,13 +80,13 @@ Anyone buying commercial property in a high-footfall location.
 
 Anyone specifically targeting the first-and-last-night market, which is real and uncontested.
 
-Long-horizon buyers taking a view that a corridor with a good beach, working infrastructure and fifteen-minute airport access eventually reprices. That is speculative and not unreasonable.
+Long-horizon buyers taking a view that a corridor with a good beach, working infrastructure and fifteen-minute airport access eventually reprices. That's speculative and not unreasonable.
 
 ## Who it does not
 
 Anyone wanting a premium villa, a quiet lifestyle property or an address.
 
-Anyone unwilling to do the noise check properly, because it is the whole local risk.
+Anyone unwilling to do the noise check properly, because it's the whole local risk.
 
 ## Common questions
 

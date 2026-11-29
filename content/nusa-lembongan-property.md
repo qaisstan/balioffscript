@@ -24,11 +24,11 @@ Tourism is the entire economy: diving, snorkelling, surfing, day trips from Bali
 
 **Land is cheap** relative to south Bali, with plots and coastal positions that would be unobtainable at the price on the mainland.
 
-**The water is genuinely exceptional.** Diving and snorkelling here — manta rays, drift dives, clear visibility — is world-class and it is the reason the island has a market at all.
+**The water is really exceptional.** Diving and snorkelling here (manta rays, drift dives, clear visibility) is world-class and it's the reason the island has a market at all.
 
 **Overnight demand has grown.** Lembongan has shifted from a day-trip destination to one where people stay several nights, which is the change that makes accommodation viable.
 
-**Scarcity is absolute.** It is a small island. There is a finite amount of coastal land and no possibility of expansion.
+**Scarcity is absolute.** It is a small island. There's a finite amount of coastal land and no possibility of expansion.
 
 ## The constraints, which are serious
 
@@ -46,7 +46,7 @@ Tourism is the entire economy: diving, snorkelling, surfing, day trips from Bali
 
 ## The market
 
-Ownership rules are the same as anywhere in Indonesia — no freehold for foreigners, so leasehold, Hak Pakai with residency, or HGB through a PT PMA.
+Ownership rules are the same as anywhere in Indonesia: no freehold for foreigners, so leasehold, Hak Pakai with residency, or HGB through a PT PMA.
 
 The island sits in **Klungkung regency**, with its own spatial plan. Zoning must be checked against Klungkung's rules, not Badung's, and the regency's approach to coastal development differs.
 
@@ -54,19 +54,19 @@ Title complexity is higher than mainland south Bali. Landholding patterns on the
 
 ## Rental performance
 
-Real and seasonal. Occupancy follows the Bali pattern with a sharper peak and a deeper trough, and it is weather-sensitive in a way mainland properties are not.
+Real and seasonal. Occupancy follows the Bali pattern with a sharper peak and a deeper trough, and it's weather-sensitive in a way mainland properties aren't.
 
 The guest is a diver, a snorkeller, a couple wanting somewhere quieter, or a family on a few nights within a longer Bali trip. Average stays are short.
 
-There is no nomad market, no long-stay resident base, and no walkable working infrastructure of the Canggu type. The quiet months are very quiet.
+There's no nomad market, no long-stay resident base, and no walkable working infrastructure of the Canggu type. The quiet months are very quiet.
 
 Small, well-presented properties with a view and easy beach access perform best. Large villas struggle to fill outside peak.
 
 ## Who it suits
 
-Buyers who want an island position with genuine scarcity, at a price the mainland cannot offer, and who will accept thin liquidity and a seasonal, weather-dependent income.
+Buyers who want an island position with genuine scarcity, at a price the mainland can't offer, and who will accept thin liquidity and a seasonal, weather-dependent income.
 
-People who love the place and want to be there. That is a legitimate reason and it is the honest motivation behind most purchases here.
+People who love the place and want to be there. That's a legitimate reason and it's the honest motivation behind most purchases here.
 
 ## Who it does not
 

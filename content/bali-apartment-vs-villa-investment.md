@@ -27,7 +27,7 @@ The comparison is usually made on nightly rate, which is the least important var
 
 Since 22 July 2026, the **villa classification (55203) is closed to new PT PMA registration** in Bali. **Apartment hotel (55204) remains open, at any size.**
 
-That is not a small administrative distinction. For a foreign investor forming a new company to operate nightly rentals, it changes which asset types have a lawful operating route at all. [The detail is here](/company/pt-pma-kbli-closure-bali/).
+That isn't a small administrative distinction. For a foreign investor forming a new company to operate nightly rentals, it changes which asset types have a lawful operating route at all. [The detail is here](/company/pt-pma-kbli-closure-bali/).
 
 ## The cost difference compounds
 
@@ -37,7 +37,7 @@ Lower fixed costs mean a lower break-even, which means more tolerance for a bad 
 
 ## Where villas still win
 
-Rate and demand. A well-located, well-run villa with a pool commands a premium an apartment cannot, and Bali's guest expectation is villa-shaped.
+Rate and demand. A well-located, well-run villa with a pool commands a premium an apartment can't, and Bali's guest expectation is villa-shaped.
 
 For a buyer who will use the property personally, that matters beyond the numbers.
 
@@ -60,13 +60,13 @@ Neither asset type is a good investment if the answer is no.
 | Running costs | Staff, pool, garden, high maintenance | Service charge, far less to maintain |
 | Management intensity | High | Low |
 | Resale pool | Deep in the main corridors | Shallow |
-| Land value exposure | Yes, and it is the durable part | Minimal |
+| Land value exposure | Yes, and it's the durable part | Minimal |
 
 ## The case for apartments
 
 Strata-titled apartments are the simplest lawful ownership route for a qualifying foreigner: Hak Pakai, registered, in your own name, without a company. That alone removes a large amount of the complexity that catches villa buyers.
 
-They are also far cheaper to hold. No staff, no pool chemicals, no garden that grows back within a fortnight, and a building envelope somebody else maintains.
+They're also far cheaper to hold. No staff, no pool chemicals, no garden that grows back within a fortnight, and a building envelope somebody else maintains.
 
 ## The case against
 

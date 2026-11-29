@@ -22,7 +22,7 @@ Two bases, one move, half a day in the car. Three or four bases is how people sp
 
 ## The areas, plainly
 
-**Ubud.** Jungle valleys, river gorges, yoga, spas, the best restaurants outside the south, and rain. The classic honeymoon photograph with a pool hanging over a gorge is here. It is 90 minutes from a beach.
+**Ubud.** Jungle valleys, river gorges, yoga, spas, the best restaurants outside the south, and rain. The classic honeymoon photograph with a pool hanging over a gorge is here. It's 90 minutes from a beach.
 
 **Uluwatu and the Bukit.** The most dramatic scenery in Bali: white cliffs, limestone, turquoise water. Spectacular clifftop hotels and villas. The beaches are down staircases and the drives between things are longer than they look.
 
@@ -30,7 +30,7 @@ Two bases, one move, half a day in the car. Three or four bases is how people sp
 
 **Sanur.** Calm, shallow, protected water, sunrise instead of sunset, quieter and older. Underrated for couples who want to swim rather than photograph.
 
-**Sidemen.** Rice terraces under Agung, almost no tourism, a handful of beautiful small properties. The place people fall in love with and cannot explain afterwards.
+**Sidemen.** Rice terraces under Agung, almost no tourism, a handful of beautiful small properties. The place people fall in love with and can't explain afterwards.
 
 **Amed and Menjangan.** For a diving honeymoon, black sand, calm sea and no crowds.
 
@@ -48,11 +48,11 @@ Prices drop 30 to 50 per cent in February, and peak from July to August and over
 
 ## Booking honestly
 
-**Check the pool photograph against the map.** A wide-angle lens and a well-chosen crop hide the neighbouring construction site and the road. Look at recent guest photographs rather than the listing gallery, and check the satellite view for building work next door.
+**Check the pool photograph against the map.** A wide-angle lens and a well-chosen crop hide the neighbouring construction site and the road. Look at recent guest photographs, not the listing gallery, and check the satellite view for building work next door.
 
 **Read the reviews for noise and access.** Uluwatu and Canggu both have active construction. A villa on a narrow lane may be 200 metres from the road and delivered to on foot.
 
-**Ask what is within walking distance.** Nothing at all is normal in many villa areas, which is fine if you plan for a driver and unpleasant if you do not.
+**Ask what is within walking distance.** Nothing at all is normal in many villa areas, which is fine if you plan for a driver and unpleasant if you don't.
 
 **Check the season for view.** A clifftop room in February may be facing grey water for three days.
 
@@ -71,10 +71,10 @@ Ten to twelve, split between two bases. Anything shorter and one base is better 
 Ubud and Sidemen for green and quiet, Uluwatu for drama, Sanur and Amed for calm water. Most couples want one of each.
 
 ### How much does a Bali honeymoon cost?
-Excluding flights, roughly 250 to 500 USD a day for a good version, more for clifftop suites, and substantially less in February.
+Excluding flights, roughly 250 to 500 USD a day for a good version, more for clifftop suites, and much less in February.
 
 ### Is Bali good for a honeymoon in rainy season?
 Yes, at a discount, if you stay in the south and accept afternoon rain. The highlands are wetter and cloudier.
 
 ### Do Bali hotels do honeymoon extras?
-Almost all of them, and they are generous with it. Tell them at booking rather than on arrival.
+Almost all of them, and they're generous with it. Tell them at booking, not on arrival.

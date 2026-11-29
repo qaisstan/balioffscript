@@ -14,7 +14,7 @@ Should you rent or buy in Bali? For most people moving here, rent first. Not bec
 
 ## The short answer
 
-**Rent** if you have not yet lived through a full wet season, you are not sure which area suits you, or you might leave within five years.
+**Rent** if you haven't yet lived through a full wet season, you aren't sure which area suits you, or you might leave within five years.
 
 **Buy** when you know the area, you plan to live here or hold the property for ten years or more, and the purchase still makes sense once you count everything a lease costs you.
 
@@ -28,14 +28,14 @@ What renting gives you: flexibility, no maintenance bill, and a year to learn th
 
 ## What buying really costs
 
-Buying is not the price. It is the price plus:
+Buying isn't the price. It's the price plus:
 
 - **Around 7 percent** in transaction costs: notary, taxes where they apply, due diligence, translation.
 - **Fit-out**, USD 25,000 to 50,000 for a three-bedroom to a standard that rents well.
 - **The yearly cost of the term.** A USD 300,000 villa on a 25-year lease uses up about USD 12,000 of its value each year, because the land and building [revert to the owner](/ownership/land-rights-expiry-bali/) at the end.
 - **Running costs**: maintenance, staff, utilities, land and building tax, insurance. See [what a villa costs to own each year](/rental/cost-of-owning-villa-bali/).
 
-Rental income can offset part of that, if you rent it out while you are away and it is [licensed to do so](/rental/villa-rental-licensing-roi/).
+Rental income can offset part of that, if you rent it out while you're away and it is [licensed to do so](/rental/villa-rental-licensing-roi/).
 
 ## A simple way to compare
 
@@ -45,7 +45,7 @@ Put the two yearly numbers side by side.
 
 **Buying:** the yearly cost of the term, plus running costs, plus what your money would have earned elsewhere, minus any rental income you can lawfully earn.
 
-If buying comes out close to renting and you plan to stay ten years or more, buying starts to make sense. If buying is clearly more expensive, you are paying for ownership feelings, which is fine, as long as you know that is what you are paying for.
+If buying comes out close to renting and you plan to stay ten years or more, buying starts to make sense. If buying is clearly more expensive, you're paying for ownership feelings, which is fine, as long as you know that is what you're paying for.
 
 ## When buying wins
 
@@ -63,12 +63,12 @@ If buying comes out close to renting and you plan to stay ten years or more, buy
 
 ## A middle route
 
-Rent in the area you are considering for a year, and use that year to look at property properly. You will see which streets flood, where the traffic is, what neighbours build, and what villas really rent for. Most good purchases I see were made by people who rented first.
+Rent in the area you are considering for a year, and use that year to look at property properly. You'll see which streets flood, where the traffic is, what neighbours build, and what villas really rent for. Most good purchases I see were made by people who rented first.
 
 ## Common questions
 
 ### Is it cheaper to rent or buy in Bali?
-For most people in their first years, renting is cheaper once you count transaction costs, fit-out, running costs and the yearly cost of a lease that runs down. Buying gets closer when you hold ten years or more and can rent the villa out lawfully when you are away.
+For most people in their first years, renting is cheaper once you count transaction costs, fit-out, running costs and the yearly cost of a lease that runs down. Buying gets closer when you hold ten years or more and can rent the villa out lawfully when you're away.
 
 ### How much does it cost to rent a villa in Bali per month?
 A one-bedroom villa starts around IDR 17.5 million a month in Canggu and IDR 15.6 million in Seminyak. Two-bedroom villas run roughly IDR 15 to 45 million a month. Better rates usually require paying the full year up front.

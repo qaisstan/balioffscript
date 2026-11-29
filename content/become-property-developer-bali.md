@@ -10,11 +10,11 @@ applies: Foreigners planning to build and sell villas or apartments in Bali
 verified: 2026-11-15
 ---
 
-Every month someone flies to Bali, sees how fast villas sell off-plan, and decides to become a developer. Some do well. Many end up with a half-built project, unhappy buyers and a company that cannot legally do what it is doing. The difference is almost always the order in which things are done.
+Every month someone flies to Bali, sees how fast villas sell off-plan, and decides to become a developer. Some do well. Many end up with a half-built project, unhappy buyers and a company that can't legally do what it's doing. The difference is almost always the order in which things are done.
 
 ## The company: a PT PMA
 
-A foreigner cannot develop in their own name. You need a **PT PMA**, a foreign-owned Indonesian company.
+A foreigner can't develop in their own name. You need a **PT PMA**, a foreign-owned Indonesian company.
 
 - **Paid-up capital:** since October 2025, at least **IDR 2.5 billion**, held in the company's account.
 - **Investment plan:** still more than **IDR 10 billion per business code (KBLI) per location**, not counting land and buildings.
@@ -26,7 +26,7 @@ A PT PMA can hold land on **HGB** (right to build), usually for 30 years with ex
 
 - the **zoning colour** of the plot and what may be built there;
 - the **building limits** (KDB/KLB, height limit, setbacks);
-- that it is not **agricultural land** under the province-wide ban, or in a regency under the hotel and accommodation moratorium;
+- that it isn't **agricultural land** under the province-wide ban, or in a regency under the hotel and accommodation moratorium;
 - the **road access**, water and power;
 - who really owns it, and whether every heir has signed.
 
@@ -36,12 +36,12 @@ You need a **building permit (PBG)** before you build and a **certificate of fun
 
 ## Selling
 
-Foreign buyers cannot own your villas outright. You sell **leases** (or sub-leases of your HGB), with a notary, with clear payment stages tied to real progress on site, a fixed handover date, a fair delay penalty and the buyer's right to cancel after a long-stop date. A fair contract sells better than a clever one.
+Foreign buyers can't own your villas outright. You sell **leases** (or sub-leases of your HGB), with a notary, with clear payment stages tied to real progress on site, a fixed handover date, a fair delay penalty and the buyer's right to cancel after a long-stop date. A fair contract sells better than a clever one.
 
 ## The money
 
 - Budget more than you think for **permits, infrastructure (roads, drainage, power) and time**.
-- Do not fund phase 1 with phase 2 money. When a project stalls in Bali, this is usually why.
+- Don't fund phase 1 with phase 2 money. When a project stalls in Bali, this is usually why.
 - Keep the buyers' money traceable and separate where you can.
 
 ## Common questions
@@ -53,7 +53,7 @@ Yes, through a PT PMA with the right business codes, land on a proper title, per
 The company itself needs IDR 2.5 billion paid up and an investment plan above IDR 10 billion per business code per location, before land and buildings. A real project usually needs far more.
 
 ### Can I sell villas off-plan before I have a building permit?
-You should not. Buyers increasingly ask for the PBG, and selling without it is the most common reason projects end in disputes.
+You shouldn't. Buyers increasingly ask for the PBG, and selling without it is the most common reason projects end in disputes.
 
 ### Is it worth becoming a developer in Bali?
-It can be, on the right land with the paper in order and enough money to finish without new buyers' cash. The market rewards developers who deliver on time, because so many do not.
+It can be, on the right land with the paper in order and enough money to finish without new buyers' cash. The market rewards developers who deliver on time, because so many don't.

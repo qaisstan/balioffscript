@@ -60,7 +60,7 @@ For all of the Bukit beaches: check the tide. Several shrink to nothing at high 
 
 **Tanah Lot**, for the temple silhouette, with the crowd that comes with it.
 
-**Single Fin at Uluwatu**, which is a cliff rather than a beach and better than all of them.
+**Single Fin at Uluwatu**, which is a cliff, not a beach and better than all of them.
 
 ## For empty sand
 
@@ -68,7 +68,7 @@ For all of the Bukit beaches: check the tide. Several shrink to nothing at high 
 
 ## The black sand question
 
-Half of Bali's beaches are volcanic and the sand is grey to black. It is not dirty; it is basalt. It gets very hot underfoot in the middle of the day, and it photographs darker than people expect from the brochures. Canggu, Seminyak, Medewi, Lovina and Amed are all dark-sand coasts. The white sand is concentrated on the Bukit and the eastern islands.
+Half of Bali's beaches are volcanic and the sand is grey to black. It isn't dirty; it's basalt. It gets very hot underfoot in the middle of the day, and it photographs darker than people expect from the brochures. Canggu, Seminyak, Medewi, Lovina and Amed are all dark-sand coasts. The white sand is concentrated on the Bukit and the eastern islands.
 
 ## Safety, which matters more here than the list
 
@@ -76,12 +76,12 @@ The west coast has powerful rip currents and most beaches outside Kuta, Legian, 
 
 ## Beach clubs and the day-bed economy
 
-Most of the famous beach names in the south now come with a beach club: a day bed, a minimum spend and a pool. It is a pleasant way to spend an afternoon and it is not the beach. The free version is 50 metres away with a sarong and a warung.
+Most of the famous beach names in the south now come with a beach club: a day bed, a minimum spend and a pool. It's a pleasant way to spend an afternoon and it isn't the beach. The free version is 50 metres away with a sarong and a warung.
 
 ## Common questions
 
 ### Which beach in Bali has the clearest water?
-The Bukit beaches — Melasti, Padang Padang, Balangan — and the east coast around Amed. The Nusa Islands are clearer still.
+The Bukit beaches (Melasti, Padang Padang, Balangan) and the east coast around Amed. The Nusa Islands are clearer still.
 
 ### Are Bali beaches white sand?
 Some are. The Bukit peninsula has white limestone sand; the west and north coasts are black volcanic sand.
@@ -90,7 +90,7 @@ Some are. The Bukit peninsula has white limestone sand; the west and north coast
 Sanur for calm shallow water and a flat beach path, Nusa Dua for facilities, Jimbaran for a sheltered bay.
 
 ### Why is Bali beach sand black?
-It is volcanic basalt, ground down over time. It is clean, and it gets hot in the sun.
+It's volcanic basalt, ground down over time. It's clean, and it gets hot in the sun.
 
 ### Are Bali beaches crowded?
 The famous ones in the south are, from mid-morning. Tabanan, the far west, the north and the smaller Bukit coves are quiet even in August.

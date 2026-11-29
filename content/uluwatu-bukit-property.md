@@ -13,7 +13,7 @@ The Bukit has the highest nightly rates in Bali, validated by Bulgari, Six Sense
 
 Supply is constrained by limited pink zoning, which supports pricing. On paper it is the best risk-adjusted upside on the island.
 
-Then there is Bingin.
+Then there's Bingin.
 
 ## What happened in July 2025
 
@@ -21,7 +21,7 @@ Structures at Bingin were demolished. Not fined, not regularised, demolished.
 
 This is the single most important fact about buying on the Bukit. The area with the best economics is also the area where setback and permit compliance is enforced most physically. Clifftop and beachfront plots are exactly where the setback rules bite, and exactly where the views that justify the price are found.
 
-> The building that is standing today is not proof that the building is permitted. On the Bukit, that distinction has been demonstrated with excavators.
+> The building that is standing today isn't proof that the building is permitted. On the Bukit, that distinction has been demonstrated with excavators.
 
 ## Setbacks are the whole game
 
@@ -29,15 +29,15 @@ Before anything else, establish:
 
 - **Sempadan pantai**, the coastal setback, measured from the correct reference point
 - **Cliff setback**, separate from the beach setback, and the reason clifftop plots lose buildable area
-- **Temple and sacred-site buffers**. The Bukit has significant sites, and buffers are not always obvious from the plot
+- **Temple and sacred-site buffers**. The Bukit has significant sites, and buffers aren't always obvious from the plot
 
-A clifftop plot can lose most of its usable area to setbacks while the price still reflects the view. The seller's site plan is not the authority on this. The regency planning office is.
+A clifftop plot can lose most of its usable area to setbacks while the price still reflects the view. The seller's site plan isn't the authority on this. The regency planning office is.
 
 ## Pink zoning is the asset
 
-Pink is tourism-oriented and the strongest starting point for an accommodation project. It is also scarce here, which is why it is priced accordingly.
+Pink is tourism-oriented and the strongest starting point for an accommodation project. It's also scarce here, which is why it's priced accordingly.
 
-Scarce does not mean automatic. Pink is where you start checking, not where you stop, the exact permitted use for the parcel still has to be confirmed.
+Scarce doesn't mean automatic. Pink is where you start checking, not where you stop, the exact permitted use for the parcel still has to be confirmed.
 
 ## Permits
 
@@ -57,15 +57,15 @@ The upside case here is real. So is the downside, and in 2025 it was physical.
 
 ## What the Bukit is
 
-The Bukit is the limestone peninsula at Bali's southern tip: Uluwatu, Pecatu, Bingin, Padang Padang, Ungasan, Nusa Dua on the eastern side. It is geologically separate from the rest of the island, sitting high on porous rock above cliffs.
+The Bukit is the limestone peninsula at Bali's southern tip: Uluwatu, Pecatu, Bingin, Padang Padang, Ungasan, Nusa Dua on the eastern side. It's geologically separate from the rest of the island, sitting high on porous rock above cliffs.
 
 That geology explains almost everything about the market here, good and bad.
 
 ## Why the rates are the highest on the island
 
-Cliff-edge and ocean-view properties on the Bukit command nightly rates nothing on the west coast can match. The views are genuinely unrepeatable, the surf breaks are world-famous, and the supply of true clifftop land is finite in a way rice-field land is not.
+Cliff-edge and ocean-view properties on the Bukit command nightly rates nothing on the west coast can match. The views are really unrepeatable, the surf breaks are world-famous, and the supply of true clifftop land is finite in a way rice-field land isn't.
 
-A property with an ocean view here is competing in a different market from a property four hundred metres inland with none. The price gap between the two is enormous and it is justified.
+A property with an ocean view here is competing in a different market from a property four hundred metres inland with none. The price gap between the two is enormous and it's justified.
 
 ## The constraints that catch buyers
 
@@ -77,13 +77,13 @@ A property with an ocean view here is competing in a different market from a pro
 | Wind and salt | Exposure accelerates deterioration of finishes, fittings and pool equipment |
 | Setbacks | Cliff and coastal setbacks are enforced and reduce the buildable envelope |
 
-Water deserves particular attention. Ask specifically how the property is supplied, what it costs per month in high season with a full villa, and what happens in a dry year. It is the question sellers here are least prepared for.
+Water deserves particular attention. Ask specifically how the property is supplied, what it costs per month in high season with a full villa, and what happens in a dry year. It's the question sellers here are least prepared for.
 
 ## The occupancy pattern
 
 Bukit demand is more seasonal than Canggu and stays are shorter. Guests come for the surf and the view, book a few nights, and leave. That produces excellent peak-season revenue and thinner shoulder months.
 
-Model both. A projection built on the July rate applied across twelve months describes a year the Bukit does not have.
+Model both. A projection built on the July rate applied across twelve months describes a year the Bukit doesn't have.
 
 ## Common questions
 

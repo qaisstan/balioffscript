@@ -16,7 +16,7 @@ Bali is full of building sites, and plenty of foreigners with building experienc
 
 A foreigner needs a **PT PMA** with construction business codes. On top of the usual PT PMA rules (**IDR 2.5 billion** paid up, an investment plan above **IDR 10 billion per code per location**), construction has its own layer:
 
-- **SBU (construction business certificate).** Without it, a construction company cannot legally carry out projects or sign construction contracts.
+- **SBU (construction business certificate).** Without it, a construction company can't legally carry out projects or sign construction contracts.
 - **Qualification level.** Foreign-owned construction companies are generally placed in the **large** qualification, which comes with requirements on experience, staff and equipment.
 - **Certified staff.** You need Indonesian engineers and technicians with the right competence certificates.
 
@@ -24,7 +24,7 @@ Foreign ownership limits for construction have been moving with new regulations,
 
 ## What you can and cannot do
 
-A foreign-owned contractor in the large qualification is aimed at **bigger projects**. Small residential jobs are largely the space of local contractors. That is why many foreigners in Bali do not build a construction company at all. They:
+A foreign-owned contractor in the large qualification is aimed at **bigger projects**. Small residential jobs are largely the space of local contractors. That's why many foreigners in Bali don't build a construction company at all. They:
 
 - run a **design or project management company** and hire licensed local contractors;
 - or partner with an established Indonesian contractor, on a proper contract.
@@ -35,7 +35,7 @@ You need a **work permit (KITAS)** to work in your own company, and the company 
 
 ## If you just want to build your own villas
 
-You do not need a construction company. You need a good **contractor contract**, a **quantity surveyor**, staged payments tied to progress, and someone checking the site every week.
+You don't need a construction company. You need a good **contractor contract**, a **quantity surveyor**, staged payments tied to progress, and someone checking the site every week.
 
 ## Common questions
 
@@ -43,7 +43,7 @@ You do not need a construction company. You need a good **contractor contract**,
 Yes, as a PT PMA with an SBU, usually in the large qualification. Ownership limits for construction have changed recently; confirm the current rule.
 
 ### What is an SBU in Indonesia?
-The construction business certificate. Without it, a company cannot legally carry out construction work or contracts.
+The construction business certificate. Without it, a company can't legally carry out construction work or contracts.
 
 ### Can I build villas for clients in Bali as a foreigner?
 Through a licensed company, yes. Many foreigners instead manage projects and use licensed local contractors.

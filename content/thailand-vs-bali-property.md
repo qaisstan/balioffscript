@@ -14,23 +14,23 @@ These two markets get compared constantly and the comparison usually stops at pr
 
 ## What you can actually own
 
-**Thailand.** A foreigner may own a **condominium unit freehold**, in their own name, registered, subject to the building's foreign quota — no more than forty-nine percent of the total floor area of a condominium may be foreign-owned. That is real, registered ownership and it is the single biggest structural advantage Thailand has.
+**Thailand.** A foreigner may own a **condominium unit freehold**, in their own name, registered, subject to the building's foreign quota: no more than forty-nine percent of the total floor area of a condominium may be foreign-owned. That's real, registered ownership and it's the single biggest structural advantage Thailand has.
 
-Land is different. Foreigners generally cannot own land in Thailand. The workarounds are a thirty year registered lease, or a Thai company holding the land — and the company route has drawn increasing enforcement attention, with nominee shareholder arrangements prosecuted.
+Land is different. Foreigners generally can't own land in Thailand. The workarounds are a thirty year registered lease, or a Thai company holding the land, and the company route has drawn increasing enforcement attention, with nominee shareholder arrangements prosecuted.
 
-**Indonesia.** No freehold for foreigners, of any kind, including apartments — though strata title over an apartment is available above a minimum value threshold, and in practice most foreign apartment holding runs through leasehold or a company. Land is leasehold, Hak Pakai with residency, or HGB through a PT PMA.
+**Indonesia.** No freehold for foreigners, of any kind, including apartments, though strata title over an apartment is available above a minimum value threshold, and in practice most foreign apartment holding runs through leasehold or a company. Land is leasehold, Hak Pakai with residency, or HGB through a PT PMA.
 
 Nominee arrangements are void in Indonesian law, and **Perda Bali 4/2026 prohibits facilitating them**.
 
-So both countries restrict land, both have criminalised or voided the same workaround, and Thailand offers a genuine freehold route that Indonesia does not — but only for condominiums.
+So both countries restrict land, both have criminalised or voided the same workaround, and Thailand offers a genuine freehold route that Indonesia doesn't, but only for condominiums.
 
 ## What that means practically
 
 If you want **registered freehold in your own name**, Thailand is the only one of the two that offers it, and only in a condominium within the foreign quota.
 
-If you want a **villa with land**, neither country gives you ownership, and you are comparing a Thai thirty year registered lease against an Indonesian leasehold.
+If you want a **villa with land**, neither country gives you ownership, and you're comparing a Thai thirty year registered lease against an Indonesian leasehold.
 
-Here there is a real difference: **a Thai lease is registered at the Land Department and appears on the title deed.** An Indonesian Hak Sewa is not registered and appears nowhere. That makes the Thai instrument structurally stronger — a subsequent purchaser of the land takes subject to a registered lease, whereas in Indonesia your protection depends entirely on drafting.
+Here there is a real difference: **a Thai lease is registered at the Land Department and appears on the title deed.** An Indonesian Hak Sewa isn't registered and appears nowhere. That makes the Thai instrument structurally stronger: a subsequent purchaser of the land takes subject to a registered lease, whereas in Indonesia your protection depends entirely on drafting.
 
 Against that, Thailand's thirty year cap is firmer than Indonesian practice, where leases reaching fifty or eighty years through agreed extensions are common.
 
@@ -46,7 +46,7 @@ Bali's advantage is yield. Thailand's advantage is the option to hold a lower-ma
 
 Thailand taxes rental income progressively for residents and at a flat rate for non-residents, with transfer taxes and a specific business tax on disposals inside five years. It has a wide treaty network.
 
-Indonesia applies a final tax on rental income — ten percent for a resident individual, twenty percent for a non-resident — plus a regional tax on accommodation that platforms do not collect for you, and a final 2.5 percent on the transfer value at disposal rather than a tax on gain.
+Indonesia applies a final tax on rental income (ten percent for a resident individual, twenty percent for a non-resident) plus a regional tax on accommodation that platforms don't collect for you, and a final 2.5 percent on the transfer value at disposal, not a tax on gain.
 
 Neither is obviously better and both interact with wherever you are tax resident. Take advice in both jurisdictions.
 
@@ -70,15 +70,15 @@ Thailand is a much larger country with several distinct markets, better medical 
 
 **For long-term residency without a business:** Thailand, currently, on visa predictability.
 
-**For an earlier-stage market with more land upside:** Bali, with the caveat that on a leasehold you do not capture land appreciation.
+**For an earlier-stage market with more land upside:** Bali, with the caveat that on a leasehold you don't capture land appreciation.
 
 ## Common questions
 
 ### Can foreigners own property in Thailand?
-Foreigners may own a condominium unit freehold in their own name, subject to the building's forty-nine percent foreign quota. Land generally cannot be owned, with a registered thirty year lease as the main alternative.
+Foreigners may own a condominium unit freehold in their own name, subject to the building's forty-nine percent foreign quota. Land generally can't be owned, with a registered thirty year lease as the main alternative.
 
 ### Is a Thai lease better than an Indonesian one?
-Structurally yes, because a Thai lease is registered at the Land Department and appears on the title deed, whereas Indonesian Hak Sewa is not registered anywhere. Indonesian practice does allow longer effective terms.
+Structurally yes, because a Thai lease is registered at the Land Department and appears on the title deed, whereas Indonesian Hak Sewa isn't registered anywhere. Indonesian practice does allow longer effective terms.
 
 ### Are yields higher in Bali or Thailand?
 Bali, on short-term villa letting, with correspondingly higher operating costs and seasonality. Thai condominium markets offer lower but steadier returns with far less management burden.

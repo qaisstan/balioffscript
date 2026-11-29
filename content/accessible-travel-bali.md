@@ -10,7 +10,7 @@ applies: Travellers with reduced mobility
 verified: 2026-09-25
 ---
 
-Bali is not an accessible destination by European or North American standards, and it is more workable than it first appears if you choose the right places and plan the ground.
+Bali isn't an accessible destination by European or North American standards, and it's more workable than it first appears if you choose the right places and plan the ground.
 
 ## The honest problems
 
@@ -20,7 +20,7 @@ Bali is not an accessible destination by European or North American standards, a
 
 **Beach access.** Most of the Bukit's beaches are at the bottom of long cliff staircases. Waterfalls involve hundreds of steps.
 
-**Transport.** Wheelchair-accessible vehicles exist through a small number of specialist operators, and standard taxis and ride apps are not adapted.
+**Transport.** Wheelchair-accessible vehicles exist through a small number of specialist operators, and standard taxis and ride apps aren't adapted.
 
 **Temples.** Most have steps, uneven stone and no ramps. Some larger sites have improved access at the outer areas.
 
@@ -36,16 +36,16 @@ Bali is not an accessible destination by European or North American standards, a
 
 ## Choosing accommodation
 
-Ask specific questions rather than relying on a listing's "accessible" tick:
+Ask specific questions instead of relying on a listing's "accessible" tick:
 
 - Step-free access from the car to reception, and from reception to the room.
-- Door widths and whether there is a lift.
+- Door widths and whether there's a lift.
 - A roll-in shower or a bath with a seat.
 - Grab rails.
-- Level access to the pool and whether there is a shallow entry or hoist.
+- Level access to the pool and whether there's a shallow entry or hoist.
 - Restaurant access without steps.
 
-Ask for photographs of the actual room and its bathroom. Large resorts in Nusa Dua are the most likely to have genuinely adapted rooms.
+Ask for photographs of the actual room and its bathroom. Large resorts in Nusa Dua are the most likely to have really adapted rooms.
 
 ## Getting around
 
@@ -61,7 +61,7 @@ Sunset at Tanah Lot and Uluwatu from the viewing areas. The Jimbaran seafood bea
 
 **BIMC and Siloam** in the south are international-standard facilities used to foreign patients. Pharmacies are everywhere.
 
-Wheelchair and mobility-equipment hire is available through a small number of providers in the south. Arrange it before arrival rather than on the day, and bring spare parts and any specialised equipment with you, since availability is limited.
+Wheelchair and mobility-equipment hire is available through a small number of providers in the south. Arrange it before arrival, not on the day, and bring spare parts and any specialised equipment with you, since availability is limited.
 
 ## Travelling with older parents
 
@@ -75,11 +75,11 @@ Arrival and departure both involve outdoor sections and long walks between areas
 
 ## Boats and islands
 
-Fast boats to Nusa Penida, Lembongan and the Gilis frequently beach directly onto sand, and boarding means wading and climbing a ladder. There is no adapted access. For anyone who cannot manage that, the islands are effectively out of reach, although some operators at Sanur harbour with a proper jetty can help with a wheelchair.
+Fast boats to Nusa Penida, Lembongan and the Gilis frequently beach directly onto sand, and boarding means wading and climbing a ladder. There's no adapted access. For anyone who can't manage that, the islands are effectively out of reach, although some operators at Sanur harbour with a proper jetty can help with a wheelchair.
 
 ## Asking the right way
 
-When you contact a hotel, do not ask "is it accessible", which gets a yes almost everywhere. Ask how many steps there are between the car and the room, how wide the bathroom door is, and whether the shower has a lip. Ask for photographs. The answers to specific questions here are generally honest; the answer to a general one is optimistic.
+When you contact a hotel, don't ask "is it accessible", which gets a yes almost everywhere. Ask how many steps there are between the car and the room, how wide the bathroom door is, and whether the shower has a lip. Ask for photographs. The answers to specific questions here are generally honest; the answer to a general one is optimistic.
 
 ## Common questions
 
@@ -90,10 +90,10 @@ Not by international standards. Sanur and Nusa Dua are the workable bases, with 
 Sanur, for its flat continuous beachfront path, shallow water and low-rise hotels, followed by Nusa Dua.
 
 ### Can you hire a wheelchair in Bali?
-Yes, from a small number of specialist providers in the south. Arrange it in advance rather than on arrival.
+Yes, from a small number of specialist providers in the south. Arrange it in advance, not on arrival.
 
 ### Are Bali beaches accessible?
-Most are not. Sanur, Nusa Dua and Jimbaran have level or near-level access; most Bukit beaches involve long cliff staircases.
+Most aren't. Sanur, Nusa Dua and Jimbaran have level or near-level access; most Bukit beaches involve long cliff staircases.
 
 ### Is there accessible transport in Bali?
 A few specialist operators run adapted vehicles. Otherwise a private driver with a large car, booked for the whole trip, is the practical option.

@@ -18,17 +18,17 @@ Bali's property market is an ordinary market with unusual legal mechanics. Once 
 
 **Leasehold (Hak Sewa).** A contract with the landowner for a defined term. Available to any foreigner on any visa. Not registered at the land office, not on any certificate, not mortgageable. A wasting asset whose value sits in the extension clause. This is what most foreign-held property here actually is.
 
-**Hak Pakai.** A registered right of use in your own name, requiring a KITAS or KITAP and a minimum property value. The strongest position available to a foreign individual, and it is for residence rather than business.
+**Hak Pakai.** A registered right of use in your own name, requiring a KITAS or KITAP and a minimum property value. The strongest position available to a foreign individual, and it's for residence rather than business.
 
 **HGB via a PT PMA.** A registered building right held by a foreign-investment company you own. No personal residency requirement, but capital requirements, annual accounts and filings, and a KBLI classification that permits what you intend. Bali closed new foreign-owned villa and homestay registration on 22 July 2026.
 
-**Nominee arrangements** are not a fourth option. They are void in Indonesian law and prohibited to facilitate under Perda Bali 4/2026.
+**Nominee arrangements** aren't a fourth option. They're void in Indonesian law and prohibited to facilitate under Perda Bali 4/2026.
 
 ## What it costs to buy
 
 On a **titled transfer**: around five percent BPHTB paid by the buyer, one to two and a half percent notary and PPAT fees, plus due diligence at USD 1,500 to USD 8,000 depending on size and sworn translation. Roughly seven percent all in.
 
-On a **leasehold**: no BPHTB in the same way, since it is not the acquisition of a registered right. Notary fees, due diligence and translation still apply.
+On a **leasehold**: no BPHTB in the same way, since it isn't the acquisition of a registered right. Notary fees, due diligence and translation still apply.
 
 Then furnishing, at USD 25,000 to USD 50,000 for a three-bedroom to a standard that rents, and any renovation an inspection reveals.
 
@@ -52,7 +52,7 @@ The annual number is set in February, March and November, not August. Peak fills
 
 **Pererenan, Cemagi and Seseh** for established or emerging demand at a lower entry price with longer terms. For most buyers under USD 400,000 the arithmetic points here.
 
-**The Bukit** — Uluwatu, Bingin clifftop for view premium and surf demand; Pecatu and Ungasan for land, space and long terms. Water supply is the constraint.
+**The Bukit**: Uluwatu, Bingin clifftop for view premium and surf demand; Pecatu and Ungasan for land, space and long terms. Water supply is the constraint.
 
 **Seminyak and Petitenget** for maturity, liquidity and established infrastructure, with ageing stock and no land.
 
@@ -74,7 +74,7 @@ Check **zoning for the exact parcel** against the spatial plan, and whether your
 
 Locate **PBG and SLF** and check them against the building that exists.
 
-Read the **extension clause** and establish whether it is *jaminan*, a guaranteed extension, or *prioritas*, a right to ask at a price set later.
+Read the **extension clause** and establish whether it's *jaminan*, a guaranteed extension, or *prioritas*, a right to ask at a price set later.
 
 Confirm the lease **binds heirs and successors** and **permits assignment**, or your inheritance and your exit both disappear.
 
@@ -89,7 +89,7 @@ Costs on exit: 2.5 percent final tax on a registered transfer, three to five per
 ## Common questions
 
 ### Can foreigners buy property in Bali?
-Yes, through leasehold, Hak Pakai with residency, or HGB held by a PT PMA. Foreigners cannot hold Hak Milik, Indonesian freehold, under any structure.
+Yes, through leasehold, Hak Pakai with residency, or HGB held by a PT PMA. Foreigners can't hold Hak Milik, Indonesian freehold, under any structure.
 
 ### How much does property cost in Bali?
 Widely variable by area and term. Under USD 100,000 buys land or a short lease; USD 200,000 to 250,000 buys a three-bedroom on a decent term outside the prime strip; USD 400,000 buys a four-bedroom in a strong area.
@@ -98,7 +98,7 @@ Widely variable by area and term. Under USD 100,000 buys land or a short lease; 
 Seven to nine percent net for a well-run property, eleven to fourteen for a strong one with excellent management. Marketing gross figures of twelve to eighteen percent are before all operating costs.
 
 ### What is the safest way for a foreigner to own property in Bali?
-Hak Pakai if you hold a KITAS or KITAP, because it is a registered right in your own name at the land office. Otherwise a properly drafted long lease with a guaranteed extension.
+Hak Pakai if you hold a KITAS or KITAP, because it's a registered right in your own name at the land office. Otherwise a properly drafted long lease with a guaranteed extension.
 
 ### How long does buying property in Bali take?
-One to three weeks of due diligence on a clean title, then the deed. Four to eight weeks where there is an undivided inheritance, an encumbrance or a seller abroad.
+One to three weeks of due diligence on a clean title, then the deed. Four to eight weeks where there's an undivided inheritance, an encumbrance or a seller abroad.

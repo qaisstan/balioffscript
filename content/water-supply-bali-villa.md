@@ -10,13 +10,13 @@ applies: Anyone buying land or a villa outside a serviced area
 verified: 2026-09-21
 ---
 
-Water is the constraint that decides whether a Bali property works, and it is checked less often than almost anything else on a due diligence list.
+Water is the constraint that decides whether a Bali property works, and it's checked less often than almost anything else on a due diligence list.
 
 ## The three sources
 
 **PDAM**, the municipal supply. Piped, metered, and cheap where it reaches. Coverage is good in Denpasar, Sanur, Seminyak, Kuta and the developed parts of Badung, and patchy to absent elsewhere. Pressure and continuity vary, and in peak season some areas see reduced supply.
 
-**A bore or well.** Groundwater, pumped. Common across Bali and the default in areas PDAM does not reach. Extraction is **regulated and requires a permit** — this is not optional and it is enforced with increasing attention, because groundwater depletion is a genuine issue on the island.
+**A bore or well.** Groundwater, pumped. Common across Bali and the default in areas PDAM doesn't reach. Extraction is **regulated and requires a permit**. This isn't optional and it's enforced with increasing attention, because groundwater depletion is a genuine issue on the island.
 
 **Trucked water.** Delivered by tanker into a storage tank. The fallback where neither of the above works, and the standard arrangement across much of the Bukit.
 
@@ -26,7 +26,7 @@ Most properties end up on a combination, with storage tanks buffering whichever 
 
 The Bukit peninsula is **limestone**. Groundwater sits deep, boreholes are expensive and not always successful, and PDAM coverage is inconsistent.
 
-A large number of Bukit villas run on **trucked water**, and that is a real recurring operating cost rather than a detail. It is also a genuine operational risk: in peak season, when every villa on the peninsula wants water at once and every pool needs topping up, delivery schedules slip.
+A large number of Bukit villas run on **trucked water**, and that's a real recurring operating cost, not a detail. It's also a genuine operational risk: in peak season, when every villa on the peninsula wants water at once and every pool needs topping up, delivery schedules slip.
 
 A five-bedroom villa with a pool, running at capacity in August, consumes a lot of water. A villa that runs dry has guests who leave reviews about it.
 
@@ -36,13 +36,13 @@ Before buying anything on the Bukit, establish in writing: **where the water com
 
 **The actual source**, confirmed rather than described. See the meter, the bore or the tank.
 
-**The permit**, if it is a bore. Groundwater extraction without one is a compliance problem attaching to the property.
+**The permit**, if it's a bore. Groundwater extraction without one is a compliance problem attaching to the property.
 
 **Storage capacity.** How many days of supply does the tank hold at full occupancy? Two days is thin, a week is comfortable.
 
 **Pressure at the highest point of the building**, tested. Ground floor pressure tells you nothing about the upstairs shower.
 
-**Annual cost**, itemised, from actual invoices rather than an estimate.
+**Annual cost**, itemised, from actual invoices, not an estimate.
 
 **Peak season behaviour**, from the previous owner or manager, specifically.
 
@@ -52,13 +52,13 @@ Before buying anything on the Bukit, establish in writing: **where the water com
 
 PDAM where available is inexpensive and the cheapest option by a wide margin.
 
-A bore is a capital cost — drilling, pump, permit — then running cost is electricity.
+A bore is a capital cost (drilling, pump, permit) then running cost is electricity.
 
-Trucked water is the most expensive option on an ongoing basis, and the cost scales directly with occupancy. A busy villa costs more to water than an empty one, which is worth building into your operating model rather than treating as a fixed cost.
+Trucked water is the most expensive option on an ongoing basis, and the cost scales directly with occupancy. A busy villa costs more to water than an empty one, which is worth building into your operating model instead of treating as a fixed cost.
 
 ## Building on unserviced land
 
-If you are buying land to build, water availability determines whether the project is viable at all, and it should be established **before** you commit rather than during design.
+If you're buying land to build, water availability determines whether the project is viable at all, and it should be established **before** you commit instead of during design.
 
 Confirm whether PDAM can connect and what it costs. If not, confirm whether a bore is likely to succeed at that location and whether a permit is obtainable. Neighbours' experience is the best available evidence.
 
@@ -66,7 +66,7 @@ Design in adequate storage. Tank capacity is cheap at the build stage and expens
 
 ## The wider point
 
-Bali's water situation is under genuine pressure from development, tourism and agriculture, and this is not a static picture. Groundwater extraction is more regulated than it was, and that direction is unlikely to reverse.
+Bali's water situation is under genuine pressure from development, tourism and agriculture, and this isn't a static picture. Groundwater extraction is more regulated than it was, and that direction is unlikely to reverse.
 
 A property whose water supply depends on an unpermitted bore is carrying a risk that grows rather than shrinks.
 
@@ -82,7 +82,7 @@ Yes. Groundwater extraction is regulated and requires a permit, and enforcement 
 The peninsula is limestone, so groundwater is deep and boreholes are expensive and uncertain, while PDAM coverage is inconsistent. Many properties run on trucked water.
 
 ### How much does trucked water cost in Bali?
-It is the most expensive option and the cost scales with occupancy, so a busy villa costs meaningfully more to supply than an empty one.
+It's the most expensive option and the cost scales with occupancy, so a busy villa costs meaningfully more to supply than an empty one.
 
 ### What should I check about water before buying?
 The actual source and its permit, storage capacity in days at full occupancy, pressure at the highest point of the building, annual cost from real invoices, and peak season behaviour.

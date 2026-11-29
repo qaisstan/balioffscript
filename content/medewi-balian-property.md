@@ -16,7 +16,7 @@ Past Tabanan, the west coast keeps going for another two hours, and almost nobod
 
 **Balian**, in Tabanan regency, sits where a river meets the sea, with a consistent beach and river-mouth break, black sand, and a small cluster of surf accommodation.
 
-**Medewi**, further west in **Jembrana** regency, has one of the longest left-hand point waves in Indonesia — a slow, rideable wall that breaks over rounded stones and can run for several hundred metres.
+**Medewi**, further west in **Jembrana** regency, has one of the longest left-hand point waves in Indonesia: a slow, rideable wall that breaks over rounded stones and can run for several hundred metres.
 
 Both are surrounded by rice fields, coconut plantations and working villages, with almost no tourism infrastructure beyond a handful of surf camps, warungs and small guesthouses.
 
@@ -24,17 +24,17 @@ Medewi is roughly **two to two and a half hours from the airport**. Balian is ar
 
 ## Why anyone buys
 
-**The wave.** Medewi's left is genuinely world-class for the kind of surfing it offers, and it is uncrowded compared to anything in the south. Balian is consistent and serves a similar market.
+**The wave.** Medewi's left is really world-class for the kind of surfing it offers, and it's uncrowded compared to anything in the south. Balian is consistent and serves a similar market.
 
 **Land is the cheapest surf-adjacent land in Bali**, by a wide margin, with beachfront positions unobtainable at the price anywhere south.
 
 **Genuine quiet**, in a way the south has entirely lost.
 
-**Scarcity of good waves**, which does not increase.
+**Scarcity of good waves**, which doesn't increase.
 
 ## Why almost nobody does
 
-**Distance.** Two hours from the airport removes the property from the mainstream rental market entirely. A guest on a week in Bali does not drive two hours each way.
+**Distance.** Two hours from the airport removes the property from the mainstream rental market entirely. A guest on a week in Bali doesn't drive two hours each way.
 
 **No infrastructure.** No walkable amenity, no restaurant scene, no coworking, no international schools, no hospital of consequence. Medical care is limited and serious cases travel.
 
@@ -48,11 +48,11 @@ Medewi is roughly **two to two and a half hours from the airport**. Balian is ar
 
 This is a **land position and a lifestyle purchase**, not an income investment.
 
-Buy cheaply, hold a long term, surf. If the coast develops over ten to twenty years — which the westward pattern suggests it eventually might — you do well. If it takes longer, you have held an asset producing little while a lease term ran down.
+Buy cheaply, hold a long term, surf. If the coast develops over ten to twenty years, which the westward pattern suggests it eventually might, you do well. If it takes longer, you have held an asset producing little while a lease term ran down.
 
-That is legitimate with capital you do not need working, and it is a poor decision if you are relying on rental returns.
+That's legitimate with capital you don't need working, and it's a poor decision if you're relying on rental returns.
 
-**Surf camps and small guesthouses** are the businesses that actually work here, serving the surf market directly at modest rates with low overheads. A high-specification villa is competing for a guest who is not coming.
+**Surf camps and small guesthouses** are the businesses that actually work here, serving the surf market directly at modest rates with low overheads. A high-specification villa is competing for a guest who isn't coming.
 
 ## What to check
 
@@ -74,7 +74,7 @@ That is legitimate with capital you do not need working, and it is a poor decisi
 
 Surfers who want to be near the wave, buying primarily for use.
 
-Long-horizon buyers with capital they do not need working.
+Long-horizon buyers with capital they don't need working.
 
 Anyone building a small surf-focused operation that serves the market that actually exists.
 
@@ -85,13 +85,13 @@ Anyone needing income, liquidity or the ability to exit within a defined period.
 ## Common questions
 
 ### Is Medewi a good place to buy property?
-As a lifestyle purchase or long-horizon land position at very low prices, it can be. As a rental investment it is not — the area is two hours from the airport with a very thin market.
+As a lifestyle purchase or long-horizon land position at very low prices, it can be. As a rental investment it isn't: the area is two hours from the airport with a very thin market.
 
 ### How far is Medewi from Bali airport?
 Roughly two to two and a half hours, with Balian around ninety minutes. That distance is the defining constraint on both areas' rental markets.
 
 ### What rental demand exists in Balian and Medewi?
-Surf travellers and a small quiet-seeking segment, both small in absolute numbers. Surf camps and small guesthouses work; high-specification villas do not.
+Surf travellers and a small quiet-seeking segment, both small in absolute numbers. Surf camps and small guesthouses work; high-specification villas don't.
 
 ### What regency are Medewi and Balian in?
 Medewi is in Jembrana and Balian is in Tabanan, each with its own spatial plan and permit administration. Verify which governs the specific parcel.

@@ -14,11 +14,11 @@ Five or ten villas around a shared entrance, a reception and a garden: on paper 
 
 ## Step 1: the land and the zone
 
-A complex rents to guests, so it is **tourism accommodation**. The plot must be in a zone that allows it. Check:
+A complex rents to guests, so it's **tourism accommodation**. The plot must be in a zone that allows it. Check:
 
 - the **zoning colour** and what it permits;
 - the **building coverage and floor limits** (KDB/KLB) and the **15-metre height limit**;
-- that it is not **agricultural land**, where building is banned across Bali;
+- that it isn't **agricultural land**, where building is banned across Bali;
 - whether the regency is one of the six under the **2025 moratorium** on new accommodation permits (Tabanan, Jembrana, Buleleng, Bangli, Karangasem, Klungkung).
 
 A plot that allows two villas but not a complex is the most expensive mistake in this list.
@@ -47,7 +47,7 @@ What makes a complex work, and what first-time builders under-budget: the intern
 ## Common questions
 
 ### Can I build several villas on one plot in Bali?
-Yes, if the zoning and building limits allow it and the plot is not agricultural land. Check before you buy.
+Yes, if the zoning and building limits allow it and the plot isn't agricultural land. Check before you buy.
 
 ### Do I need a company to run a villa complex?
 To rent to guests legally, yes. As a foreigner that means a PT PMA with the right business codes.

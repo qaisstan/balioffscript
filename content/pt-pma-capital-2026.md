@@ -16,13 +16,13 @@ Two numbers get confused constantly, and the confusion costs people either a was
 
 Since BKPM Regulation 5/2025 took effect on 2 October 2025, the minimum paid-up capital for a PT PMA is **IDR 2.5 billion**, down from IDR 10 billion.
 
-This is money that must actually sit in the company's bank account. It is declared at incorporation, deposited once the account opens, and expected to remain for around twelve months. It is your money, in your company, usable for the business.
+This is money that must actually sit in the company's bank account. It's declared at incorporation, deposited once the account opens, and expected to remain for around twelve months. It's your money, in your company, usable for the business.
 
 ## Investment plan: still over IDR 10 billion
 
 The **total investment value** must still exceed **IDR 10 billion per five-digit KBLI code, per location**, excluding land and buildings.
 
-This is a plan, not a deposit. But it is what the licensing system assesses, and it is the number most people miss when they read a headline about capital being reduced.
+This is a plan, not a deposit. But it's what the licensing system assesses, and it's the number most people miss when they read a headline about capital being reduced.
 
 Some sectors are assessed differently: food and beverage on the two-digit KBLI per regency, wholesale and construction on four digits. Which bracket you fall into depends on your KBLI, which is why the KBLI choice is the most consequential decision in the whole setup.
 
@@ -34,9 +34,9 @@ At IDR 2.5 billion, roughly USD 150,000, the legal route is now realistic for a 
 
 ## KBLI
 
-Your KBLI code determines what the company may legally do, whether foreigners may own 100% of it under the Positive Investment List, and what licences apply. For villa rental the relevant code is **55193**. Pondok Wisata (55130) is restricted to Indonesian citizens and is not available to you.
+Your KBLI code determines what the company may legally do, whether foreigners may own 100% of it under the Positive Investment List, and what licences apply. For villa rental the relevant code is **55193**. Pondok Wisata (55130) is restricted to Indonesian citizens and isn't available to you.
 
-Choosing a KBLI because it is easy to register, then operating outside it, is a common and bad idea. The licence you eventually need will be checked against the code.
+Choosing a KBLI because it's easy to register, then operating outside it, is a common and bad idea. The licence you eventually need will be checked against the code.
 
 ## Setup
 
@@ -46,9 +46,9 @@ One recent change worth knowing: as of May 2026, virtual offices are reported to
 
 ## Two numbers, often confused
 
-**Investment plan value** is the total the company commits to invest, assessed per business classification and per project location. It is the threshold that determines whether the company can register the activity at all.
+**Investment plan value** is the total the company commits to invest, assessed per business classification and per project location. It's the threshold that determines whether the company can register the activity at all.
 
-**Paid-up capital** is the amount that must actually be deposited into the company. It is the number that affects your cash position.
+**Paid-up capital** is the amount that must actually be deposited into the company. It's the number that affects your cash position.
 
 Buyers regularly hear one figure, budget for it, and discover the other. Establish both, for your specific classification and location, before you commit to the structure.
 
@@ -56,13 +56,13 @@ Buyers regularly hear one figure, budget for it, and discover the other. Establi
 
 The threshold is generally assessed per KBLI code and per project location rather than once per company. That has two practical consequences.
 
-Adding business activities is not free. A company registering two distinct classifications may face the threshold twice.
+Adding business activities isn't free. A company registering two distinct classifications may face the threshold twice.
 
 Operating in two regencies can be treated as two project locations. A structure that made sense for one villa may not scale to a second in a different area the way an owner assumed.
 
 ## What counts toward the investment
 
-The rules define what may be included in the investment value, and land, buildings and working capital are treated differently. Do not assume the purchase price of the land simply satisfies the requirement.
+The rules define what may be included in the investment value, and land, buildings and working capital are treated differently. Don't assume the purchase price of the land simply satisfies the requirement.
 
 Confirm the treatment before relying on it in your funding plan, because getting this wrong means finding additional capital at the point the company is being registered.
 
@@ -70,14 +70,14 @@ Confirm the treatment before relying on it in your funding plan, because getting
 
 | Item | Nature |
 | --- | --- |
-| Paid-up capital | Deposited, and it is real money in the company |
+| Paid-up capital | Deposited, and it's real money in the company |
 | Formation costs | Notary, ministry approval, OSS registration |
 | Annual compliance | Accounting, tax filings, LKPM, financial statements |
 | Bank account | Required, and opening it takes time |
 
 ## Does the structure fit the project?
 
-For a single villa, the capital requirement and continuing compliance burden are substantial relative to the asset. For a genuine development or a multi-property operation, they are proportionate.
+For a single villa, the capital requirement and continuing compliance burden are substantial relative to the asset. For a genuine development or a multi-property operation, they're proportionate.
 
 The July 2026 closures matter here too. A PT PMA can hold land under HGB and can develop, but it can no longer register the villa or homestay classifications as a new foreign-owned company. Confirm that the activity you are capitalising the company to perform is one it can actually register.
 
@@ -89,10 +89,10 @@ Verify the current thresholds before budgeting. They have been revised and they 
 The investment threshold is substantial and is assessed per business classification and per project location, not once per company. Confirm the current figure before budgeting.
 
 ### Does the capital have to be paid up?
-There is a distinction between the investment plan and the paid-up capital that must actually be deposited. Both matter, and the second is the one that affects your cash.
+There's a distinction between the investment plan and the paid-up capital that must actually be deposited. Both matter, and the second is the one that affects your cash.
 
 ### Does the capital requirement apply per KBLI code?
-The threshold is generally assessed per classification and location, which is why adding business activities to a company is not free.
+The threshold is generally assessed per classification and location, which is why adding business activities to a company isn't free.
 
 ### Can the capital include the land and building?
 The investment value calculation and what counts toward it is defined by the rules, and land and buildings are treated differently from working capital. Confirm the treatment before relying on it.

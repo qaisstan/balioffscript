@@ -14,15 +14,15 @@ Bali and Phuket get compared more than any other pair in Asia, and for good reas
 
 ## What a foreigner can actually own
 
-**Phuket.** You can own a **condominium unit freehold, in your own name**, as long as the building's foreign quota has room. Foreigners together may hold at most **49% of the floor area** of a building. When the quota is full, no more freehold units go to foreigners in that building. Land cannot be owned by a foreigner. Villas are therefore bought on a **registered lease of up to 30 years**, often with promised renewals that are not guaranteed by law.
+**Phuket.** You can own a **condominium unit freehold, in your own name**, as long as the building's foreign quota has room. Foreigners together may hold at most **49% of the floor area** of a building. When the quota is full, no more freehold units go to foreigners in that building. Land can't be owned by a foreigner. Villas are therefore bought on a **registered lease of up to 30 years**, often with promised renewals that aren't guaranteed by law.
 
-**Bali.** You cannot own land or a villa in your own name. You buy a **lease (Hak Sewa)**, commonly 25 to 30 years with an extension option, or use **Hak Pakai** with residency, or **HGB through a PT PMA** company. There is no freehold for foreigners.
+**Bali.** You can't own land or a villa in your own name. You buy a **lease (Hak Sewa)**, commonly 25 to 30 years with an extension option, or use **Hak Pakai** with residency, or **HGB through a PT PMA** company. There's no freehold for foreigners.
 
 So Phuket wins on one thing outright: a condo you own forever. Bali wins on another: villa leases are often longer in practice, because the extension is written into the deal from day one.
 
 ## Registered vs unregistered
 
-A Thai lease is **registered at the Land Department** and shows on the title deed. An Indonesian lease is a contract between you and the owner, usually signed before a notary, but not registered on the land certificate. That makes the Bali due diligence more important: who really owns the land, whether every heir signed, whether the extension price is fixed. That is exactly the work most Bali buyers skip.
+A Thai lease is **registered at the Land Department** and shows on the title deed. An Indonesian lease is a contract between you and the owner, usually signed before a notary, but not registered on the land certificate. That makes the Bali due diligence more important: who really owns the land, whether every heir signed, whether the extension price is fixed. That's exactly the work most Bali buyers skip.
 
 ## Rental market and yields
 
@@ -35,7 +35,7 @@ Bali's edge is yield on villas. Phuket's edge is a simpler, registered asset you
 
 ## Resale
 
-A Phuket freehold condo does not lose years. A Bali lease does: a 30-year lease with 18 years left is worth much less than when it was new. If you buy in Bali, buy with a **long term and a fixed extension**, or plan to hold for income rather than resale.
+A Phuket freehold condo doesn't lose years. A Bali lease does: a 30-year lease with 18 years left is worth much less than when it was new. If you buy in Bali, buy with a **long term and a fixed extension**, or plan to hold for income rather than resale.
 
 ## Visas and living there
 

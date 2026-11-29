@@ -21,15 +21,15 @@ verified: 2026-08-13
 
 **PB1 / PHR: 10% regional accommodation tax** on short-term accommodation. It applies to villa rentals in Badung and across Bali's tourism regencies.
 
-Airbnb does not collect it. Booking.com does not collect it. It is on you to register and remit.
+Airbnb doesn't collect it. Booking.com doesn't collect it. It's on you to register and remit.
 
-This is the single most common compliance failure among foreign villa owners in Bali, and it is the one that surfaces during a licensing check.
+This is the single most common compliance failure among foreign villa owners in Bali, and it's the one that surfaces during a licensing check.
 
 ## Treaties will not save you
 
-A common assumption is that a double tax treaty with your home country reduces Indonesian tax on your Bali rental. It does not. Under Article 6 of the standard treaty model, income from immovable property is taxable in the country where the property sits. Indonesia keeps full taxing rights.
+A common assumption is that a double tax treaty with your home country reduces Indonesian tax on your Bali rental. It doesn't. Under Article 6 of the standard treaty model, income from immovable property is taxable in the country where the property sits. Indonesia keeps full taxing rights.
 
-Your home country may credit what you paid here. Indonesia's share does not shrink.
+Your home country may credit what you paid here. Indonesia's share doesn't shrink.
 
 ## VAT
 
@@ -39,15 +39,15 @@ Registration as a PKP becomes mandatory above IDR 4.8 billion in turnover. Most 
 
 Rental income enforcement tightened sharply through 2025 and 2026. Platform listings are visible, licensing is being checked, and the **31 March 2026** deadline requiring all short-term rentals on booking platforms to be licensed created an obvious cross-reference between listings and registrations.
 
-The combination that gets people caught is not one missing filing. It is an unlicensed property, listed publicly, generating undeclared income, with no PB1 remitted, four failures that all point at each other.
+The combination that gets people caught isn't one missing filing. It's an unlicensed property, listed publicly, generating undeclared income, with no PB1 remitted, four failures that all point at each other.
 
-> Getting compliant costs a fraction of getting caught. The properties being sealed in Bali right now are not sophisticated tax structures. They are ordinary villas whose owners assumed nobody was looking.
+> Getting compliant costs a fraction of getting caught. The properties being sealed in Bali right now aren't sophisticated tax structures. They're ordinary villas whose owners assumed nobody was looking.
 
 ## Where the income arises
 
-Income from Indonesian property is Indonesian-source income. It is taxable here regardless of where you live, where the guest booked, or which country's bank account the payment landed in.
+Income from Indonesian property is Indonesian-source income. It's taxable here regardless of where you live, where the guest booked, or which country's bank account the payment landed in.
 
-That is the point most foreign owners get wrong. The platform paying into an offshore account does not change where the income arose. The villa is here.
+That's the point most foreign owners get wrong. The platform paying into an offshore account doesn't change where the income arose. The villa is here.
 
 ## The structure decides the rate
 
@@ -59,11 +59,11 @@ That is the point most foreign owners get wrong. The platform paying into an off
 
 The three produce materially different outcomes on the same revenue, and the difference is largest where operating costs are high, which describes almost every Bali villa.
 
-A villa with substantial staff, management and maintenance costs is taxed very differently as a company profit than as gross income to a non-resident. That is one of the more legitimate reasons to run a property through a properly constituted company.
+A villa with substantial staff, management and maintenance costs is taxed very differently as a company profit than as gross income to a non-resident. That's one of the more legitimate reasons to run a property through a properly constituted company.
 
 ## Deductibility
 
-Whether you can offset operating expenses against rental income depends on how the income is structured and reported. Where a flat withholding applies to gross receipts, your costs do not reduce the tax at all.
+Whether you can offset operating expenses against rental income depends on how the income is structured and reported. Where a flat withholding applies to gross receipts, your costs don't reduce the tax at all.
 
 Given that a Bali villa's operating costs consume a large share of revenue, that distinction can be the difference between a modest return and none.
 
@@ -75,7 +75,7 @@ People who spend most of the year here while assuming their tax position is enti
 
 ## Practical points
 
-- Traceability has improved. Assuming platform income is invisible is not a plan
+- Traceability has improved. Assuming platform income is invisible isn't a plan
 - Budget tax as an operating cost from the first projection, not as an afterthought
 - Keep contemporaneous records of costs; reconstructing them later is expensive
 - Get the structure right before you buy, because changing it afterwards means a transfer, and a transfer means duty
@@ -87,10 +87,10 @@ People who spend most of the year here while assuming their tax position is enti
 Yes. Income from Indonesian property is Indonesian-source income and is taxable here regardless of where you live or where the guest paid.
 
 ### How much tax do you pay on rental income in Indonesia?
-The rate depends on whether you are taxed as a resident individual, a non-resident, or through a company, and the three are meaningfully different. Structure decides the rate.
+The rate depends on whether you're taxed as a resident individual, a non-resident, or through a company, and the three are meaningfully different. Structure decides the rate.
 
 ### Does Airbnb report income to Indonesian tax authorities?
-Payment flows are increasingly traceable, and assuming platform income is invisible is not a strategy. Budget for tax as an operating cost from day one.
+Payment flows are increasingly traceable, and assuming platform income is invisible isn't a strategy. Budget for tax as an operating cost from day one.
 
 ### Can you offset expenses against rental income in Bali?
 Whether and how you can deduct operating costs depends on how the income is structured and reported. This is one of the clearest cases where the right structure changes the net number.

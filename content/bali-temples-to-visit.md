@@ -16,7 +16,7 @@ There are said to be tens of thousands of temples in Bali. A visitor needs about
 
 On a cliff 70 metres above the sea at the southwestern tip of the Bukit. One of the island's six great directional temples, and the most dramatic setting of any of them.
 
-**Go for sunset**, and stay for the **kecak** performance in the clifftop amphitheatre, which is touristic and genuinely good. Buy tickets early in high season.
+**Go for sunset**, and stay for the **kecak** performance in the clifftop amphitheatre, which is touristic and really good. Buy tickets early in high season.
 
 **Watch the monkeys.** They take sunglasses, phones and hats with professional efficiency and trade them back for fruit.
 
@@ -24,7 +24,7 @@ On a cliff 70 metres above the sea at the southwestern tip of the Bukit. One of 
 
 A temple on a rock offshore in Tabanan, accessible at low tide and surrounded by water at high tide. The most photographed sunset in Bali.
 
-**The reality:** a large commercial complex of stalls and car parks leading to a viewing area that is very crowded at sunset. The temple itself cannot be entered by visitors.
+**The reality:** a large commercial complex of stalls and car parks leading to a viewing area that is very crowded at sunset. The temple itself can't be entered by visitors.
 
 **Go at sunrise or mid-morning** if you want to see it rather than photograph it through a crowd, or accept the crowd and go at sunset for the image.
 
@@ -32,7 +32,7 @@ A temple on a rock offshore in Tabanan, accessible at low tide and surrounded by
 
 A water temple near Tampaksiring with purification pools fed by a sacred spring, where Balinese come to bathe in sequence under a row of spouts.
 
-**If you bathe:** you need a sarong for the water, you follow the sequence left to right, and you skip the two spouts used for funerary purification. A guide is worth paying for here, both to do it properly and to understand what you are doing.
+**If you bathe:** you need a sarong for the water, you follow the sequence left to right, and you skip the two spouts used for funerary purification. A guide is worth paying for here, both to do it properly and to understand what you're doing.
 
 **Go at opening time.** By ten the pools are full.
 
@@ -60,7 +60,7 @@ The lake temple at Bedugul, with the eleven-tiered meru appearing to float on th
 
 A sarong to the ankles and a sash at the waist, shoulders covered. Sarongs are provided or rented at the entrance of every temple that admits visitors, usually included in the ticket.
 
-Women are asked not to enter temples while menstruating. It is posted and observed on trust. Do not climb on shrines, do not stand above people praying, and do not use a drone over a ceremony. See [temple etiquette in full](/travel/bali-temple-etiquette/).
+Women are asked not to enter temples while menstruating. It's posted and observed on trust. Don't climb on shrines, don't stand above people praying, and don't use a drone over a ceremony. See [temple etiquette in full](/travel/bali-temple-etiquette/).
 
 ## The better version of a temple day
 

@@ -14,19 +14,19 @@ Platform income from an Indonesian property is Indonesian-source income regardle
 
 ## The two taxes
 
-**Income tax on the rental.** For an individual, this is a **final tax**: ten percent for an Indonesian tax resident, twenty percent for a non-resident, on gross rental income from Indonesian property. Final means it is not reconciled against an annual return and not reduced by expenses.
+**Income tax on the rental.** For an individual, this is a **final tax**: ten percent for an Indonesian tax resident, twenty percent for a non-resident, on gross rental income from Indonesian property. Final means it isn't reconciled against an annual return and not reduced by expenses.
 
 Inside a **PT PMA**, rental income is corporate income taxed at corporate rates with deductible expenses, which is a different and sometimes more favourable arithmetic depending on the cost base.
 
 **The regional accommodation tax.** A tax on the accommodation charge, administered at regency level and historically referred to as PB1 or PHR.
 
-This second one is the one foreign owners miss almost universally, and it is the one that accumulates.
+This second one is the one foreign owners miss almost universally, and it's the one that accumulates.
 
 ## The platforms do not collect it for you
 
 Airbnb and Booking.com handle their own commission, and in some circumstances handle withholding on the income side.
 
-**They do not collect or remit the Indonesian regional accommodation tax.** That is the owner's obligation, and an owner who has been letting for three years without registering it has three years of liability sitting there.
+**They don't collect or remit the Indonesian regional accommodation tax.** That is the owner's obligation, and an owner who has been letting for three years without registering it has three years of liability sitting there.
 
 Nor does the platform's involvement satisfy your income tax obligation. Platform reporting and your filing are separate things.
 
@@ -44,19 +44,19 @@ The practical position: assuming rental income is invisible because it arrives f
 
 ## Resident or non-resident matters
 
-Ten percent versus twenty percent is a large difference, and it turns on **Indonesian tax residency** — broadly, presence of 183 days within a twelve month period, or presence with intent to reside.
+Ten percent versus twenty percent is a large difference, and it turns on **Indonesian tax residency**, broadly, presence of 183 days within a twelve month period, or presence with intent to reside.
 
-Holding an NPWP does not make you resident. Spending the time does.
+Holding an NPWP doesn't make you resident. Spending the time does.
 
 Someone who owns a Bali villa and visits four times a year for forty-five days each is at 180 days. A fifth short trip crosses the line. People holding multiple entry visas are the group most likely to become tax resident without intending to, and it changes the rate in their favour on this particular item while creating obligations elsewhere.
 
 ## Your home country
 
-The Indonesian final tax does not end the matter.
+The Indonesian final tax doesn't end the matter.
 
-Australia, the UK and most of Europe tax residents on worldwide income, with relief for foreign tax paid under the relevant treaty. Because the Indonesian rate is low, the balance frequently falls at home rather than being eliminated.
+Australia, the UK and most of Europe tax residents on worldwide income, with relief for foreign tax paid under the relevant treaty. Because the Indonesian rate is low, the balance frequently falls at home instead of being eliminated.
 
-Indonesia has treaties with most countries foreign buyers come from, and those treaties generally allocate the first taxing right on immovable property income to the country where the property sits. That means Indonesia taxes first and your home country gives credit — it does not mean the income is exempt at home.
+Indonesia has treaties with most countries foreign buyers come from, and those treaties generally allocate the first taxing right on immovable property income to the country where the property sits. That means Indonesia taxes first and your home country gives credit. It doesn't mean the income is exempt at home.
 
 ## What to actually do
 
@@ -64,13 +64,13 @@ Indonesia has treaties with most countries foreign buyers come from, and those t
 
 **Register for the regional accommodation tax** with the regency, and charge and remit it.
 
-**Establish your residency position deliberately** rather than by accident, because it changes your rate and your home country obligations.
+**Establish your residency position deliberately**, not by accident, because it changes your rate and your home country obligations.
 
-**Keep records** — booking data, platform statements, bank records, expenses — in a form you can produce years later.
+**Keep records** (booking data, platform statements, bank records, expenses) in a form you can produce years later.
 
-**Use a tax consultant** who handles foreign-owned property, and ask specifically whether they are handling the regional accommodation tax, because many do not unless asked.
+**Use a tax consultant** who handles foreign-owned property, and ask specifically whether they're handling the regional accommodation tax, because many don't unless asked.
 
-**Take advice in both countries.** The interaction is where the money is, and it is cheaper to plan than to fix.
+**Take advice in both countries.** The interaction is where the money is, and it's cheaper to plan than to fix.
 
 ## Common questions
 

@@ -32,7 +32,7 @@ Minimum spends run from around 300,000 rupiah per person to several million for 
 
 **Ubud.** Live music, jazz nights, a couple of late bars, and an early finish. Not a going-out destination.
 
-**Sanur and Nusa Dua.** A bar with a guitarist. That is the honest answer.
+**Sanur and Nusa Dua.** A bar with a guitarist. That's the honest answer.
 
 ## Events and festivals
 
@@ -40,7 +40,7 @@ Bali has a consistent stream of electronic music events, with international DJs 
 
 ## Practical points
 
-**Getting home.** Do not ride a scooter after drinking. This is the single most dangerous thing people do here and it accounts for a significant share of serious injuries to visitors. A Grab car costs a few dollars.
+**Getting home.** Don't ride a scooter after drinking. This is the single most dangerous thing people do here and it accounts for a significant share of serious injuries to visitors. A Grab car costs a few dollars.
 
 **Dress codes** exist at the better beach clubs and restaurants: no swimwear at dinner, and some venues turn away flip-flops in the evening.
 
@@ -52,11 +52,11 @@ Bali has a consistent stream of electronic music events, with international DJs 
 
 **Counterfeit spirits containing methanol have killed people in Indonesia**, including tourists. The risk is concentrated in very cheap spirits at unlicensed venues and in free-pour "cocktail buckets" at the budget end.
 
-The practical rule: drink beer, drink at established licensed venues, watch your drink being poured from a sealed branded bottle, and be sceptical of spirit drinks that cost less than the beer. This is not a reason to avoid going out; it is a reason to pay the extra dollar.
+The practical rule: drink beer, drink at established licensed venues, watch your drink being poured from a sealed branded bottle, and be sceptical of spirit drinks that cost less than the beer. This isn't a reason to avoid going out; it's a reason to pay the extra dollar.
 
 ## The quieter alternatives
 
-Sunset at a warung on the sand with a cold Bintang costs a fraction of a beach club and is arguably better. Live music in Ubud. A night market. Kecak at Uluwatu. A sunset boat from Sanur. Bali's evenings are not only the beach club version, even though that is what the marketing shows.
+Sunset at a warung on the sand with a cold Bintang costs a fraction of a beach club and is arguably better. Live music in Ubud. A night market. Kecak at Uluwatu. A sunset boat from Sanur. Bali's evenings aren't only the beach club version, even though that's what the marketing shows.
 
 ## Sunset timing, which decides your evening
 
@@ -66,7 +66,7 @@ It also means dinner starts early here compared with Europe. Kitchens in Canggu 
 
 ## Booking and cost control
 
-Beach club minimum spends are per person and usually cover food and drink rather than a cover charge, so the money is not wasted if you plan to eat there. Day beds in the front row cost several times the back. Weekends, and any Sunday session, need booking in high season.
+Beach club minimum spends are per person and usually cover food and drink, not a cover charge, so the money isn't wasted if you plan to eat there. Day beds in the front row cost several times the back. Weekends, and any Sunday session, need booking in high season.
 
 The cheapest good version of the same evening: a warung on the sand at Echo Beach or Batu Bolong, a large Bintang, and the same sunset for about a tenth of the price.
 
@@ -85,4 +85,4 @@ Generally yes. The real risks are riding a scooter after drinking and counterfei
 It varies by venue and area, with Kuta and Canggu running latest. Licensing and noise enforcement change opening hours periodically.
 
 ### Is there nightlife in Ubud?
-Live music and a few late bars, finishing early. It is not a going-out destination.
+Live music and a few late bars, finishing early. It isn't a going-out destination.

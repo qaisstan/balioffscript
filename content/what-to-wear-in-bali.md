@@ -14,7 +14,7 @@ Bali is relaxed about clothing in the tourist areas and not at all relaxed at te
 
 ## The general rule
 
-**Beachwear belongs at the beach.** Walking through a village, a market, a shop or a restaurant in a bikini or without a shirt is seen as disrespectful, and the province has run public campaigns about it. It is also, practically, very easy to avoid: a shirt and a sarong take three seconds.
+**Beachwear belongs at the beach.** Walking through a village, a market, a shop or a restaurant in a bikini or without a shirt is seen as disrespectful, and the province has run public campaigns about it. It's also, practically, very easy to avoid: a shirt and a sarong take three seconds.
 
 ## Temples and ceremonies
 
@@ -22,9 +22,9 @@ Bali is relaxed about clothing in the tourist areas and not at all relaxed at te
 
 Men and women follow the same standard. Vest tops, short skirts and beach shorts will get you turned away at the more serious temples.
 
-Women are asked not to enter temples while menstruating. It is posted and taken on trust.
+Women are asked not to enter temples while menstruating. It's posted and taken on trust.
 
-If you are invited to a family ceremony, **traditional dress is the courtesy**: a sarong with a kebaya for women and a sarong with a shirt and udeng headcloth for men. Any market sells the pieces for very little and your hosts will be visibly pleased.
+If you're invited to a family ceremony, **traditional dress is the courtesy**: a sarong with a kebaya for women and a sarong with a shirt and udeng headcloth for men. Any market sells the pieces for very little and your hosts will be visibly pleased.
 
 ## Fabrics that work here
 
@@ -42,13 +42,13 @@ If you are invited to a family ceremony, **traditional dress is the courtesy**: 
 
 **Long sleeves and trousers for the evening**, mostly against mosquitoes rather than cold.
 
-**A light rain layer** in wet season, not a heavy waterproof. It is warm rain.
+**A light rain layer** in wet season, not a heavy waterproof. It's warm rain.
 
 ## For dinner
 
 Most restaurants are relaxed. The better ones in Seminyak, Ubud and on the Bukit expect smart casual in the evening: a collared shirt or a dress, closed shoes or decent sandals rather than beach flip-flops. A few beach clubs enforce it.
 
-Nobody wears a jacket. It is 28 degrees at 9pm.
+Nobody wears a jacket. It's 28 degrees at 9pm.
 
 ## For scooters
 
@@ -56,27 +56,27 @@ Nobody wears a jacket. It is 28 degrees at 9pm.
 
 ## What the climate does to clothing
 
-**Everything moulds.** Leather, canvas and anything left damp in a bag will grow mould within days in wet season. Air things out and do not pack anything damp.
+**Everything moulds.** Leather, canvas and anything left damp in a bag will grow mould within days in wet season. Air things out and don't pack anything damp.
 
 **Laundry is cheap and everywhere**, usually 10,000 to 20,000 rupiah a kilo, back the next day. This is why you can pack for four days and stay for three weeks.
 
-**Swimwear does not dry** in wet season. Two sets is the minimum.
+**Swimwear doesn't dry** in wet season. Two sets is the minimum.
 
 ## For women, specifically
 
 In Canggu, Seminyak, Ubud and the beach areas, anything goes and nobody looks twice. In villages, markets, government offices and the north and east of the island, covered shoulders and knees attract less attention and are simply more comfortable socially.
 
-On Lombok and in Java, which are predominantly Muslim, dress more conservatively again away from the tourist beaches. This is straightforward courtesy rather than a rule anyone will enforce.
+On Lombok and in Java, which are predominantly Muslim, dress more conservatively again away from the tourist beaches. This is straightforward courtesy, not a rule anyone will enforce.
 
 ## What a week's packing actually looks like
 
-Four or five light tops, two pairs of shorts, one pair of long trousers, one long-sleeved shirt, two swimsuits, one sarong, a light jumper, a rain layer, flip-flops and one pair of closed shoes. Laundry costs a dollar a kilo and comes back the next day, so there is no reason to pack more.
+Four or five light tops, two pairs of shorts, one pair of long trousers, one long-sleeved shirt, two swimsuits, one sarong, a light jumper, a rain layer, flip-flops and one pair of closed shoes. Laundry costs a dollar a kilo and comes back the next day, so there's no reason to pack more.
 
 Add a dress or a collared shirt if you plan on the better restaurants, and a hat, because shade is scarce at the beaches and the sights.
 
 ## Buying clothes here
 
-Bali is a good place to buy light clothing: local brands in Seminyak and Canggu, markets everywhere, and tailors who will copy a garment for very little. If you have packed wrong, it is a two-hour problem to fix rather than a trip-ruining one.
+Bali is a good place to buy light clothing: local brands in Seminyak and Canggu, markets everywhere, and tailors who will copy a garment for very little. If you have packed wrong, it's a two-hour problem to fix, not a trip-ruining one.
 
 ## Common questions
 

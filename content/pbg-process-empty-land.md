@@ -29,7 +29,7 @@ From bare land to an issued PBG, plan for **up to six months**.
 | 10 | PBG issued electronically | 1–2 weeks |
 | 11 | Construction may begin |: |
 
-Stage 2 is the gate. **PKKPR comes before everything**, without spatial suitability confirmed, the rest of the sequence has nothing to stand on. If there are document deficiencies at any stage, the file returns to the relevant step rather than continuing.
+Stage 2 is the gate. **PKKPR comes before everything**, without spatial suitability confirmed, the rest of the sequence has nothing to stand on. If there are document deficiencies at any stage, the file returns to the relevant step instead of continuing.
 
 ## Your regency decides months of this
 
@@ -43,7 +43,7 @@ Stage 2 is the gate. **PKKPR comes before everything**, without spatial suitabil
 | **Badung** | 5–6 months | Highest tourism volume, strict technical evaluation, intensive inspections |
 | **Klungkung** | 5–6 months | Smaller team, longer queues; marine and spatial coordination |
 
-Badung is where most people buy and the slowest place to get approved. That is not a coincidence, the volume causes the queue.
+Badung is where most people buy and the slowest place to get approved. That isn't a coincidence, the volume causes the queue.
 
 ## What you will be asked for
 
@@ -58,7 +58,7 @@ Badung is where most people buy and the slowest place to get approved. That is n
 
 ## After construction
 
-PBG is not the end. **SLF**, the certificate of building functionality, must be obtained once construction completes, and it is what makes the building legally usable.
+PBG isn't the end. **SLF**, the certificate of building functionality, must be obtained once construction completes, and it's what makes the building legally usable.
 
 A PBG is valid for a construction period of around two years, extendable by one. Starting late can mean starting again.
 
@@ -96,9 +96,9 @@ Nothing is gained by starting earlier. Building before PBG risks a stop-work ord
 
 ## Building on leased land
 
-If you hold a lease rather than a title, the landowner's written consent to build is required, and it should already be in the lease rather than negotiated when you need it.
+If you hold a lease, not a title, the landowner's written consent to build is required, and it should already be in the lease rather than negotiated when you need it.
 
-A lease that does not clearly authorise construction, and does not deal with what happens to the building at expiry, is a lease that will cause a problem at exactly the point you have spent the most money.
+A lease that doesn't clearly authorise construction, and doesn't deal with what happens to the building at expiry, is a lease that will cause a problem at exactly the point you have spent the most money.
 
 ## How long it takes
 
@@ -108,9 +108,9 @@ Build the permit period into your project timeline as a real phase with a real d
 
 ## After construction
 
-SLF certifies the completed building is fit for its function, and it is issued against the approved design. Deviating from the approved drawings during construction, which happens routinely, complicates the SLF and therefore everything downstream of it.
+SLF certifies the completed building is fit for its function, and it's issued against the approved design. Deviating from the approved drawings during construction, which happens routinely, complicates the SLF and therefore everything downstream of it.
 
-If a change is needed mid-build, have it approved rather than assuming it can be reconciled at the end.
+If a change is needed mid-build, have it approved instead of assuming it can be reconciled at the end.
 
 ## Common questions
 

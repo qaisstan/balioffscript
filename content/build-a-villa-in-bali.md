@@ -10,11 +10,11 @@ applies: Anyone building rather than buying
 verified: 2026-08-16
 ---
 
-Building here is genuinely rewarding and consistently slower than people plan for. Not because of construction. Because of everything before it.
+Building here is really rewarding and consistently slower than people plan for. Not because of construction. Because of everything before it.
 
 ## The order
 
-**Spatial confirmation first.** Before design, before anything, confirm what the parcel permits. This is the gate. Everything downstream depends on it and it is the step people skip because it feels administrative.
+**Spatial confirmation first.** Before design, before anything, confirm what the parcel permits. This is the gate. Everything downstream depends on it and it's the step people skip because it feels administrative.
 
 **Then design to the constraints,** not to the view. Building coefficients cap your footprint and your total floor area. Setbacks come off before either applies. A beautiful design that ignores them gets redrawn.
 
@@ -50,7 +50,7 @@ Add construction on top of that. Then the functionality certificate after.
 
 ## The mistake that costs the most
 
-Buying the land before confirming what it permits. It is the single most expensive error in this market, and it is entirely avoidable in about two weeks of checking.
+Buying the land before confirming what it permits. It's the single most expensive error in this market, and it's entirely avoidable in about two weeks of checking.
 
 ## Before you commit to a plot
 
@@ -85,11 +85,11 @@ Insist the quote separates:
 | Landscaping | Routinely underestimated |
 | Furniture and fit-out | Frequently excluded entirely from a headline price |
 | Professional fees | Architect, engineer, permits, supervision |
-| Contingency | 10 to 15 percent, and you will use it |
+| Contingency | 10 to 15 percent, and you'll use it |
 
 ## Contracts and payments
 
-Fixed price transfers risk to the builder and invites specification arguments. Cost-plus gives transparency and removes the builder's incentive to control cost. Either can work; what matters is that payments are tied to **inspected milestones** rather than to dates.
+Fixed price transfers risk to the builder and invites specification arguments. Cost-plus gives transparency and removes the builder's incentive to control cost. Either can work; what matters is that payments are tied to **inspected milestones**, not to dates.
 
 Paying ahead of progress is the most reliable way to lose money on a Bali build. A contractor holding your money and behind on your project has every incentive to move to the next client's site.
 
@@ -115,7 +115,7 @@ A straightforward villa typically runs the better part of a year once permits ar
 Yes. PBG is the building approval and SLF certifies the completed building is fit for use. Starting without PBG is how projects end up demolished or unable to be licensed.
 
 ### What are the biggest risks when building in Bali?
-Building on land whose zoning does not permit it, paying ahead of progress, and no independent supervision. All three are avoidable and all three are common.
+Building on land whose zoning doesn't permit it, paying ahead of progress, and no independent supervision. All three are avoidable and all three are common.
 
 ### Should you use a fixed-price or cost-plus contract?
-Fixed price transfers risk to the builder but invites specification disputes. Whichever you choose, tie payments to inspected milestones rather than to dates.
+Fixed price transfers risk to the builder but invites specification disputes. Whichever you choose, tie payments to inspected milestones, not to dates.

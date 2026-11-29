@@ -10,19 +10,19 @@ applies: Buyers looking at this area specifically
 verified: 2026-09-21
 ---
 
-Echo Beach — Pantai Batu Mejan — is where Canggu stops being about cafes and starts being about waves. It sits at the northern end of the strip, just before the Pererenan river mouth.
+Echo Beach, Pantai Batu Mejan, is where Canggu stops being about cafes and starts being about waves. It sits at the northern end of the strip, just before the Pererenan river mouth.
 
 ## What Echo Beach is
 
 A black sand beach with a consistent reef-bottom wave that is more serious than Batu Bolong's, a row of beachfront restaurants and bars facing the break, and residential land running back inland.
 
-The atmosphere is different from Batu Bolong a kilometre south. Less dense, less relentless, more surf-oriented. The crowd skews toward people who came for the wave rather than the coworking.
+The atmosphere is different from Batu Bolong a kilometre south. Less dense, less relentless, more surf-oriented. The crowd skews toward people who came for the wave, not the coworking.
 
-It is walkable in a limited sense — the beachfront strip itself is — but the surrounding residential areas are a scooter ride from most things.
+It's walkable in a limited sense, the beachfront strip itself is, but the surrounding residential areas are a scooter ride from most things.
 
 ## The market
 
-Land here is cheaper than Batu Bolong and Berawa, and there is more of it, particularly as you move back from the beach and toward the river.
+Land here is cheaper than Batu Bolong and Berawa, and there's more of it, particularly as you move back from the beach and toward the river.
 
 Stock is a mix of older properties on generous plots, newer villa developments, and some beachfront commercial. Plot sizes inland are better than central Canggu, which matters for delivering a proper pool within the KDB limit.
 
@@ -32,9 +32,9 @@ Lease terms at a given budget run longer than the Canggu core, frequently by fiv
 
 Good, with a surf-weighted guest profile.
 
-Surf travellers book around swell rather than school holidays, which means Echo Beach fills some weeks that the rest of Canggu does not. Repeat rates are high and direct booking is more common than in the cafe-driven areas.
+Surf travellers book around swell rather than school holidays, which means Echo Beach fills some weeks that the rest of Canggu doesn't. Repeat rates are high and direct booking is more common than in the cafe-driven areas.
 
-There is also solid family and group demand, drawn by larger properties and lower density than Berawa.
+There's also solid family and group demand, drawn by larger properties and lower density than Berawa.
 
 Nomad long-stay demand exists but is thinner than Batu Bolong's, because the working infrastructure is concentrated further south. The quiet months are correspondingly quieter.
 
@@ -56,11 +56,11 @@ At a mid-range budget, the longer term at Echo Beach usually wins on total retur
 
 **Erosion and drainage.** This stretch of coast has seen erosion, and several inland streets flood in heavy rain. Ask about the specific parcel and street.
 
-**Zoning for the exact parcel.** The beachfront commercial strip and the residential land behind it are zoned differently, and the boundary is not obvious.
+**Zoning for the exact parcel.** The beachfront commercial strip and the residential land behind it are zoned differently, and the boundary isn't obvious.
 
 **Access road width and surface**, which varies considerably on the inland lanes and affects both construction and guest arrival.
 
-**Realistic comparables from Echo Beach itself**, not from Batu Bolong. The rate and occupancy profiles are genuinely different and using the wrong comparables will overstate your projection.
+**Realistic comparables from Echo Beach itself**, not from Batu Bolong. The rate and occupancy profiles are really different and using the wrong comparables will overstate your projection.
 
 ## Common questions
 
@@ -71,7 +71,7 @@ Yes, meaningfully, with larger plots and lease terms typically five to ten years
 Surf travellers booking around swell, plus families and groups drawn by larger properties and lower density. Less nomad long-stay demand than Batu Bolong.
 
 ### Is Echo Beach walkable?
-The beachfront strip is. The residential land behind it is a scooter ride from most amenity, unlike Batu Bolong where you can genuinely live without one.
+The beachfront strip is. The residential land behind it is a scooter ride from most amenity, unlike Batu Bolong where you can really live without one.
 
 ### What should I check before buying at Echo Beach?
 Coastal and river setbacks, erosion and flood history for the specific parcel, zoning at the commercial–residential boundary, and access road condition.

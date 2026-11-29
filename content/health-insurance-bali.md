@@ -14,23 +14,23 @@ Bali has decent private hospitals and a hard ceiling on what they can handle. Un
 
 ## What is available locally
 
-**Private hospitals in the south** — Denpasar, Kuta, Nusa Dua — handle routine and moderately serious care competently. Consultations, imaging, minor surgery, maternity, and most of what a family needs day to day.
+**Private hospitals in the south** (Denpasar, Kuta, Nusa Dua) handle routine and moderately serious care competently. Consultations, imaging, minor surgery, maternity, and most of what a family needs day to day.
 
 **BIMC and Siloam** are the names most foreign residents use, with international-standard facilities and English-speaking staff.
 
 **Outside the south**, facilities thin rapidly. The east, north, highlands and islands have limited capacity, and serious cases travel.
 
-**BPJS Kesehatan**, the national health insurance, covers residents and is mandatory for employees. It provides genuine coverage within the public system and is not what most foreign residents rely on for serious care.
+**BPJS Kesehatan**, the national health insurance, covers residents and is mandatory for employees. It provides genuine coverage within the public system and isn't what most foreign residents rely on for serious care.
 
 ## Where the ceiling is
 
-**Major trauma, complex cardiac, serious neurological cases, advanced oncology and anything requiring specialist intensive care** generally get evacuated — to Singapore, or to Australia.
+**Major trauma, complex cardiac, serious neurological cases, advanced oncology and anything requiring specialist intensive care** generally get evacuated, to Singapore, or to Australia.
 
-That is not a criticism of Bali's hospitals. It is the reality of an island with a finite specialist base, and the medical staff will tell you the same thing.
+That isn't a criticism of Bali's hospitals. It's the reality of an island with a finite specialist base, and the medical staff will tell you the same thing.
 
 **Medical evacuation to Singapore costs tens of thousands of dollars and can exceed that substantially.** An air ambulance with a medical team is an expensive aircraft.
 
-This is the single most important number in this article. It is why evacuation cover is not optional.
+This is the single most important number in this article. It's why evacuation cover isn't optional.
 
 ## What to look for in a policy
 
@@ -38,7 +38,7 @@ This is the single most important number in this article. It is why evacuation c
 
 **Inpatient and outpatient cover** at the facilities you would actually use.
 
-**Direct billing arrangements** with local hospitals, so you are not paying tens of thousands up front and claiming afterwards.
+**Direct billing arrangements** with local hospitals, so you aren't paying tens of thousands up front and claiming afterwards.
 
 **Pre-existing condition treatment**, which varies enormously and is where most claims fail.
 
@@ -52,7 +52,7 @@ This is the single most important number in this article. It is why evacuation c
 
 Many travel and health policies exclude motorcycle accidents entirely, or exclude engine sizes above a threshold, or require that you held a **valid licence for that vehicle in the country where you were riding**.
 
-Bali's road injury rate is high and foreign visitors are disproportionately represented. A foreigner riding a scooter without a motorcycle endorsement on their licence, who has a serious accident, may find the claim declined — and then faces the evacuation bill personally.
+Bali's road injury rate is high and foreign visitors are disproportionately represented. A foreigner riding a scooter without a motorcycle endorsement on their licence, who has a serious accident, may find the claim declined, and then faces the evacuation bill personally.
 
 **Get the licence.** An international driving permit with a motorcycle endorsement obtained before you travel, or an Indonesian SIM C if you hold a KITAS. Then read your policy's motorcycle clause specifically.
 
@@ -86,7 +86,7 @@ Check your villa policy covers commercial letting. A property insured as a priva
 
 **Tell someone.** If you live alone, somebody should know your policy details and who to call.
 
-**Dental and optical** are generally inexpensive here and often worth paying for directly rather than insuring.
+**Dental and optical** are generally inexpensive here and often worth paying for directly instead of insuring.
 
 ## Common questions
 

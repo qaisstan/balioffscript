@@ -14,7 +14,7 @@ Five days in Bali means four usable days after arrival and departure. The island
 
 ## The rule
 
-**Do not move more than once.** Every change of base costs half a day. Two hours packing, two hours driving, an hour checking in. That is a quarter of your trip.
+**Don't move more than once.** Every change of base costs half a day. Two hours packing, two hours driving, an hour checking in. That's a quarter of your trip.
 
 ## Option A: the south, one base
 
@@ -22,7 +22,7 @@ Best for first-timers who want beach, food and a taste of culture.
 
 **Base:** Seminyak or Canggu.
 
-**Day 1.** Land, transfer, swim, sunset at the beach, early dinner. Do not plan anything else.
+**Day 1.** Land, transfer, swim, sunset at the beach, early dinner. Don't plan anything else.
 
 **Day 2.** Morning surf lesson or beach. Afternoon massage. Sunset at a beach club. Dinner in Seminyak.
 
@@ -56,7 +56,7 @@ Best if you want clear water.
 - **The Gili Islands.** The crossing alone eats two days.
 - **Three bases.** You will remember the car.
 - **Mount Batur plus a full day after it.** The 2am start costs you the following afternoon.
-- **Nusa Penida from Canggu as a day trip**, unless you are willing to leave at 6am.
+- **Nusa Penida from Canggu as a day trip**, unless you're willing to leave at 6am.
 
 ## The daily shape that works
 
@@ -94,15 +94,15 @@ Flip the shape: outdoor things in the morning, indoors in the afternoon, and sta
 
 ## The version for a second visit
 
-If you have done the south before, spend the five days in one place you have not been: Amed for diving, Sidemen for terraces, Munduk for waterfalls, or Nusa Lembongan for water. One base, no day trips, and an entirely different trip from the first one.
+If you have done the south before, spend the five days in one place you haven't been: Amed for diving, Sidemen for terraces, Munduk for waterfalls, or Nusa Lembongan for water. One base, no day trips, and an entirely different trip from the first one.
 
 ## Common questions
 
 ### Is 5 days enough for Bali?
-It is enough for one region done well. It is not enough to see the island, and trying is the most common way people waste the trip.
+It's enough for one region done well. It isn't enough to see the island, and trying is the most common way people waste the trip.
 
 ### Where should I stay for 5 days in Bali?
-One base in the south — Seminyak, Canggu or Uluwatu — or two nights in Ubud and three on the coast.
+One base in the south (Seminyak, Canggu or Uluwatu) or two nights in Ubud and three on the coast.
 
 ### Can you visit Nusa Penida in 5 days in Bali?
 Yes, as a long day trip from Sanur. From Canggu it means a 6am start and a late return.
@@ -111,4 +111,4 @@ Yes, as a long day trip from Sanur. From Canggu it means a 6am start and a late 
 Two to three. Two works well inside a five-day trip if the rest is on the coast.
 
 ### Is Bali worth it for a short trip?
-Yes, if you treat it as one region rather than an island tour. Five days in the south with one day inland is a good holiday.
+Yes, if you treat it as one region, not an island tour. Five days in the south with one day inland is a good holiday.

@@ -10,35 +10,35 @@ applies: Anyone buying more than one or two are of land
 verified: 2026-09-21
 ---
 
-If you are buying land in Bali rather than a finished villa, this is a question that belongs in your first conversation with the notary, and it almost never comes up until much later.
+If you're buying land in Bali, not a finished villa, this is a question that belongs in your first conversation with the notary, and it almost never comes up until much later.
 
 ## What it means
 
-A parcel of land in Indonesia is registered at the land office as a single certificate covering a defined area. Splitting it — *pemecahan sertifikat* — means applying to divide that certificate into two or more smaller certificates, each independently transferable.
+A parcel of land in Indonesia is registered at the land office as a single certificate covering a defined area. Splitting it (*pemecahan sertifikat*) means applying to divide that certificate into two or more smaller certificates, each independently transferable.
 
-Land that can be split is worth more than land that cannot, because it can be sold in pieces, developed in phases, or partly released to fund the rest. Land that cannot be split is a single indivisible asset with a single buyer pool.
+Land that can be split is worth more than land that can't, because it can be sold in pieces, developed in phases, or partly released to fund the rest. Land that can't be split is a single indivisible asset with a single buyer pool.
 
 ## What decides whether a parcel can be split
 
-**Minimum plot size for the zone.** Each zone under the regional spatial plan carries a minimum parcel size. Split the land below it and the resulting certificates cannot be issued. In practice this is the constraint that bites most often.
+**Minimum plot size for the zone.** Each zone under the regional spatial plan carries a minimum parcel size. Split the land below it and the resulting certificates can't be issued. In practice this is the constraint that bites most often.
 
-**Road access for every resulting parcel.** Each new certificate needs legal access. A parcel that would be landlocked after division will not be approved, which means a split usually requires giving up a strip of land to an access road, reducing your usable area.
+**Road access for every resulting parcel.** Each new certificate needs legal access. A parcel that would be landlocked after division won't be approved, which means a split usually requires giving up a strip of land to an access road, reducing your usable area.
 
 **Zoning consistency.** If the parcel straddles two zones, the division has to respect the boundary, which can force an awkward shape.
 
 **The title type.** Hak Milik parcels split relatively straightforwardly. HGB and Hak Pakai splits are more involved and depend on the terms of the original grant.
 
-**Whether it is already encumbered.** A parcel under an existing lease, mortgage or dispute will not be divided until that is resolved.
+**Whether it's already encumbered.** A parcel under an existing lease, mortgage or dispute won't be divided until that's resolved.
 
 ## Why it matters to a foreign buyer
 
-You cannot hold Hak Milik, so at first glance this looks like a domestic problem. It is not, for three reasons.
+You can't hold Hak Milik, so at first glance this looks like a domestic problem. It isn't, for three reasons.
 
 **Your exit.** If you take a thirty year lease over five are and want to sell in year twelve, a buyer who could take two are of it is a much easier sale than one who must take all five. That flexibility depends on whether the underlying parcel can be divided.
 
-**Phased development.** If you are building several units, being able to separate them into distinct certificates makes each one independently saleable and independently financeable. Without it you have one asset, not four.
+**Phased development.** If you're building several units, being able to separate them into distinct certificates makes each one independently saleable and independently financeable. Without it you have one asset, not four.
 
-**Price.** Splittable land trades at a premium, and you should know whether you are paying it. Sellers do not always volunteer that a parcel cannot be divided.
+**Price.** Splittable land trades at a premium, and you should know whether you're paying it. Sellers don't always volunteer that a parcel can't be divided.
 
 ## How to check before you commit
 
@@ -48,7 +48,7 @@ Ask the notary to confirm three things against the actual certificate and the sp
 - Whether the parcel has road frontage sufficient to give access to each proposed division
 - Whether any existing encumbrance would block a division
 
-This is a small piece of work for a notary and it costs very little relative to what it tells you. It is also the moment where you frequently discover the parcel is smaller than advertised, or that part of it is in a different zone.
+This is a small piece of work for a notary and it costs very little relative to what it tells you. It's also the moment where you frequently discover the parcel is smaller than advertised, or that part of it is in a different zone.
 
 ## The road strip trap
 
@@ -60,7 +60,7 @@ Get the access geometry drawn before you assume the split is clean.
 
 ## Where the question is most consequential
 
-Land above roughly three are, anywhere. Anything you intend to develop in phases. Anything on the Bukit, where large parcels are common and access is frequently the binding constraint. And any purchase where your plan depends on selling part of the land later to fund the build on the rest, which is a common and perfectly sound strategy that falls apart entirely if the parcel cannot be divided.
+Land above roughly three are, anywhere. Anything you intend to develop in phases. Anything on the Bukit, where large parcels are common and access is frequently the binding constraint. And any purchase where your plan depends on selling part of the land later to fund the build on the rest, which is a common and perfectly sound strategy that falls apart entirely if the parcel can't be divided.
 
 ## Common questions
 

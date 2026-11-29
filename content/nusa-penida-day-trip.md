@@ -25,7 +25,7 @@ The Nusa Penida day trip is the most sold excursion in Bali and the most common 
 - **4.00pm:** boat to Sanur.
 - **6.00 to 7.30pm:** back at your hotel.
 
-That is a 12-hour day with roughly four hours in cars and boats, for about three hours at four viewpoints.
+That's a 12-hour day with roughly four hours in cars and boats, for about three hours at four viewpoints.
 
 ## What it costs
 
@@ -37,15 +37,15 @@ The snorkelling version, with Manta Point and Crystal Bay by boat, runs similar 
 
 **Choose the west-coast circuit only.** Kelingking, Broken Beach, Angel's Billabong, Crystal Bay. Anyone offering you Diamond Beach as well in the same day is selling you a drive.
 
-**Leave from Sanur.** If you are staying in Canggu or Ubud, the transfer adds two hours to an already long day. Some people move to Sanur for one night to make the trip sane.
+**Leave from Sanur.** If you're staying in Canggu or Ubud, the transfer adds two hours to an already long day. Some people move to Sanur for one night to make the trip sane.
 
 **Take the earliest boat.** The sights are empty at 9.30am and queued by 11.
 
-**Do not book the cheapest package.** Boat safety records vary, and this crossing gets rough. Use an established operator.
+**Don't book the cheapest package.** Boat safety records vary, and this crossing gets rough. Use an established operator.
 
 **Take cash**, for entry fees, parking and drinks, in small notes.
 
-**Bring shoes**, water, sunscreen and a hat. There is no shade at the viewpoints.
+**Bring shoes**, water, sunscreen and a hat. There's no shade at the viewpoints.
 
 ## When the day trip does not work
 
@@ -58,11 +58,11 @@ The snorkelling version, with Manta Point and Crystal Bay by boat, runs similar 
 
 Stay on the island and the same sights become a completely different experience. Kelingking at sunrise with nobody there. The east coast at your own pace. A manta snorkel in the morning when the water is calmest. Dinner on a cliff with the lights of Bali across the water.
 
-Accommodation on Penida is limited and simple, and that is the main argument against it. Two nights is still the version I would choose, and most people who have done both say the same.
+Accommodation on Penida is limited and simple, and that's the main argument against it. Two nights is still the version I would choose, and most people who have done both say the same.
 
 ## The other alternative: Lembongan
 
-Nusa Lembongan is closer, easier, calmer and far better set up for visitors. It does not have Kelingking, and it has snorkelling with mantas, a mangrove forest, good beaches and somewhere pleasant to eat dinner. For a first island trip with limited time, it is the easier yes.
+Nusa Lembongan is closer, easier, calmer and far better set up for visitors. It doesn't have Kelingking, and it has snorkelling with mantas, a mangrove forest, good beaches and somewhere pleasant to eat dinner. For a first island trip with limited time, it's the easier yes.
 
 ## The snorkelling day trip instead
 

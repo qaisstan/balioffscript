@@ -10,11 +10,11 @@ applies: Anyone choosing a southern base
 verified: 2026-09-25
 ---
 
-Seminyak is what Kuta became when it grew up and got expensive. It runs north from Legian along the coast, through Petitenget and into Kerobokan, and it is the part of Bali that feels most like a resort town in the Mediterranean sense.
+Seminyak is what Kuta became when it grew up and got expensive. It runs north from Legian along the coast, through Petitenget and into Kerobokan, and it's the part of Bali that feels most like a resort town in the Mediterranean sense.
 
 ## What it is actually like
 
-Two parallel main streets, Jalan Kayu Aya (Eat Street) and Jalan Petitenget, lined with restaurants, boutiques, spas and hotels, with villa lanes behind them and a wide sunset-facing beach in front. It is the most walkable area in Bali, which for a visitor without a scooter matters a great deal.
+Two parallel main streets, Jalan Kayu Aya (Eat Street) and Jalan Petitenget, lined with restaurants, boutiques, spas and hotels, with villa lanes behind them and a wide sunset-facing beach in front. It's the most walkable area in Bali, which for a visitor without a scooter matters a great deal.
 
 The crowd skews a little older and better off than Canggu: couples, families in villas, Australians on repeat visits, and a steady flow of people who have decided that a beach club and a good dinner is the holiday they want.
 
@@ -51,11 +51,11 @@ Walkable within the strip, which no other part of Bali really is. Scooters and G
 - **Petitenget and Batu Belig** for the newer hotels, beach clubs and a slightly calmer version.
 - **Kayu Aya and Oberoi**, the centre, for walkability to everything.
 - **Seminyak-Legian border**, cheaper, busier, closer to the Kuta energy.
-- **Kerobokan**, inland, where the villas are larger and cheaper and you will need a scooter.
+- **Kerobokan**, inland, where the villas are larger and cheaper and you'll need a scooter.
 
 ## What Seminyak is not
 
-Not cheap, not quiet at the main junctions, and not remotely undiscovered. The beach is not the turquoise water in the aerial photographs, which come from the Bukit and Nusa Penida. Traffic on the two main streets is slow and parking is difficult.
+Not cheap, not quiet at the main junctions, and not remotely undiscovered. The beach isn't the turquoise water in the aerial photographs, which come from the Bukit and Nusa Penida. Traffic on the two main streets is slow and parking is difficult.
 
 For many visitors it is still the right base, because it solves the single biggest problem in Bali: being able to walk to dinner.
 
@@ -78,4 +78,4 @@ It has lifeguards on the central sections and a beach break suitable for beginne
 Yes, particularly for villa holidays, though the beach has stronger currents than Sanur or Nusa Dua.
 
 ### Is Seminyak expensive?
-It is the most expensive dining and shopping area in Bali, with cheap local food still available a street back from the main strips.
+It's the most expensive dining and shopping area in Bali, with cheap local food still available a street back from the main strips.

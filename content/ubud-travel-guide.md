@@ -10,21 +10,21 @@ applies: Anyone planning time inland
 verified: 2026-09-25
 ---
 
-Ubud is the cultural centre of Bali and has been a destination for artists and travellers since long before the island had an airport. It is also comprehensively discovered, which means the good version of Ubud is 15 minutes outside the centre.
+Ubud is the cultural centre of Bali and has been a destination for artists and travellers since long before the island had an airport. It's also comprehensively discovered, which means the good version of Ubud is 15 minutes outside the centre.
 
 ## What it is actually like
 
-A town in a valley system, surrounded by rice terraces and river gorges, with a dense centre around the palace and market and a spreading network of villages — Penestanan, Sayan, Sanggingan, Peliatan, Mas — where most of the good accommodation sits.
+A town in a valley system, surrounded by rice terraces and river gorges, with a dense centre around the palace and market and a spreading network of villages (Penestanan, Sayan, Sanggingan, Peliatan, Mas) where most of the good accommodation sits.
 
-The centre is busy and the main road through it is slow. Twenty minutes walking out of it, you are in rice fields with ducks.
+The centre is busy and the main road through it is slow. Twenty minutes walking out of it, you're in rice fields with ducks.
 
 ## The famous sights, honestly
 
 **Tegalalang Rice Terrace.** Photogenic, crowded by 9am, with swings and cafe platforms built for photographs. Worth it at 7am, a disappointment at noon. **Jatiluwih**, an hour away, is vastly larger, a UNESCO site, and has a fraction of the visitors.
 
-**Sacred Monkey Forest.** Genuinely good: a temple complex in a forest with several hundred long-tailed macaques. Keep nothing in your hands, nothing loose on your head, and do not resist a monkey that takes something.
+**Sacred Monkey Forest.** Really good: a temple complex in a forest with several hundred long-tailed macaques. Keep nothing in your hands, nothing loose on your head, and don't resist a monkey that takes something.
 
-**Campuhan Ridge Walk.** A short free walk along a ridge between two rivers. Go at sunrise, when it is empty and cool.
+**Campuhan Ridge Walk.** A short free walk along a ridge between two rivers. Go at sunrise, when it's empty and cool.
 
 **Tirta Empul.** The water temple with purification pools. Meaningful and busy. Early morning, with a guide who explains the sequence, is the version worth having.
 
@@ -38,7 +38,7 @@ Take a cooking class in a village. Cycle downhill from Kintamani through the ric
 
 ## Eating
 
-Ubud has the best food on the island outside Seminyak, with a strong vegetarian and health-food layer that exists nowhere else in Indonesia at this density, plus serious Indonesian restaurants and a handful of genuinely excellent fine-dining rooms in the valleys.
+Ubud has the best food on the island outside Seminyak, with a strong vegetarian and health-food layer that exists nowhere else in Indonesia at this density, plus serious Indonesian restaurants and a handful of really excellent fine-dining rooms in the valleys.
 
 Babi guling, Balinese suckling pig, is the local dish and the famous places are institutions.
 
@@ -72,7 +72,7 @@ Anywhere further than 15 minutes from the centre needs a scooter or a driver eve
 
 **Keramas or Lebih on the coast**, 40 minutes, for black-sand beaches and far fewer people than the south.
 
-What does not work from Ubud is a beach day in the south. Canggu is 90 minutes each way in the wrong traffic.
+What doesn't work from Ubud is a beach day in the south. Canggu is 90 minutes each way in the wrong traffic.
 
 ## A sensible three days
 

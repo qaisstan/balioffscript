@@ -10,7 +10,7 @@ applies: Anyone in Bali on a visitor visa doing anything that resembles work
 verified: 2026-08-16
 ---
 
-If you are in Bali on a tourist visa and doing anything that looks like work, the risk profile changed this year.
+If you're in Bali on a tourist visa and doing anything that looks like work, the risk profile changed this year.
 
 On **15 April 2026** Indonesian immigration launched a dedicated patrol task force for Bali, known as **Dharma Dewata**, with roughly **100 officers** deployed across the island. In its **first three weeks it detained 62 foreign nationals** for illegal work, overstays and falsified documents.
 
@@ -24,11 +24,11 @@ Patrols concentrate on the areas with the highest foreigner density:
 - Kerobokan
 - Uluwatu
 
-If you live in one of those five, you are inside the operating area.
+If you live in one of those five, you're inside the operating area.
 
 ## The part that surprises people
 
-Officers are not only patrolling physically. They are **checking public social media and LinkedIn profiles** for evidence of work activity.
+Officers aren't only patrolling physically. They're **checking public social media and LinkedIn profiles** for evidence of work activity.
 
 That means the content you post can itself be the evidence.
 
@@ -42,25 +42,25 @@ This is the bit most people get wrong. Under the current enforcement posture, al
 - Photography or videography assignments
 - **Unpaid volunteering**
 
-Read that last one again. Payment is not the test. The activity is.
+Read that last one again. Payment isn't the test. The activity is.
 
-> A free villa stay or comped meals in exchange for promotion is treated as compensation. "But I wasn't paid" is not a defence, because you were.
+> A free villa stay or comped meals in exchange for promotion is treated as compensation. "But I wasn't paid" isn't a defence, because you were.
 
 ## The penalties
 
 Immediate **deportation**, plus a **multi-year ban** on re-entering Indonesia.
 
-For anyone who has bought property here, or is planning to, that is not a small administrative problem. You can own a lease on a villa you are barred from entering the country to visit.
+For anyone who has bought property here, or is planning to, that isn't a small administrative problem. You can own a lease on a villa you are barred from entering the country to visit.
 
 ## What to do about it
 
-**If you work remotely for a foreign employer**, there is a permit built for exactly that. It requires a genuine foreign employment agreement and a published minimum income level. [The requirements are here](/visas/digital-nomad-bali/).
+**If you work remotely for a foreign employer**, there's a permit built for exactly that. It requires a genuine foreign employment agreement and a published minimum income level. [The requirements are here](/visas/digital-nomad-bali/).
 
 **If you create content professionally**, assume your feed is visible to immigration, because it is. Posting a reel tagged with a villa that hosted you for free is publishing evidence.
 
-**If you are volunteering**, check the status of the arrangement. Genuinely unpaid work at a school or shelter has been treated as a violation.
+**If you're volunteering**, check the status of the arrangement. Really unpaid work at a school or shelter has been treated as a violation.
 
-**If you are just visiting to look at property**, that is fine. Site visits, meetings with notaries and agents, and due diligence are exactly what a visitor visa permits. There is also a [dedicated pre-investment category](/visas/visa-for-property-due-diligence/) that gives you far longer.
+**If you're just visiting to look at property**, that's fine. Site visits, meetings with notaries and agents, and due diligence are exactly what a visitor visa permits. There's also a [dedicated pre-investment category](/visas/visa-for-property-due-diligence/) that gives you far longer.
 
 ## The wider read
 
@@ -90,7 +90,7 @@ This is the part catching people who believed they were compliant.
 | Volunteering | Entirely unpaid |
 | Sponsored posts and collaborations | Compensated in villa stays, meals or products |
 
-A free stay in exchange for promotion is compensation. So is a comped meal. The absence of a salary does not put an activity outside the definition.
+A free stay in exchange for promotion is compensation. So is a comped meal. The absence of a salary doesn't put an activity outside the definition.
 
 ## Social media is being monitored
 
@@ -102,11 +102,11 @@ People have been identified this way. Content documenting the work is documentat
 
 Deportation, and a multi-year ban on re-entering Indonesia.
 
-For a visitor that is a ruined trip. For someone with a business here, a property, a family, or a partner, it is the end of the arrangement, and it is not appealable in any practical sense.
+For a visitor that is a ruined trip. For someone with a business here, a property, a family, or a partner, it's the end of the arrangement, and it isn't appealable in any practical sense.
 
 ## What to do about it
 
-If you are working remotely, get the **E33G**. It requires a documented employment or contracting relationship with a company established outside Indonesia, a minimum annual income commonly cited at USD 60,000, and no income from Indonesian entities.
+If you're working remotely, get the **E33G**. It requires a documented employment or contracting relationship with a company established outside Indonesia, a minimum annual income commonly cited at USD 60,000, and no income from Indonesian entities.
 
 If you run a business here, the correct route is an investor or work KITAS attached to a properly constituted company.
 
@@ -127,7 +127,7 @@ No. Working on a visitor visa is a violation and is being actively enforced. The
 Immediate deportation and a multi-year ban on re-entering Indonesia. In the first three weeks of operations the task force detained 62 foreign nationals.
 
 ### Does unpaid volunteering count as work in Bali?
-Yes, under the current enforcement posture. Payment is not the test, the activity is. Unpaid volunteering, yoga teaching and wellness workshops have all been treated as violations.
+Yes, under the current enforcement posture. Payment isn't the test, the activity is. Unpaid volunteering, yoga teaching and wellness workshops have all been treated as violations.
 
 ### Do sponsored Instagram posts count as work in Bali?
 Yes. Sponsored posts and brand collaborations are treated as work, and a free villa stay or comped meals in exchange for promotion counts as compensation.

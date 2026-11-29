@@ -16,7 +16,7 @@ The pre-investment visa is the permit for the stage before you commit: looking a
 
 Someone considering an investment in Indonesia who needs to be here to assess it properly. Meeting potential partners, viewing sites and properties, meeting notaries and consultants, understanding the regulatory position, and doing the work that precedes a decision.
 
-It is a **visit visa**, not a stay permit. It authorises the activities of investigating an investment, not of operating one.
+It's a **visit visa**, not a stay permit. It authorises the activities of investigating an investment, not of operating one.
 
 ## Why it exists as a category
 
@@ -30,17 +30,17 @@ Site visits and property viewings. Meetings with notaries, consultants, banks an
 
 ## What it does not permit
 
-**Work.** No operating, no managing, no delivering. If the investment proceeds and you intend to be involved operationally, you need a permit that authorises that — a work KITAS with RPTKA, or an investor KITAS, depending on your role.
+**Work.** No operating, no managing, no delivering. If the investment proceeds and you intend to be involved operationally, you need a permit that authorises that: a work KITAS with RPTKA, or an investor KITAS, depending on your role.
 
-**It is not a stay permit.** It does not lead toward KITAP and it does not make you resident.
+**It isn't a stay permit.** It doesn't lead toward KITAP and it doesn't make you resident.
 
 ## Where it fits for a property buyer
 
 Honestly: for most people buying a villa, a **visa on arrival is sufficient**. You can view property, meet a notary, conduct due diligence and sign a lease on a VOA. Sixty days covers a great deal.
 
-The pre-investment route becomes relevant when the investment is larger and more structural — a development, a business acquisition, a PT PMA formation with partners — where the assessment period runs longer than sixty days and the purpose of your presence is better documented as what it actually is.
+The pre-investment route becomes relevant when the investment is larger and more structural (a development, a business acquisition, a PT PMA formation with partners) where the assessment period runs longer than sixty days and the purpose of your presence is better documented as what it actually is.
 
-There is also a presentational element. Arriving repeatedly on tourist visas while conducting a series of formal business meetings is a mismatch between what your permit says and what you are doing, and the correct permit removes that.
+There's also a presentational element. Arriving repeatedly on tourist visas while conducting a series of formal business meetings is a mismatch between what your permit says and what you're doing, and the correct permit removes that.
 
 ## The sequence that follows
 
@@ -48,15 +48,15 @@ If the investment proceeds, the typical path is:
 
 **Pre-investment or business visit visa** for assessment.
 
-**PT PMA formation**, with the KBLI classification confirmed — and confirmed as currently available, since Bali closed new foreign-owned villa and homestay registration to PMA companies on 22 July 2026.
+**PT PMA formation**, with the KBLI classification confirmed, and confirmed as currently available, since Bali closed new foreign-owned villa and homestay registration to PMA companies on 22 July 2026.
 
 **Investor KITAS**, if you hold shares meeting the threshold, noting its scope is narrower than a general work permit.
 
-Or a **work KITAS with RPTKA**, if you will genuinely perform a role in the company.
+Or a **work KITAS with RPTKA**, if you'll really perform a role in the company.
 
 Then potentially **KITAP** after a qualifying period of continuous holding.
 
-Getting that sequence right from the start is considerably cheaper than correcting it. The most common error is forming a company first and working out the immigration position afterwards, which sometimes reveals that the structure does not support what you wanted to do.
+Getting that sequence right from the start is considerably cheaper than correcting it. The most common error is forming a company first and working out the immigration position afterwards, which sometimes reveals that the structure doesn't support what you wanted to do.
 
 ## What to check before applying
 
@@ -64,11 +64,11 @@ The current visa index code and requirements, which change.
 
 Whether a sponsor or guarantor is required and who can act as one.
 
-The permitted duration and whether it is extendable within Indonesia.
+The permitted duration and whether it's extendable within Indonesia.
 
 What documentation of the intended investment is expected.
 
-And, before any of it, whether the activity you ultimately intend is actually open to foreign investment under the current KBLI position. There is no point assessing an investment you would not be permitted to make.
+And, before any of it, whether the activity you ultimately intend is actually open to foreign investment under the current KBLI position. There's no point assessing an investment you wouldn't be permitted to make.
 
 ## Common questions
 
@@ -82,7 +82,7 @@ Usually not. A visa on arrival permits viewing property, meeting a notary, condu
 No. It authorises investigating an investment, not operating one. Operational involvement requires a work KITAS with RPTKA or an investor KITAS.
 
 ### What visa comes after the pre-investment visa?
-Typically an investor KITAS if you hold qualifying shares, or a work KITAS with RPTKA approval if you will perform a role in the company.
+Typically an investor KITAS if you hold qualifying shares, or a work KITAS with RPTKA approval if you'll perform a role in the company.
 
 ### What should I check before forming a PT PMA?
 That the KBLI classification for your intended activity is open to foreign investment currently, particularly since Bali closed new foreign-owned villa and homestay registration on 22 July 2026.

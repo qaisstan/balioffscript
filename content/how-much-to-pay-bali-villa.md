@@ -19,11 +19,11 @@ That number is your ceiling. Everything above it is someone else's margin.
 
 **2. Subtract every cost.** Platform commission, the 10% regional tax, management, staff and running costs, refurbishment reserve, income tax.
 
-**3. Decide the return you need.** For an illiquid foreign asset with legal and currency risk, wanting 8–10% net is not greedy. It is priced for the risk you are taking.
+**3. Decide the return you need.** For an illiquid foreign asset with legal and currency risk, wanting 8–10% net isn't greedy. It's priced for the risk you are taking.
 
 **4. Divide.** Net profit ÷ required return = the maximum total capital that works.
 
-**5. Subtract everything that is not the purchase price.** Transaction costs around 7%, furniture and setup, any build or renovation. What remains is the most you can pay.
+**5. Subtract everything that isn't the purchase price.** Transaction costs around 7%, furniture and setup, any build or renovation. What remains is the most you can pay.
 
 The [calculator](/calculator/) does steps 1 to 4, adjust the price until the net yield reaches your number.
 
@@ -34,11 +34,11 @@ A leasehold consumes its premium. To compare it honestly against a freehold, eit
 - Require a **higher** net yield to compensate for the asset ending, or
 - Use the **return after amortisation** as your decision figure
 
-A 20-year lease and a 40-year lease at the same price are not the same purchase. The shorter one needs roughly double the annual return to stand level.
+A 20-year lease and a 40-year lease at the same price aren't the same purchase. The shorter one needs roughly double the annual return to stand level.
 
 ## What justifies paying more
 
-- Genuinely scarce zoning where supply is constrained
+- Really scarce zoning where supply is constrained
 - A long remaining term or a strong, priced extension right
 - Full permits already in place, PBG and SLF issued, not pending
 - An operator classification that lawfully covers nightly rental
@@ -48,15 +48,15 @@ A 20-year lease and a 40-year lease at the same price are not the same purchase.
 
 - Missing PBG or SLF, where [legalisation takes 8–12 months and may not be possible](/building/legalise-villa-without-permit/)
 - Short remaining lease term
-- Zoning that does not permit the intended use
+- Zoning that doesn't permit the intended use
 - Any structure relying on a nominee arrangement
 - A projection that only works above 70% occupancy
 
 ## The negotiating position this gives you
 
-"Your asking price implies a 2% net return once amortisation is included. I need 8%. Here is the working." That is a specific, checkable argument.
+"Your asking price implies a 2% net return once amortisation is included. I need 8%. Here's the working." That is a specific, checkable argument.
 
-> Sellers discount for a reason, not for a feeling. Bring arithmetic and you will find out quickly whether there is room.
+> Sellers discount for a reason, not for a feeling. Bring arithmetic and you'll find out quickly whether there's room.
 
 ## Value the parts separately
 
@@ -66,7 +66,7 @@ A 20-year lease and a 40-year lease at the same price are not the same purchase.
 
 **Fit-out and furniture.** Short-lived here. A four-year-old fit-out is much closer to replacement than to new, and should be priced that way.
 
-**Income.** Only what the property can lawfully produce, given its licence position. An unlicensed villa's rental income is not a valuation input, it is a liability.
+**Income.** Only what the property can lawfully produce, given its licence position. An unlicensed villa's rental income isn't a valuation input, it's a liability.
 
 Add the first three, sanity-check against the fourth. Where the asking price sits far above that total, ask what is justifying the gap.
 
@@ -78,7 +78,7 @@ Buyers regularly pay near-freehold prices for leaseholds with a third of the ter
 
 ## Why asking prices run high
 
-Listings cost the seller nothing to maintain, so they sit and drift upward. Agents quote asking prices as comparables because those are the numbers they have. The result is a market where the visible price level is set by properties that have not sold.
+Listings cost the seller nothing to maintain, so they sit and drift upward. Agents quote asking prices as comparables because those are the numbers they have. The result is a market where the visible price level is set by properties that haven't sold.
 
 Ask what actually transacted, and have your notary confirm it against the deeds.
 
@@ -91,7 +91,7 @@ Ask what actually transacted, and have your notary confirm it against the deeds.
 - Time on market, which is public information if you ask
 - Access road width and any unregistered right of way
 
-Each of these is a real, quantifiable deduction. Sellers price as though none of them exist, and buyers who have verified them negotiate from evidence rather than from feel.
+Each of these is a real, quantifiable deduction. Sellers price as though none of them exist, and buyers who have verified them negotiate from evidence, not from feel.
 
 ## Common questions
 

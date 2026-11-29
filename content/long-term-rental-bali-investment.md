@@ -14,13 +14,13 @@ Long-term rental is the quiet alternative to nightly letting in Bali, and for a 
 
 ## What it looks like
 
-A single tenant on a monthly or annual arrangement, commonly paid in advance — six or twelve months up front is normal here and is one of the genuine advantages.
+A single tenant on a monthly or annual arrangement, commonly paid in advance: six or twelve months up front is normal here and is one of the genuine advantages.
 
 Rates typically run at **forty to sixty percent of the equivalent nightly rate** on a per-night basis.
 
 ## Why the gross discount is misleading
 
-A nightly strategy at seventy percent occupancy is not earning a hundred percent of the nightly rate. It is earning seventy percent of it, minus costs that scale with turnover.
+A nightly strategy at seventy percent occupancy isn't earning a hundred percent of the nightly rate. It's earning seventy percent of it, minus costs that scale with turnover.
 
 Against that, a long let earns sixty percent of the rate at a hundred percent occupancy, with:
 
@@ -40,7 +40,7 @@ Once those are netted out, a long let frequently produces similar net income to 
 
 ## Where it works best
 
-**Umalas, Kerobokan, Sanur, and the residential areas generally.** These have genuine year-round demand from residents, families and people working in Bali, and comparatively weak nightly demand because there is no beach and no walkable strip.
+**Umalas, Kerobokan, Sanur, and the residential areas generally.** These have genuine year-round demand from residents, families and people working in Bali, and comparatively weak nightly demand because there's no beach and no walkable strip.
 
 Running a Kerobokan villa as a nightly let is competing for a guest who wants to be somewhere else. Running it as a long let is serving the demand that is actually there.
 
@@ -52,39 +52,39 @@ Running a Kerobokan villa as a nightly let is competing for a guest who wants to
 
 Families on a year or more in Bali, often around a school. People working here, at companies or for themselves. Long-stay remote workers who want more than a monthly Airbnb. Indonesian professionals in the Denpasar and Sanur markets.
 
-The demand is real and it is much less visible than the tourism market because it does not run through platforms. It runs through Facebook groups, agents, word of mouth and school noticeboards.
+The demand is real and it's much less visible than the tourism market because it doesn't run through platforms. It runs through Facebook groups, agents, word of mouth and school noticeboards.
 
 ## The licensing point
 
-This matters and it is not widely understood.
+This matters and it isn't widely understood.
 
-Short-term nightly letting is **commercial accommodation**, requiring appropriate zoning, a correctly classified operating entity, PBG and SLF, and operational licensing — and Bali closed new foreign-owned villa and homestay registration to PMA companies on 22 July 2026.
+Short-term nightly letting is **commercial accommodation**, requiring appropriate zoning, a correctly classified operating entity, PBG and SLF, and operational licensing, and Bali closed new foreign-owned villa and homestay registration to PMA companies on 22 July 2026.
 
-Letting to a **single tenant on a longer term** sits differently. It is not the same activity and it does not engage the accommodation licensing framework in the same way.
+Letting to a **single tenant on a longer term** sits differently. It isn't the same activity and it doesn't engage the accommodation licensing framework in the same way.
 
-For an owner whose property cannot lawfully be let nightly — wrong zone, no SLF, classification unavailable — long-term rental is frequently the lawful way to earn from it rather than a compromise.
+For an owner whose property can't lawfully be let nightly (wrong zone, no SLF, classification unavailable) long-term rental is frequently the lawful way to earn from it, not a compromise.
 
-Confirm the specific position for your property rather than assuming, but do not assume the opposite either.
+Confirm the specific position for your property instead of assuming, but don't assume the opposite either.
 
 ## The downsides, honestly
 
 **Lower gross ceiling.** A great nightly operation in a prime area will out-earn a long let. If you have a walkable Batu Bolong two-bedroom with excellent photography and management, nightly is the better business.
 
-**No personal use.** The property is occupied. If you wanted six weeks a year in it, this is not compatible.
+**No personal use.** The property is occupied. If you wanted six weeks a year in it, this isn't compatible.
 
-**Tenant risk.** Damage, late payment, difficult exits. Advance payment mitigates most of it and does not eliminate it.
+**Tenant risk.** Damage, late payment, difficult exits. Advance payment mitigates most of it and doesn't eliminate it.
 
-**Less flexibility.** You cannot sell into a vacant possession situation mid-term easily, and a sitting tenant narrows your buyer pool.
+**Less flexibility.** You can't sell into a vacant possession situation mid-term easily, and a sitting tenant narrows your buyer pool.
 
 ## How to do it properly
 
-**Written contract**, in Indonesian with a sworn translation, covering term, rent, payment schedule, deposit, what is included, maintenance responsibility, and the exit.
+**Written contract**, in Indonesian with a sworn translation, covering term, rent, payment schedule, deposit, what's included, maintenance responsibility, and the exit.
 
 **Payment in advance**, six or twelve months, which is standard here.
 
 **A condition inventory** with photographs at handover.
 
-**Clear maintenance allocation** — who fixes what, and the threshold above which it is yours.
+**Clear maintenance allocation**: who fixes what, and the threshold above which it is yours.
 
 **Deposit held properly**, with defined deduction conditions.
 
@@ -99,10 +99,10 @@ In residential areas without nightly demand, frequently yes. Lower gross at fort
 Roughly forty to sixty percent of the equivalent nightly rate, typically paid six or twelve months in advance.
 
 ### Do I need a licence for long-term rental in Bali?
-Letting to a single tenant on a longer term sits differently from commercial accommodation and does not engage the same licensing framework. Confirm your specific position.
+Letting to a single tenant on a longer term sits differently from commercial accommodation and doesn't engage the same licensing framework. Confirm your specific position.
 
 ### Where is long-term rental demand strongest in Bali?
 Umalas, Kerobokan, Sanur and residential areas generally, particularly near international schools, where year-round demand from residents and families is steady.
 
 ### Can I mix long-term and short-term letting?
-Yes, and it is underused. Taking a long let through the February to April trough and returning to nightly for the peak suits many properties.
+Yes, and it's underused. Taking a long let through the February to April trough and returning to nightly for the peak suits many properties.

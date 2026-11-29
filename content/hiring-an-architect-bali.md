@@ -10,7 +10,7 @@ applies: Anyone building or substantially renovating
 verified: 2026-09-21
 ---
 
-The most expensive decision in a Bali build is made on paper, months before anything is poured, and it is routinely handed to whoever the contractor recommends.
+The most expensive decision in a Bali build is made on paper, months before anything is poured, and it's routinely handed to whoever the contractor recommends.
 
 ## Why the design matters more here
 
@@ -22,7 +22,7 @@ And it determines cost. The difference between an efficient structural grid and 
 
 ## What it costs
 
-Architectural fees in Bali typically run **five to ten percent of construction cost** for a full service — concept, developed design, technical drawings, permit documentation and construction supervision.
+Architectural fees in Bali typically run **five to ten percent of construction cost** for a full service: concept, developed design, technical drawings, permit documentation and construction supervision.
 
 Cheaper arrangements exist. A drafter producing permit drawings from a layout you specify costs a fraction of that, and for a simple, conventional building it can be adequate. What you lose is the design thinking, the material knowledge and the supervision.
 
@@ -30,7 +30,7 @@ On a USD 300,000 build, a full architectural service at seven percent is USD 21,
 
 ## What good looks like in Bali specifically
 
-**Climate.** Cross-ventilation, deep overhangs, orientation away from the worst of the afternoon sun, and drainage that handles a tropical downpour rather than an average rainfall figure. Bali buildings fail on water and heat more than anything else.
+**Climate.** Cross-ventilation, deep overhangs, orientation away from the worst of the afternoon sun, and drainage that handles a tropical downpour, not an average rainfall figure. Bali buildings fail on water and heat more than anything else.
 
 **Materials that survive humidity.** Timber selection, the right steel treatment, and an understanding of what mould does to what. An architect who has only worked in temperate climates will specify things that fail here within two years.
 
@@ -38,15 +38,15 @@ On a USD 300,000 build, a full architectural service at seven percent is USD 21,
 
 **Indoor-outdoor.** The single biggest driver of what a Bali villa achieves per night. The pool's relationship to the living space, the garden's relationship to the bedrooms, and where the light lands at the times guests photograph.
 
-**Buildability with local trades.** A detail that requires a technique local contractors do not use will be executed badly or not at all. An architect who knows the trades designs to what they do well.
+**Buildability with local trades.** A detail that requires a technique local contractors don't use will be executed badly or not at all. An architect who knows the trades designs to what they do well.
 
 ## How to choose one
 
 **Visit completed buildings**, not renders. Two or three, ideally a few years old, so you can see how the materials have aged. This is the whole assessment.
 
-**Ask who supervises construction.** Design without supervision is a drawing set the contractor interprets. Site supervision is where the design survives or does not.
+**Ask who supervises construction.** Design without supervision is a drawing set the contractor interprets. Site supervision is where the design survives or doesn't.
 
-**Check their permit record.** Have their projects obtained PBG and SLF without difficulty? That is a practical measure of whether the work is technically sound.
+**Check their permit record.** Have their projects obtained PBG and SLF without difficulty? That's a practical measure of whether the work is technically sound.
 
 **Understand the fee structure.** What is included, at what stage payments fall due, how many revisions, whether supervision is in scope and how often they visit.
 
@@ -54,9 +54,9 @@ On a USD 300,000 build, a full architectural service at seven percent is USD 21,
 
 ## The independence question
 
-An architect recommended by your contractor works for a relationship with the contractor, not for you. That is not necessarily bad, and it is a conflict you should see clearly.
+An architect recommended by your contractor works for a relationship with the contractor, not for you. That isn't necessarily bad, and it's a conflict you should see clearly.
 
-The value of an independent architect is that someone technically competent checks the contractor's work against the drawings and against you. On a project where you are not present daily and are funding in stages, that is worth a great deal.
+The value of an independent architect is that someone technically competent checks the contractor's work against the drawings and against you. On a project where you aren't present daily and are funding in stages, that's worth a great deal.
 
 ## Common questions
 
@@ -67,10 +67,10 @@ Typically five to ten percent of construction cost for a full service including 
 The application requires proper technical drawings and structural calculations. A qualified professional has to produce them, whether an architect or an engineer working with a drafter.
 
 ### Should I use the contractor's architect?
-It is a conflict worth seeing clearly. An independent architect supervising construction checks the contractor's work against the drawings on your behalf, which matters when you are funding in stages and not present daily.
+It's a conflict worth seeing clearly. An independent architect supervising construction checks the contractor's work against the drawings on your behalf, which matters when you're funding in stages and not present daily.
 
 ### Does good design increase villa rental income in Bali?
 Substantially. Two villas with identical build costs can achieve nightly rates twenty or thirty percent apart based on design, because the photographs are what sell the booking.
 
 ### What do Bali architects most often get wrong?
-Water and heat. Drainage designed for average rainfall rather than a tropical downpour, and insufficient shading and cross-ventilation, are the two failures that cost owners most after handover.
+Water and heat. Drainage designed for average rainfall, not a tropical downpour, and insufficient shading and cross-ventilation, are the two failures that cost owners most after handover.

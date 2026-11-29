@@ -11,7 +11,7 @@ verified: 2026-08-14
 
 Canggu is where roughly a third of Bali's transactions happen. That liquidity is the product you are buying, not the yield.
 
-Berawa land runs around **USD 82,500 per are** (100 m²) on leasehold. Rates have been compressing as supply grows, and traffic is now a real constraint on guest experience rather than a joke about the shortcut.
+Berawa land runs around **USD 82,500 per are** (100 m²) on leasehold. Rates have been compressing as supply grows, and traffic is now a real constraint on guest experience, not a joke about the shortcut.
 
 ## What actually breaks deals here
 
@@ -19,11 +19,11 @@ Badung is the strictest regency in Bali on short-term rental enforcement, and Ca
 
 The common trap is simple: a villa is operating, generating income, and has **no PBG and no SLF**. It has been running for years. The seller treats that history as proof it is fine.
 
-It is not. Past operation is not evidence of current compliance. When a new owner or a new company takes over, the licensing position is assessed fresh, against today's rules, not the ones that applied when the villa was built.
+It isn't. Past operation isn't evidence of current compliance. When a new owner or a new company takes over, the licensing position is assessed fresh, against today's rules, not the ones that applied when the villa was built.
 
 ## Zoning
 
-Much of residential Canggu is yellow. Yellow does not automatically permit commercial accommodation. Some activity may be conditionally permitted depending on the specific RDTR for that plot, but "conditionally permitted" is a finding, not an assumption, and it varies street by street.
+Much of residential Canggu is yellow. Yellow doesn't automatically permit commercial accommodation. Some activity may be conditionally permitted depending on the specific RDTR for that plot, but "conditionally permitted" is a finding, not an assumption, and it varies street by street.
 
 > A villa operating next door proves nothing about your plot. Each parcel and each licence stands on its own.
 
@@ -36,7 +36,7 @@ Badung is the slowest regency in Bali for permits, because it has the highest vo
 | PBG from empty land | 5–6 months |
 | PBG + SLF for an existing unpermitted building | 10–12 months |
 
-Budget that time and cost into any deal where permits are incomplete. It is not a formality you resolve after closing.
+Budget that time and cost into any deal where permits are incomplete. It isn't a formality you resolve after closing.
 
 ## What to check before you pay anything
 
@@ -50,7 +50,7 @@ If the yield projection assumes nightly rental, the licensing question comes bef
 
 ## The Canggu sub-areas
 
-Canggu is not one place. The sub-areas behave differently enough that a price quoted for "Canggu" tells you almost nothing.
+Canggu isn't one place. The sub-areas behave differently enough that a price quoted for "Canggu" tells you almost nothing.
 
 | Sub-area | Character | Position |
 | --- | --- | --- |
@@ -68,9 +68,9 @@ It has the deepest and most reliable guest demand on the island, the deepest res
 
 ## Why Canggu is harder than it was
 
-Supply of the standard three-bedroom pool villa has grown faster than guest nights. Nightly rates in that segment have flattened while build costs and land prices have not. The result is compressed yields on generic product.
+Supply of the standard three-bedroom pool villa has grown faster than guest nights. Nightly rates in that segment have flattened while build costs and land prices haven't. The result is compressed yields on generic product.
 
-Traffic is the second issue, and it is now a commercial factor rather than an inconvenience. A property two kilometres from a beach club that takes twenty-five minutes to reach at six in the evening gets that reflected in its reviews and its repeat bookings.
+Traffic is the second issue, and it's now a commercial factor, not an inconvenience. A property two kilometres from a beach club that takes twenty-five minutes to reach at six in the evening gets that reflected in its reviews and its repeat bookings.
 
 ## What to check in Canggu
 

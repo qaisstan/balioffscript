@@ -10,11 +10,11 @@ applies: People choosing a base in Southeast Asia
 verified: 2026-11-15
 ---
 
-These three end up on the same shortlist for people moving to Southeast Asia: remote workers, early retirees and families. They are very different places.
+These three end up on the same shortlist for people moving to Southeast Asia: remote workers, early retirees and families. They're very different places.
 
 ## Ownership
 
-- **Bangkok and Chiang Mai:** you can own a **condo freehold** in your own name, within the building's **49% foreign quota**. Land cannot be owned; houses sit on a **registered lease of up to 30 years**.
+- **Bangkok and Chiang Mai:** you can own a **condo freehold** in your own name, within the building's **49% foreign quota**. Land can't be owned; houses sit on a **registered lease of up to 30 years**.
 - **Bali:** no ownership for foreigners. A **lease** (usually 25 to 30 years with an extension), **Hak Pakai** with residency, or **HGB through a PT PMA**.
 
 If owning in your own name matters most, Thailand wins.
@@ -28,7 +28,7 @@ If owning in your own name matters most, Thailand wins.
 ## Renting it out
 
 - **Bangkok** condos rent long term to locals and expats. Yields are steadier and lower, with little management.
-- **Chiang Mai** rents to long-stay visitors; it is a smaller market.
+- **Chiang Mai** rents to long-stay visitors; it's a smaller market.
 - **Bali** villas earn from short-term holiday rentals, with higher yields (a well-run villa nets roughly **7 to 14%**) and more management work.
 
 ## Visas
@@ -44,7 +44,7 @@ Thailand's **Long-Term Resident** and **Thailand Privilege** visas are establish
 ## Common questions
 
 ### Is Bali cheaper than Bangkok to live?
-Day to day, they are similar for a comfortable life; housing type changes the budget most. A Bangkok condo usually costs less than a Bali villa with a pool.
+Day to day, they're similar for a comfortable life; housing type changes the budget most. A Bangkok condo usually costs less than a Bali villa with a pool.
 
 ### Can foreigners buy a house in Chiang Mai?
 Not the land. A house sits on a registered lease of up to 30 years. Condos can be owned within the 49% quota.

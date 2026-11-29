@@ -16,11 +16,11 @@ A villa that is already generating income looks like an advantage, and sometimes
 
 **An existing tenancy.** A tenant with an unexpired agreement generally continues, and you become the landlord. If they paid twelve months in advance to the previous owner, you have a tenant for a year and no rent.
 
-**A management agreement.** These frequently contain notice periods, termination fees and provisions about forward bookings. Some are drafted so a departing manager keeps or cancels the bookings, which is leverage you do not want them to have.
+**A management agreement.** These frequently contain notice periods, termination fees and provisions about forward bookings. Some are drafted so a departing manager keeps or cancels the bookings, which is leverage you don't want them to have.
 
 **Forward bookings.** Guests who booked and paid, sometimes months ahead. Those obligations are real and the money may already have been taken.
 
-**Staff.** Long-serving villa staff have accrued entitlements under Indonesian labour law — severance, service appreciation pay and compensation calculated on length of service. Whether that liability follows the property or stays with the seller depends on how it is structured, and it is frequently not addressed at all.
+**Staff.** Long-serving villa staff have accrued entitlements under Indonesian labour law: severance, service appreciation pay and compensation calculated on length of service. Whether that liability follows the property or stays with the seller depends on how it's structured, and it's frequently not addressed at all.
 
 **Supplier and service contracts.** Pool service, garden, internet, licensing arrangements.
 
@@ -34,9 +34,9 @@ A villa that is already generating income looks like an advantage, and sometimes
 
 **The forward booking schedule**, with dates, amounts, what has been received and by whom, and what the cancellation terms are.
 
-**Staff details** — how many, how long employed, on what terms, and what has been accrued.
+**Staff details**: how many, how long employed, on what terms, and what has been accrued.
 
-**Two to three years of month-by-month revenue and costs**, with tax filings and bank statements behind them. A seller who cannot produce this has not proved the income and the price should reflect an unproven number.
+**Two to three years of month-by-month revenue and costs**, with tax filings and bank statements behind them. A seller who can't produce this hasn't proved the income and the price should reflect an unproven number.
 
 ## The advance payment problem
 
@@ -52,7 +52,7 @@ The same applies to forward bookings: guests pay at booking, the platform or the
 
 **Proven income**, which is worth considerably more than a projection. A property with two years of verifiable performance is a far better purchase than an equivalent one with a developer's forecast.
 
-**Immediate cash flow**, with no ramp-up period. A new listing takes six to twelve months to reach sustainable occupancy because platform ranking rewards booking history and review volume. Buying an established listing skips that — if the listing and reviews transfer, which needs checking, because platform accounts do not always move cleanly.
+**Immediate cash flow**, with no ramp-up period. A new listing takes six to twelve months to reach sustainable occupancy because platform ranking rewards booking history and review volume. Buying an established listing skips that, if the listing and reviews transfer, which needs checking, because platform accounts don't always move cleanly.
 
 **Working systems**, staff who know the property, and a manager whose performance you can assess from real numbers.
 
@@ -60,19 +60,19 @@ The same applies to forward bookings: guests pay at booking, the platform or the
 
 **A bad manager you are locked into.** Read the termination clause before you value the property.
 
-**A tenant you did not choose**, at a rent below market, with a year to run.
+**A tenant you didn't choose**, at a rent below market, with a year to run.
 
-**Forward bookings at rates you would not have accepted**, filling your first peak season at last year's prices.
+**Forward bookings at rates you wouldn't have accepted**, filling your first peak season at last year's prices.
 
 **Staff liabilities** nobody quantified.
 
-**A listing and review history that does not transfer**, leaving you with a property that looks established and a listing that starts at zero.
+**A listing and review history that doesn't transfer**, leaving you with a property that looks established and a listing that starts at zero.
 
 ## How to structure it
 
 **Make the disclosure of all agreements a condition** of proceeding, in writing, before the deposit.
 
-**Adjust the price** for anything that reduces value — a below-market tenancy, a punitive management contract, unquantified staff accruals.
+**Adjust the price** for anything that reduces value: a below-market tenancy, a punitive management contract, unquantified staff accruals.
 
 **Apportion** rent, deposits and forward booking receipts at completion.
 
@@ -83,7 +83,7 @@ The same applies to forward bookings: guests pay at booking, the platform or the
 ## Common questions
 
 ### Does a tenancy transfer when you buy a Bali villa?
-Generally yes, and you become the landlord. If the tenant paid twelve months in advance to the seller, you have a tenant and no rent unless it is apportioned at completion.
+Generally yes, and you become the landlord. If the tenant paid twelve months in advance to the seller, you have a tenant and no rent unless it's apportioned at completion.
 
 ### Do forward bookings transfer with a Bali property?
 The obligation to house those guests transfers, and the money may already have been taken by the seller or the manager. Apportion it at completion.
@@ -92,7 +92,7 @@ The obligation to house those guests transfers, and the money may already have b
 It depends on the agreement's notice and termination provisions, which should be read before you value the property. Some are drafted to give a departing manager control of forward bookings.
 
 ### Do I inherit villa staff liabilities?
-Long-serving staff have accrued entitlements under Indonesian labour law, and whether that liability follows the property depends on the structure. It is frequently not addressed at all.
+Long-serving staff have accrued entitlements under Indonesian labour law, and whether that liability follows the property depends on the structure. It's frequently not addressed at all.
 
 ### Is buying a tenanted villa a good idea?
-Proven income is worth far more than a projection, and an established listing skips the six to twelve month ramp-up — provided the listing and reviews actually transfer, which needs confirming.
+Proven income is worth far more than a projection, and an established listing skips the six to twelve month ramp-up: provided the listing and reviews actually transfer, which needs confirming.

@@ -9,7 +9,7 @@ applies: Spouses, children and parents joining an Indonesian citizen or permit h
 verified: 2026-08-14
 ---
 
-"Spouse KITAS" is not one thing. The E31 family has five sub-indices, and which one applies depends on **who** you are joining and **what status they hold**.
+"Spouse KITAS" isn't one thing. The E31 family has five sub-indices, and which one applies depends on **who** you are joining and **what status they hold**.
 
 | Index | Relationship |
 | --- | --- |
@@ -27,9 +27,9 @@ For **E31A**, the marriage certificate must be registered with Indonesian Dukcap
 
 That reporting step is the one people miss. An overseas marriage that was never reported is frequently the reason a file stalls, and fixing it afterwards takes longer than doing it in order.
 
-For **E31B, E31E, E31H and E31J**, the principal must hold a valid, active ITAS or ITAP. Your permit is derivative of theirs, if theirs lapses, yours does not survive on its own.
+For **E31B, E31E, E31H and E31J**, the principal must hold a valid, active ITAS or ITAP. Your permit is derivative of theirs, if theirs lapses, yours doesn't survive on its own.
 
-You will also need proof of the specific relationship (birth certificates, translated and legalised where required) and minimum living-funds evidence, commonly cited around **USD 2,000** equivalent.
+You'll also need proof of the specific relationship (birth certificates, translated and legalised where required) and minimum living-funds evidence, commonly cited around **USD 2,000** equivalent.
 
 ## Duration
 
@@ -39,7 +39,7 @@ Renewable while the relationship and the sponsor's status remain valid.
 
 ## The permanent residence route
 
-E31A leads to ITAP after **two consecutive years** of valid marriage-based ITAS. It is the shortest ordinary route to permanent residence in Indonesia.
+E31A leads to ITAP after **two consecutive years** of valid marriage-based ITAS. It's the shortest ordinary route to permanent residence in Indonesia.
 
 Certain spousal categories also feed into **GCI**, the 2026 framework granting indefinite ITAP to people with Indonesian family ties, without renouncing existing citizenship. Applicants under family-reunification categories are exempt from the immigration-guarantee requirement.
 
@@ -67,7 +67,7 @@ The family KITAS is a dependent residence permit, sponsored by a family member w
 
 ## It is not a work permit
 
-A dependent permit grants residence, not the right to earn. Working on a family KITAS without separate authorisation is a violation, and it is being enforced on the same basis as everything else since April 2026.
+A dependent permit grants residence, not the right to earn. Working on a family KITAS without separate authorisation is a violation, and it's being enforced on the same basis as everything else since April 2026.
 
 This catches trailing spouses in particular. Someone who moved here with a partner, has time, and starts taking on freelance work or teaching classes is working, whether or not it feels like a job and whether or not it pays much.
 
@@ -75,17 +75,17 @@ This catches trailing spouses in particular. Someone who moved here with a partn
 
 This is where the property question becomes complicated, and where advice most often goes wrong.
 
-Under Indonesian law, marital property is treated as jointly held by default. A foreign spouse cannot hold Hak Milik, so land acquired during a marriage without a separating agreement can create a genuine legal problem: the Indonesian spouse's freehold becomes marital property in which a foreigner has an interest they cannot lawfully hold.
+Under Indonesian law, marital property is treated as jointly held by default. A foreign spouse can't hold Hak Milik, so land acquired during a marriage without a separating agreement can create a genuine legal problem: the Indonesian spouse's freehold becomes marital property in which a foreigner has an interest they can't lawfully hold.
 
 A prenuptial agreement, or a postnuptial agreement where the law permits it, separating assets is the mechanism that resolves this. It needs to be properly executed and registered, not merely signed.
 
-Couples who did not do it, and who bought land during the marriage, have a real issue that should be addressed with a notary rather than left.
+Couples who didn't do it, and who bought land during the marriage, have a real issue that should be addressed with a notary rather than left.
 
 ## Dependency
 
-Dependent permits follow the sponsor. If the sponsor's KITAS lapses, is not renewed, or is revoked, the dependants' status follows it down. In a marriage-based case, divorce affects the basis on which the permit was granted.
+Dependent permits follow the sponsor. If the sponsor's KITAS lapses, isn't renewed, or is revoked, the dependants' status follows it down. In a marriage-based case, divorce affects the basis on which the permit was granted.
 
-That is worth understanding in advance, particularly where children are enrolled in school and a household is established.
+That's worth understanding in advance, particularly where children are enrolled in school and a household is established.
 
 ## Renewal
 
@@ -94,13 +94,13 @@ Issued for a defined term and renewed alongside the sponsor's status. Keep the u
 ## Common questions
 
 ### What is a family KITAS?
-It is the dependent residence permit for the spouse and children of an Indonesian citizen or of a foreigner holding a KITAS, sponsored by that family member.
+It's the dependent residence permit for the spouse and children of an Indonesian citizen or of a foreigner holding a KITAS, sponsored by that family member.
 
 ### Can you work on a family KITAS?
-A dependent permit is not a work permit. Working requires a separate authorisation, and the distinction is being actively enforced.
+A dependent permit isn't a work permit. Working requires a separate authorisation, and the distinction is being actively enforced.
 
 ### Can a spouse of an Indonesian citizen own property?
-It is possible but it depends heavily on the marital property arrangement. A prenuptial or postnuptial agreement separating assets is central to how this works, and it should be in place properly.
+It's possible but it depends heavily on the marital property arrangement. A prenuptial or postnuptial agreement separating assets is central to how this works, and it should be in place properly.
 
 ### How long is a family KITAS valid?
-It is issued for a defined term and renewed alongside the sponsor's status. If the sponsor's permit lapses, the dependent permits follow.
+It's issued for a defined term and renewed alongside the sponsor's status. If the sponsor's permit lapses, the dependent permits follow.

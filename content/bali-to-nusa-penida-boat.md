@@ -10,7 +10,7 @@ applies: Anyone crossing to the Nusa Islands
 verified: 2026-09-25
 ---
 
-Every trip to the Nusa Islands starts with a boat across the Badung Strait, which is a current-heavy stretch of water between two land masses. That is why the diving is good and why the crossing can be lively.
+Every trip to the Nusa Islands starts with a boat across the Badung Strait, which is a current-heavy stretch of water between two land masses. That's why the diving is good and why the crossing can be lively.
 
 ## The ports
 
@@ -35,9 +35,9 @@ Foreign-visitor pricing is common and normal. Tickets are sold by operator count
 
 ## What the crossing is like
 
-Fast boats are open or semi-open speedboats carrying 30 to 60 people, and they move. In calm morning conditions the crossing is smooth. By the afternoon, and in wet season, it can be genuinely bumpy: spray, slamming, and passengers being sick.
+Fast boats are open or semi-open speedboats carrying 30 to 60 people, and they move. In calm morning conditions the crossing is smooth. By the afternoon, and in wet season, it can be really bumpy: spray, slamming, and passengers being sick.
 
-**If you are prone to seasickness**, take the earliest boat of the day, sit at the back on the centreline, take something before boarding, and keep your eyes on the horizon.
+**If you're prone to seasickness**, take the earliest boat of the day, sit at the back on the centreline, take something before boarding, and keep your eyes on the horizon.
 
 **Luggage** is stacked at the front or on the roof and gets wet. Use a dry bag for anything that matters.
 
@@ -45,7 +45,7 @@ Fast boats are open or semi-open speedboats carrying 30 to 60 people, and they m
 
 Standards vary between operators. There have been incidents on this and similar routes in Indonesia, including overloading and mechanical failure.
 
-Practical rules: use an established operator with its own boats rather than the cheapest agent ticket, look for life jackets on board and wear one if conditions look rough, avoid boats that are visibly overloaded, and do not travel in bad weather because you have a flight to catch. Insurance policies vary on what they cover for local boat transport.
+Practical rules: use an established operator with its own boats, not the cheapest agent ticket, look for life jackets on board and wear one if conditions look rough, avoid boats that are visibly overloaded, and don't travel in bad weather because you have a flight to catch. Insurance policies vary on what they cover for local boat transport.
 
 ## Cancellations and the flight problem
 
@@ -55,7 +55,7 @@ Crossings are cancelled in bad weather, usually at short notice, and in wet seas
 
 ## Bringing a scooter or a car
 
-You cannot take a hire scooter from Bali on a fast boat. Rent on the island instead. Cars cross on the slow car ferries from Kusamba and Padang Bai, which take a couple of hours and are for residents and freight rather than visitors.
+You can't take a hire scooter from Bali on a fast boat. Rent on the island instead. Cars cross on the slow car ferries from Kusamba and Padang Bai, which take a couple of hours and are for residents and freight rather than visitors.
 
 ## The tourist levy
 

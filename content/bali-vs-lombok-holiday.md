@@ -10,7 +10,7 @@ applies: Anyone choosing between them
 verified: 2026-09-25
 ---
 
-Bali and Lombok are an hour apart and are not competing for the same traveller, whatever the comparison articles suggest.
+Bali and Lombok are an hour apart and aren't competing for the same traveller, whatever the comparison articles suggest.
 
 ## Where Bali wins
 
@@ -18,15 +18,15 @@ Bali and Lombok are an hour apart and are not competing for the same traveller, 
 
 **Infrastructure.** Hotels at every level, reliable transport, clinics, ATMs, fast internet, English spoken widely.
 
-**Culture.** Balinese Hinduism produces daily ceremonies, thousands of temples and an artistic tradition that is visible everywhere. It is the single most distinctive thing about the island.
+**Culture.** Balinese Hinduism produces daily ceremonies, thousands of temples and an artistic tradition that is visible everywhere. It's the single most distinctive thing about the island.
 
 **Variety.** Surf, volcanoes, rice terraces, diving, nightlife, yoga, waterfalls, cities and empty coasts, all within two hours.
 
-**Ease.** Everything is arranged in five minutes. That is worth more on a short trip than any scenery.
+**Ease.** Everything is arranged in five minutes. That's worth more on a short trip than any scenery.
 
 ## Where Lombok wins
 
-**Beaches.** Comprehensively. The south coast bays — Selong Belanak, Mawun, Tanjung Aan — are white sand, clear water and empty, which Bali's mainland beaches are not.
+**Beaches.** Comprehensively. The south coast bays (Selong Belanak, Mawun, Tanjung Aan) are white sand, clear water and empty, which Bali's mainland beaches aren't.
 
 **Space.** A fraction of the visitors, a fraction of the traffic. Lombok in August feels like Bali in February.
 
@@ -48,15 +48,15 @@ Bali and Lombok are an hour apart and are not competing for the same traveller, 
 
 ## Who should choose which
 
-**Choose Bali if** it is your first trip to Indonesia, your trip is under ten days, you want restaurants and variety, you are travelling with small children, or you want everything arranged easily.
+**Choose Bali if** it is your first trip to Indonesia, your trip is under ten days, you want restaurants and variety, you're travelling with small children, or you want everything arranged easily.
 
-**Choose Lombok if** you want beaches and space, you are trekking Rinjani, you are learning to surf, you have been to Bali before, or you are on a tight budget.
+**Choose Lombok if** you want beaches and space, you're trekking Rinjani, you're learning to surf, you have been to Bali before, or you're on a tight budget.
 
 **Do both if** you have two weeks. Four to five nights in Bali, four in Lombok or the Gilis, with the flight or fast boat between them.
 
 ## What about the Gilis
 
-The Gili Islands are administratively part of Lombok and are a third option again: car-free, tiny, turquoise, with excellent cheap diving and no culture to speak of beyond a small local village on each. They are the easiest add-on to either island and the most common compromise.
+The Gili Islands are administratively part of Lombok and are a third option again: car-free, tiny, turquoise, with excellent cheap diving and no culture to speak of beyond a small local village on each. They're the easiest add-on to either island and the most common compromise.
 
 ## The honest summary
 
@@ -74,7 +74,7 @@ Both are good weeks. The Bali one has more in it; the Lombok one has more space 
 
 No equivalent of Ubud. No restaurant scene beyond a handful of places in Kuta and Senggigi. Far fewer good hotels at the mid range. Limited nightlife anywhere. And nothing resembling Bali's density of temples, ceremonies and daily visible culture.
 
-If any of those are the reason you are travelling, Lombok is not the answer, and the Gilis are the compromise that gets you the water without giving up the trip.
+If any of those are the reason you are travelling, Lombok isn't the answer, and the Gilis are the compromise that gets you the water without giving up the trip.
 
 ## Common questions
 
@@ -82,13 +82,13 @@ If any of those are the reason you are travelling, Lombok is not the answer, and
 Yes, meaningfully, for accommodation and food at the same standard. Activities cost about the same.
 
 ### Is Lombok better than Bali for beaches?
-Yes. The south-coast bays are white sand and empty, which Bali's mainland beaches are not.
+Yes. The south-coast bays are white sand and empty, which Bali's mainland beaches aren't.
 
 ### Is Lombok worth visiting if you have been to Bali?
 Yes, particularly for the south-coast beaches and Rinjani. It offers the space Bali has lost.
 
 ### Is Lombok safe for tourists?
-Yes, with the usual caution. It is quieter and less used to tourism, and modest dress away from the beach is appreciated.
+Yes, with the usual caution. It's quieter and less used to tourism, and modest dress away from the beach is appreciated.
 
 ### Can you do Bali and Lombok in two weeks?
 Comfortably: four to five nights in Bali, four in Lombok or the Gilis, and a 30-minute flight or fast boat between them.

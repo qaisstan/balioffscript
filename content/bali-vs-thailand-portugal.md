@@ -10,17 +10,17 @@ applies: Investors comparing destinations
 verified: 2026-08-16
 ---
 
-These get compared as if they are the same decision. They are not. The difference is not price or yield. It is what you actually end up holding.
+These get compared as if they're the same decision. They aren't. The difference isn't price or yield. It's what you actually end up holding.
 
 ## The structural difference
 
 **Portugal.** A foreigner can own freehold outright. Your name, permanent, inheritable. `[Verify the current residency and visa position separately, it has changed recently]`
 
-**Thailand.** A foreigner can own a condominium unit, subject to building quotas, but cannot own the land under a house. Leases are typically limited. Structurally closer to Indonesia than most people assume.
+**Thailand.** A foreigner can own a condominium unit, subject to building quotas, but can't own the land under a house. Leases are typically limited. Structurally closer to Indonesia than most people assume.
 
 **Bali.** No outright ownership in any form. Leasehold, a registered right to use, or a company-held right. Every option runs on a clock.
 
-If certainty of ownership is what you are buying, the answer is not Bali. That is not a criticism, it is just what the law says.
+If certainty of ownership is what you're buying, the answer isn't Bali. That isn't a criticism, it's just what the law says.
 
 ## What Bali has that the others do not
 
@@ -32,7 +32,7 @@ Portugal gives you security and modest returns. Bali gives you returns and a clo
 
 Not gross yield against gross yield. Run **net return after every cost, and after amortising a time-limited right over the years remaining.**
 
-Compare that against a freehold market where nothing amortises. It is the only comparison that means anything, and it usually narrows the gap considerably.
+Compare that against a freehold market where nothing amortises. It's the only comparison that means anything, and it usually narrows the gap considerably.
 
 [The calculator does that](/calculator/) if you set the residual value to zero.
 
@@ -42,7 +42,7 @@ Ask what the money is for.
 
 **Preserving capital and passing it on?** A market where you own the asset outright.
 
-**Producing income over a defined period you are comfortable with?** Bali is competitive and the demand is not in question.
+**Producing income over a defined period you are comfortable with?** Bali is competitive and the demand isn't in question.
 
 **Both?** They are rarely the same asset, and anyone telling you otherwise is selling one of them.
 
@@ -74,13 +74,13 @@ Portugal changed its golden visa rules too, and Thailand adjusts its long-stay c
 
 ## Where Bali genuinely wins
 
-Rental demand for private villas is deeper than either alternative, land in the developed corridors is genuinely scarce, and the cost of building and operating is low. For an owner-operator who does the diligence properly, the returns available are real.
+Rental demand for private villas is deeper than either alternative, land in the developed corridors is really scarce, and the cost of building and operating is low. For an owner-operator who does the diligence properly, the returns available are real.
 
 ## Where it loses
 
 If your priority is a secure, transferable, permanent asset that your children inherit without a disposal requirement, Bali is the wrong market and no structure fixes that.
 
-Choose Bali because you want the business and the life. Do not choose it because the headline yield beat Lisbon's, since that comparison is between a gross number and a net one.
+Choose Bali because you want the business and the life. Don't choose it because the headline yield beat Lisbon's, since that comparison is between a gross number and a net one.
 
 ## Common questions
 
@@ -94,4 +94,4 @@ Portugal offers EU residency, freehold ownership and mature healthcare at higher
 Portugal and most of Europe allow full freehold. Thailand allows freehold condominiums. Indonesia allows neither to a foreigner personally, which is the structural difference that drives everything else.
 
 ### Which has better rental yields, Bali or Thailand?
-Headline yields in Bali look higher, but they are quoted gross and frequently on unlicensed operations. Compare net, after licensing, management and vacancy, and the gap narrows considerably.
+Headline yields in Bali look higher, but they're quoted gross and frequently on unlicensed operations. Compare net, after licensing, management and vacancy, and the gap narrows considerably.

@@ -14,29 +14,29 @@ Kitchens in Bali villas are frequently specified as though nobody will use them.
 
 ## Why it matters commercially
 
-**Families cook.** A family on a two-week stay eats out some nights and cooks the rest, and a kitchen that cannot support that costs you the booking.
+**Families cook.** A family on a two-week stay eats out some nights and cooks the rest, and a kitchen that can't support that costs you the booking.
 
 **Groups cook together**, which is part of why they took a villa rather than hotel rooms.
 
-**Long-stay guests cook constantly.** The nomad and monthly segment that fills February and March is not eating out twice a day for six weeks.
+**Long-stay guests cook constantly.** The nomad and monthly segment that fills February and March isn't eating out twice a day for six weeks.
 
 **It appears in the listing filters.** Guests search on it.
 
-A villa with a kitchen that works for eight people is competing for bookings a villa with a token kitchenette is not.
+A villa with a kitchen that works for eight people is competing for bookings a villa with a token kitchenette isn't.
 
 ## What a working villa kitchen needs
 
-**Bench space**, which is the thing most often short. Two people preparing food at once need room, and a kitchen with a sink, a hob and forty centimetres between them does not work.
+**Bench space**, which is the thing most often short. Two people preparing food at once need room, and a kitchen with a sink, a hob and forty centimetres between them doesn't work.
 
 **A full-size fridge**, and for larger villas a second one or a freezer. Groups arrive with a week of shopping.
 
-**A hob with four burners**, and an oven, which a surprising number of Bali villas do not have.
+**A hob with four burners**, and an oven, which a surprising number of Bali villas don't have.
 
 **Storage**, properly ventilated.
 
 **A dishwasher** in anything above three bedrooms. It changes the experience and it reduces housekeeping time.
 
-**Equipment that matches the bedroom count** — enough plates, glasses, pans, knives that cut. A six-bedroom villa with four saucepans is a complaint.
+**Equipment that matches the bedroom count**: enough plates, glasses, pans, knives that cut. A six-bedroom villa with four saucepans is a complaint.
 
 **A kettle and good coffee equipment**, which is mentioned in reviews more than almost anything else in the kitchen.
 
@@ -50,7 +50,7 @@ A villa with a kitchen that works for eight people is competing for bookings a v
 
 **Stone or terrazzo worktops**, made locally and inexpensively, rather than laminate.
 
-**Stainless steel corrodes near the coast** unless it is a decent grade. Specify marine-grade fixings and hardware within reach of the sea.
+**Stainless steel corrodes near the coast** unless it's a decent grade. Specify marine-grade fixings and hardware within reach of the sea.
 
 **Ventilation matters more than extraction aesthetics.** A closed kitchen in this climate grows mould. Airflow, and the ability for things to dry, is a design requirement.
 
@@ -72,7 +72,7 @@ The workable compromise most good villas use: **an enclosed, air-conditioned wor
 
 ## Custom joinery, which is the local advantage
 
-Bali and Java give you access to craft at a price that does not exist elsewhere.
+Bali and Java give you access to craft at a price that doesn't exist elsewhere.
 
 **A kitchen built to fit**, in solid timber with stone worktops, made to your specification, costs a fraction of an imported fitted kitchen and looks considerably better.
 
@@ -82,9 +82,9 @@ Use it. A villa with a generic imported kitchen has thrown away one of the few m
 
 ## What to check when buying an existing villa
 
-**Carcass material.** Open a cupboard and look at the edges — swelling or delamination means composite in a humid climate and it will get worse.
+**Carcass material.** Open a cupboard and look at the edges: swelling or delamination means composite in a humid climate and it will get worse.
 
-**Whether there is an oven**, and whether the hob works properly.
+**Whether there's an oven**, and whether the hob works properly.
 
 **Equipment against bedroom count**, which is cheap to fix and immediately noticeable.
 
@@ -95,7 +95,7 @@ Use it. A villa with a generic imported kitchen has thrown away one of the few m
 ## Common questions
 
 ### Does a villa kitchen affect bookings in Bali?
-Yes. Families, groups and long-stay guests all cook, and a kitchen that supports eight people is competing for bookings a token kitchenette is not.
+Yes. Families, groups and long-stay guests all cook, and a kitchen that supports eight people is competing for bookings a token kitchenette isn't.
 
 ### What kitchen materials last in Bali?
 Solid timber, marine ply or blockboard carcasses with stone or terrazzo worktops. Particle board and MDF swell and delaminate in the humidity within a few years.

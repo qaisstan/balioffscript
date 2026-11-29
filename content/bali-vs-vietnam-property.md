@@ -17,17 +17,17 @@ Vietnam is the newest name on Southeast Asian shortlists. Da Nang and Nha Trang 
 - **Apartments in approved projects only.** A foreigner can own an apartment for **50 years**, with one extension possible. The project must be on the approved list for foreign buyers. Da Nang, Hanoi and Ho Chi Minh City publish these lists.
 - **A 30% cap per building.** Foreigners together can hold at most 30% of the apartments in a building, shared by all foreign buyers.
 - **Houses.** There has been a separate limit for landed houses per ward. A 2026 draft would **remove landed houses** for foreigners and keep apartments only. Check the status before you look at a house.
-- **No land.** As in Indonesia, land is not owned by foreigners.
+- **No land.** As in Indonesia, land isn't owned by foreigners.
 
 ## What a foreigner can hold in Bali
 
-No ownership, of any kind. You hold a **lease**, usually 25 to 30 years with an extension option, or **Hak Pakai** with residency, or **HGB through a PT PMA** company. In return, Bali offers villas, land and freedom over what you build, which Vietnam's apartment-only model does not.
+No ownership, of any kind. You hold a **lease**, usually 25 to 30 years with an extension option, or **Hak Pakai** with residency, or **HGB through a PT PMA** company. In return, Bali offers villas, land and freedom over what you build, which Vietnam's apartment-only model doesn't.
 
 ## The product is different
 
 **Vietnam** is mostly an apartment market in large projects by big developers. You buy a unit in a tower, with a pink book (the ownership certificate) if all goes well. Certificates for foreign buyers have historically taken a long time to issue in some projects; ask how many foreign owners in the building already have theirs.
 
-**Bali** is mostly a villa and land market, built by small and mid-sized developers. You get more space and more control, and more risk if you do not check the land, the permits and the developer.
+**Bali** is mostly a villa and land market, built by small and mid-sized developers. You get more space and more control, and more risk if you don't check the land, the permits and the developer.
 
 ## Rental and yields
 
@@ -43,7 +43,7 @@ Vietnam has foreign exchange controls: to send sale or rental income back home, 
 ## Which I would choose
 
 - **You want a cheap entry, an apartment, and ownership for 50 years:** Vietnam, in an approved project with certificates already issued to foreigners.
-- **You want a villa with real holiday demand, and you will use it:** Bali, with a long lease, a written extension and a checked owner.
+- **You want a villa with real holiday demand, and you'll use it:** Bali, with a long lease, a written extension and a checked owner.
 
 ## Common questions
 
@@ -51,7 +51,7 @@ Vietnam has foreign exchange controls: to send sale or rental income back home, 
 Yes, apartments in approved projects, for 50 years with one possible extension, within a 30% foreign cap per building. Da Nang publishes the list of projects open to foreign buyers.
 
 ### Is Vietnam property freehold for foreigners?
-No. It is ownership for a fixed term of 50 years, with one extension possible. Vietnamese citizens get long-term rights; foreigners do not.
+No. It's ownership for a fixed term of 50 years, with one extension possible. Vietnamese citizens get long-term rights; foreigners don't.
 
 ### Can a foreigner buy a house in Vietnam?
 There has been a limited quota for landed houses, but a 2026 draft would remove houses for foreigners. Treat houses as not available until the final rule is clear.

@@ -10,7 +10,7 @@ applies: Anyone reading a contract or a listing here
 verified: 2026-09-21
 ---
 
-Indonesian property documents are in Indonesian, and the terms are not intuitive. These are the ones that decide things.
+Indonesian property documents are in Indonesian, and the terms aren't intuitive. These are the ones that decide things.
 
 ## Land titles
 
@@ -34,7 +34,7 @@ Indonesian property documents are in Indonesian, and the terms are not intuitive
 
 **Jaminan perpanjangan** Guaranteed extension. The landowner is contractually bound to grant it.
 
-**Prioritas perpanjangan** Priority to extend — a right of first refusal at a price determined later. Worth far less, and what most leases actually contain.
+**Prioritas perpanjangan** Priority to extend: a right of first refusal at a price determined later. Worth far less, and what most leases actually contain.
 
 Both translate into English as "extension rights". This is the most consequential distinction in a Bali lease.
 
@@ -42,13 +42,13 @@ Both translate into English as "extension rights". This is the most consequentia
 
 **Notaris** Public notary who draws up deeds generally.
 
-**PPAT** Pejabat Pembuat Akta Tanah. The official authorised specifically to make land deeds and lodge transfers, within a defined territory. A transfer is not effective without one.
+**PPAT** Pejabat Pembuat Akta Tanah. The official authorised specifically to make land deeds and lodge transfers, within a defined territory. A transfer isn't effective without one.
 
 **BPN** The national land agency, where certificates are verified.
 
 **AJB** Akta Jual Beli, the deed of sale and purchase executed before a PPAT.
 
-**Surat kuasa** Power of attorney. Cannot authorise what the law prohibits.
+**Surat kuasa** Power of attorney. Can't authorise what the law prohibits.
 
 **Penerjemah tersumpah** Sworn translator. Required for documents carrying legal weight.
 
@@ -58,7 +58,7 @@ Both translate into English as "extension rights". This is the most consequentia
 
 **PBG** Persetujuan Bangunan Gedung. Building approval, required **before** construction. Replaced IMB.
 
-**SLF** Sertifikat Laik Fungsi. Certifies the finished building is fit for use. Without it a building is not lawfully occupiable.
+**SLF** Sertifikat Laik Fungsi. Certifies the finished building is fit for use. Without it a building isn't lawfully occupiable.
 
 **KDB** Building coverage ratio. Maximum share of the plot the footprint may occupy.
 
@@ -70,7 +70,7 @@ Both translate into English as "extension rights". This is the most consequentia
 
 **Sempadan sungai** River setback. Catches more Canggu and Pererenan parcels than buyers expect.
 
-**Zona hijau** Green zone. Agricultural. Generally cannot host tourism accommodation.
+**Zona hijau** Green zone. Agricultural. Generally can't host tourism accommodation.
 
 ## Company and licensing
 
@@ -82,7 +82,7 @@ Both translate into English as "extension rights". This is the most consequentia
 
 **KBLI** The classification code for a business activity. Determines foreign ownership eligibility, capital thresholds and risk grading. Current version is KBLI 2025 under BPS 7/2025.
 
-**LKPM** Quarterly investment activity report required of PMA companies. Genuinely enforced.
+**LKPM** Quarterly investment activity report required of PMA companies. Really enforced.
 
 **RUPS** Shareholder meeting, and the minutes recording it.
 

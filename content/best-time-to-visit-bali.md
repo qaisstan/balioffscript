@@ -24,9 +24,9 @@ Neither season is what northern Europeans expect from the words. Bali sits eight
 
 ## If you are coming to surf
 
-The west coast — Canggu, Uluwatu, Balangan, Bingin, Padang Padang — works best in dry season, when the trade winds blow offshore there. That is the season everyone knows.
+The west coast (Canggu, Uluwatu, Balangan, Bingin, Padang Padang) works best in dry season, when the trade winds blow offshore there. That's the season everyone knows.
 
-The east coast is the opposite. **Nusa Dua, Sanur, Keramas and Serangan come alive in wet season**, when the same winds that ruin the west blow offshore on the east. A January trip is not a wasted surf trip. It is a different set of waves and a much emptier line-up.
+The east coast is the opposite. **Nusa Dua, Sanur, Keramas and Serangan come alive in wet season**, when the same winds that ruin the west blow offshore on the east. A January trip isn't a wasted surf trip. It's a different set of waves and a much emptier line-up.
 
 ## If you are coming to dive
 
@@ -34,7 +34,7 @@ Visibility around Nusa Penida and Menjangan is generally better in dry season. *
 
 ## If you want to spend less
 
-**February is the cheapest month**, followed by late January and early March. It rains, but not in the way people imagine — see [what wet season is actually like](/travel/bali-rainy-season-truth/). Villas that cost 400 dollars a night in August go for half that, restaurants take bookings on the day, and the roads move.
+**February is the cheapest month**, followed by late January and early March. It rains, but not in the way people imagine: see [what wet season is actually like](/travel/bali-rainy-season-truth/). Villas that cost 400 dollars a night in August go for half that, restaurants take bookings on the day, and the roads move.
 
 ## The weeks to avoid, and why
 
@@ -47,22 +47,22 @@ Visibility around Nusa Penida and Menjangan is generally better in dry season. *
 
 **Nyepi**, the Balinese day of silence, shuts the entire island for 24 hours. The airport closes. No vehicles, no flights, no leaving your accommodation, no lights at night. It falls in March in most years and the date moves.
 
-This is not a nuisance to plan around so much as a decision to make deliberately. Some people find it the most memorable day of their trip. Others find themselves locked inside a hotel room for a day they had budgeted for Uluwatu. Read [what Nyepi actually involves](/travel/nyepi-bali/) before you book flights near it.
+This isn't a nuisance to plan around so much as a decision to make deliberately. Some people find it the most memorable day of their trip. Others find themselves locked inside a hotel room for a day they had budgeted for Uluwatu. Read [what Nyepi actually involves](/travel/nyepi-bali/) before you book flights near it.
 
 ## What the season does not change
 
-Traffic is bad all year. The south is busy all year. Prices for land and villas do not soften in February. And rain in Bali is not a day ruined: it usually arrives hard in the afternoon, lasts an hour or two, and leaves the evening clear.
+Traffic is bad all year. The south is busy all year. Prices for land and villas don't soften in February. And rain in Bali isn't a day ruined: it usually arrives hard in the afternoon, lasts an hour or two, and leaves the evening clear.
 
 ## If you are coming to look at property
 
 Then the calculation inverts. **February tells you more about a plot than August ever will.** You see where the water goes, whether the access road floods, whether the neighbour's runoff crosses the land, and how the build handles three hours of hard rain.
 
-Buyers who only ever view in dry season find all of that out after they have signed. If the trip is a diligence trip rather than a holiday, come in the wet and take the discount on the villa while you are at it. See [the due diligence timeline](/ownership/bali-due-diligence-timeline/) and [what to check first](/check/).
+Buyers who only ever view in dry season find all of that out after they have signed. If the trip is a diligence trip, not a holiday, come in the wet and take the discount on the villa while you're at it. See [the due diligence timeline](/ownership/bali-due-diligence-timeline/) and [what to check first](/check/).
 
 ## Common questions
 
 ### What is the rainiest month in Bali?
-January and February are the wettest, with the highest number of rain days and the heaviest downpours. It still does not rain all day, most days.
+January and February are the wettest, with the highest number of rain days and the heaviest downpours. It still doesn't rain all day, most days.
 
 ### Is Bali good in wet season?
 Yes, for a different trip. Prices drop, the island empties, the east-coast surf turns on, and the landscape is at its greenest. You lose some beach days and the sea can be murkier on the west side.

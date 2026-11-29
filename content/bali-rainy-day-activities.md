@@ -16,11 +16,11 @@ Rain in Bali usually arrives in the afternoon and lasts an hour or two. The tric
 
 **A long spa session.** Two hours of massage, scrub and flower bath at a good local spa is 250,000 to 500,000 rupiah. This is what rain is for.
 
-**A cooking class.** Most run under cover, include a market visit in the morning and take three to four hours. The best value activity in Bali and entirely rain-proof once you are past the market.
+**A cooking class.** Most run under cover, include a market visit in the morning and take three to four hours. The best value activity in Bali and entirely rain-proof once you're past the market.
 
 **Museums and galleries.** The Neka Art Museum and Museum Puri Lukisan in Ubud, the Blanco Renaissance Museum, ARMA, and the Bali Museum in Denpasar. Bali has a serious art history and almost nobody visits it.
 
-**Coffee.** Ubud, Canggu and Seminyak have a genuinely good specialty coffee scene, and sitting it out with a book is a legitimate use of an afternoon.
+**Coffee.** Ubud, Canggu and Seminyak have a really good specialty coffee scene, and sitting it out with a book is a legitimate use of an afternoon.
 
 **A long lunch.** The restaurants here are the reason half the repeat visitors come back.
 
@@ -50,7 +50,7 @@ Rain in Bali usually arrives in the afternoon and lasts an hour or two. The tric
 
 **Waterfalls.** Fuller and more dramatic, though some close for safety and the paths are slippery.
 
-**The highlands.** Munduk in mist is beautiful in a way that Munduk in sun is not.
+**The highlands.** Munduk in mist is beautiful in a way that Munduk in sun isn't.
 
 **Hot springs.** Banjar in the north or the Toya Devasya pools at Batur, sitting in warm water while it rains on you.
 
@@ -70,7 +70,7 @@ Rain in Bali usually arrives in the afternoon and lasts an hour or two. The tric
 
 **Do outdoor things before noon.** This is the whole strategy in one line. Rain here is afternoon-weighted, so temples, terraces, waterfalls and beaches go in the morning.
 
-**Keep one flexible day.** If the trek matters, do not schedule it for a fixed date.
+**Keep one flexible day.** If the trek matters, don't schedule it for a fixed date.
 
 **Stay in the south**, which gets meaningfully less rain than Ubud and far less than the highlands.
 
@@ -78,7 +78,7 @@ Rain in Bali usually arrives in the afternoon and lasts an hour or two. The tric
 
 ## A wet-afternoon plan by area
 
-**Canggu and Seminyak.** Spa, then a long lunch, then a cinema in Kuta if it is still going. Indoor climbing and trampoline parks for families.
+**Canggu and Seminyak.** Spa, then a long lunch, then a cinema in Kuta if it's still going. Indoor climbing and trampoline parks for families.
 
 **Ubud.** The Neka or ARMA museums, a covered dance performance in the evening, a silversmithing or batik workshop, or a cooking class that starts at the market.
 
@@ -86,7 +86,7 @@ Rain in Bali usually arrives in the afternoon and lasts an hour or two. The tric
 
 **Sanur and Nusa Dua.** Hotel spas, the Le Mayeur museum, or the aquarium and water sports in Benoa between showers.
 
-**The highlands.** Do not fight it. Hot springs at Banjar or Batur, sitting in warm water in the rain, is one of the better things to do in Bali in any weather.
+**The highlands.** Don't fight it. Hot springs at Banjar or Batur, sitting in warm water in the rain, is one of the better things to do in Bali in any weather.
 
 ## What to have in the villa
 
@@ -101,7 +101,7 @@ Spas, cooking classes, museums, galleries, malls with cinemas, indoor workshops 
 Rarely. The usual pattern is a heavy burst in the afternoon or overnight lasting one to three hours.
 
 ### Is Bali ruined by rain?
-No. Plan outdoor things for the morning, stay in the south, and the rain becomes an afternoon rather than a problem.
+No. Plan outdoor things for the morning, stay in the south, and the rain becomes an afternoon, not a problem.
 
 ### Can you still go to the beach in rainy season?
 Yes, mostly in the mornings. Water clarity drops near river mouths and west-facing beaches collect debris after storms.

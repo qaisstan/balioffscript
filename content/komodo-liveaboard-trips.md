@@ -10,7 +10,7 @@ applies: Anyone planning a Komodo trip
 verified: 2026-09-25
 ---
 
-Komodo's best sites are spread across a park you cannot cover from a harbour. A liveaboard solves that, and the difference between a day trip and a boat trip here is larger than in most places.
+Komodo's best sites are spread across a park you can't cover from a harbour. A liveaboard solves that, and the difference between a day trip and a boat trip here is larger than in most places.
 
 ## What a liveaboard gets you
 
@@ -34,7 +34,7 @@ Komodo's best sites are spread across a park you cannot cover from a harbour. A 
 
 ## What to check before booking
 
-**The safety record and the boat itself.** There have been boat fires, sinkings and mechanical failures in this region. Ask about life jackets, life rafts, radio and satellite communication, and whether there is a second engine.
+**The safety record and the boat itself.** There have been boat fires, sinkings and mechanical failures in this region. Ask about life jackets, life rafts, radio and satellite communication, and whether there's a second engine.
 
 **Insurance.** Ask what the operator carries, and check that your own travel insurance covers boat travel and diving to your planned depth.
 
@@ -44,25 +44,25 @@ Komodo's best sites are spread across a park you cannot cover from a harbour. A 
 
 **Food and water.** Ask how drinking water is supplied; the good operators provide refills rather than cases of plastic bottles.
 
-**Whether park fees are included.** Frequently they are not, and they are substantial.
+**Whether park fees are included.** Frequently they aren't, and they're substantial.
 
 ## Seasickness and comfort
 
-The crossings between islands can be lively, particularly in the shoulder months. Open-deck boats have nowhere to escape sun, rain or motion. If you are prone to seasickness, take a cabin boat and medication.
+The crossings between islands can be lively, particularly in the shoulder months. Open-deck boats have nowhere to escape sun, rain or motion. If you're prone to seasickness, take a cabin boat and medication.
 
 Nights on deck are hot and sometimes wet. Bring a light sleeping bag liner, a torch and a dry bag.
 
 ## Diving specifics
 
-Komodo's currents are strong and some sites are advanced. Operators should ask about your certification and recent experience; one that does not is a warning sign.
+Komodo's currents are strong and some sites are advanced. Operators should ask about your certification and recent experience; one that doesn't is a warning sign.
 
 A reef hook, a surface marker buoy and a whistle are standard kit here. Nitrox is widely available.
 
-**The nearest hyperbaric chamber is not close.** Ask the operator what their evacuation procedure is before you book. This is not a formality in an area this remote.
+**The nearest hyperbaric chamber isn't close.** Ask the operator what their evacuation procedure is before you book. This isn't a formality in an area this remote.
 
 ## Day trips instead
 
-If a liveaboard is not for you, day boats from Labuan Bajo cover Padar, Komodo or Rinca, Pink Beach and Manta Point in a long day. Private charters give you a dawn start, which is most of the benefit of a liveaboard for one long day.
+If a liveaboard isn't for you, day boats from Labuan Bajo cover Padar, Komodo or Rinca, Pink Beach and Manta Point in a long day. Private charters give you a dawn start, which is most of the benefit of a liveaboard for one long day.
 
 ## When
 
@@ -88,7 +88,7 @@ Nights are hot. On open-deck boats a sleeping bag liner is more useful than a sl
 From roughly 2,500,000 rupiah per person for a basic open-deck three-day trip to several hundred dollars a day for a dedicated dive liveaboard.
 
 ### Is a Komodo liveaboard worth it?
-For divers, clearly. For non-divers, a two-night trip gets you Padar at sunrise and empty anchorages, which day trips cannot.
+For divers, clearly. For non-divers, a two-night trip gets you Padar at sunrise and empty anchorages, which day trips can't.
 
 ### Are Komodo boats safe?
 Standards vary widely. Check life-saving equipment, communications, engine redundancy and the operator's record before booking.

@@ -20,21 +20,21 @@ The Gilis are administratively part of Lombok, not Bali, and they behave like a 
 
 **Gili Meno.** The smallest and least developed, with very limited infrastructure.
 
-All three are car-free. Transport is bicycle, horse cart and boat. That is a genuine part of the appeal and a genuine constraint on construction and logistics.
+All three are car-free. Transport is bicycle, horse cart and boat. That's a genuine part of the appeal and a genuine constraint on construction and logistics.
 
 ## Why people look
 
 **Cheap land** relative to Bali, with beachfront positions unobtainable at the price on the mainland.
 
-**Genuinely exceptional water.** Diving, snorkelling and turtles, which is the entire basis of demand.
+**Really exceptional water.** Diving, snorkelling and turtles, which is the entire basis of demand.
 
 **Absolute scarcity.** Three very small islands with finite coastline.
 
-**An established foreign community**, particularly on Trawangan and increasingly on Air, which means the market is not starting from nothing.
+**An established foreign community**, particularly on Trawangan and increasingly on Air, which means the market isn't starting from nothing.
 
 ## The constraints, which are severe
 
-**Water.** The defining problem. Fresh water on the Gilis is very limited. Supply depends on shipped water, desalination and storage, and it is expensive. For a property with a pool, this is the dominant operating cost and a real risk in peak season.
+**Water.** The defining problem. Fresh water on the Gilis is very limited. Supply depends on shipped water, desalination and storage, and it's expensive. For a property with a pool, this is the dominant operating cost and a real risk in peak season.
 
 **Power.** Less robust than the mainland, with capacity limits that constrain what you can build and run.
 
@@ -50,15 +50,15 @@ All three are car-free. Transport is bicycle, horse cart and boat. That is a gen
 
 The **2018 Lombok earthquakes** caused extensive damage across the Gilis, with buildings destroyed, evacuation of the islands and a prolonged collapse in visitor numbers.
 
-This is not distant history. It affected property owners directly and recovery took a considerable period.
+This isn't distant history. It affected property owners directly and recovery took a considerable period.
 
-Anyone buying here should establish construction standards, check what insurance is available and what it excludes, and price seismic risk explicitly rather than treating it as background.
+Anyone buying here should establish construction standards, check what insurance is available and what it excludes, and price seismic risk explicitly instead of treating it as background.
 
 ## Title, which is the biggest practical risk
 
-Landholding patterns on the Gilis are frequently less formalised than mainland Bali, with family divisions that never reached the certificate and historical arrangements that are not fully documented.
+Landholding patterns on the Gilis are frequently less formalised than mainland Bali, with family divisions that never reached the certificate and historical arrangements that aren't fully documented.
 
-Disputes over Gili land have occurred and they are difficult to resolve.
+Disputes over Gili land have occurred and they're difficult to resolve.
 
 **Title verification here needs unusual care** and a notary with genuine local experience of these islands specifically. This is the step most worth paying properly for and the one most commonly skimped.
 
@@ -66,17 +66,17 @@ Note also that the Gilis are in **West Nusa Tenggara** under Lombok's administra
 
 ## The market and the income
 
-Ownership rules are the same national framework — no freehold for foreigners.
+Ownership rules are the same national framework: no freehold for foreigners.
 
 Rental demand is real, driven by diving, snorkelling and a young international visitor base, with a sharper peak and deeper trough than Bali and strong weather sensitivity.
 
-There is a long-stay community, particularly on Air, which provides some year-round floor, though it is small.
+There's a long-stay community, particularly on Air, which provides some year-round floor, though it's small.
 
 Liquidity is very thin. Resale can take years.
 
 ## Who it suits
 
-Buyers who want an island position with genuine scarcity at a price the mainland cannot offer, and who accept seismic risk, thin liquidity and serious infrastructure constraints.
+Buyers who want an island position with genuine scarcity at a price the mainland can't offer, and who accept seismic risk, thin liquidity and serious infrastructure constraints.
 
 People who love the islands and want to be there, which is the honest motivation behind most purchases.
 
@@ -84,7 +84,7 @@ People who love the islands and want to be there, which is the honest motivation
 
 Anyone needing reliable income, liquidity or straightforward remote management.
 
-Anyone who has not spent real time there through both seasons.
+Anyone who hasn't spent real time there through both seasons.
 
 ## What to check
 
@@ -93,13 +93,13 @@ Title, with unusual care and a local notary. West Nusa Tenggara zoning for the e
 ## Common questions
 
 ### Can foreigners buy property on the Gili Islands?
-Under the same Indonesian rules as anywhere — leasehold, Hak Pakai with residency, or HGB through a company — with West Nusa Tenggara spatial planning applying rather than Bali's.
+Under the same Indonesian rules as anywhere (leasehold, Hak Pakai with residency, or HGB through a company) with West Nusa Tenggara spatial planning applying rather than Bali's.
 
 ### Are the Gili Islands part of Bali?
-No. They are administratively part of Lombok in West Nusa Tenggara, with separate spatial planning and permit processes.
+No. They're administratively part of Lombok in West Nusa Tenggara, with separate spatial planning and permit processes.
 
 ### What is the water situation on the Gilis?
-Very limited. Supply depends on shipped water, desalination and storage, and it is expensive. For a property with a pool it is the dominant operating cost.
+Very limited. Supply depends on shipped water, desalination and storage, and it's expensive. For a property with a pool it is the dominant operating cost.
 
 ### Did the 2018 earthquake affect the Gili Islands?
 Extensively. Buildings were destroyed, the islands were evacuated and visitor numbers collapsed for a prolonged period. Price seismic risk explicitly.

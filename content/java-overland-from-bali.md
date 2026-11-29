@@ -34,15 +34,15 @@ From southern Bali, Gilimanuk is three to four hours by road. Buses run from Den
 
 **Jakarta**, the capital, for the old town and onward flights.
 
-That is two to three weeks done properly, or ten days at a push.
+That's two to three weeks done properly, or ten days at a push.
 
 ## Trains, which are the best part
 
-Indonesian trains are comfortable, punctual, cheap and scenic, and the Java network is genuinely good. Executive class is air conditioned with reserved seats; economy is fine and much cheaper.
+Indonesian trains are comfortable, punctual, cheap and scenic, and the Java network is really good. Executive class is air conditioned with reserved seats; economy is fine and much cheaper.
 
 **Book in advance** through the national operator's app or website, particularly around holidays, when the whole country moves.
 
-The Banyuwangi to Yogyakarta run takes most of a day and passes volcanoes, rice fields and the south coast. It is one of the great train journeys in Southeast Asia and it costs very little.
+The Banyuwangi to Yogyakarta run takes most of a day and passes volcanoes, rice fields and the south coast. It's one of the great train journeys in Southeast Asia and it costs very little.
 
 ## Doing it by scooter or car
 
@@ -56,7 +56,7 @@ Overland travel in Java is cheap. Trains cost a few hundred thousand rupiah for 
 
 **Java is predominantly Muslim** and more conservative than Bali. Dress accordingly away from tourist sites, and expect Ramadan to change opening hours significantly.
 
-**It is busier.** Java holds more than half of Indonesia's population. Cities are dense and traffic is heavy.
+**It's busier.** Java holds more than half of Indonesia's population. Cities are dense and traffic is heavy.
 
 **Volcanoes close** for activity regularly. Have a plan B.
 
@@ -70,7 +70,7 @@ If you have four days, do Ijen and Bromo and come back. If you have ten, add Yog
 
 ## Where to break the journey
 
-**Banyuwangi** for Ijen, and for the train west. It is an unremarkable town with a good purpose.
+**Banyuwangi** for Ijen, and for the train west. It's an unremarkable town with a good purpose.
 
 **Probolinggo or Cemoro Lawang** for Bromo. Cemoro Lawang sits on the caldera rim and is cold, basic and worth it for the walk to the viewpoint without a jeep.
 
@@ -80,7 +80,7 @@ If you have four days, do Ijen and Bromo and come back. If you have ten, add Yog
 
 ## Going the other way
 
-Plenty of people do this route westward to Jakarta and then carry on by ferry to Sumatra at Merak, which opens up Lampung, Bukit Barisan and eventually Lake Toba. That is a month, not a fortnight, and it is one of the great overland journeys in Asia.
+Plenty of people do this route westward to Jakarta and then carry on by ferry to Sumatra at Merak, which opens up Lampung, Bukit Barisan and eventually Lake Toba. That's a month, not a fortnight, and it's one of the great overland journeys in Asia.
 
 ## What to book in advance
 
@@ -95,7 +95,7 @@ Trains, particularly executive class and around holidays. Borobudur upper-terrac
 On the ferry, yes. Most Bali rental agreements prohibit it, so it needs to be your own vehicle or a rental arranged for the trip.
 
 ### Are trains in Java good?
-Yes: comfortable, punctual, cheap and scenic, with a well-run booking system. They are the best way to cross the island.
+Yes: comfortable, punctual, cheap and scenic, with a well-run booking system. They're the best way to cross the island.
 
 ### Is Java worth visiting from Bali?
 Yes. Ijen, Bromo, Borobudur and Prambanan are among the best sights in Indonesia and are all within a few days' travel.

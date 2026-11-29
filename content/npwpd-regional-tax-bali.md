@@ -14,21 +14,21 @@ There are two taxes on Bali rental income and most foreign owners only know abou
 
 ## The two taxes
 
-**Income tax on the rental.** A final tax — ten percent for an Indonesian tax resident individual, twenty percent for a non-resident — on gross rental income. Administered nationally, through your **NPWP**.
+**Income tax on the rental.** A final tax (ten percent for an Indonesian tax resident individual, twenty percent for a non-resident) on gross rental income. Administered nationally, through your **NPWP**.
 
 **The regional accommodation tax.** Charged on the accommodation service, administered by the **regency**, historically referred to as **PB1** or **PHR**. This is a separate obligation with its own registration.
 
-**NPWPD** — *Nomor Pokok Wajib Pajak Daerah* — is the regional taxpayer registration number used for regency-administered taxes.
+**NPWPD** (*Nomor Pokok Wajib Pajak Daerah*) is the regional taxpayer registration number used for regency-administered taxes.
 
 ## Why owners miss it
 
 Three reasons, and they compound.
 
-**The platforms do not collect it.** Airbnb and Booking.com handle their own commission and, in some circumstances, income-side withholding. The regional accommodation tax is not something they administer for you.
+**The platforms don't collect it.** Airbnb and Booking.com handle their own commission and, in some circumstances, income-side withholding. The regional accommodation tax isn't something they administer for you.
 
-**It sits with a different authority.** Owners who engaged a tax consultant for their NPWP and national filings frequently find the consultant never mentioned the regional side, because it was not in scope and nobody asked.
+**It sits with a different authority.** Owners who engaged a tax consultant for their NPWP and national filings frequently find the consultant never mentioned the regional side, because it wasn't in scope and nobody asked.
 
-**It is regency-level**, so the process differs between Badung, Gianyar, Tabanan, Denpasar and Klungkung, and general guidance rarely covers it.
+**It's regency-level**, so the process differs between Badung, Gianyar, Tabanan, Denpasar and Klungkung, and general guidance rarely covers it.
 
 The result is owners who have been letting for years, believe they are compliant, and have an accumulating regional liability.
 
@@ -42,39 +42,39 @@ Rates and thresholds are set at regency level and change. Confirm the current po
 
 ## Who it applies to
 
-An operator providing **commercial accommodation** — which is what short-term nightly letting is.
+An operator providing **commercial accommodation**, which is what short-term nightly letting is.
 
-**Long-term rental to a single tenant** sits differently. It is not the same activity and it does not engage the accommodation framework in the same way, which is one more practical argument for long letting where a property's position is otherwise awkward.
+**Long-term rental to a single tenant** sits differently. It isn't the same activity and it doesn't engage the accommodation framework in the same way, which is one more practical argument for long letting where a property's position is otherwise awkward.
 
 ## The connection to licensing
 
-This sits alongside the broader licensing question, and they are usually resolved together.
+This sits alongside the broader licensing question, and they're usually resolved together.
 
-Commercial accommodation requires **zoning that permits it**, an operating entity with the correct **KBLI classification**, **PBG and SLF**, and operational licensing — and Bali closed new foreign-owned villa and homestay registration to PMA companies on **22 July 2026**.
+Commercial accommodation requires **zoning that permits it**, an operating entity with the correct **KBLI classification**, **PBG and SLF**, and operational licensing, and Bali closed new foreign-owned villa and homestay registration to PMA companies on **22 July 2026**.
 
 An owner who has none of that and also has no NPWPD has a single problem with several symptoms, not four separate ones.
 
 ## Why it matters at resale
 
-This is the commercial argument rather than the compliance one.
+This is the commercial argument, not the compliance one.
 
 A villa with an unresolved tax and licensing position is **unsaleable to any buyer doing proper due diligence**. A buyer's notary and tax adviser will look, and what they find becomes a discount or a dead transaction.
 
-The gap between a compliant and a non-compliant property does not show up while you are operating. It shows up entirely at the moment you want your capital back, which is the moment it is most expensive.
+The gap between a compliant and a non-compliant property doesn't show up while you're operating. It shows up entirely at the moment you want your capital back, which is the moment it is most expensive.
 
 ## What to do
 
 **Establish the position for your regency**, through a local adviser who handles foreign-owned accommodation specifically.
 
-**Register** and obtain the NPWPD if you are operating.
+**Register** and obtain the NPWPD if you're operating.
 
-**Charge it**, as hotels do. It is a tax on the guest's accommodation, not a cost you absorb, and building it into your rate is standard.
+**Charge it**, as hotels do. It's a tax on the guest's accommodation, not a cost you absorb, and building it into your rate is standard.
 
 **Report and remit** on the required cycle.
 
-**Ask your consultant directly** whether they are handling the regional accommodation tax. Many do not unless asked, and "we handle your tax" does not necessarily include it.
+**Ask your consultant directly** whether they're handling the regional accommodation tax. Many don't unless asked, and "we handle your tax" doesn't necessarily include it.
 
-**Deal with any accumulated position** deliberately with advice, rather than leaving it to surface during a sale.
+**Deal with any accumulated position** deliberately with advice, instead of leaving it to surface during a sale.
 
 ## Common questions
 
@@ -88,7 +88,7 @@ No. Platforms handle their own commission and in some cases income-side withhold
 The regency-administered tax on accommodation services, charged on the accommodation provided to the guest and reported and remitted by the operator.
 
 ### Does long-term rental attract the accommodation tax?
-Letting to a single tenant on a longer term is a different activity and does not engage the accommodation framework in the same way. Confirm your specific position.
+Letting to a single tenant on a longer term is a different activity and doesn't engage the accommodation framework in the same way. Confirm your specific position.
 
 ### Why does the regional tax matter at resale?
 A villa with an unresolved tax and licensing position is unsaleable to any buyer doing due diligence, which turns a compliance gap into a discount at exactly the wrong moment.

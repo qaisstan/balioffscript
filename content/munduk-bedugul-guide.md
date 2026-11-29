@@ -14,13 +14,13 @@ An hour and a half north of Ubud, the land climbs into an old volcanic caldera h
 
 ## Bedugul and the lakes
 
-**Lake Beratan** holds Pura Ulun Danu Beratan, the water temple with the eleven-tiered meru that appears to float, which is on the 50,000 rupiah note and in every second photograph of Bali. It is beautiful, it is crowded by 10am, and the gardens around it are worth the visit on their own.
+**Lake Beratan** holds Pura Ulun Danu Beratan, the water temple with the eleven-tiered meru that appears to float, which is on the 50,000 rupiah note and in every second photograph of Bali. It's beautiful, it's crowded by 10am, and the gardens around it are worth the visit on their own.
 
 **Lake Buyan and Lake Tamblingan**, a few kilometres north, are quieter, greener and better. The twin-lake viewpoint on the road above them is the classic stop, and canoeing on Tamblingan through the mist at dawn is one of the good memories people bring home.
 
 **Bali Botanic Garden** at Bedugul, large, cool and almost empty, with an orchid collection and a treetop adventure park next door.
 
-**Candikuning market**, for strawberries, vegetables and flowers grown up here that do not grow in the lowlands.
+**Candikuning market**, for strawberries, vegetables and flowers grown up here that don't grow in the lowlands.
 
 ## Munduk
 
@@ -60,7 +60,7 @@ The **subak** irrigation system that manages them is the reason for the listing:
 
 ## Where to stay
 
-Small hotels and guesthouses along the Munduk ridge, most with valley views, and a handful of excellent lodges around the lakes. Prices are low. Heating does not exist; blankets do.
+Small hotels and guesthouses along the Munduk ridge, most with valley views, and a handful of excellent lodges around the lakes. Prices are low. Heating doesn't exist; blankets do.
 
 ## Who it suits
 
@@ -69,7 +69,7 @@ Walkers, photographers, anyone who wants to be cold for two days, and families w
 ## Common questions
 
 ### Is Munduk worth visiting?
-Yes, for waterfalls, walking and cool air. It is the best part of Bali for anyone who likes the outdoors rather than beaches.
+Yes, for waterfalls, walking and cool air. It's the best part of Bali for anyone who likes the outdoors rather than beaches.
 
 ### How cold does it get in Munduk?
 Nights drop to the mid-teens Celsius and days sit in the low to mid-twenties. Bring a layer.

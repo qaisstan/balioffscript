@@ -10,13 +10,13 @@ applies: Anyone considering Komodo
 verified: 2026-09-25
 ---
 
-Komodo National Park sits between Sumbawa and Flores, and Labuan Bajo on Flores is the gateway. It is a 90-minute flight from Bali and an entirely different landscape: dry savannah hills, turquoise water and islands that look like nowhere else in Indonesia.
+Komodo National Park sits between Sumbawa and Flores, and Labuan Bajo on Flores is the gateway. It's a 90-minute flight from Bali and an entirely different landscape: dry savannah hills, turquoise water and islands that look like nowhere else in Indonesia.
 
 ## What you go for
 
-**Komodo dragons.** Up to three metres long, on Komodo and Rinca islands, seen on short guided walks with rangers. They are wild animals and the rangers carry forked sticks for a reason.
+**Komodo dragons.** Up to three metres long, on Komodo and Rinca islands, seen on short guided walks with rangers. They're wild animals and the rangers carry forked sticks for a reason.
 
-**Padar Island.** The viewpoint over three bays with three different coloured sands, reached by a 30 to 45-minute climb. It is the photograph everyone brings back and it earns its reputation.
+**Padar Island.** The viewpoint over three bays with three different coloured sands, reached by a 30 to 45-minute climb. It's the photograph everyone brings back and it earns its reputation.
 
 **Pink Beach.** Sand tinted by red coral fragments, best seen in bright light.
 
@@ -40,13 +40,13 @@ This is the part that surprises people. Komodo National Park charges entry and a
 
 Budget for a park entry fee, ranger fees, separate fees for each island, diving or snorkelling surcharges, and the boat itself. A shared day trip typically runs 1,500,000 to 3,000,000 rupiah per person all in; private charters and liveaboards are several times that.
 
-**Check current fees before you travel.** They change, they are charged per person per day in some cases, and cash is often required at the park office.
+**Check current fees before you travel.** They change, they're charged per person per day in some cases, and cash is often required at the park office.
 
 ## When to go
 
 **April to October**, the dry season, with calm seas and the best visibility. **July to September** is peak.
 
-**January and February** are wet, rough, and many boats do not run.
+**January and February** are wet, rough, and many boats don't run.
 
 Manta sightings are good year-round. Water is cooler and richer from roughly July to September, which improves the diving and reduces visibility slightly.
 
@@ -54,9 +54,9 @@ Manta sightings are good year-round. Water is cooler and richer from roughly Jul
 
 **Labuan Bajo** has an airport with several daily flights from Bali and Jakarta, a decent range of hotels, and a hillside of restaurants with sunset views.
 
-**Heat.** This is one of the driest, hottest parts of Indonesia. The Padar climb at midday is genuinely dangerous for the unprepared. Go at dawn.
+**Heat.** This is one of the driest, hottest parts of Indonesia. The Padar climb at midday is really dangerous for the unprepared. Go at dawn.
 
-**Dragons.** Follow the ranger, stay in the group, and do not wander off. Attacks are rare and have happened.
+**Dragons.** Follow the ranger, stay in the group, and don't wander off. Attacks are rare and have happened.
 
 **Medical facilities are limited** and the nearest hyperbaric chamber for diving accidents is a serious consideration; ask your dive operator about their evacuation plan.
 

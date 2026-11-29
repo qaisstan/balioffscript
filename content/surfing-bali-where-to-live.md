@@ -16,19 +16,19 @@ Surf is a genuine driver of Bali property demand and a genuine driver of rental 
 
 Bali's geography gives it surf year-round because the two coasts work on opposite winds.
 
-**The west coast** — Canggu, Echo Beach, Seseh, Kedungu, Balian — works best in the **wet season**, roughly November to March, when winds blow offshore there.
+**The west coast** (Canggu, Echo Beach, Seseh, Kedungu, Balian) works best in the **wet season**, roughly November to March, when winds blow offshore there.
 
-**The Bukit's west-facing breaks** — Uluwatu, Padang Padang, Bingin, Impossibles, Balangan, Dreamland — work best in the **dry season**, roughly April to October, on the dominant southeast trade winds. This is Bali's headline surf season and what the island is known for.
+**The Bukit's west-facing breaks** (Uluwatu, Padang Padang, Bingin, Impossibles, Balangan, Dreamland) work best in the **dry season**, roughly April to October, on the dominant southeast trade winds. This is Bali's headline surf season and what the island is known for.
 
 **Nusa Dua and the east** pick up the wet season swell on the other side.
 
-For an owner, the important consequence is that **surf seasonality does not match holiday seasonality**. A Bukit surf property fills weeks that a Canggu family villa does not, and empties weeks that it fills.
+For an owner, the important consequence is that **surf seasonality doesn't match holiday seasonality**. A Bukit surf property fills weeks that a Canggu family villa doesn't, and empties weeks that it fills.
 
 ## Where to live by ability
 
 **Learning.** Kuta beach, Batu Bolong, Seminyak. Sand bottom, forgiving, with surf schools and boards everywhere. Kuta is objectively the best learning beach in south Bali and the cheapest place to buy near one.
 
-**Intermediate.** Canggu — Batu Bolong, Echo Beach, Berawa — and Balangan on the Bukit. Reef and sand, consistent, manageable.
+**Intermediate.** Canggu (Batu Bolong, Echo Beach, Berawa) and Balangan on the Bukit. Reef and sand, consistent, manageable.
 
 **Advanced.** The Bukit's reef breaks: Uluwatu, Padang Padang, Impossibles, Bingin. Shallow reef, powerful, crowded at the good times.
 
@@ -36,11 +36,11 @@ For an owner, the important consequence is that **surf seasonality does not matc
 
 ## What surf demand does for an owner
 
-**Counter-seasonality.** Surf travellers book around swell forecasts rather than school holidays, which fills weeks the mainstream market does not.
+**Counter-seasonality.** Surf travellers book around swell forecasts rather than school holidays, which fills weeks the mainstream market doesn't.
 
 **Loyalty and repeat.** Surfers return to breaks they like, often annually. Repeat rates in Bukit surf properties are among the highest in Bali.
 
-**Direct booking.** This group books direct more than any other segment, which saves the fifteen to twenty percent platform commission. Capture emails and contact guests ahead of the season they visited last year — it is the cheapest marketing available and it works.
+**Direct booking.** This group books direct more than any other segment, which saves the fifteen to twenty percent platform commission. Capture emails and contact guests ahead of the season they visited last year. It's the cheapest marketing available and it works.
 
 **Group bookings.** Surf trips are groups, which suits three and four bedroom properties with space for boards, outdoor showers and somewhere to hang wetsuits.
 
@@ -52,7 +52,7 @@ For an owner, the important consequence is that **surf seasonality does not matc
 
 **Echo Beach** for a better wave, cheaper land, larger plots and terms typically five to ten years longer.
 
-**Uluwatu, Bingin and the Bukit clifftops** for world-class surf and the largest view premium in Bali — with the water supply problem, the coastal setback issue and the demolition precedent at Bingin all requiring proper diligence.
+**Uluwatu, Bingin and the Bukit clifftops** for world-class surf and the largest view premium in Bali, with the water supply problem, the coastal setback issue and the demolition precedent at Bingin all requiring proper diligence.
 
 **Pecatu and Ungasan** for the same proximity to the breaks at a fraction of the clifftop price, with larger plots and longer terms. Water diligence is non-negotiable.
 
@@ -60,7 +60,7 @@ For an owner, the important consequence is that **surf seasonality does not matc
 
 ## What a surf-focused property needs
 
-Somewhere secure to store boards. An outdoor shower. Somewhere to hang wetsuits and towels that actually dries. Proximity to a break, stated honestly — walking distance is a real asset and a ten minute drive is not the same thing.
+Somewhere secure to store boards. An outdoor shower. Somewhere to hang wetsuits and towels that actually dries. Proximity to a break, stated honestly: walking distance is a real asset and a ten minute drive isn't the same thing.
 
 Fast internet, because forecast checking is constant. Flexible short stays in shoulder season, because swell windows are short notice.
 
@@ -70,7 +70,7 @@ And photography that shows the wave, not just the pool. Surf travellers book on 
 
 Crowding at Bali's best breaks is significant and has increased substantially. That affects the experience and, over time, it affects where people choose to go.
 
-The areas that are quiet now — Balian, Medewi, the west coast — are quiet because they are remote. That is both their appeal and the reason their rental markets are thin.
+The areas that are quiet now (Balian, Medewi, the west coast) are quiet because they're remote. That's both their appeal and the reason their rental markets are thin.
 
 ## Common questions
 

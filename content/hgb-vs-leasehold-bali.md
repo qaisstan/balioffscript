@@ -10,13 +10,13 @@ applies: Foreign buyers choosing a structure
 verified: 2026-08-14
 ---
 
-This is the decision most Bali buyers get talked into rather than make. The two structures are not competing versions of the same thing.
+This is the decision most Bali buyers get talked into rather than make. The two structures aren't competing versions of the same thing.
 
 ## What each one actually is
 
-**HGB** is a registered land right. It appears on a certificate at the land office, it can be mortgaged, and it can be transferred. A foreign individual cannot hold it, so in practice it means holding through a PT PMA.
+**HGB** is a registered land right. It appears on a certificate at the land office, it can be mortgaged, and it can be transferred. A foreign individual can't hold it, so in practice it means holding through a PT PMA.
 
-**Leasehold** is a contract. You do not own a right in the land; you have an agreement with the owner permitting use for a period. It is not registered as a land right in the way HGB is, though notarisation and registration are strongly advisable for enforceability.
+**Leasehold** is a contract. You don't own a right in the land; you have an agreement with the owner permitting use for a period. It isn't registered as a land right in the way HGB is, though notarisation and registration are strongly advisable for enforceability.
 
 | | HGB via PT PMA | Leasehold |
 | --- | --- | --- |
@@ -31,21 +31,21 @@ This is the decision most Bali buyers get talked into rather than make. The two 
 
 A lease is a wasting asset. Whatever you paid buys a fixed number of years, and at the end the land and everything you built returns to the owner.
 
-That has a real annual cost. On a USD 300,000 premium with 25 years remaining, it is USD 12,000 a year of value consumed before you count a single expense, which is why a lease that appears to yield 12% can be losing money.
+That has a real annual cost. On a USD 300,000 premium with 25 years remaining, it's USD 12,000 a year of value consumed before you count a single expense, which is why a lease that appears to yield 12% can be losing money.
 
-Put your figures through the [calculator](/calculator/) and set the residual to zero. That is the honest comparison against an HGB you expect to renew.
+Put your figures through the [calculator](/calculator/) and set the residual to zero. That's the honest comparison against an HGB you expect to renew.
 
 ## When a lease is the better answer
 
 - Shorter horizons, where company compliance overhead outweighs the benefit
-- Personal use rather than a licensed business
-- Plots where HGB conversion depends on an owner who will not cooperate
+- Personal use, not a licensed business
+- Plots where HGB conversion depends on an owner who won't cooperate
 - Smaller sums where PT PMA formation and annual filings are disproportionate
 
 ## When HGB is the better answer
 
 - Commercial projects intended to hold value and be resold
-- Anything you need to finance, since a lease cannot be mortgaged
+- Anything you need to finance, since a lease can't be mortgaged
 - Longer horizons where renewal is realistic
 - Structures where the land will be held for a genuine operating business
 
@@ -55,7 +55,7 @@ If you take a lease, the extension clause is the whole investment.
 
 It must be unconditional, priced or formula-based rather than "at market rate to be agreed", and binding on the owner's heirs and successors. A verbal assurance that "extension is no problem" is worth nothing when the owner dies and their children inherit the land with no obligation to you.
 
-Transfer and sublease rights must also be explicit. If the lease does not say you may transfer it, you may not, and your exit disappears.
+Transfer and sublease rights must also be explicit. If the lease doesn't say you may transfer it, you may not, and your exit disappears.
 
 ## What neither structure fixes
 
@@ -78,16 +78,16 @@ That distinction decides what happens when things go wrong. A registered right s
 | Setup cost | High: company formation, capital, notary | Low: the lease and the review |
 | Ongoing cost | Annual compliance, accounting, reporting | None beyond the property itself |
 | Term | Defined, with statutory extension paths | Whatever the contract says |
-| Survives owner's death | Yes, it is a registered right | Only if drafted to bind heirs |
+| Survives owner's death | Yes, it's a registered right | Only if drafted to bind heirs |
 | Financing | More lender-recognisable | Rarely financeable |
 | Exit | Sell the company or transfer the title | Assign the lease, if permitted |
 | Fits a rental business | Depends entirely on KBLI availability | Depends on the operator's licence |
 
 ## When HGB is worth the overhead
 
-If the property is a business rather than a home, if you intend to build and hold for a long period, or if you expect to sell to a buyer who wants a registered title, HGB through a PT PMA is the stronger position.
+If the property is a business, not a home, if you intend to build and hold for a long period, or if you expect to sell to a buyer who wants a registered title, HGB through a PT PMA is the stronger position.
 
-The overhead is real and continuous: capital requirements, annual investment reporting, tax filings, financial statements, corporate secretarial work. These accrue whether or not the business earns anything, and a dormant PT PMA is a liability rather than a placeholder.
+The overhead is real and continuous: capital requirements, annual investment reporting, tax filings, financial statements, corporate secretarial work. These accrue whether or not the business earns anything, and a dormant PT PMA is a liability, not a placeholder.
 
 The July 2026 KBLI closures also matter here. A PT PMA can still hold land under HGB and can still develop. What it can no longer register is the villa and homestay classifications, which changes how the operating side must be structured.
 
@@ -110,7 +110,7 @@ HGB is a registered land title, held by an Indonesian legal entity including a P
 HGB is stronger as a legal right but requires a company, which brings capital requirements, annual compliance and cost. Leasehold is simpler and cheaper but only as good as the contract and the counterparty.
 
 ### How long is HGB valid?
-It is granted for a term with defined extension and renewal steps. Track the expiry, because the process to extend has deadlines and letting them pass is expensive.
+It's granted for a term with defined extension and renewal steps. Track the expiry, because the process to extend has deadlines and letting them pass is expensive.
 
 ### Can a foreigner hold HGB personally?
 No. HGB is held by Indonesian legal entities, which for a foreign investor means a PT PMA rather than an individual.

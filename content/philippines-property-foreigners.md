@@ -10,17 +10,17 @@ applies: Anyone comparing markets before buying
 verified: 2026-09-21
 ---
 
-The Philippines is the most restrictive major market in Southeast Asia for foreign land ownership, and the restriction sits in the constitution rather than in ordinary legislation.
+The Philippines is the most restrictive major market in Southeast Asia for foreign land ownership, and the restriction sits in the constitution, not in ordinary legislation.
 
 ## The constitutional rule
 
 **Land in the Philippines is reserved to Filipino citizens**, and to corporations at least sixty percent Filipino-owned. This is in the 1987 Constitution, article XII.
 
-A constitutional restriction is meaningfully harder to change than a statutory one. Proposals to liberalise foreign land ownership recur and have not succeeded. Do not plan around it changing.
+A constitutional restriction is meaningfully harder to change than a statutory one. Proposals to liberalise foreign land ownership recur and haven't succeeded. Don't plan around it changing.
 
 ## What foreigners can own
 
-**Condominium units.** Under the Condominium Act, a foreigner may own a unit outright, provided foreign ownership in the project does not exceed **forty percent** of the total. This is real, registered ownership evidenced by a condominium certificate of title.
+**Condominium units.** Under the Condominium Act, a foreigner may own a unit outright, provided foreign ownership in the project doesn't exceed **forty percent** of the total. This is real, registered ownership evidenced by a condominium certificate of title.
 
 **The building, not the land.** In a condominium, the land is held by the condominium corporation. Your ownership of the unit is genuine; the land beneath it is held collectively and the sixty-forty rule applies at that level.
 
@@ -32,9 +32,9 @@ A constitutional restriction is meaningfully harder to change than a statutory o
 
 The common workaround is a corporation sixty percent owned by Filipinos and forty percent by the foreign investor, holding the land.
 
-This is lawful where the Filipino shareholders are genuine — they contribute capital, bear risk and exercise real control. Where they are nominees holding shares for the foreigner's benefit, it is a violation of the **Anti-Dummy Law**, which carries criminal penalties.
+This is lawful where the Filipino shareholders are genuine: they contribute capital, bear risk and exercise real control. Where they're nominees holding shares for the foreigner's benefit, it's a violation of the **Anti-Dummy Law**, which carries criminal penalties.
 
-Enforcement exists and the structure is well known to authorities. The same pattern applies across the region: Thailand prosecutes nominee shareholders, Indonesia treats nominee arrangements as void. A structure that depends on nobody examining it is not a structure.
+Enforcement exists and the structure is well known to authorities. The same pattern applies across the region: Thailand prosecutes nominee shareholders, Indonesia treats nominee arrangements as void. A structure that depends on nobody examining it isn't a structure.
 
 ## Versus Bali
 
@@ -72,7 +72,7 @@ Neither is better in the abstract. The Philippines gives you stronger title to a
 No. The Constitution reserves land to Filipino citizens and to corporations at least sixty percent Filipino-owned, and this is a constitutional rather than statutory restriction.
 
 ### Can foreigners buy a condo in the Philippines?
-Yes, with registered title, provided foreign ownership in the project does not exceed forty percent of the total.
+Yes, with registered title, provided foreign ownership in the project doesn't exceed forty percent of the total.
 
 ### Is a 60-40 corporation legal in the Philippines?
 Only where the Filipino shareholders are genuine, contributing capital and exercising control. Nominee arrangements violate the Anti-Dummy Law, which carries criminal penalties.

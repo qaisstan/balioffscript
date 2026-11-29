@@ -22,17 +22,17 @@ Keep the number and the registration details. Porting, recovering a number and d
 
 ## Coverage
 
-**Good across the developed south** — Denpasar, Kuta, Seminyak, Canggu, Sanur, Nusa Dua, Ubud — with 4G everywhere and 5G in parts.
+**Good across the developed south** (Denpasar, Kuta, Seminyak, Canggu, Sanur, Nusa Dua, Ubud) with 4G everywhere and 5G in parts.
 
 **Thinner as you move out.** The interior Bukit, the highlands, the east, the north and the islands all vary, and coverage can be patchy even where a map says otherwise.
 
-**In a tourist area at peak, the local cell gets busy**, and speeds degrade precisely when the most people are using them. That matters if you are relying on mobile data as a primary connection.
+**In a tourist area at peak, the local cell gets busy**, and speeds degrade precisely when the most people are using them. That matters if you're relying on mobile data as a primary connection.
 
 ## Cost
 
 Inexpensive by international standards. Data packages are cheap, generous and widely available, topped up through apps, convenience stores and provider outlets.
 
-For most people the practical decision is simply which provider has the best coverage where they actually spend time, which is a local question rather than a national one. Ask people in the specific area.
+For most people the practical decision is simply which provider has the best coverage where they actually spend time, which is a local question, not a national one. Ask people in the specific area.
 
 ## eSIM and roaming
 
@@ -46,9 +46,9 @@ For a visit of a week or more, a local SIM or eSIM is straightforwardly better.
 
 Two points that matter commercially.
 
-**A mobile backup connection** for the property costs little and saves a bad review when the fibre goes down, which it does — more often in the wet season. A mobile router as a fallback is the cheapest insurance available on a property marketing itself to remote workers.
+**A mobile backup connection** for the property costs little and saves a bad review when the fibre goes down, which it does: more often in the wet season. A mobile router as a fallback is the cheapest insurance available on a property marketing itself to remote workers.
 
-**Do not rely on mobile as a primary connection** in a villa in a tourist area. It degrades at peak, which is when your guests are there. Fibre where it reaches is the answer, and availability is address-specific rather than area-specific.
+**Don't rely on mobile as a primary connection** in a villa in a tourist area. It degrades at peak, which is when your guests are there. Fibre where it reaches is the answer, and availability is address-specific rather than area-specific.
 
 ## Keeping a number after you leave
 
@@ -66,15 +66,15 @@ That matters more than it sounds, because your Indonesian number is frequently t
 
 **Ride-hailing and payment apps** holding a balance.
 
-An owner who leaves, lets the number lapse, and then cannot receive the code needed to access their Indonesian bank account has a genuinely annoying problem to solve from abroad.
+An owner who leaves, lets the number lapse, and then can't receive the code needed to access their Indonesian bank account has a really annoying problem to solve from abroad.
 
-**Keep the number alive** with a minimal top-up if you retain any Indonesian accounts, or deliberately move the authentication before you go. Handle it as part of leaving rather than discovering it afterwards.
+**Keep the number alive** with a minimal top-up if you retain any Indonesian accounts, or deliberately move the authentication before you go. Handle it as part of leaving instead of discovering it afterwards.
 
 ## Practical advice
 
 **Buy from an official outlet** with your passport, and keep the registration details.
 
-**Ask locally which provider works** where you will be, rather than assuming.
+**Ask locally which provider works** where you'll be, instead of assuming.
 
 **Get fibre at the property** if it reaches, and keep mobile as backup.
 
@@ -94,7 +94,7 @@ Good across the developed south with 4G everywhere and 5G in parts, and thinner 
 Only as backup. It degrades at peak, which is when guests are there. Fibre where it reaches is the primary answer and availability is address-specific.
 
 ### What happens to my Indonesian number if I leave?
-It deactivates if left unused or untopped and can be reassigned, which is a problem if it is tied to banking two-factor authentication or tax portal access.
+It deactivates if left unused or untopped and can be reassigned, which is a problem if it's tied to banking two-factor authentication or tax portal access.
 
 ### Is roaming or a local SIM better in Indonesia?
 A local SIM or eSIM for anything beyond a few days. Roaming on a home plan is expensive and generally the wrong answer for a stay of any length.

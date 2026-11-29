@@ -10,7 +10,7 @@ applies: Buyers comparing Europe with Southeast Asia
 verified: 2026-09-21
 ---
 
-Portugal and Bali attract a similar buyer for entirely different reasons, and the comparison is useful precisely because they are opposites.
+Portugal and Bali attract a similar buyer for entirely different reasons, and the comparison is useful precisely because they're opposites.
 
 ## What you own
 
@@ -18,7 +18,7 @@ Portugal and Bali attract a similar buyer for entirely different reasons, and th
 
 **Bali.** No freehold for foreigners under any structure. Leasehold by contract, unregistered and unmortgageable, or Hak Pakai with residency, or HGB through a company.
 
-On ownership security this is not close. Portugal is a normal European property market. Bali is not a market where foreigners own anything.
+On ownership security this isn't close. Portugal is a normal European property market. Bali isn't a market where foreigners own anything.
 
 ## The golden visa position
 
@@ -26,13 +26,13 @@ On ownership security this is not close. Portugal is a normal European property 
 
 That matters because a substantial share of the Portuguese buying by non-EU nationals was residency-driven. Removing property from the route changed the demand picture.
 
-**Indonesia's second home and golden visa** routes exist and are newer, with administrative practice still settling, and they are generally based on funds, investment or qualifications rather than straightforwardly on buying a property.
+**Indonesia's second home and golden visa** routes exist and are newer, with administrative practice still settling, and they're generally based on funds, investment or qualifications rather than straightforwardly on buying a property.
 
 **Neither country now offers residency for buying a house.** Anyone told otherwise about either is working from old information.
 
 ## Yield
 
-**Portugal.** Lisbon and Porto long-term yields are modest, commonly in the low to mid single digits gross. Short-term letting in both cities has been subject to significant licensing restriction, with new registrations constrained in pressured areas — which materially changed the economics for buyers who had assumed a short-let model.
+**Portugal.** Lisbon and Porto long-term yields are modest, commonly in the low to mid single digits gross. Short-term letting in both cities has been subject to significant licensing restriction, with new registrations constrained in pressured areas, which materially changed the economics for buyers who had assumed a short-let model.
 
 The Algarve and the silver coast behave differently, with seasonal tourism demand.
 
@@ -44,7 +44,7 @@ Bali wins on yield, substantially. Portugal wins on effort per euro returned, an
 
 **Portugal** taxes rental income and gains, with its non-habitual resident regime having been substantially reformed. Anyone whose plan depends on that regime should take current advice, because the rules have moved.
 
-**Indonesia** applies a final tax on rental income — ten percent for a resident individual, twenty percent for a non-resident — plus the regency accommodation tax platforms do not collect, and a final 2.5 percent of transfer value on disposal rather than a tax on gain.
+**Indonesia** applies a final tax on rental income (ten percent for a resident individual, twenty percent for a non-resident) plus the regency accommodation tax platforms don't collect, and a final 2.5 percent of transfer value on disposal, not a tax on gain.
 
 Neither eliminates your home country's position if you remain tax resident there.
 
@@ -58,7 +58,7 @@ Portugal wins decisively, and this is underrated by buyers focused on entry pric
 
 ## Cost of entry
 
-**Portugal** carries meaningful acquisition costs — transfer tax, stamp duty, notary and registration — plus annual municipal property tax.
+**Portugal** carries meaningful acquisition costs (transfer tax, stamp duty, notary and registration) plus annual municipal property tax.
 
 **Bali** transaction friction is around seven percent on a titled transfer, and a leasehold avoids the BPHTB element entirely.
 
@@ -74,13 +74,13 @@ Bali: tropical, cheaper day to day, a concentrated entrepreneurial and creative 
 
 ## Which
 
-**For a registered, liquid, financeable asset in a stable legal system:** Portugal. It is the better property, by some distance.
+**For a registered, liquid, financeable asset in a stable legal system:** Portugal. It's the better property, by some distance.
 
-**For income and use from somewhere you want to be, accepting a term rather than a title:** Bali.
+**For income and use from somewhere you want to be, accepting a term, not a title:** Bali.
 
 **For residency through property:** neither, any more.
 
-The buyers who do well in Bali are not choosing it over Portugal as a pure investment. They are choosing a usable asset in a place they want to spend time, that also earns. Framed that way it works. Framed as a yield play against a European freehold, it is harder to defend.
+The buyers who do well in Bali aren't choosing it over Portugal as a pure investment. They're choosing a usable asset in a place they want to spend time, that also earns. Framed that way it works. Framed as a yield play against a European freehold, it's harder to defend.
 
 ## Common questions
 

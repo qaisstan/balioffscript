@@ -28,15 +28,15 @@ This is the first thing to establish and the reason the area carries more risk t
 
 The **sempadan pantai**, the coastal setback measured from the high water line, restricts building within a defined distance. Along this stretch of the Bukit, a meaningful amount of what exists on and near the cliff was built without the required permits and inside that setback.
 
-Enforcement has tightened, and **demolition action against unpermitted cliff structures has taken place nearby at Bingin**. That is a realised outcome, not a theoretical risk.
+Enforcement has tightened, and **demolition action against unpermitted cliff structures has taken place nearby at Bingin**. That's a realised outcome, not a theoretical risk.
 
 So: a property on or into the cliff here is high risk unless you can see a valid PBG and SLF matching the structure that exists, plus confirmation from the regency that it sits outside the setback, verified by a notary you engaged. A property on the plateau set back from the edge is a much more ordinary proposition.
 
-Marketing does not always make clear which category is being offered. Establish it before anything else.
+Marketing doesn't always make clear which category is being offered. Establish it before anything else.
 
 ## Access
 
-The second constraint, and it is underrated.
+The second constraint, and it's underrated.
 
 Both beaches are reached by steep paths and steps. Padang Padang's access is through a narrow gap in the rock. Neither is suitable for anyone with mobility limitations, and guests arriving with luggage discover this.
 
@@ -62,11 +62,11 @@ Strong for view properties, and shaped by swell rather than holidays. Repeat and
 
 Counter-seasonal to the mainstream Bali calendar, which is useful if you understand it and misleading if you underwrite with Canggu comparables.
 
-No nomad long-stay demand, so the quiet months are genuinely quiet.
+No nomad long-stay demand, so the quiet months are really quiet.
 
 ## What to check here specifically
 
-Setback position for the exact parcel, from the regency. PBG and SLF matching the existing structure. Water source, cost and peak-season reliability, in writing. Documented access rights. Power capacity. And view protection — an outlook over land somebody else owns and has not yet built on is not protected, so establish who owns it and what their zoning permits.
+Setback position for the exact parcel, from the regency. PBG and SLF matching the existing structure. Water source, cost and peak-season reliability, in writing. Documented access rights. Power capacity. And view protection: an outlook over land somebody else owns and hasn't yet built on isn't protected, so establish who owns it and what their zoning permits.
 
 ## Common questions
 

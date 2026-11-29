@@ -44,13 +44,13 @@ Hire a scooter and ride around Samosir, which takes a full day and is one of the
 
 **Berastagi**, on the way from Medan, with two climbable volcanoes and a fruit market.
 
-**Bukit Lawang**, three to four hours from Medan, for orangutan trekking in the Gunung Leuser rainforest. It is one of only two places on earth where wild Sumatran orangutans can be seen, and combining it with Toba is the standard north Sumatra trip.
+**Bukit Lawang**, three to four hours from Medan, for orangutan trekking in the Gunung Leuser rainforest. It's one of only two places on earth where wild Sumatran orangutans can be seen, and combining it with Toba is the standard north Sumatra trip.
 
 **Sipiso-piso waterfall**, a 120-metre drop into the northern end of the caldera.
 
 ## Practical notes
 
-**It is cool.** Nights at 900 metres need a layer, which surprises people arriving from Bali.
+**It's cool.** Nights at 900 metres need a layer, which surprises people arriving from Bali.
 
 **Facilities are simple.** Guesthouses rather than hotels, limited ATMs, patchy coverage in places.
 
@@ -66,7 +66,7 @@ Three to four nights at the lake. Seven to ten days for a north Sumatra trip inc
 
 ## Is it worth it from Bali
 
-If you have two weeks or more and want the opposite of Bali, yes. It is cool, quiet, culturally distinct and very cheap. For a short trip, the travel time is hard to justify.
+If you have two weeks or more and want the opposite of Bali, yes. It's cool, quiet, culturally distinct and very cheap. For a short trip, the travel time is hard to justify.
 
 ## Where to stay on Samosir
 
@@ -76,7 +76,7 @@ If you have two weeks or more and want the opposite of Bali, yes. It is cool, qu
 
 ## Getting around the island
 
-Hire a scooter for about 100,000 rupiah a day. The road around Samosir is roughly 130 kilometres and takes a full day with stops, climbing into the interior highlands where nobody goes. It is one of the best rides in Indonesia and the fuel comes from bottles at roadside stalls.
+Hire a scooter for about 100,000 rupiah a day. The road around Samosir is roughly 130 kilometres and takes a full day with stops, climbing into the interior highlands where nobody goes. It's one of the best rides in Indonesia and the fuel comes from bottles at roadside stalls.
 
 ## A north Sumatra week
 
@@ -85,7 +85,7 @@ Days three to four: Berastagi, with Sipiso-piso waterfall on the drive south.
 Days five to eight: Lake Toba and Samosir.
 Day nine: back to Medan or out from Silangit.
 
-That is the standard route and it works in either direction.
+That's the standard route and it works in either direction.
 
 ## Common questions
 

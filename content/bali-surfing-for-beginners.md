@@ -16,7 +16,7 @@ Bali is one of the best places in the world to learn to surf and one of the easi
 
 **Sand-bottom beach breaks** are where beginners belong: forgiving, shifting, and when you fall you land on sand.
 
-**Reef breaks** — which includes almost every famous wave in Bali — break over shallow coral. Falling means coral cuts, which in this climate infect readily, and worse. Uluwatu, Padang Padang, Bingin, Impossibles, Canggu's outer reefs and Keramas are not beginner waves in any conditions.
+**Reef breaks**, which includes almost every famous wave in Bali, break over shallow coral. Falling means coral cuts, which in this climate infect readily, and worse. Uluwatu, Padang Padang, Bingin, Impossibles, Canggu's outer reefs and Keramas aren't beginner waves in any conditions.
 
 ## Where to learn
 
@@ -34,13 +34,13 @@ Bali is one of the best places in the world to learn to surf and one of the easi
 
 Roughly 350,000 to 600,000 rupiah for a two-hour group lesson including board and rashguard, less if you book several. Private lessons are typically 600,000 to 1,000,000.
 
-Board hire alone is roughly 50,000 to 100,000 rupiah an hour or 150,000 to 250,000 a day. Foam boards are what you want at the start; the shortboard is not your friend for at least a year.
+Board hire alone is roughly 50,000 to 100,000 rupiah an hour or 150,000 to 250,000 a day. Foam boards are what you want at the start; the shortboard isn't your friend for at least a year.
 
 ## Seasons
 
-**Dry season, April to October:** the west coast — Kuta, Canggu, Seminyak, Uluwatu — has offshore winds and consistent swell. This is the standard surf season.
+**Dry season, April to October:** the west coast (Kuta, Canggu, Seminyak, Uluwatu) has offshore winds and consistent swell. This is the standard surf season.
 
-**Wet season, November to March:** the east coast — Sanur, Keramas, Serangan, Nusa Dua — works, and the west is usually onshore and messy. Beginners can still learn on the west coast in the mornings before the wind arrives.
+**Wet season, November to March:** the east coast (Sanur, Keramas, Serangan, Nusa Dua) works, and the west is usually onshore and messy. Beginners can still learn on the west coast in the mornings before the wind arrives.
 
 ## What nobody tells beginners
 
@@ -48,7 +48,7 @@ Board hire alone is roughly 50,000 to 100,000 rupiah an hour or 150,000 to 250,0
 
 **Learn the priority rules** before you paddle out. The surfer closest to the peak has right of way, and dropping in on someone is the fastest way to a confrontation in a crowded lineup.
 
-**Reef cuts get infected.** Clean them immediately, use antiseptic, and do not ignore redness. This is the most common injury in Bali surfing after sunburn.
+**Reef cuts get infected.** Clean them immediately, use antiseptic, and don't ignore redness. This is the most common injury in Bali surfing after sunburn.
 
 **Sunburn.** You are lying on reflective water eight degrees from the equator. Rashguard, zinc, and a hat between sessions.
 
@@ -56,7 +56,7 @@ Board hire alone is roughly 50,000 to 100,000 rupiah an hour or 150,000 to 250,0
 
 ## After the first week
 
-Once you can stand and turn, the natural progression is Canggu's outer reefs, Balangan on a small day, Medewi, or Nusa Lembongan, which has good intermediate reef waves with fewer people. Uluwatu is not a step; it is three or four steps.
+Once you can stand and turn, the natural progression is Canggu's outer reefs, Balangan on a small day, Medewi, or Nusa Lembongan, which has good intermediate reef waves with fewer people. Uluwatu isn't a step; it's three or four steps.
 
 ## Equipment
 
@@ -71,10 +71,10 @@ Kuta Beach, for its sand bottom, gentle reforming waves, lifeguards and density 
 Roughly 350,000 to 600,000 rupiah for a two-hour group lesson with board included.
 
 ### Can beginners surf Uluwatu?
-No. It is a shallow reef break with a hazardous entry and exit and a crowded lineup. Watch it instead.
+No. It's a shallow reef break with a hazardous entry and exit and a crowded lineup. Watch it instead.
 
 ### When is surf season in Bali?
-April to October on the west coast, November to March on the east coast. There is rideable surf somewhere all year.
+April to October on the west coast, November to March on the east coast. There's rideable surf somewhere all year.
 
 ### Is Bali surf dangerous?
 The reef breaks are, for inexperienced surfers. Beach breaks with schools and lifeguards are as safe as surfing gets.

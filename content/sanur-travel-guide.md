@@ -16,17 +16,17 @@ Sanur is the oldest resort area in Bali and the one that ages best. It faces eas
 
 A long, low-rise strip along a protected beach, with a paved beachfront path running several kilometres from the north end to the harbour in the south. Hotels are mostly mid-rise and old-fashioned, the restaurants are unglamorous and good, and the pace is noticeably slower than the west coast.
 
-The local nickname among younger visitors is unkind and accurate about who comes here: it is popular with older travellers and families, and that is exactly why it works.
+The local nickname among younger visitors is unkind and accurate about who comes here: it's popular with older travellers and families, and that's exactly why it works.
 
 ## The beach and the water
 
 Shallow, calm, protected by a reef, and safe for children in a way no west-coast beach is. At low tide the water retreats a long way and exposes seagrass, which is the main complaint people have. At high tide it is a lagoon.
 
-Kayaks, paddleboards and small boats operate from the beach. There is no surf apart from a reef break well offshore that works in wet season.
+Kayaks, paddleboards and small boats operate from the beach. There's no surf apart from a reef break well offshore that works in wet season.
 
 ## The beachfront path
 
-The single best thing about Sanur. Flat, continuous, and lined with cafes and warungs, it runs the length of the beach and is used for walking, cycling and running. Bicycles are available everywhere and cycling here is genuinely pleasant, which is not a sentence that applies anywhere else in southern Bali.
+The single best thing about Sanur. Flat, continuous, and lined with cafes and warungs, it runs the length of the beach and is used for walking, cycling and running. Bicycles are available everywhere and cycling here is really pleasant, which isn't a sentence that applies anywhere else in southern Bali.
 
 ## Eating
 
@@ -36,11 +36,11 @@ Straightforward and good: Indonesian, seafood, Italian, a strong local warung sc
 
 **The airport** is 30 to 50 minutes, on the eastern side of the traffic.
 
-**The fast boats to Nusa Penida, Nusa Lembongan and the Gilis** leave from Sanur's beach and from Sanur Harbour, which makes island day trips genuinely easy rather than a 5am drive.
+**The fast boats to Nusa Penida, Nusa Lembongan and the Gilis** leave from Sanur's beach and from Sanur Harbour, which makes island day trips really easy, not a 5am drive.
 
 **Ubud** is 45 to 60 minutes, closer than from Canggu.
 
-**East Bali** — Sidemen, Candidasa, Amed — is straight up the coast without crossing the south.
+**East Bali** (Sidemen, Candidasa, Amed) is straight up the coast without crossing the south.
 
 If your trip includes the islands or the east, Sanur saves hours.
 
@@ -52,7 +52,7 @@ The strip is long. The **northern end** near Jalan Danau Tamblingan has the most
 
 Not fashionable, not lively at night, and not where you go for a scene. The nightlife is a bar with a guitarist. The shopping is a few boutiques and a supermarket.
 
-If you are 25 and came to Bali to go out, this will feel like a retirement village. If you have a five-year-old, or you have done Canggu and had enough, it will feel like the sensible option it is.
+If you're 25 and came to Bali to go out, this will feel like a retirement village. If you have a five-year-old, or you have done Canggu and had enough, it will feel like the sensible option it is.
 
 ## Nearby
 
@@ -81,13 +81,13 @@ The area is flat and easy to walk, which makes it the most accessible part of Ba
 ## Common questions
 
 ### Is Sanur boring?
-It is quiet, and that is the point. For nightlife and a young scene, stay in Canggu or Seminyak.
+It's quiet, and that's the point. For nightlife and a young scene, stay in Canggu or Seminyak.
 
 ### Is Sanur good for swimming?
 Yes. It has the calmest water in southern Bali, protected by a reef, though it gets shallow at low tide.
 
 ### Is Sanur good for families with young children?
-It is the best base in Bali for them: calm water, a flat beach path, short transfers and no cliff stairs.
+It's the best base in Bali for them: calm water, a flat beach path, short transfers and no cliff stairs.
 
 ### How do you get to Nusa Penida from Sanur?
 Fast boats run all day from Sanur beach and harbour, taking roughly 30 to 45 minutes.

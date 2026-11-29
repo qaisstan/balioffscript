@@ -10,11 +10,11 @@ applies: Anyone considering Lombok
 verified: 2026-09-25
 ---
 
-Lombok is immediately east of Bali, similar in size, predominantly Muslim rather than Hindu, and receives a small fraction of the visitors. The landscape is arguably better; the infrastructure is not.
+Lombok is immediately east of Bali, similar in size, predominantly Muslim rather than Hindu, and receives a small fraction of the visitors. The landscape is arguably better; the infrastructure isn't.
 
 ## The three Lomboks
 
-**The south coast.** A string of wide white-sand bays — Kuta, Tanjung Aan, Selong Belanak, Mawun, Mawi — separated by headlands, with surf breaks, almost no development between them, and the Mandalika circuit that brought MotoGP to the island.
+**The south coast.** A string of wide white-sand bays (Kuta, Tanjung Aan, Selong Belanak, Mawun, Mawi) separated by headlands, with surf breaks, almost no development between them, and the Mandalika circuit that brought MotoGP to the island.
 
 **The north.** Mount Rinjani, Indonesia's second-highest volcano, with a crater lake and a summit trek that is the main reason many people come. Waterfalls at Senaru and Sendang Gile, rice terraces, and the quiet Gili-facing coast at Senggigi.
 
@@ -22,7 +22,7 @@ Lombok is immediately east of Bali, similar in size, predominantly Muslim rather
 
 ## The south coast in detail
 
-**Kuta Lombok** is the base: a village that has grown into a small travellers' town with cafes, guesthouses, surf schools and a night market. It is not Kuta Bali and bears no resemblance to it.
+**Kuta Lombok** is the base: a village that has grown into a small travellers' town with cafes, guesthouses, surf schools and a night market. It isn't Kuta Bali and bears no resemblance to it.
 
 **Selong Belanak**, half an hour west, is the beginner surf beach: a long shallow bay with gentle waves, board hire on the sand and warungs behind it. One of the best learning beaches in Indonesia.
 
@@ -32,7 +32,7 @@ Lombok is immediately east of Bali, similar in size, predominantly Muslim rather
 
 ## Rinjani
 
-The 3,726-metre volcano dominates the north. The standard trek is two to four days to the crater rim, the lake and, for the fit, the summit. It is a serious undertaking, guided, with porters, and it is the best trek in Indonesia that ordinary travellers do.
+The 3,726-metre volcano dominates the north. The standard trek is two to four days to the crater rim, the lake and, for the fit, the summit. It's a serious undertaking, guided, with porters, and it's the best trek in Indonesia that ordinary travellers do.
 
 The park closes annually in wet season, usually around January to March. See [the Rinjani trek](/islands/mount-rinjani-trek/).
 
@@ -54,7 +54,7 @@ Roads are emptier than Bali's and generally in reasonable condition on the main 
 
 **Alcohol** is less available and more expensive outside tourist areas.
 
-**Development.** Far less of it. That is the appeal, and it also means fewer restaurants, fewer good hotels and thinner medical facilities.
+**Development.** Far less of it. That's the appeal, and it also means fewer restaurants, fewer good hotels and thinner medical facilities.
 
 **Prices.** Lower than Bali for accommodation and food, similar for activities.
 
@@ -74,7 +74,7 @@ A 30-minute flight, a 2 to 4-hour fast boat, or a 4 to 5-hour public ferry from 
 Kuta Lombok for the south-coast beaches and surf, Senggigi or the northwest for Rinjani and the Gilis, or a bay like Selong Belanak for quiet.
 
 ### Is Lombok safe for tourists?
-Yes, with the same caution as anywhere. It is quieter than Bali and less used to tourism, and dressing modestly away from the beach is appreciated.
+Yes, with the same caution as anywhere. It's quieter than Bali and less used to tourism, and dressing modestly away from the beach is appreciated.
 
 ### Is Lombok good for families?
 The calm southern bays like Selong Belanak and Tanjung Aan are excellent for children. Facilities and medical care are more limited than in Bali.

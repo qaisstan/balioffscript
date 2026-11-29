@@ -10,7 +10,7 @@ applies: Anyone building, buying or insuring here
 verified: 2026-09-21
 ---
 
-Bali sits on an active plate boundary beneath an active volcano, and both facts have affected property owners within living memory. This belongs in a purchase decision rather than in the background.
+Bali sits on an active plate boundary beneath an active volcano, and both facts have affected property owners within living memory. This belongs in a purchase decision, not in the background.
 
 ## The seismic position
 
@@ -18,7 +18,7 @@ Indonesia sits on the Ring of Fire, at the convergence of major tectonic plates.
 
 The **2018 Lombok earthquakes** are the most relevant recent example: a sequence of significant events that caused extensive damage and loss of life on Lombok and the Gili Islands, with the Gilis evacuated and visitor numbers collapsing for a prolonged period. Bali itself experienced shaking and some damage.
 
-Bali has been fortunate relative to its neighbours in recent decades. Fortunate is not the same as safe, and the geology does not change.
+Bali has been fortunate relative to its neighbours in recent decades. Fortunate isn't the same as safe, and the geology doesn't change.
 
 ## Mount Agung
 
@@ -28,15 +28,15 @@ The **2017 to 2019 eruption sequence** raised alert levels, triggered evacuation
 
 For property owners the airport closures were the significant part. No flights means no guests, island-wide, regardless of where your property is or how far from the volcano it sits. Occupancy collapsed across Bali, not only in the east.
 
-Hazard zones around Agung are mapped and building within them is restricted. If you are buying in Karangasem or the eastern foothills, establish where the parcel sits relative to those zones before committing — it is specific, checkable information and it is not always volunteered.
+Hazard zones around Agung are mapped and building within them is restricted. If you're buying in Karangasem or the eastern foothills, establish where the parcel sits relative to those zones before committing. It's specific, checkable information and it isn't always volunteered.
 
 ## What this means practically
 
-**Airport dependency is the real exposure.** Bali has one international gateway, and volcanic ash closes it. That is a systemic risk to every rental property on the island and it cannot be diversified away by choosing a better area.
+**Airport dependency is the real exposure.** Bali has one international gateway, and volcanic ash closes it. That's a systemic risk to every rental property on the island and it can't be diversified away by choosing a better area.
 
-**Model a bad year.** Bali has had several — the bombings, the Agung sequence, the pandemic. An investment that only works at seventy-five percent occupancy every year has no margin for an event that has happened repeatedly.
+**Model a bad year.** Bali has had several: the bombings, the Agung sequence, the pandemic. An investment that only works at seventy-five percent occupancy every year has no margin for an event that has happened repeatedly.
 
-**Building standards matter.** Indonesian building regulation includes seismic requirements, and enforcement varies. A building constructed to proper standards performs very differently in an earthquake from one that was not, and much older Bali stock predates current expectations.
+**Building standards matter.** Indonesian building regulation includes seismic requirements, and enforcement varies. A building constructed to proper standards performs very differently in an earthquake from one that wasn't, and much older Bali stock predates current expectations.
 
 Ask your surveyor about structural adequacy specifically, not just condition.
 
@@ -44,13 +44,13 @@ Ask your surveyor about structural adequacy specifically, not just condition.
 
 This is the part that catches owners.
 
-**Earthquake and volcanic cover is frequently excluded**, offered as a priced extension, or subject to a large deductible. Read the policy exclusions rather than the summary.
+**Earthquake and volcanic cover is frequently excluded**, offered as a priced extension, or subject to a large deductible. Read the policy exclusions, not the summary.
 
 **Tsunami** is commonly excluded on coastal property.
 
 **Landslide**, relevant on sloped land in Ubud, the Bukit, the highlands and the east, is frequently excluded too.
 
-**Business interruption** following an insured event may be available as an extension, and is worth considering on an income property — though note that an airport closure that empties the island is not damage to your property and generally will not trigger a property policy at all.
+**Business interruption** following an insured event may be available as an extension, and is worth considering on an income property, though note that an airport closure that empties the island isn't damage to your property and generally won't trigger a property policy at all.
 
 Get at least three quotes, read the exclusions in full once, and know exactly what you bought.
 
@@ -84,7 +84,7 @@ Keep a capital reserve, which serves this purpose among others.
 
 None of this is a reason to avoid Bali. People have built and owned property here for generations and the overwhelming majority of years pass without incident.
 
-It is a reason to know what you are exposed to, to insure deliberately rather than by default, and to underwrite an investment that can survive a bad year rather than one that only works if every year is good.
+It's a reason to know what you're exposed to, to insure deliberately, not by default, and to underwrite an investment that can survive a bad year, not one that only works if every year is good.
 
 ## Common questions
 
@@ -95,7 +95,7 @@ Yes. Indonesia sits on the Ring of Fire and Bali is seismically active. The 2018
 The 2017 to 2019 eruption sequence closed Ngurah Rai airport repeatedly, which collapsed occupancy island-wide regardless of how far a property sat from the volcano.
 
 ### Is earthquake damage covered by Bali insurance?
-Frequently excluded, offered as a priced extension, or subject to a large deductible. Read the exclusions rather than the policy summary.
+Frequently excluded, offered as a priced extension, or subject to a large deductible. Read the exclusions, not the policy summary.
 
 ### Where is volcanic risk highest in Bali?
 Karangasem and the eastern foothills near Mount Agung, where hazard zones are mapped and building within them is restricted.

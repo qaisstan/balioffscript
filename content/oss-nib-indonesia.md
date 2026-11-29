@@ -10,7 +10,7 @@ applies: Anyone forming or buying a PT PMA
 verified: 2026-09-21
 ---
 
-OSS — *Online Single Submission* — is Indonesia's integrated business licensing platform. The **NIB**, *Nomor Induk Berusaha*, is the business identity number it issues, and it functions as your company's registration, import identity and, depending on risk level, part of its operating licence.
+OSS (*Online Single Submission*) is Indonesia's integrated business licensing platform. The **NIB**, *Nomor Induk Berusaha*, is the business identity number it issues, and it functions as your company's registration, import identity and, depending on risk level, part of its operating licence.
 
 ## How the system works
 
@@ -22,25 +22,25 @@ Indonesia operates **risk-based licensing**. What you need to trade depends on t
 
 **High risk.** The NIB plus a full licence, with prior verification and often physical inspection.
 
-Accommodation and food and beverage activities generally sit above low risk, which means an NIB by itself is not enough to operate a villa rental or a restaurant.
+Accommodation and food and beverage activities generally sit above low risk, which means an NIB by itself isn't enough to operate a villa rental or a restaurant.
 
 ## KBLI is the whole job
 
-Every activity has a **KBLI** code — the Indonesian standard classification of business fields, updated to **KBLI 2025 under BPS 7/2025**.
+Every activity has a **KBLI** code: the Indonesian standard classification of business fields, updated to **KBLI 2025 under BPS 7/2025**.
 
 Your company registers specific KBLI codes, and those codes determine what it may lawfully do, what licences it needs, what minimum capital applies, and crucially **whether foreign ownership is permitted at all and at what percentage**.
 
-Get the code wrong and the company either cannot do what you intended, or is doing it without proper authorisation. Neither is discovered at formation. Both surface later, usually at a licence renewal, a tax audit or a sale.
+Get the code wrong and the company either can't do what you intended, or is doing it without proper authorisation. Neither is discovered at formation. Both surface later, usually at a licence renewal, a tax audit or a sale.
 
-This is the single most consequential decision in forming a PT PMA, and it is routinely delegated to whoever is handling the incorporation without the owner understanding what was chosen.
+This is the single most consequential decision in forming a PT PMA, and it's routinely delegated to whoever is handling the incorporation without the owner understanding what was chosen.
 
 ## The July 2026 change
 
 **Bali closed new foreign-owned villa and homestay registration to PMA companies with effect from 22 July 2026.**
 
-If your plan involves a PT PMA operating short-let accommodation, the classification has to be confirmed currently available before the structure means anything. A company holding a property it cannot lawfully operate carries the full compliance cost with none of the commercial benefit.
+If your plan involves a PT PMA operating short-let accommodation, the classification has to be confirmed currently available before the structure means anything. A company holding a property it can't lawfully operate carries the full compliance cost with none of the commercial benefit.
 
-Ask this question first, in writing, from someone who will still be around when the answer matters. Do not accept "it can be arranged".
+Ask this question first, in writing, from someone who will still be around when the answer matters. Don't accept "it can be arranged".
 
 ## What you need to get an NIB
 
@@ -48,25 +48,25 @@ The company must exist first: deed of establishment before a notary, approval fr
 
 Then OSS registration requires the company documents, the NPWP, the registered address, shareholder and director details, the chosen KBLI codes and the declared investment value.
 
-A **PT PMA** — a foreign investment company — carries a minimum investment value threshold that applies per KBLI code per location, and paid-up capital requirements. These are substantial and they are checked. Budget for them properly rather than treating them as a formality.
+A **PT PMA**, a foreign investment company, carries a minimum investment value threshold that applies per KBLI code per location, and paid-up capital requirements. These are substantial and they're checked. Budget for them properly instead of treating them as a formality.
 
 ## The registered address problem
 
-OSS requires a registered address that is zoned for the activity. An address in a residential zone will not support a commercial registration.
+OSS requires a registered address that is zoned for the activity. An address in a residential zone won't support a commercial registration.
 
-A **virtual office** solves this for many service activities and is widely used. It does not solve it for activities requiring physical premises, which includes accommodation. A villa rental business needs the actual property to be appropriately zoned, and no office arrangement substitutes for that.
+A **virtual office** solves this for many service activities and is widely used. It doesn't solve it for activities requiring physical premises, which includes accommodation. A villa rental business needs the actual property to be appropriately zoned, and no office arrangement substitutes for that.
 
 ## After the NIB
 
 Registration is the start of an ongoing obligation, not the end of a process.
 
-**LKPM**, the investment activity report, is filed quarterly by PMA companies and it is genuinely enforced. Missed filings accumulate and affect standing.
+**LKPM**, the investment activity report, is filed quarterly by PMA companies and it's really enforced. Missed filings accumulate and affect standing.
 
 **Monthly and annual tax filings** continue whether or not the company trades.
 
 **Licence renewals and standard certificates** have their own cycles.
 
-**Changes** — new activity, new address, new shareholder, new director — all have to be reflected in OSS. A company whose OSS record does not match reality has a problem waiting.
+**Changes** (new activity, new address, new shareholder, new director) all have to be reflected in OSS. A company whose OSS record doesn't match reality has a problem waiting.
 
 ## If you are buying an existing PT PMA
 

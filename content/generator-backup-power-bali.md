@@ -10,7 +10,7 @@ applies: Owners of rental villas and anyone building outside serviced areas
 verified: 2026-09-21
 ---
 
-PLN supply in Bali is generally reliable and it is not continuous. How much that matters depends entirely on whether there are paying guests in the property when it fails.
+PLN supply in Bali is generally reliable and it isn't continuous. How much that matters depends entirely on whether there are paying guests in the property when it fails.
 
 ## How often it happens
 
@@ -20,7 +20,7 @@ Varies by area. The developed south is better served than emerging corridors, th
 
 **Planned maintenance** also causes outages, sometimes with notice and sometimes without.
 
-Ask the previous owner, the manager and the neighbours about the specific property's history. This is not something you can research generally — it is street-level information.
+Ask the previous owner, the manager and the neighbours about the specific property's history. This isn't something you can research generally. It's street-level information.
 
 ## Why it matters for a rental
 
@@ -32,11 +32,11 @@ For a property whose quiet months are filled by remote workers, a power cut is a
 
 ## The options
 
-**A generator.** Diesel or petrol, sized to run essentials or the whole property. Reliable, proven, and it needs fuel, servicing, somewhere to sit and somewhere the noise does not reach guests or neighbours.
+**A generator.** Diesel or petrol, sized to run essentials or the whole property. Reliable, proven, and it needs fuel, servicing, somewhere to sit and somewhere the noise doesn't reach guests or neighbours.
 
 **Automatic transfer switch** is what makes a generator useful rather than theoretical. Without it, somebody has to be present to start it, which at 2am is nobody.
 
-**Battery backup.** Silent, instant, no fuel, no emissions. Expensive per kilowatt-hour of capacity and finite in how long it runs. Excellent for essentials — lighting, internet, fridge, water pump and one aircon unit — for a few hours.
+**Battery backup.** Silent, instant, no fuel, no emissions. Expensive per kilowatt-hour of capacity and finite in how long it runs. Excellent for essentials (lighting, internet, fridge, water pump and one aircon unit) for a few hours.
 
 **Solar plus battery.** Where you already have solar, adding storage makes surplus useful and provides outage cover. Note that Indonesia's rooftop solar export arrangements have been constrained, so systems sized above daytime load need storage to be worthwhile at all.
 
@@ -58,9 +58,9 @@ A backup system covering essentials for four to six hours handles the overwhelmi
 
 Before considering backup at all, check your **PLN connection capacity**.
 
-A villa whose supply trips under its own load in peak season has a sizing problem rather than an outage problem, and no generator fixes an undersized connection — it just means you are running a generator because your own aircon overloaded the supply.
+A villa whose supply trips under its own load in peak season has a sizing problem, not an outage problem, and no generator fixes an undersized connection: it just means you are running a generator because your own aircon overloaded the supply.
 
-Establish the contracted capacity, compare it against what the property actually runs, and upgrade if it is short. That is usually the first fix, not the backup system.
+Establish the contracted capacity, compare it against what the property actually runs, and upgrade if it's short. That's usually the first fix, not the backup system.
 
 ## Where backup is genuinely necessary
 
@@ -80,9 +80,9 @@ Even there, a UPS on the internet and a few battery-backed lights costs very lit
 
 ## Practical points
 
-**Site the generator** where noise does not reach bedrooms, the pool deck or the neighbours. Generator noise in a residential Bali street is a community issue as well as a guest one.
+**Site the generator** where noise doesn't reach bedrooms, the pool deck or the neighbours. Generator noise in a residential Bali street is a community issue as well as a guest one.
 
-**Service it and run it** periodically. A generator that has not run in eight months does not start when you need it.
+**Service it and run it** periodically. A generator that hasn't run in eight months doesn't start when you need it.
 
 **Keep fuel**, safely stored, and make sure your manager knows the routine.
 
@@ -100,7 +100,7 @@ Any property in a less well-served area, or marketing to remote workers, benefit
 Internet, lighting, water pump, fridge and one or two bedroom aircon units for four to six hours. The pool pump and water heating can wait.
 
 ### Why does my villa power trip when it is full?
-Usually an undersized PLN connection rather than an outage. Check the contracted capacity against what the property runs and upgrade before considering backup.
+Usually an undersized PLN connection, not an outage. Check the contracted capacity against what the property runs and upgrade before considering backup.
 
 ### Where should a generator be placed?
-Where noise does not reach bedrooms, the pool deck or neighbours, with an automatic transfer switch so it starts without someone being present.
+Where noise doesn't reach bedrooms, the pool deck or neighbours, with an automatic transfer switch so it starts without someone being present.

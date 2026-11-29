@@ -10,13 +10,13 @@ applies: Anyone planning to ride in Bali
 verified: 2026-09-25
 ---
 
-Renting a scooter here takes about four minutes. Doing it in a way that does not cost you later takes a little longer.
+Renting a scooter here takes about four minutes. Doing it in a way that doesn't cost you later takes a little longer.
 
 ## What it costs
 
 - **Daily:** roughly 70,000 to 100,000 rupiah for a 110 to 125cc automatic.
 - **Monthly:** roughly 900,000 to 1,500,000 rupiah, often including delivery to your villa.
-- **Bigger bikes:** 150cc scooters and above cost more and are worth it only if you are riding long distances or carrying two adults up hills.
+- **Bigger bikes:** 150cc scooters and above cost more and are worth it only if you're riding long distances or carrying two adults up hills.
 - **Fuel:** a few tens of thousands of rupiah fills the tank. Roadside stalls sell it in bottles, petrol stations are cheaper and cleaner.
 
 ## The licence question, answered properly
@@ -27,7 +27,7 @@ Two consequences follow.
 
 **Police checks.** Random checks happen, more often in tourist areas, and an unlicensed rider is fined on the spot.
 
-**Insurance.** This is the one that matters. Travel policies almost universally exclude motorcycle claims where the rider was not licensed for the machine, and many also exclude riding without a helmet. A hospital transfer and treatment after a serious scooter accident in Bali runs into tens of thousands of dollars, and medical evacuation home is more. People discover this from a hospital bed.
+**Insurance.** This is the one that matters. Travel policies almost universally exclude motorcycle claims where the rider wasn't licensed for the machine, and many also exclude riding without a helmet. A hospital transfer and treatment after a serious scooter accident in Bali runs into tens of thousands of dollars, and medical evacuation home is more. People discover this from a hospital bed.
 
 ## What to check before you ride away
 
@@ -40,11 +40,11 @@ Two consequences follow.
 
 ## The passport question
 
-Some rental shops ask to keep your passport as a deposit. **Do not hand it over.** Offer a cash deposit or a photocopy instead. A shop that insists on holding your passport is a shop that has leverage over you in any dispute, and there are hundreds of others.
+Some rental shops ask to keep your passport as a deposit. **Don't hand it over.** Offer a cash deposit or a photocopy instead. A shop that insists on holding your passport is a shop that has leverage over you in any dispute, and there are hundreds of others.
 
 ## Helmets
 
-The one supplied is usually adequate and rarely good. If you are here for a month, buy one for a few hundred thousand rupiah. Fasten the strap; an unfastened helmet does nothing and is also what police stop you for.
+The one supplied is usually adequate and rarely good. If you're here for a month, buy one for a few hundred thousand rupiah. Fasten the strap; an unfastened helmet does nothing and is also what police stop you for.
 
 ## Riding here, honestly
 
@@ -61,20 +61,20 @@ The specific hazards are consistent:
 
 ## Where not to ride
 
-If you are new to it, avoid the Kuta and Seminyak main roads, the Ubud centre one-way system, and the coastal run at sunset. Learn in the quiet lanes inland from Canggu or in Sanur, which is flat, wide and calm.
+If you're new to it, avoid the Kuta and Seminyak main roads, the Ubud centre one-way system, and the coastal run at sunset. Learn in the quiet lanes inland from Canggu or in Sanur, which is flat, wide and calm.
 
 ## What to wear
 
-Cover your legs and feet at minimum. Shorts and flip-flops are what turn a slow fall into a month of dressings. Long trousers and trainers are unglamorous and they are what the residents wear when they are riding any distance.
+Cover your legs and feet at minimum. Shorts and flip-flops are what turn a slow fall into a month of dressings. Long trousers and trainers are unglamorous and they're what the residents wear when they're riding any distance.
 
 ## If you have an accident
 
-Stop, move off the road, and take photographs. Call your insurer before treatment if you can. BIMC and Siloam are the international-standard clinics in the south and they are used to handling insurer paperwork. Keep every receipt.
+Stop, move off the road, and take photographs. Call your insurer before treatment if you can. BIMC and Siloam are the international-standard clinics in the south and they're used to handling insurer paperwork. Keep every receipt.
 
 ## Common questions
 
 ### Do I need a licence to rent a scooter in Bali?
-To ride legally, yes: an international driving permit with the motorcycle category plus your home licence. Rental shops often do not ask. Police and insurers do.
+To ride legally, yes: an international driving permit with the motorcycle category plus your home licence. Rental shops often don't ask. Police and insurers do.
 
 ### How much does it cost to rent a scooter in Bali for a month?
 Roughly 900,000 to 1,500,000 rupiah, usually with free delivery and collection.

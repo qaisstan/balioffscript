@@ -16,15 +16,15 @@ Almost everyone rents here before they buy, and the rental market tells you more
 
 **One-bedroom villas** start from around **IDR 17,500,000 a month in Canggu**, and around **IDR 15,600,000 in Seminyak**.
 
-**Two-bedroom villas** run roughly **IDR 15 to 45 million a month**. That spread is not a mistake. Location, pool, condition, furnishing and how well you negotiate all move it substantially.
+**Two-bedroom villas** run roughly **IDR 15 to 45 million a month**. That spread isn't a mistake. Location, pool, condition, furnishing and how well you negotiate all move it substantially.
 
-Within Canggu, **Berawa and Batu Bolong** carry a premium over nearly everywhere else. Central Ubud is not the bargain people expect, though prices drop quickly on the outskirts. **Sanur is consistently cheaper** than Canggu for equivalent space, which is one of the reasons families cluster there.
+Within Canggu, **Berawa and Batu Bolong** carry a premium over nearly everywhere else. Central Ubud isn't the bargain people expect, though prices drop quickly on the outskirts. **Sanur is consistently cheaper** than Canggu for equivalent space, which is one of the reasons families cluster there.
 
 ## The thing nobody warns you about
 
 **Annual contracts are usually paid in full, up front.**
 
-This is the single biggest gap between the budget people plan and the reality they meet. You do not pay monthly as you would at home. A landlord quoting an attractive annual rate commonly wants all twelve months in one transfer before handing over keys.
+This is the single biggest gap between the budget people plan and the reality they meet. You don't pay monthly as you would at home. A landlord quoting an attractive annual rate commonly wants all twelve months in one transfer before handing over keys.
 
 Monthly rentals exist and are far more flexible, but you pay a real premium for that flexibility. Most long-term listings want a **minimum of one to three months**, and many want six or twelve paid at once.
 
@@ -44,12 +44,12 @@ The sensible pattern is monthly for your first stretch while you work out where 
 ## What to check before you sign
 
 - **Is electricity included?** Usually not. Air conditioning across several bedrooms is a genuine monthly cost.
-- **Who maintains the pool and garden?** If it is you, that is a staffing cost nobody quoted.
+- **Who maintains the pool and garden?** If it's you, that's a staffing cost nobody quoted.
 - **Is there a written contract?** A one-page note is common here and protects you very little.
 - **What happens if you leave early?** On an annual prepayment, frequently nothing good. Get the exit terms in writing.
 - **Water supply.** Ask where it comes from and whether it holds up in dry season.
-- **Internet.** The villa's connection is not the area's connection. Test it before committing to anything long.
-- **Flooding.** Ask what the street does in February. You will not see it during a dry-season viewing.
+- **Internet.** The villa's connection isn't the area's connection. Test it before committing to anything long.
+- **Flooding.** Ask what the street does in February. You won't see it during a dry-season viewing.
 
 ## Why this matters if you plan to buy
 

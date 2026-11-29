@@ -16,23 +16,23 @@ Japan is the most open major property market in Asia for foreigners, and compari
 
 **Full freehold ownership of land and buildings, by anyone, regardless of nationality or residency.** No quota, no minimum value, no approval, no company structure required. You can buy a house in Japan on a tourist visa and own it outright forever.
 
-There is no equivalent anywhere in Southeast Asia. It makes Japan structurally the strongest ownership position available to a foreign buyer in the region by a very large margin.
+There's no equivalent anywhere in Southeast Asia. It makes Japan structurally the strongest ownership position available to a foreign buyer in the region by a very large margin.
 
 ## Why the rules are that open
 
-Japan has a shrinking, ageing population and an enormous stock of housing. The *akiya* problem — millions of abandoned homes, concentrated in rural areas — is a genuine policy concern.
+Japan has a shrinking, ageing population and an enormous stock of housing. The *akiya* problem (millions of abandoned homes, concentrated in rural areas) is a genuine policy concern.
 
 A country with too much housing and too few people has no reason to restrict foreign buyers. A country with scarce land, a growing tourism economy and strong cultural attachment to land, which describes Indonesia, has every reason to.
 
-That asymmetry explains the entire difference and it is not going to reverse.
+That asymmetry explains the entire difference and it isn't going to reverse.
 
 ## What that means for the asset
 
 **Japanese buildings depreciate.** Wooden houses are commonly treated as having a useful life of around twenty-two years for tax purposes, and market behaviour broadly follows. Outside central Tokyo, Osaka and a few other markets, a house is a depreciating asset sitting on land that may or may not appreciate.
 
-This is the opposite of the Anglo-Australian instinct that a house appreciates. In much of Japan it does not, and the land is where any value sits.
+This is the opposite of the Anglo-Australian instinct that a house appreciates. In much of Japan it doesn't, and the land is where any value sits.
 
-**Bali is the reverse.** The land appreciates strongly and you cannot own it. The building depreciates and you can, for a term.
+**Bali is the reverse.** The land appreciates strongly and you can't own it. The building depreciates and you can, for a term.
 
 ## Yield
 
@@ -46,7 +46,7 @@ Bali wins on income. Japan wins on certainty of tenure.
 
 ## Costs and friction
 
-Japan has meaningful acquisition costs — acquisition tax, registration tax, stamp duty and agency fees — plus annual fixed asset tax and city planning tax. Total acquisition friction is commonly quoted around six to eight percent.
+Japan has meaningful acquisition costs (acquisition tax, registration tax, stamp duty and agency fees) plus annual fixed asset tax and city planning tax. Total acquisition friction is commonly quoted around six to eight percent.
 
 Bali's titled transfer friction is roughly seven percent including BPHTB, and a leasehold avoids the BPHTB element entirely.
 
@@ -60,7 +60,7 @@ Bali requires active involvement, a manager you trust and a quarterly review, an
 
 ## Residency
 
-Owning property in Japan confers no residency rights at all. There is no property-linked visa.
+Owning property in Japan confers no residency rights at all. There's no property-linked visa.
 
 Indonesia has second home and golden visa routes, newer and with administrative practice still settling, but they exist.
 
@@ -68,7 +68,7 @@ Indonesia has second home and golden visa routes, newer and with administrative 
 
 **Japan** if you want permanent, registered, unrestricted ownership in a stable legal system with reliable management, and you accept low yields and a depreciating building.
 
-**Bali** if you want income and use from a property in a place you want to be, and you accept a term rather than a title.
+**Bali** if you want income and use from a property in a place you want to be, and you accept a term, not a title.
 
 The clearest way to put it: Japan sells you certainty and Bali sells you yield. Very few buyers want both enough to split the difference, and the ones who try usually end up with neither.
 

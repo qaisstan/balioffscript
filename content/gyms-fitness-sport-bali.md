@@ -14,7 +14,7 @@ Bali has a fitness infrastructure out of proportion to its size, and for a meani
 
 ## Where it is
 
-**Canggu** has the densest concentration — large commercial gyms, CrossFit boxes, functional training, boxing and Muay Thai, pilates and reformer studios, and a very large yoga offering.
+**Canggu** has the densest concentration: large commercial gyms, CrossFit boxes, functional training, boxing and Muay Thai, pilates and reformer studios, and a very large yoga offering.
 
 **Seminyak and Kerobokan** have established gyms and studios serving a residential population.
 
@@ -28,7 +28,7 @@ Bali has a fitness infrastructure out of proportion to its size, and for a meani
 
 Inexpensive by Western standards. Monthly gym memberships, class packs and personal training all cost a fraction of Australian, European or North American equivalents.
 
-**Personal training** in particular is affordable here in a way it is not at home, which changes what is realistic for a lot of people.
+**Personal training** in particular is affordable here in a way it isn't at home, which changes what is realistic for a lot of people.
 
 **Drop-in classes** are widely available, which suits a transient population.
 
@@ -44,9 +44,9 @@ Inexpensive by Western standards. Monthly gym memberships, class packs and perso
 
 **Running**, which is hard in the south because of heat, traffic and the absence of footpaths. People run early, on the beach, or on a treadmill.
 
-**Cycling**, which is genuinely dangerous on main roads and excellent in the interior and the highlands.
+**Cycling**, which is really dangerous on main roads and excellent in the interior and the highlands.
 
-**Swimming**, with limited lap pool options — a real gap and one of the few things Bali does not serve well.
+**Swimming**, with limited lap pool options: a real gap and one of the few things Bali doesn't serve well.
 
 **Diving**, off Tulamben, Menjangan, Amed and the Nusa islands.
 
@@ -58,32 +58,32 @@ Inexpensive by Western standards. Monthly gym memberships, class packs and perso
 
 This is the commercially relevant part.
 
-**Fitness infrastructure is part of why people stay long-term**, and long-stay guests fill February, March and November — the months that decide your annual occupancy, because peak fills itself.
+**Fitness infrastructure is part of why people stay long-term**, and long-stay guests fill February, March and November: the months that decide your annual occupancy, because peak fills itself.
 
 A guest choosing between areas for a two-month stay is choosing on whether they can train, work and eat within reach. **Coworking, a gym and walkable food is the selection criteria**, not pool size.
 
-That is a large part of why Canggu, Pererenan and Ubud hold occupancy through the quiet months and why areas without that infrastructure do not.
+That's a large part of why Canggu, Pererenan and Ubud hold occupancy through the quiet months and why areas without that infrastructure don't.
 
-**For a villa in those areas**, mentioning proximity to specific gyms and studios in the listing is more useful than another adjective, because it is what that guest is actually searching on.
+**For a villa in those areas**, mentioning proximity to specific gyms and studios in the listing is more useful than another adjective, because it's what that guest is actually searching on.
 
-**A home gym** in a larger villa is a genuine differentiator for long stays and costs very little — a rack, weights and a mat in a covered outdoor area.
+**A home gym** in a larger villa is a genuine differentiator for long stays and costs very little: a rack, weights and a mat in a covered outdoor area.
 
 **Board storage and a rinse area** near a break, which almost no villa provides and surf guests value.
 
 ## The practical limits
 
-**Heat.** Training outdoors in the middle of the day is not sensible most of the year. Early morning and evening.
+**Heat.** Training outdoors in the middle of the day isn't sensible most of the year. Early morning and evening.
 
 **Air quality** in the congested southern areas is worse than the coast.
 
-**Road danger.** Cycling and running on main roads is genuinely hazardous, and Bali's road injury rate is high with foreign visitors disproportionately represented.
+**Road danger.** Cycling and running on main roads is really hazardous, and Bali's road injury rate is high with foreign visitors disproportionately represented.
 
-**Injury.** Check your insurance covers the activity. Many policies exclude or limit adventure sports, and diving frequently requires a specific extension. Motorcycle exclusions catch people who were riding to the gym rather than doing anything adventurous.
+**Injury.** Check your insurance covers the activity. Many policies exclude or limit adventure sports, and diving frequently requires a specific extension. Motorcycle exclusions catch people who were riding to the gym instead of doing anything adventurous.
 
 ## Common questions
 
 ### Are there good gyms in Bali?
-Yes, with the densest concentration in Canggu — commercial gyms, CrossFit, boxing and Muay Thai, pilates and a very large yoga offering — and established options in Seminyak, Ubud, Sanur and the Bukit.
+Yes, with the densest concentration in Canggu (commercial gyms, CrossFit, boxing and Muay Thai, pilates and a very large yoga offering) and established options in Seminyak, Ubud, Sanur and the Bukit.
 
 ### How much does a gym cost in Bali?
 A fraction of Western prices, with memberships, class packs and personal training all inexpensive by Australian, European or North American standards.
@@ -95,4 +95,4 @@ Substantially in long-stay areas. Guests choosing where to spend two months sele
 Not on main roads, where traffic is heavy and road injury rates are high. People run early, on the beach or on treadmills, and cycle in the interior and highlands.
 
 ### Does insurance cover sport injuries in Bali?
-Many policies exclude or limit adventure activities, diving frequently needs an extension, and motorcycle exclusions catch people riding to a gym rather than doing anything unusual.
+Many policies exclude or limit adventure activities, diving frequently needs an extension, and motorcycle exclusions catch people riding to a gym instead of doing anything unusual.

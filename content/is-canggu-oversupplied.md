@@ -14,7 +14,7 @@ The honest answer is that Canggu is oversupplied with a particular kind of villa
 
 ## What has happened
 
-A very large volume of villa stock has been added across Canggu — Berawa, Batu Bolong, Echo Beach, and north into Pererenan — over roughly four years.
+A very large volume of villa stock has been added across Canggu (Berawa, Batu Bolong, Echo Beach, and north into Pererenan) over roughly four years.
 
 Much of it is similar: two and three bedroom units, similar layouts, similar finishes, similar pools, built to a similar specification by developers targeting the same buyer with the same yield projection.
 
@@ -22,11 +22,11 @@ The result is a market where a guest searching for a three-bedroom villa with a 
 
 ## What the evidence actually shows
 
-**Occupancy in Berawa and Batu Bolong remains strong.** The demand has grown too — nomads, Australians, Europeans, surf travellers and families — and Canggu's guest mix is the broadest in Bali, which is why its occupancy is the steadiest.
+**Occupancy in Berawa and Batu Bolong remains strong.** The demand has grown too (nomads, Australians, Europeans, surf travellers and families) and Canggu's guest mix is the broadest in Bali, which is why its occupancy is the steadiest.
 
 **But the average has diverged from the top.** Five years ago a decent villa in a good Canggu street filled itself. Now a decent villa competes with fifty similar ones, and the ones that fill are the ones with better photography, sharper pricing, faster response times and higher review scores.
 
-The gap between a well-run property and an averagely-run one in the same street has widened substantially. That is what oversupply looks like in practice: not empty villas everywhere, but a market where being adequate is no longer enough.
+The gap between a well-run property and an averagely-run one in the same street has widened substantially. That's what oversupply looks like in practice: not empty villas everywhere, but a market where being adequate is no longer enough.
 
 ## What is genuinely scarce
 
@@ -42,7 +42,7 @@ The gap between a well-run property and an averagely-run one in the same street 
 
 ## What this means for a buyer
 
-**Do not buy the generic product.** A standard three-bedroom in a complex of similar units, bought on a projection, is exactly what the market has too much of.
+**Don't buy the generic product.** A standard three-bedroom in a complex of similar units, bought on a projection, is exactly what the market has too much of.
 
 **Buy what is scarce**, or build it. Walkability, view, plot size, design, term.
 
@@ -62,23 +62,23 @@ Your competition got better and more numerous. Three things respond to that.
 
 ## Where the corridor is going
 
-The development wave has moved north — Pererenan, Cemagi, Seseh, and into Tabanan — because that is where land is available and cheaper.
+The development wave has moved north (Pererenan, Cemagi, Seseh, and into Tabanan) because that's where land is available and cheaper.
 
 That relieves some pressure on Canggu and creates the same dynamic one corridor up in a few years. It also means buyers optimising for return at mid-range budgets are increasingly better served north of Canggu, where the same money buys ten more years of term.
 
 ## Common questions
 
 ### Is Canggu oversupplied with villas?
-It is oversupplied with generic two and three bedroom villas, and not oversupplied with walkable, large, well-designed or view properties. Occupancy overall remains strong.
+It's oversupplied with generic two and three bedroom villas, and not oversupplied with walkable, large, well-designed or view properties. Occupancy overall remains strong.
 
 ### Is Canggu still a good place to invest?
-For a property that is scarce in some respect — walkability, view, size, design, a long term — yes. For a standard unit bought on a projection, it is the most competitive segment in Bali.
+For a property that is scarce in some respect (walkability, view, size, design, a long term) yes. For a standard unit bought on a projection, it's the most competitive segment in Bali.
 
 ### What occupancy should I expect in Canggu?
 Seventy to eighty percent for a well-run smaller property, sixty to seventy for larger ones, and fifty to sixty for an average property with average management.
 
 ### Why do some Canggu villas struggle?
-Because being adequate no longer differentiates. Photography, pricing discipline, response times and review scores now separate the properties that fill from the ones that do not.
+Because being adequate no longer differentiates. Photography, pricing discipline, response times and review scores now separate the properties that fill from the ones that don't.
 
 ### Should I buy in Canggu or further north?
 At mid-range budgets, further north usually. The same money buys around ten more years of lease term, which outweighs the occupancy premium.

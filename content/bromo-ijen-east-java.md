@@ -16,11 +16,11 @@ East Java holds the two most photographed volcanic landscapes in Indonesia, and 
 
 **The blue fire** is the draw: sulphuric gases igniting as they escape the vents, visible only in darkness, which is why treks start around 1am.
 
-**The walk** is about three kilometres up to the crater rim, taking 90 minutes to two hours, then a steep descent into the crater to see the flames. Gas masks are supplied by guides and you need them: the sulphur gusts are genuinely unpleasant and occasionally dangerous.
+**The walk** is about three kilometres up to the crater rim, taking 90 minutes to two hours, then a steep descent into the crater to see the flames. Gas masks are supplied by guides and you need them: the sulphur gusts are really unpleasant and occasionally dangerous.
 
 **At sunrise**, the crater reveals a turquoise acid lake, the largest of its kind in the world.
 
-**The miners.** Men carry 70 to 90-kilogram baskets of sulphur up out of the crater and down the mountain, several times a day, for a few dollars a load. It is one of the hardest jobs on earth, it happens while you take photographs, and it changes how the visit feels.
+**The miners.** Men carry 70 to 90-kilogram baskets of sulphur up out of the crater and down the mountain, several times a day, for a few dollars a load. It's one of the hardest jobs on earth, it happens while you take photographs, and it changes how the visit feels.
 
 **Ijen closes** periodically for volcanic activity and gas levels. Check before you commit to dates.
 
@@ -28,11 +28,11 @@ East Java holds the two most photographed volcanic landscapes in Indonesia, and 
 
 A volcano inside a caldera inside a larger volcanic complex, surrounded by the Sea of Sand.
 
-**The standard trip:** a 3am jeep to a viewpoint on the caldera rim — Penanjakan or the King Kong hill — for sunrise over Bromo with Semeru smoking behind it. Then a drive across the sand and a walk up the steps to Bromo's own crater rim.
+**The standard trip:** a 3am jeep to a viewpoint on the caldera rim, Penanjakan or the King Kong hill, for sunrise over Bromo with Semeru smoking behind it. Then a drive across the sand and a walk up the steps to Bromo's own crater rim.
 
-**It is cold** at 2,700 metres before dawn. Bring proper layers; this is not Bali temperatures.
+**It's cold** at 2,700 metres before dawn. Bring proper layers; this isn't Bali temperatures.
 
-**It is busy.** The main viewpoints hold hundreds of people at sunrise in peak season. The alternative viewpoints are quieter.
+**It's busy.** The main viewpoints hold hundreds of people at sunrise in peak season. The alternative viewpoints are quieter.
 
 ## Doing the loop from Bali
 
@@ -57,9 +57,9 @@ Fly Bali to **Surabaya** or **Banyuwangi** and start from there, which removes s
 
 ## Practical notes
 
-**It is cold.** Both sites are high and both are visited before dawn. A fleece, a windproof layer, a hat and gloves.
+**It's cold.** Both sites are high and both are visited before dawn. A fleece, a windproof layer, a hat and gloves.
 
-**Masks.** Take the one your guide gives you at Ijen seriously, and leave if you are told to.
+**Masks.** Take the one your guide gives you at Ijen seriously, and leave if you're told to.
 
 **Fitness.** Ijen is a real hike. Bromo is a short walk with a lot of steps.
 

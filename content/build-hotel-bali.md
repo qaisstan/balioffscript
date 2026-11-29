@@ -10,7 +10,7 @@ applies: Investors planning a hotel or boutique resort in Bali
 verified: 2026-11-15
 ---
 
-A small boutique hotel in Bali is a dream for many investors. It is also where the rules are strictest, because the province is trying to slow down new accommodation in parts of the island.
+A small boutique hotel in Bali is a dream for many investors. It's also where the rules are strictest, because the province is trying to slow down new accommodation in parts of the island.
 
 ## Hotel, villa or guesthouse: the code matters
 
@@ -45,7 +45,7 @@ Through a PT PMA with an accommodation code open to foreign companies, on land h
 No. Only in zones that allow tourism accommodation, never on agricultural land, and with restrictions in six regencies since 2025.
 
 ### What is the difference between a hotel and a villa licence?
-They are different business codes with different rules on classification, size and foreign ownership. Choose the code first, then the land.
+They're different business codes with different rules on classification, size and foreign ownership. Choose the code first, then the land.
 
 ### How long does it take to open a hotel in Bali?
 Usually years, from land checks and permits through construction and classification to opening.

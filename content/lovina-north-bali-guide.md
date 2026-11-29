@@ -10,13 +10,13 @@ applies: Anyone exploring beyond the south
 verified: 2026-09-25
 ---
 
-North Bali faces the Java Sea rather than the Indian Ocean, which changes everything: no swell, no rips, calm flat water and black volcanic sand. It is three to four hours from the airport, which is why almost nobody goes.
+North Bali faces the Java Sea, not the Indian Ocean, which changes everything: no swell, no rips, calm flat water and black volcanic sand. It's three to four hours from the airport, which is why almost nobody goes.
 
 ## Lovina
 
 A string of villages along the coast west of Singaraja, with a quiet beachfront, a low-key restaurant strip and prices that belong to a different decade.
 
-**The dolphin boats** are the famous activity: outriggers leaving at dawn to find pods offshore. It is genuinely lovely when the fleet is small and uncomfortable when twenty boats chase one pod. If you go, choose an operator that keeps distance, and go on a weekday.
+**The dolphin boats** are the famous activity: outriggers leaving at dawn to find pods offshore. It's really lovely when the fleet is small and uncomfortable when twenty boats chase one pod. If you go, choose an operator that keeps distance, and go on a weekday.
 
 **The beach** is black sand, calm and shallow, with no surf. Fine for swimming, not a postcard.
 
@@ -28,7 +28,7 @@ A string of villages along the coast west of Singaraja, with a quiet beachfront,
 
 **Brahmavihara-Arama**, a Buddhist monastery above Banjar with a miniature Borobudur and views over the coast.
 
-**Gitgit, Sekumpul and Aling-Aling waterfalls**, in the hills behind. Sekumpul is generally rated the most spectacular in Bali and the descent is genuinely steep.
+**Gitgit, Sekumpul and Aling-Aling waterfalls**, in the hills behind. Sekumpul is generally rated the most spectacular in Bali and the descent is really steep.
 
 **Air Sanih**, natural spring-fed pools by the sea east of Singaraja.
 
@@ -69,7 +69,7 @@ Lovina for budget and dolphin boats. **Pemuteran** for diving, quiet and the bes
 
 ## Who it suits
 
-Divers and snorkellers heading for Menjangan, anyone doing a full island loop, travellers who want quiet and low prices, and families who want calm water without resort prices. It does not suit a short trip: the drive is too long to justify fewer than two nights.
+Divers and snorkellers heading for Menjangan, anyone doing a full island loop, travellers who want quiet and low prices, and families who want calm water without resort prices. It doesn't suit a short trip: the drive is too long to justify fewer than two nights.
 
 ## Common questions
 
@@ -77,7 +77,7 @@ Divers and snorkellers heading for Menjangan, anyone doing a full island loop, t
 As part of a longer loop, yes: calm water, low prices and the waterfalls and hot springs behind it. As a standalone destination from the south, the drive is hard to justify.
 
 ### Are the Lovina dolphin tours ethical?
-It depends entirely on the operator and the crowd. Boats that keep distance and go on quiet days are fine; a fleet chasing one pod is not.
+It depends entirely on the operator and the crowd. Boats that keep distance and go on quiet days are fine; a fleet chasing one pod isn't.
 
 ### Where is the best snorkelling in Bali?
 Menjangan Island in the northwest, inside West Bali National Park, with Pemuteran's house reef a close second.
@@ -86,4 +86,4 @@ Menjangan Island in the northwest, inside West Bali National Park, with Pemutera
 Two and a half to three hours over the mountains via Bedugul, with waterfall stops available on the way.
 
 ### Is north Bali good for swimming?
-Yes. It faces the Java Sea, so there is no surf and no rip currents, and the water is calm and shallow.
+Yes. It faces the Java Sea, so there's no surf and no rip currents, and the water is calm and shallow.

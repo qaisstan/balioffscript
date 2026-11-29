@@ -10,7 +10,7 @@ applies: Anyone with income or property in two countries
 verified: 2026-09-21
 ---
 
-Indonesia has tax treaties with most countries foreign buyers come from. They allocate taxing rights between two countries. They do not make income invisible, and they are not automatic.
+Indonesia has tax treaties with most countries foreign buyers come from. They allocate taxing rights between two countries. They don't make income invisible, and they aren't automatic.
 
 ## What a treaty actually does
 
@@ -22,7 +22,7 @@ A double tax agreement does three things.
 
 **It resolves dual residence** through tie-breaker rules, where someone is resident in both countries under domestic law.
 
-What it does not do is reduce your total tax to the lower of the two rates as a matter of course. Credit relief means you pay the higher of the two, split between them.
+What it doesn't do is reduce your total tax to the lower of the two rates as a matter of course. Credit relief means you pay the higher of the two, split between them.
 
 ## Property income specifically
 
@@ -36,15 +36,15 @@ The same principle applies to **gains on disposal** of immovable property: the c
 
 ## Which country you are resident in decides everything
 
-This is the question underneath the treaty, and it is decided by domestic law first.
+This is the question underneath the treaty, and it's decided by domestic law first.
 
 **Indonesia:** broadly, 183 days within a twelve month period, or presence with intent to reside.
 
 **Australia, UK, most of Europe:** various tests combining days, permanent home, family, and economic interests.
 
-If you are resident in both, the treaty **tie-breaker** applies in order: permanent home available to you, then centre of vital interests, then habitual abode, then nationality, then mutual agreement between the authorities.
+If you're resident in both, the treaty **tie-breaker** applies in order: permanent home available to you, then centre of vital interests, then habitual abode, then nationality, then mutual agreement between the authorities.
 
-Those are substantive tests. Keeping a house, a family and a business at home while spending time in Bali does not move your centre of vital interests, and people who assume it does end up taxed in both places rather than neither.
+Those are substantive tests. Keeping a house, a family and a business at home while spending time in Bali doesn't move your centre of vital interests, and people who assume it does end up taxed in both places rather than neither.
 
 ## Relief is not automatic
 
@@ -54,11 +54,11 @@ In Indonesia, claiming a treaty rate typically requires a **certificate of resid
 
 At home, claiming a foreign tax credit requires evidence of the Indonesian tax actually paid.
 
-Keep both. Owners who did not obtain a residence certificate at the right time routinely pay the higher rate and cannot recover it.
+Keep both. Owners who didn't obtain a residence certificate at the right time routinely pay the higher rate and can't recover it.
 
 ## Where it gets technical
 
-**Pensions** are treated differently between treaties, and government pensions differently from private ones. Do not assume.
+**Pensions** are treated differently between treaties, and government pensions differently from private ones. Don't assume.
 
 **Company structures.** Income through a PT PMA is corporate income, and dividends out of it engage different treaty articles with their own rates.
 
@@ -68,18 +68,18 @@ Keep both. Owners who did not obtain a residence certificate at the right time r
 
 ## The practical advice
 
-**Establish where you are actually resident**, deliberately, before buying or before a disposal.
+**Establish where you're actually resident**, deliberately, before buying or before a disposal.
 
-**Obtain the residence certificate** if you are claiming a treaty rate in Indonesia, in the required form and at the required time.
+**Obtain the residence certificate** if you're claiming a treaty rate in Indonesia, in the required form and at the required time.
 
 **Take advice in both countries**, not one. The interaction is where the money is, and an adviser who only sees one side will miss it.
 
-**Do not assume a treaty eliminates tax.** It allocates it and prevents it being charged twice on the same income. You still pay, broadly at the higher of the two rates.
+**Don't assume a treaty eliminates tax.** It allocates it and prevents it being charged twice on the same income. You still pay, broadly at the higher of the two rates.
 
 ## Common questions
 
 ### Does Indonesia have double tax treaties?
-Yes, with most countries foreign buyers come from. They allocate taxing rights and provide credit relief rather than exempting income.
+Yes, with most countries foreign buyers come from. They allocate taxing rights and provide credit relief instead of exempting income.
 
 ### Which country taxes my Bali rental income?
 Indonesia first, because treaties give the first taxing right on immovable property income to the country where the property is located. Your country of residence then taxes with credit for Indonesian tax paid.

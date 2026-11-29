@@ -18,9 +18,9 @@ For Australian buyers this is frequently the comparison that triggers the purcha
 
 **Australia.** A quality architect-designed home commonly runs AUD 3,500 to AUD 6,000 per square metre and higher in the major cities, which is roughly USD 2,300 to USD 4,000.
 
-So Bali builds at somewhere between a fifth and a third of Australian cost per square metre, for a standard that in many respects is comparable and in some — stone, timber, joinery, terrazzo — is better.
+So Bali builds at somewhere between a fifth and a third of Australian cost per square metre, for a standard that in many respects is comparable and in some (stone, timber, joinery, terrazzo) is better.
 
-That gap is real and it is not an illusion created by cutting corners.
+That gap is real and it isn't an illusion created by cutting corners.
 
 ## Why it is so much cheaper
 
@@ -28,7 +28,7 @@ That gap is real and it is not an illusion created by cutting corners.
 
 **Materials.** Local stone, timber, terrazzo, brick and concrete are excellent and cheap. Imported fittings carry duty and freight and are where Bali costs rise toward Australian levels.
 
-**Regulatory load.** Australian residential construction carries extensive compliance — energy ratings, certification, insurance, warranty schemes, engineering sign-offs. Bali's requirements are real but considerably lighter.
+**Regulatory load.** Australian residential construction carries extensive compliance: energy ratings, certification, insurance, warranty schemes, engineering sign-offs. Bali's requirements are real but considerably lighter.
 
 **Climate.** No insulation to Australian standards, no heating, no double glazing, no frost or bushfire engineering. A tropical open-plan villa is a simpler building than a sealed, insulated Australian house.
 
@@ -46,7 +46,7 @@ That gap is real and it is not an illusion created by cutting corners.
 
 This is the part Australian buyers most underestimate.
 
-A Bali build supervised closely finishes better and cheaper than one run remotely from Perth. Not marginally — substantially.
+A Bali build supervised closely finishes better and cheaper than one run remotely from Perth. Not marginally, substantially.
 
 The realistic options are to be in Bali for much of the build, or to pay an architect or project manager for genuine site supervision at five to ten percent of construction cost. Buyers who do neither get a building that varies from the drawings in ways they discover at handover, when their leverage is gone.
 
@@ -82,7 +82,7 @@ Labour costs a fraction of Australian rates, local materials are cheap and good,
 It varies enormously between contractors and depends heavily on supervision. Closely supervised builds finish better and cheaper; remotely managed ones deviate from the drawings.
 
 ### What warranty do I get on a Bali build?
-Whatever your contract provides. There is no statutory domestic building warranty scheme or licensed builder regime equivalent to Australia's.
+Whatever your contract provides. There's no statutory domestic building warranty scheme or licensed builder regime equivalent to Australia's.
 
 ### What does a complete Bali villa project cost?
 Roughly USD 350,000 to USD 380,000 for a well-specified three-bedroom with a pool on a leased mid-corridor plot, including permits, architect, landscaping, furniture and contingency.

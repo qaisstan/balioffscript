@@ -10,11 +10,11 @@ applies: Anyone considering the Bukit
 verified: 2026-09-25
 ---
 
-The Bukit is the limestone peninsula hanging off the southern end of Bali. It is geologically different from the rest of the island: dry, elevated, with white cliffs dropping into turquoise water, and almost no rivers, which is why water supply is a chronic local issue.
+The Bukit is the limestone peninsula hanging off the southern end of Bali. It's geologically different from the rest of the island: dry, elevated, with white cliffs dropping into turquoise water, and almost no rivers, which is why water supply is a chronic local issue.
 
 ## What it is actually like
 
-Spread out. There is no centre and no walkable strip. Uluwatu, Pecatu, Bingin, Padang Padang, Balangan, Ungasan, Melasti and Nyang Nyang are separate clusters connected by roads across scrubland, each with its own cliff, its own staircase and its own set of warungs and villas.
+Spread out. There's no centre and no walkable strip. Uluwatu, Pecatu, Bingin, Padang Padang, Balangan, Ungasan, Melasti and Nyang Nyang are separate clusters connected by roads across scrubland, each with its own cliff, its own staircase and its own set of warungs and villas.
 
 The views are the best in Bali by a distance. Everything else is a trade-off against that.
 
@@ -36,7 +36,7 @@ Note that in 2025 several long-standing clifftop businesses at Bingin were demol
 
 ## Surfing
 
-The Bukit holds the most famous waves in Indonesia: **Uluwatu**, **Padang Padang**, **Impossibles**, **Bingin**, **Dreamland**, **Balangan**, **Green Bowl**. They break over shallow coral reef, they are crowded, and they are not places to learn.
+The Bukit holds the most famous waves in Indonesia: **Uluwatu**, **Padang Padang**, **Impossibles**, **Bingin**, **Dreamland**, **Balangan**, **Green Bowl**. They break over shallow coral reef, they're crowded, and they aren't places to learn.
 
 Dry season, April to October, is the season. Experienced surfers plan entire trips around it. Beginners should learn at Kuta or Canggu and come here to watch.
 
@@ -44,19 +44,19 @@ Dry season, April to October, is the season. Experienced surfers plan entire tri
 
 Pura Luhur Uluwatu sits on a cliff 70 metres above the sea and is one of the six key temples of Bali. Go for sunset, wear a sarong, and hold onto your sunglasses because the monkeys are professionals.
 
-The **kecak fire dance** is performed in the clifftop amphitheatre at sunset. It is touristic and genuinely good: a hundred men chanting, a Ramayana story, and the sun going down behind it. Buy tickets early in high season.
+The **kecak fire dance** is performed in the clifftop amphitheatre at sunset. It's touristic and really good: a hundred men chanting, a Ramayana story, and the sun going down behind it. Buy tickets early in high season.
 
 ## Eating and evenings
 
 Clifftop bars with sunset views, a strong warung layer, and an increasingly serious restaurant scene in Pecatu and Ungasan. Single Fin at Suluban is the institution, busiest on Sunday evenings.
 
-Nightlife is limited and spread out. This is not the place for a night out without a driver.
+Nightlife is limited and spread out. This isn't the place for a night out without a driver.
 
 ## Getting around
 
 A scooter is close to essential, and the distances mean you will ride a lot. Grab and Gojek work but are patchy in the more remote corners, and some car parks restrict app pickups.
 
-The airport is 45 to 75 minutes. Canggu is 90 minutes. Seminyak is an hour. Uluwatu is not a base from which you casually pop to anywhere else.
+The airport is 45 to 75 minutes. Canggu is 90 minutes. Seminyak is an hour. Uluwatu isn't a base from which you casually pop to anywhere else.
 
 ## The constraints worth knowing
 
@@ -78,10 +78,10 @@ The Bukit is the highest nightly-rate area in Bali and the most exposed to setba
 No. The Bukit's waves break over shallow reef. Learn at Kuta, Canggu or Sanur first.
 
 ### How far is Uluwatu from Canggu?
-Roughly 90 minutes by car, longer at sunset. They are at opposite ends of the southern tourist area.
+Roughly 90 minutes by car, longer at sunset. They're at opposite ends of the southern tourist area.
 
 ### Is Uluwatu good for families?
-The scenery is exceptional and the access is not. Melasti has road access; most other beaches involve long staircases.
+The scenery is exceptional and the access isn't. Melasti has road access; most other beaches involve long staircases.
 
 ### What time is the kecak dance at Uluwatu?
 It runs at sunset, and tickets sell out in high season. Arrive early for a seat with the view.

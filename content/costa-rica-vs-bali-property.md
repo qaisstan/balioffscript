@@ -10,21 +10,21 @@ applies: Buyers comparing Central America with Southeast Asia
 verified: 2026-09-21
 ---
 
-Costa Rica and Bali compete for a similar buyer — surf, jungle, a tropical lifestyle, rental income — and they differ fundamentally on the one thing that matters most.
+Costa Rica and Bali compete for a similar buyer (surf, jungle, a tropical lifestyle, rental income) and they differ fundamentally on the one thing that matters most.
 
 ## Ownership, which is the headline
 
 **Costa Rica permits foreigners to own freehold property outright**, with the same rights as citizens, registered in the national property register. No residency requirement, no quota, no nominee structure.
 
-That is a genuinely open position and it is rare. Among tropical destinations competing for the same buyer, it is Costa Rica's single largest structural advantage.
+That's a really open position and it's rare. Among tropical destinations competing for the same buyer, it's Costa Rica's single largest structural advantage.
 
 **Indonesia permits none of that.** Leasehold by contract, unregistered. Hak Pakai with residency. HGB through a company. No freehold, ever.
 
 ## The Costa Rican exception worth knowing
 
-The **maritime zone** — the strip of land along the coastline — is public and cannot be owned freehold by anyone. Within it, use is granted by **concession**, and foreign participation in concessions is restricted, commonly requiring majority local ownership.
+The **maritime zone**, the strip of land along the coastline, is public and can't be owned freehold by anyone. Within it, use is granted by **concession**, and foreign participation in concessions is restricted, commonly requiring majority local ownership.
 
-So beachfront in Costa Rica is not the same proposition as land a little further back, and the distinction is the first thing to establish on any coastal purchase.
+So beachfront in Costa Rica isn't the same proposition as land a little further back, and the distinction is the first thing to establish on any coastal purchase.
 
 Bali has a structurally similar idea in the **sempadan pantai** coastal setback, and in both countries the beach itself is public.
 
@@ -32,17 +32,17 @@ Bali has a structurally similar idea in the **sempadan pantai** coastal setback,
 
 **Costa Rica** has repriced substantially, particularly Guanacaste and the Nosara and Santa Teresa areas, driven by North American buyers. Entry prices in the desirable coastal zones are now high, and gross yields are correspondingly compressed.
 
-**Bali** is cheaper to enter and produces higher net yields — seven to nine percent on a well-run villa, eleven to fourteen on a strong one.
+**Bali** is cheaper to enter and produces higher net yields: seven to nine percent on a well-run villa, eleven to fourteen on a strong one.
 
-The trade is explicit: Costa Rica gives you a smaller return on an asset you own; Bali gives you a larger return on an asset you do not.
+The trade is explicit: Costa Rica gives you a smaller return on an asset you own; Bali gives you a larger return on an asset you don't.
 
 ## The guest markets differ completely
 
-**Costa Rica** is overwhelmingly North American — the US and Canada — with short flight times from Miami, Houston and Los Angeles, and a season that runs opposite to the northern summer.
+**Costa Rica** is overwhelmingly North American, the US and Canada, with short flight times from Miami, Houston and Los Angeles, and a season that runs opposite to the northern summer.
 
 **Bali** draws Australia, Europe, Asian regional markets and a large digital nomad population.
 
-That matters for two reasons. **Concentration**: Costa Rica's dependence on one source market is a risk Bali does not carry to the same degree. And **seasonality**: they peak at different times, which is relevant if you are considering both.
+That matters for two reasons. **Concentration**: Costa Rica's dependence on one source market is a risk Bali doesn't carry to the same degree. And **seasonality**: they peak at different times, which is relevant if you're considering both.
 
 ## Practical operation
 
@@ -62,9 +62,9 @@ Neither removes your home country's position. **Americans in particular remain t
 
 ## Which
 
-**Costa Rica** if owning the asset outright matters to you, you are comfortable with a compressed yield, and your market is North American.
+**Costa Rica** if owning the asset outright matters to you, you're comfortable with a compressed yield, and your market is North American.
 
-**Bali** if you want a higher return and lower operating costs, and you accept a contractual term rather than a title.
+**Bali** if you want a higher return and lower operating costs, and you accept a contractual term, not a title.
 
 **The honest summary:** Costa Rica is the better ownership position and the worse investment return. Bali is the reverse. Which matters more depends on whether you intend to hold for decades or to earn from a defined period.
 
@@ -74,13 +74,13 @@ Neither removes your home country's position. **Americans in particular remain t
 Yes, freehold outright with the same rights as citizens, registered in the national property register, with no residency requirement or quota.
 
 ### What is the maritime zone in Costa Rica?
-The coastal strip, which is public and cannot be owned freehold. Use is granted by concession, with foreign participation restricted and commonly requiring majority local ownership.
+The coastal strip, which is public and can't be owned freehold. Use is granted by concession, with foreign participation restricted and commonly requiring majority local ownership.
 
 ### Are yields better in Costa Rica or Bali?
-Bali, substantially, because entry prices are lower and operating costs — staff, maintenance and services — are a fraction of Costa Rica's.
+Bali, substantially, because entry prices are lower and operating costs (staff, maintenance and services) are a fraction of Costa Rica's.
 
 ### Which market is more concentrated?
 Costa Rica, which depends overwhelmingly on North American visitors. Bali draws Australia, Europe, Asian regional markets and a large nomad population.
 
 ### Which should I choose?
-Costa Rica for outright ownership with a compressed return; Bali for a higher return on a contractual term. It turns on whether you are holding for decades or earning from a defined period.
+Costa Rica for outright ownership with a compressed return; Bali for a higher return on a contractual term. It turns on whether you're holding for decades or earning from a defined period.

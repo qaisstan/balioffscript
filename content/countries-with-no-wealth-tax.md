@@ -16,13 +16,13 @@ Wealth taxes are rare, contested, and concentrated in Europe. Understanding wher
 
 A tax on the **value of what you own**, charged annually, regardless of the income it produces.
 
-That is different from income tax, which taxes what you earn, and from capital gains tax, which taxes what you realise on a sale. A wealth tax reaches an asset that produces nothing.
+That's different from income tax, which taxes what you earn, and from capital gains tax, which taxes what you realise on a sale. A wealth tax reaches an asset that produces nothing.
 
-Some jurisdictions apply something close to it without calling it that — the Dutch **Box 3** regime historically taxed a deemed return on assets, which functions similarly for someone whose actual return is lower.
+Some jurisdictions apply something close to it without calling it that: the Dutch **Box 3** regime historically taxed a deemed return on assets, which functions similarly for someone whose actual return is lower.
 
 ## Where they exist
 
-**Switzerland** levies a cantonal wealth tax on worldwide net assets, at rates that vary considerably by canton. It is long-established and broadly accepted there, and it sits alongside comparatively low income tax rates.
+**Switzerland** levies a cantonal wealth tax on worldwide net assets, at rates that vary considerably by canton. It's long-established and broadly accepted there, and it sits alongside comparatively low income tax rates.
 
 **Norway** has a net wealth tax, which has been politically contentious and has been associated with a visible number of wealthy individuals relocating.
 
@@ -32,7 +32,7 @@ Some jurisdictions apply something close to it without calling it that — the D
 
 **The Netherlands** taxes savings and investments through Box 3, in transition following Supreme Court rulings against the deemed-return approach.
 
-Several other jurisdictions have introduced, repealed or debated such taxes, which is the pattern: they are politically volatile and frequently reversed.
+Several other jurisdictions have introduced, repealed or debated such taxes, which is the pattern: they're politically volatile and frequently reversed.
 
 ## Where they do not
 
@@ -48,27 +48,27 @@ Several other jurisdictions have introduced, repealed or debated such taxes, whi
 
 ## Why this matters for Bali
 
-**Indonesia has no wealth tax.** It taxes rental income — ten percent final for a resident individual, twenty percent for a non-resident — and applies a final 2.5 percent on transfer value at disposal. There is an annual land and building tax, PBB, but it is modest and charged on assessed value rather than on net worth.
+**Indonesia has no wealth tax.** It taxes rental income (ten percent final for a resident individual, twenty percent for a non-resident) and applies a final 2.5 percent on transfer value at disposal. There's an annual land and building tax, PBB, but it's modest and charged on assessed value, not on net worth.
 
-For someone from a jurisdiction that taxes the existence of assets, holding property in a country that does not is structurally meaningful rather than marginally cheaper.
+For someone from a jurisdiction that taxes the existence of assets, holding property in a country that doesn't is structurally meaningful rather than marginally cheaper.
 
 ## The trap in that reasoning
 
 **Your home jurisdiction usually follows you.**
 
-If you remain tax resident in Norway, Spain, Switzerland or the Netherlands, your Bali property is a foreign asset within scope of whatever regime applies at home. Buying in Indonesia does not remove it from your net worth; it changes where the asset sits, not who taxes you.
+If you remain tax resident in Norway, Spain, Switzerland or the Netherlands, your Bali property is a foreign asset within scope of whatever regime applies at home. Buying in Indonesia doesn't remove it from your net worth; it changes where the asset sits, not who taxes you.
 
-The only thing that genuinely changes the position is **changing tax residence**, which is a substantive question about where you actually live, where your family and economic interests are, and what ties you retain. It is not achieved by buying a villa and spending some time in it.
+The only thing that really changes the position is **changing tax residence**, which is a substantive question about where you actually live, where your family and economic interests are, and what ties you retain. It isn't achieved by buying a villa and spending some time in it.
 
 Several European jurisdictions also apply **exit taxation** on relocation, and rules on re-establishing residence that catch people who return.
 
 ## The honest summary
 
-Indonesia's tax treatment of property is genuinely light by European standards, and that is a legitimate part of why European capital arrives here.
+Indonesia's tax treatment of property is really light by European standards, and that's a legitimate part of why European capital arrives here.
 
-It is not a reason to buy, by itself. The lease term, the extension clause, the zoning and the net income decide whether a Bali property is a good investment. The tax position decides how much of the return you keep, and only if you have properly established where you are resident.
+It isn't a reason to buy, by itself. The lease term, the extension clause, the zoning and the net income decide whether a Bali property is a good investment. The tax position decides how much of the return you keep, and only if you have properly established where you're resident.
 
-Take advice in your own jurisdiction before assuming an offshore asset is outside its reach. It usually is not.
+Take advice in your own jurisdiction before assuming an offshore asset is outside its reach. It usually isn't.
 
 ## Common questions
 
@@ -79,7 +79,7 @@ Switzerland, Norway and Spain levy net wealth taxes, France taxes real estate ho
 No. Indonesia taxes rental income and applies a final tax on transfer value at disposal, plus a modest annual land and building tax charged on assessed value.
 
 ### Does buying property abroad avoid a wealth tax?
-Not if you remain tax resident in a jurisdiction that taxes worldwide assets. The asset moves; the taxpayer does not.
+Not if you remain tax resident in a jurisdiction that taxes worldwide assets. The asset moves; the taxpayer doesn't.
 
 ### Do Asian countries have wealth taxes?
 Generally no. Indonesia, Thailand, Malaysia, Singapore, Vietnam, the Philippines and Japan have no general wealth tax.

@@ -10,21 +10,21 @@ applies: Anyone holding property or a company in Indonesia
 verified: 2026-09-21
 ---
 
-This is the question buyers put off and the one with the least forgiving consequences, because by the time it matters you are not there to fix it.
+This is the question buyers put off and the one with the least forgiving consequences, because by the time it matters you aren't there to fix it.
 
 ## Your home country will is not enough
 
-A will made in Australia, the UK or elsewhere is not automatically effective over Indonesian assets. Even where it is recognised in principle, the practical process — obtaining recognition, translating and legalising documents, satisfying an Indonesian notary and the land office — is slow, expensive and uncertain.
+A will made in Australia, the UK or elsewhere isn't automatically effective over Indonesian assets. Even where it's recognised in principle, the practical process (obtaining recognition, translating and legalising documents, satisfying an Indonesian notary and the land office) is slow, expensive and uncertain.
 
-The workable answer is an **Indonesian will** dealing specifically with your Indonesian assets, executed before an Indonesian notary, alongside your home country will. Both documents need to be drafted so they do not conflict.
+The workable answer is an **Indonesian will** dealing specifically with your Indonesian assets, executed before an Indonesian notary, alongside your home country will. Both documents need to be drafted so they don't conflict.
 
 ## The foreign heir problem
 
-A foreigner cannot hold Hak Milik, Indonesian freehold. That rule applies to inheritance as much as to purchase.
+A foreigner can't hold Hak Milik, Indonesian freehold. That rule applies to inheritance as much as to purchase.
 
-Where a foreigner becomes entitled to Indonesian freehold through inheritance, **disposal rules apply within a defined period**. If the heir does not transfer it to someone who can lawfully hold it within that window, the position deteriorates and the land can fall to the state.
+Where a foreigner becomes entitled to Indonesian freehold through inheritance, **disposal rules apply within a defined period**. If the heir doesn't transfer it to someone who can lawfully hold it within that window, the position deteriorates and the land can fall to the state.
 
-This catches mixed-nationality families hardest. An Indonesian spouse holds freehold, dies, and the foreign surviving spouse or foreign-national children inherit something they cannot keep, under a clock they did not know was running, in a language they do not read.
+This catches mixed-nationality families hardest. An Indonesian spouse holds freehold, dies, and the foreign surviving spouse or foreign-national children inherit something they can't keep, under a clock they didn't know was running, in a language they don't read.
 
 ## Leasehold: the clause that decides it
 
@@ -32,11 +32,11 @@ For a leasehold, the question is much simpler and just as often missed.
 
 **Does the deed bind your heirs and successors?**
 
-If yes, the lease passes to your estate and your heirs hold the remaining term. If the deed is silent — and many are — the lease may simply end with the lessee, and everything you paid for disappears.
+If yes, the lease passes to your estate and your heirs hold the remaining term. If the deed is silent, and many are, the lease may simply end with the lessee, and everything you paid for disappears.
 
-This is one line of drafting. It costs nothing to include at signing and cannot be added unilaterally afterwards. Check it on any lease you already hold, and if it is missing, approach the landowner now rather than leaving it.
+This is one line of drafting. It costs nothing to include at signing and can't be added unilaterally afterwards. Check it on any lease you already hold, and if it's missing, approach the landowner now instead of leaving it.
 
-The related point: the lease should also **permit assignment**, so heirs who do not want the property can sell the remaining term rather than being stuck with it.
+The related point: the lease should also **permit assignment**, so heirs who don't want the property can sell the remaining term instead of being stuck with it.
 
 ## Hak Pakai
 
@@ -60,15 +60,15 @@ Name someone who can act. A company with no reachable director during an estate 
 
 **Make an Indonesian will** before an Indonesian notary, covering your Indonesian assets and consistent with your home country will.
 
-**Check your lease binds heirs and successors**, and permits assignment. If it does not, negotiate it now.
+**Check your lease binds heirs and successors**, and permits assignment. If it doesn't, negotiate it now.
 
-**If you are in a mixed marriage**, get the prenuptial or postnuptial agreement in place. It is the document that keeps an Indonesian spouse's freehold clean and it is far harder to arrange after the fact.
+**If you're in a mixed marriage**, get the prenuptial or postnuptial agreement in place. It's the document that keeps an Indonesian spouse's freehold clean and it's far harder to arrange after the fact.
 
-**Tell your family where the documents are.** The deed, the certificate, the permits, the PBB receipts, the tax filings, the notary's name and contact details. An heir who does not know the notary or cannot find the deed faces a difficult task in a system with no register to fall back on for a leasehold.
+**Tell your family where the documents are.** The deed, the certificate, the permits, the PBB receipts, the tax filings, the notary's name and contact details. An heir who doesn't know the notary or can't find the deed faces a difficult task in a system with no register to fall back on for a leasehold.
 
 **Name someone who can act in Indonesia**, and make sure they know it.
 
-**Review it when circumstances change** — marriage, divorce, children, a change of residence, a new property.
+**Review it when circumstances change**: marriage, divorce, children, a change of residence, a new property.
 
 ## Common questions
 
@@ -76,7 +76,7 @@ Name someone who can act. A company with no reachable director during an estate 
 Not reliably. A separate Indonesian will executed before an Indonesian notary, consistent with your home will, is the workable answer for Indonesian assets.
 
 ### Can a foreigner inherit property in Indonesia?
-A foreigner cannot hold Hak Milik, so inherited freehold is subject to disposal rules within a defined period. Leasehold passes only if the deed binds heirs.
+A foreigner can't hold Hak Milik, so inherited freehold is subject to disposal rules within a defined period. Leasehold passes only if the deed binds heirs.
 
 ### What happens to a Bali lease when the lessee dies?
 It passes to the estate only if the deed binds heirs and successors. Where the deed is silent, the lease may end with the lessee.
@@ -85,4 +85,4 @@ It passes to the estate only if the deed binds heirs and successors. Where the d
 On a leasehold, only if the deed is drafted to bind heirs and permits assignment. On Hak Pakai, only if they can lawfully hold it, which requires Indonesian residency.
 
 ### What should my family know if something happens to me?
-Where the deed, certificate, permits, PBB receipts and tax filings are, the notary's name and contact details, and who is authorised to act in Indonesia.
+Where the deed, certificate, permits, PBB receipts and tax filings are, the notary's name and contact details, and who's authorised to act in Indonesia.

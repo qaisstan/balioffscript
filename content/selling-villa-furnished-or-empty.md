@@ -10,7 +10,7 @@ applies: Anyone preparing a villa for sale
 verified: 2026-09-21
 ---
 
-Most Bali villas sell furnished, and the owners who strip them first usually wish they had not.
+Most Bali villas sell furnished, and the owners who strip them first usually wish they hadn't.
 
 ## Why furnished sells better
 
@@ -30,19 +30,19 @@ Be specific in the agreement, because ambiguity here causes disputes at handover
 
 **Personal effects excluded** explicitly.
 
-**Anything you intend to remove named**, so it is not discovered missing on the final walkthrough.
+**Anything you intend to remove named**, so it isn't discovered missing on the final walkthrough.
 
-**Consumables and linen** addressed — a buyer taking over an operating villa expects the towels and sheets that were in the photographs.
+**Consumables and linen** addressed: a buyer taking over an operating villa expects the towels and sheets that were in the photographs.
 
 **Equipment**: pool gear, garden tools, maintenance items, spare parts. These are worth almost nothing and their absence is immediately annoying.
 
 ## When to sell empty
 
-**If the furniture is genuinely tired.** Worn pieces make a good property look neglected, and a buyer mentally deducts the replacement cost anyway.
+**If the furniture is really tired.** Worn pieces make a good property look neglected, and a buyer mentally deducts the replacement cost anyway.
 
-In that case, either refresh it before listing — paint, soft furnishings, styling, then rephotograph — or clear it and present a clean empty space rather than a shabby furnished one.
+In that case, either refresh it before listing (paint, soft furnishings, styling, then rephotograph) or clear it and present a clean empty space, not a shabby furnished one.
 
-**If you want the pieces.** Legitimate, and price the sale accordingly rather than pretending it makes no difference.
+**If you want the pieces.** Legitimate, and price the sale accordingly instead of pretending it makes no difference.
 
 **If the buyer asks.** Some buyers have their own plan and would rather not pay for what they will replace.
 
@@ -54,7 +54,7 @@ In order of return per dollar:
 
 **Paint**, the highest return per dollar of any physical work.
 
-**The pool** — resurfaced if it needs it, spotless if it does not.
+**The pool**: resurfaced if it needs it, spotless if it doesn't.
 
 **The garden**, cleaned up with structure and lighting added.
 
@@ -68,21 +68,21 @@ This is where sales get complicated and it belongs in the agreement.
 
 **Existing tenancy**, which binds the buyer. If the tenant paid twelve months in advance to you, apportion it.
 
-**Management agreement**, with its notice period, termination cost and — crucially — who controls forward bookings on exit.
+**Management agreement**, with its notice period, termination cost and, crucially, who controls forward bookings on exit.
 
 **Forward bookings**, where guests have paid and the obligation to house them transfers.
 
 **Staff**, with accrued entitlements under Indonesian labour law, which for long-serving employees runs to many months of salary.
 
-**The platform listing and its reviews.** This is genuinely valuable — an established listing skips the six to twelve month ramp-up a new one faces — and it does not always transfer cleanly, because platform accounts have their own rules. **Confirm in writing what happens to it**, from whoever controls the account.
+**The platform listing and its reviews.** This is really valuable (an established listing skips the six to twelve month ramp-up a new one faces) and it doesn't always transfer cleanly, because platform accounts have their own rules. **Confirm in writing what happens to it**, from whoever controls the account.
 
 ## The practical recommendation
 
 **Sell furnished**, with an itemised inventory, after refreshing anything tired and rephotographing the result.
 
-Keep only what you genuinely want, name it in the agreement, and replace it before the photographs are taken so the images show what the buyer is getting.
+Keep only what you really want, name it in the agreement, and replace it before the photographs are taken so the images show what the buyer is getting.
 
-The furniture is not where the money is. The photographs are, and furniture is what makes them work.
+The furniture isn't where the money is. The photographs are, and furniture is what makes them work.
 
 ## Common questions
 
@@ -90,7 +90,7 @@ The furniture is not where the money is. The photographs are, and furniture is w
 Usually yes. Empty villas photograph badly and read smaller, investors want an asset that can take a guest next month, and used furniture has a thin secondhand market here.
 
 ### How much is villa furniture worth on resale in Bali?
-Little, because humidity-worn pieces have a weak secondhand market and storage, moving and selling costs usually exceed what it fetches. It is worth far more in place.
+Little, because humidity-worn pieces have a weak secondhand market and storage, moving and selling costs usually exceed what it fetches. It's worth far more in place.
 
 ### What should a furnished sale agreement include?
 An itemised photographed inventory attached to the contract, personal effects excluded, anything you intend to remove named, and linen, consumables and equipment addressed.
@@ -99,4 +99,4 @@ An itemised photographed inventory attached to the contract, personal effects ex
 Existing tenancies, management agreements with their notice and forward booking provisions, forward bookings themselves, staff entitlements, and potentially the platform listing and its reviews.
 
 ### Does the platform listing transfer with a villa sale?
-Not automatically, and it is genuinely valuable because it skips the ramp-up a new listing faces. Confirm in writing what happens to it from whoever controls the account.
+Not automatically, and it's really valuable because it skips the ramp-up a new listing faces. Confirm in writing what happens to it from whoever controls the account.

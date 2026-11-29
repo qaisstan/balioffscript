@@ -39,7 +39,7 @@ Two people sharing a villa cuts the accommodation line in half per person, which
 ## What people forget to budget
 
 - **The tourist levy**, IDR 150,000 per person on arrival.
-- **The 10 per cent accommodation tax plus service charge**, which adds about 21 per cent to hotel and restaurant bills where it is charged. Cheap menus usually include it; hotel restaurants usually do not.
+- **The 10 per cent accommodation tax plus service charge**, which adds about 21 per cent to hotel and restaurant bills where it's charged. Cheap menus usually include it; hotel restaurants usually don't.
 - **ATM withdrawal fees**, typically 30,000 to 50,000 rupiah per transaction, plus your own bank's charge. Withdraw larger amounts less often.
 - **Card rates.** Choose to be charged in rupiah, never in your home currency, whenever a terminal offers.
 - **Airport transfers**, both ways, which are 20 to 40 dollars each in a car.
@@ -56,7 +56,7 @@ Both are Bali. What the money buys you is space, a pool, and not sitting in traf
 ## Common questions
 
 ### Is Bali expensive in 2026?
-It is cheap at the local level and priced like a European city at the tourist level. Prices in Canggu and Seminyak have risen sharply in recent years while warung prices have barely moved.
+It's cheap at the local level and priced like a European city at the tourist level. Prices in Canggu and Seminyak have risen sharply in recent years while warung prices have barely moved.
 
 ### How much money do I need for a week in Bali?
 Roughly 400 to 600 USD for a frugal week, 900 to 1,400 for a comfortable one, and anything upward of 2,500 for a villa trip, excluding flights.

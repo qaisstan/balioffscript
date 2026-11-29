@@ -14,13 +14,13 @@ Bali is one of the most photographed places on earth, and a fair proportion of t
 
 ## The famous ones, explained
 
-**Lempuyang, the "gates of heaven".** The reflection is produced by a man holding a mirror under a phone lens. There is no lake. The queue for the spot can run to two hours in high season, tickets are timed, and the temple complex behind it is genuinely beautiful and almost empty.
+**Lempuyang, the "gates of heaven".** The reflection is produced by a man holding a mirror under a phone lens. There's no lake. The queue for the spot can run to two hours in high season, tickets are timed, and the temple complex behind it is really beautiful and almost empty.
 
 **Tegalalang swings and nests.** Separately priced, from around 200,000 to 500,000 rupiah, with a queue by mid-morning. Arrive at 6.30am and the valley is empty and free of props.
 
 **Kelingking, Nusa Penida.** Entirely real, and the viewpoint is a short walk from the car park. The photograph is from the top; the beach below is a 45-minute cliff scramble.
 
-**Tukad Cepung waterfall.** The light beam through the cave roof appears roughly between 10am and noon on sunny days, and there is usually a queue for the spot with a guide managing turns.
+**Tukad Cepung waterfall.** The light beam through the cave roof appears roughly between 10am and noon on sunny days, and there's usually a queue for the spot with a guide managing turns.
 
 **Handara Gate.** A golf course entrance with a fee and a queue, and no temple behind it.
 
@@ -30,7 +30,7 @@ Bali is one of the most photographed places on earth, and a fair proportion of t
 
 **Jatiluwih at 7am**, with mist over the terraces and nobody in them.
 
-**Sidemen**, where the terraces climb toward Agung and there is no gate, no fee and no queue.
+**Sidemen**, where the terraces climb toward Agung and there's no gate, no fee and no queue.
 
 **Melasti and the Bukit cliff roads** cut through white limestone, best in the first hour of light.
 
@@ -40,7 +40,7 @@ Bali is one of the most photographed places on earth, and a fair proportion of t
 
 **A village odalan ceremony**, which is the best photography in Bali and which no guide can schedule for you. Ask your driver what is happening this week.
 
-**Canggu and Seminyak at sunset**, from the water rather than the beach.
+**Canggu and Seminyak at sunset**, from the water, not the beach.
 
 **The Ubud valleys** from the Campuhan ridge at first light.
 
@@ -60,7 +60,7 @@ Bali is one of the most photographed places on earth, and a fair proportion of t
 
 ## Photographing people
 
-Ask. Most Balinese will say yes and many will be pleased. At ceremonies, stay behind and below those praying, do not use flash, and do not climb on anything for a better angle. A camera does not entitle you to a position.
+Ask. Most Balinese will say yes and many will be pleased. At ceremonies, stay behind and below those praying, don't use flash, and don't climb on anything for a better angle. A camera doesn't entitle you to a position.
 
 Paying a small amount for a portrait is normal in some contexts and insulting in others; follow a local guide's lead.
 

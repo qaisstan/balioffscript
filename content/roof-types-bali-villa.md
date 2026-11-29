@@ -16,17 +16,17 @@ The roof is the single largest maintenance item in a Bali villa and the one most
 
 The classic Balinese roof, and the one in the photographs.
 
-**Why people choose it.** It is genuinely beautiful, it photographs extremely well, it is cool because it insulates and breathes, and it is what guests picture when they imagine Bali.
+**Why people choose it.** It is really beautiful, it photographs extremely well, it's cool because it insulates and breathes, and it's what guests picture when they imagine Bali.
 
 **The cost.** Modest to install relative to alternatives.
 
 **The problem.** It has a **finite life measured in years, not decades**. Depending on quality, thickness, treatment and exposure, expect to be re-thatching within a single-digit number of years, and sooner on an exposed or coastal building.
 
-Re-thatching is a significant job. It is expensive, it is disruptive, and it takes a rental property out of service while it happens. Owners who did not budget for it are surprised twice — by the cost and by the lost season.
+Re-thatching is a significant job. It's expensive, it's disruptive, and it takes a rental property out of service while it happens. Owners who didn't budget for it are surprised twice, by the cost and by the lost season.
 
 **It also burns**, it houses insects, and it can leak where it has thinned.
 
-**If you use it:** specify good quality material, proper thickness, and treatment. Budget re-thatching as a scheduled capital item rather than an emergency, and schedule it in the low season.
+**If you use it:** specify good quality material, proper thickness, and treatment. Budget re-thatching as a scheduled capital item, not an emergency, and schedule it in the low season.
 
 ## Shingle
 
@@ -42,7 +42,7 @@ Good compromise for owners who want the aesthetic without the replacement cycle,
 
 **Long-lived**, low maintenance, weatherproof and inexpensive relative to its life.
 
-Less distinctive in photographs, though a well-designed tiled roof with good proportions and overhangs does not read as cheap. Plenty of excellent Bali villas are tiled.
+Less distinctive in photographs, though a well-designed tiled roof with good proportions and overhangs doesn't read as cheap. Plenty of excellent Bali villas are tiled.
 
 For a property where operating cost matters more than the roof appearing in the cover image, this is usually the right answer.
 
@@ -50,13 +50,13 @@ For a property where operating cost matters more than the roof appearing in the 
 
 Used for outbuildings, carports and utility structures.
 
-Cheap, durable, and noisy in rain — which in Bali matters, because the rain is not gentle and a metal roof over a bedroom is a guest complaint.
+Cheap, durable, and noisy in rain, which in Bali matters, because the rain isn't gentle and a metal roof over a bedroom is a guest complaint.
 
 ## The hybrid, which is what most people should do
 
-**Tile or shingle over the enclosed, air-conditioned, serviced parts** — bedrooms, bathrooms, kitchen. Long-lived, low maintenance, weatherproof, quiet.
+**Tile or shingle over the enclosed, air-conditioned, serviced parts**: bedrooms, bathrooms, kitchen. Long-lived, low maintenance, weatherproof, quiet.
 
-**Alang-alang over the open living pavilion**, where it is spectacular, appropriate and where the replacement cycle is on a smaller area that is easier to work on.
+**Alang-alang over the open living pavilion**, where it's spectacular, appropriate and where the replacement cycle is on a smaller area that is easier to work on.
 
 This gets you the photograph and the atmosphere without carrying a short replacement cycle across the whole building. Most well-run Bali villas are built this way.
 
@@ -72,7 +72,7 @@ This gets you the photograph and the atmosphere without carrying a short replace
 
 ## When buying an existing villa
 
-**Ask what the roof is and when it was last done.** An unknown answer on alang-alang means it is due, and that is a quantifiable reason to reduce an offer.
+**Ask what the roof is and when it was last done.** An unknown answer on alang-alang means it is due, and that's a quantifiable reason to reduce an offer.
 
 **Look at every ceiling** for staining, which is the evidence of a leak whether or not it is leaking today.
 
@@ -88,10 +88,10 @@ Get a quote for anything that needs doing and put it on the table as an itemised
 A finite life measured in years rather than decades, depending on material quality, thickness, treatment and exposure, with coastal and exposed buildings needing it sooner.
 
 ### What is the best roof for a Bali villa?
-A hybrid in most cases — tile or shingle over enclosed air-conditioned rooms for durability, and alang-alang over an open living pavilion for the appearance.
+A hybrid in most cases: tile or shingle over enclosed air-conditioned rooms for durability, and alang-alang over an open living pavilion for the appearance.
 
 ### Is a thatched roof expensive to maintain?
-Installation is modest but replacement is a significant scheduled cost that takes a rental property out of service, and it should be budgeted as a capital item rather than an emergency.
+Installation is modest but replacement is a significant scheduled cost that takes a rental property out of service, and it should be budgeted as a capital item, not an emergency.
 
 ### Does roof choice affect cooling costs?
 Substantially, through insulation and overhangs. An uninsulated roof turns the building into a heat store that aircon then fights all night.

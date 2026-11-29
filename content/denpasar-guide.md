@@ -14,7 +14,7 @@ Denpasar is a city of around a million people, ten minutes inland from Sanur and
 
 ## Why go
 
-Because it is the actual island: markets, offices, temples, schools, and a food culture that exists for locals rather than for visitors. Half a day here recalibrates the rest of the trip.
+Because it's the actual island: markets, offices, temples, schools, and a food culture that exists for locals, not for visitors. Half a day here recalibrates the rest of the trip.
 
 ## What to see
 
@@ -34,23 +34,23 @@ Because it is the actual island: markets, offices, temples, schools, and a food 
 
 ## Eating
 
-Denpasar is where Balinese people eat, and it is very good. The famous babi guling and bebek betutu places, night markets, satay stalls and a whole street of them in Renon. Prices are a third of Seminyak's.
+Denpasar is where Balinese people eat, and it's very good. The famous babi guling and bebek betutu places, night markets, satay stalls and a whole street of them in Renon. Prices are a third of Seminyak's.
 
 Ask a driver where they eat. That answer is worth more than any list.
 
 ## Practical notes
 
-**Traffic** is heavy and the one-way system is confusing. Take a driver or use Grab rather than trying to park.
+**Traffic** is heavy and the one-way system is confusing. Take a driver or use Grab instead of trying to park.
 
 **Go early.** Markets start before dawn and finish by mid-morning, and the city is hot and hard work by midday.
 
 **Dress modestly.** This is a working city, not a beach.
 
-**There is almost no visitor accommodation** worth staying in. Denpasar is a day trip from Sanur, Canggu or Ubud, not a base.
+**There's almost no visitor accommodation** worth staying in. Denpasar is a day trip from Sanur, Canggu or Ubud, not a base.
 
 ## Renon and the modern city
 
-The Renon district, with wide boulevards, government buildings and a large park, is where middle-class Denpasar lives, and it is worth seeing for a picture of contemporary Bali that has nothing to do with tourism: coffee shops, gyms, families walking in the evening, and traffic that behaves.
+The Renon district, with wide boulevards, government buildings and a large park, is where middle-class Denpasar lives, and it's worth seeing for a picture of contemporary Bali that has nothing to do with tourism: coffee shops, gyms, families walking in the evening, and traffic that behaves.
 
 ## A half day that works
 
@@ -62,7 +62,7 @@ If you have longer, add the **Bajra Sandhi** monument in Renon and a coffee in t
 
 Prices. After an hour at Badung market you know what produce, textiles and crafts actually cost, which changes every negotiation for the rest of the trip.
 
-And scale. Bali is not a village with beaches attached; it is a province of more than four million people with a capital city, universities, hospitals and traffic jams. Denpasar is where that becomes obvious, and it makes the rest of the island easier to read.
+And scale. Bali isn't a village with beaches attached; it's a province of more than four million people with a capital city, universities, hospitals and traffic jams. Denpasar is where that becomes obvious, and it makes the rest of the island easier to read.
 
 ## Common questions
 
@@ -79,4 +79,4 @@ No. Stay in Sanur, ten minutes away, and visit for the day.
 It runs for several weeks in the middle of the year at the Taman Werdhi Budaya arts centre in Denpasar.
 
 ### Is Denpasar safe for tourists?
-Yes. It is an ordinary working Indonesian city with the usual urban precautions and very few visitors.
+Yes. It's an ordinary working Indonesian city with the usual urban precautions and very few visitors.

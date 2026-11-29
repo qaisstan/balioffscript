@@ -76,11 +76,11 @@ Per person, sharing, excluding flights:
 - Comfortable: 1,600 to 2,600.
 - Villas, drivers and boats: 4,000 and up.
 
-The north and east are substantially cheaper than the south for equivalent quality, which pulls the average down on the loop itinerary.
+The north and east are much cheaper than the south for equivalent quality, which pulls the average down on the loop itinerary.
 
 ## Two weeks with children
 
-Cut the loop to three bases: Sanur or Nusa Dua, Ubud, and one island or the east. Use half-days, keep the drives under two hours, and treat pool time as part of the plan rather than the gap between plans.
+Cut the loop to three bases: Sanur or Nusa Dua, Ubud, and one island or the east. Use half-days, keep the drives under two hours, and treat pool time as part of the plan, not the gap between plans.
 
 ## Two weeks in wet season
 
@@ -88,7 +88,7 @@ Do the loop in reverse and spend more of the trip in the south and east, which g
 
 ## What to book ahead, and what not to
 
-Book accommodation for the first three bases and leave the last two open if you are travelling outside peak season. Book boats and flights between islands in advance. Leave drivers, activities, dives and classes to arrange on the ground, where they are cheaper and where a local recommendation beats an online listing.
+Book accommodation for the first three bases and leave the last two open if you're travelling outside peak season. Book boats and flights between islands in advance. Leave drivers, activities, dives and classes to arrange on the ground, where they're cheaper and where a local recommendation beats an online listing.
 
 ## The mistake people make with two weeks
 

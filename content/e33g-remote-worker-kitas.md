@@ -10,7 +10,7 @@ applies: Remote employees and contractors of foreign companies
 verified: 2026-08-13
 ---
 
-The E33G is Indonesia's remote worker permit, live since April 2024. It is a genuine stay permit rather than a long tourist visa, which means a local bank account, a long lease in your name, and no border runs.
+The E33G is Indonesia's remote worker permit, live since April 2024. It's a genuine stay permit, not a long tourist visa, which means a local bank account, a long lease in your name, and no border runs.
 
 ## Requirements
 
@@ -34,17 +34,17 @@ If you spend 183 days or more in Indonesia in a twelve-month period, you become 
 
 The E33G is a one-year permit. Holding it and actually living here means you cross 183 days by design.
 
-Whether your home country's treaty with Indonesia relieves any of that depends on the treaty and your circumstances. What is not in doubt is that the question applies to you. A large number of E33G holders have never asked it.
+Whether your home country's treaty with Indonesia relieves any of that depends on the treaty and your circumstances. What isn't in doubt is that the question applies to you. A large number of E33G holders have never asked it.
 
 ## Where it fits for property
 
-The E33G is a KITAS, so it satisfies the residency condition for **Hak Pakai**. If you are living in Bali on remote income and buying somewhere to live, that combination is worth looking at properly. It is a certificate in your own name rather than a contract with a landowner.
+The E33G is a KITAS, so it satisfies the residency condition for **Hak Pakai**. If you're living in Bali on remote income and buying somewhere to live, that combination is worth looking at properly. It's a certificate in your own name, not a contract with a landowner.
 
-It does not let you run a rental business. That needs a company and a different permit.
+It doesn't let you run a rental business. That needs a company and a different permit.
 
 ## What the E33G solves
 
-Before it existed, people working remotely from Bali were doing so on visitor visas, which did not permit it. The E33G created a lawful route for someone employed by or contracted to a company established outside Indonesia to live here while continuing that work.
+Before it existed, people working remotely from Bali were doing so on visitor visas, which didn't permit it. The E33G created a lawful route for someone employed by or contracted to a company established outside Indonesia to live here while continuing that work.
 
 Given the enforcement position since April 2026, that distinction has stopped being theoretical.
 
@@ -64,28 +64,28 @@ Verify the current threshold before applying. These figures have been revised an
 
 No Indonesian clients. None. The permit exists specifically for foreign-sourced income, and taking on local work breaches the basis on which it was granted.
 
-That includes arrangements people do not think of as clients: consulting for a business here, a share of a local venture, or being paid by an Indonesian entity for anything. If the money originates in Indonesia, it is outside what the permit covers.
+That includes arrangements people don't think of as clients: consulting for a business here, a share of a local venture, or being paid by an Indonesian entity for anything. If the money originates in Indonesia, it's outside what the permit covers.
 
 ## Freelancers and contractors
 
-The permit is straightforward for a salaried employee of a foreign company. It is harder for an independent freelancer, because both the employment relationship and the income level must be documented.
+The permit is straightforward for a salaried employee of a foreign company. It's harder for an independent freelancer, because both the employment relationship and the income level must be documented.
 
-A consultant with clear, continuing contracts with foreign companies may qualify. Someone with irregular income from many small clients will struggle to evidence either limb. Check against the current official criteria rather than assuming.
+A consultant with clear, continuing contracts with foreign companies may qualify. Someone with irregular income from many small clients will struggle to evidence either limb. Check against the current official criteria instead of assuming.
 
 ## Tax is a separate question
 
-The permit governs what you may do. It does not determine your tax position.
+The permit governs what you may do. It doesn't determine your tax position.
 
 Presence beyond 183 days in a twelve-month period generally makes you an Indonesian tax resident, regardless of the permit, the employer's location, or where the money is paid. Holders who assume the E33G settles their tax affairs are conflating two separate systems.
 
 ## Why it is worth the paperwork
 
-The alternative is working on a visitor visa, which is being actively enforced. Detection leads to deportation and a multi-year ban on re-entering Indonesia. Against that, the cost and effort of the correct permit is not a close call.
+The alternative is working on a visitor visa, which is being actively enforced. Detection leads to deportation and a multi-year ban on re-entering Indonesia. Against that, the cost and effort of the correct permit isn't a close call.
 
 ## Common questions
 
 ### What is the E33G visa?
-It is Indonesia's remote worker permit, for people employed by or contracted to a company established outside Indonesia who want to live here without working for an Indonesian entity.
+It's Indonesia's remote worker permit, for people employed by or contracted to a company established outside Indonesia who want to live here without working for an Indonesian entity.
 
 ### What income do you need for the E33G?
 A minimum annual income commonly cited at USD 60,000, evidenced, plus general living funds of around USD 2,000. Verify the current threshold before applying.

@@ -30,7 +30,7 @@ A standalone building on its own plot, with its own pool in most cases, and its 
 
 A unit within a building, usually with shared facilities and a body corporate running them.
 
-**Title.** Strata title — *Hak Milik atas Satuan Rumah Susun* — over the unit, with the land held collectively. Foreigners may hold strata title over an apartment subject to a minimum value threshold, and in practice most foreign apartment ownership in Bali runs through leasehold or a company anyway.
+**Title.** Strata title (*Hak Milik atas Satuan Rumah Susun*) over the unit, with the land held collectively. Foreigners may hold strata title over an apartment subject to a minimum value threshold, and in practice most foreign apartment ownership in Bali runs through leasehold or a company anyway.
 
 **Control.** Limited. A building committee makes decisions about the common property, the service charge is set collectively, and your ability to renovate is constrained.
 
@@ -46,7 +46,7 @@ A unit in a row or complex of similar units, sharing walls and often a communal 
 
 **Title.** Varies more than the others. Sometimes strata, sometimes a lease over a defined portion of a larger parcel, sometimes an arrangement that needs careful reading. This is where I see the most confused paperwork in Bali.
 
-**Control.** Partial. Your unit is yours, the shared parts are not.
+**Control.** Partial. Your unit is yours, the shared parts aren't.
 
 **Income.** Between the two. Lower rate than a villa, higher than an apartment, with a guest market that likes the space without the villa price.
 
@@ -56,19 +56,19 @@ A unit in a row or complex of similar units, sharing walls and often a communal 
 
 ## The licensing difference
 
-If you intend to rent short-term, the three are not equivalent.
+If you intend to rent short-term, the three aren't equivalent.
 
 A villa operated commercially needs the appropriate operational licensing, and Bali closed new foreign-owned villa and homestay registration on 22 July 2026. An apartment in a building already licensed as serviced accommodation sits under that building's licence, which can be simpler. A townhouse depends on how the complex is registered.
 
-Before assuming you can rent any of them nightly, confirm the specific position for the specific property. "Everyone here does it" is not a licence.
+Before assuming you can rent any of them nightly, confirm the specific position for the specific property. "Everyone here does it" isn't a licence.
 
 ## What I would actually recommend
 
-**Villa** for almost everyone. Best income, best control, deepest exit market. The costs and the management burden are real and they are the price of the other three advantages.
+**Villa** for almost everyone. Best income, best control, deepest exit market. The costs and the management burden are real and they're the price of the other three advantages.
 
-**Townhouse** if the budget does not reach a villa in an area you want, and the title is clean. Read the structure documents carefully before anything else.
+**Townhouse** if the budget doesn't reach a villa in an area you want, and the title is clean. Read the structure documents carefully before anything else.
 
-**Apartment** only if you have a specific reason — you want minimal management, you want a lock-up-and-leave, or the building itself is exceptional. As a pure investment in Bali, the thin resale market is a real cost that does not show up until you try to sell.
+**Apartment** only if you have a specific reason: you want minimal management, you want a lock-up-and-leave, or the building itself is exceptional. As a pure investment in Bali, the thin resale market is a real cost that doesn't show up until you try to sell.
 
 ## Common questions
 
@@ -82,7 +82,7 @@ A villa in most cases: higher net income, full control and a far deeper resale m
 A villa is standalone on its own plot with its own land right. A townhouse shares walls and usually common areas, and the title structure varies considerably between complexes.
 
 ### Can I rent out an apartment short-term in Bali?
-Only if the building carries the appropriate licensing. Confirm the specific position for the specific building rather than assuming, since operational licensing differs from building permits.
+Only if the building carries the appropriate licensing. Confirm the specific position for the specific building instead of assuming, since operational licensing differs from building permits.
 
 ### Which property type holds value best in Bali?
 Villas, by a large margin, because they have the deepest resale market. Apartments are the hardest to sell at a good price.

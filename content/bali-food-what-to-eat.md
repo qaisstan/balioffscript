@@ -10,7 +10,7 @@ applies: Anyone who wants to eat properly
 verified: 2026-09-25
 ---
 
-Balinese food is distinct from the rest of Indonesian cuisine: more complex spice pastes, more pork, and a ceremonial tradition that produces dishes you will not find in Java or Sumatra.
+Balinese food is distinct from the rest of Indonesian cuisine: more complex spice pastes, more pork, and a ceremonial tradition that produces dishes you won't find in Java or Sumatra.
 
 ## The dishes to look for
 
@@ -34,7 +34,7 @@ Balinese food is distinct from the rest of Indonesian cuisine: more complex spic
 
 ## Where to eat
 
-**Warungs.** Small family-run places, often with a counter of dishes you point at. A full meal is 25,000 to 50,000 rupiah. The best food in Bali at the best price is here, and the rule is simple: eat where it is busy, particularly at lunchtime, when turnover is highest.
+**Warungs.** Small family-run places, often with a counter of dishes you point at. A full meal is 25,000 to 50,000 rupiah. The best food in Bali at the best price is here, and the rule is simple: eat where it's busy, particularly at lunchtime, when turnover is highest.
 
 **Night markets.** Gianyar's night market is the best known, Sanur and Denpasar have good ones, and Canggu's is aimed at visitors but works.
 
@@ -49,7 +49,7 @@ Balinese food is distinct from the rest of Indonesian cuisine: more complex spic
 - Mid-range restaurant dinner: 200,000 to 400,000 per person.
 - Fine dining with wine: 700,000 to 1,500,000 per person, and the wine is most of it.
 
-Imported alcohol carries heavy duty. Local beer and arak-based cocktails are cheap; imported wine and spirits are not.
+Imported alcohol carries heavy duty. Local beer and arak-based cocktails are cheap; imported wine and spirits aren't.
 
 ## Food safety, briefly
 
@@ -57,9 +57,9 @@ Busy warungs cooking to order are safer than quiet buffets. Drink bottled or fil
 
 ## Coffee
 
-Indonesia grows excellent coffee, and Bali's specialty scene is genuinely good. **Kopi tubruk**, coarse grounds with hot water poured over, is the traditional local version and worth trying once.
+Indonesia grows excellent coffee, and Bali's specialty scene is really good. **Kopi tubruk**, coarse grounds with hot water poured over, is the traditional local version and worth trying once.
 
-**Luwak coffee** is the one sold to tourists at plantation stops. Much of the production involves caged civets, and the taste does not justify the price or the practice. Skip it.
+**Luwak coffee** is the one sold to tourists at plantation stops. Much of the production involves caged civets, and the taste doesn't justify the price or the practice. Skip it.
 
 ## Dietary requirements
 
@@ -73,7 +73,7 @@ Halal food is widely available; pork is central to Balinese Hindu cooking, so ch
 Babi guling, spit-roasted suckling pig with spice paste, is the signature Balinese dish. Nasi campur is the everyday staple.
 
 ### Is street food safe in Bali?
-At busy places cooking to order, generally yes. Turnover matters far more than whether it is a street stall or a restaurant.
+At busy places cooking to order, generally yes. Turnover matters far more than whether it's a street stall or a restaurant.
 
 ### How much does a meal cost in Bali?
 25,000 to 50,000 rupiah at a warung, 120,000 to 250,000 for a cafe brunch, 200,000 to 400,000 for a mid-range dinner.
@@ -82,4 +82,4 @@ At busy places cooking to order, generally yes. Turnover matters far more than w
 Very. Ubud and Canggu have a large concentration of vegetarian and vegan restaurants, and most Indonesian menus have meat-free options.
 
 ### Should I try luwak coffee in Bali?
-Most tourist luwak production involves caged civets and the coffee is not worth the price. Try Indonesian specialty coffee instead.
+Most tourist luwak production involves caged civets and the coffee isn't worth the price. Try Indonesian specialty coffee instead.

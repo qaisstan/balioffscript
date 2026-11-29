@@ -12,15 +12,15 @@ verified: 2026-08-16
 
 Most people do this backwards. They find land, fall for it, pay a deposit to hold it, then start checking. By then the money is committed and the pressure is on.
 
-Here is the order that protects you.
+Here's the order that protects you.
 
 ## Before anything
 
-Decide what you will do with it. Live in it, rent it nightly, or hold it. That single answer changes which structure you need, which zoning works, and whether the plot is viable at all.
+Decide what you'll do with it. Live in it, rent it nightly, or hold it. That single answer changes which structure you need, which zoning works, and whether the plot is viable at all.
 
 ## The structure
 
-A foreigner cannot own land in Indonesia. Not through a company, not through a spouse. Three lawful routes exist:
+A foreigner can't own land in Indonesia. Not through a company, not through a spouse. Three lawful routes exist:
 
 - **Leasehold.** A contract for a fixed period, commonly 25 to 30 years. Simplest and cheapest to set up.
 - **Hak Pakai.** A registered right in your own name. Requires residency and the property must be residential.
@@ -44,17 +44,17 @@ The deposit is where deals go wrong. Ask one question: if due diligence fails, w
 
 ## What kills deals here
 
-- Zoning that does not permit the intended use
+- Zoning that doesn't permit the intended use
 - A second certificate over the same land
 - Heirs who never consented
-- Buildings with no permit, sold at a discount that does not cover the fix
+- Buildings with no permit, sold at a discount that doesn't cover the fix
 - A lease with no enforceable extension clause
 
 [The full intake list is here.](/check/)
 
 ## The one rule
 
-Never use the seller's notary. Engage your own. It is the cheapest protection in the entire transaction and the one people skip most often.
+Never use the seller's notary. Engage your own. It's the cheapest protection in the entire transaction and the one people skip most often.
 
 Send me a deal before you sign it and I will tell you which of the above it fails on.
 
@@ -72,15 +72,15 @@ Buyers lose money in Bali in a predictable order: they commit emotionally, they 
 
 ## Zoning is not negotiable
 
-The single most common expensive surprise is agricultural land bought on the understanding that a villa can go on it. Green zone land is cheap because it is agricultural, and sellers are frequently relaxed about the point.
+The single most common expensive surprise is agricultural land bought on the understanding that a villa can go on it. Green zone land is cheap because it's agricultural, and sellers are frequently relaxed about the point.
 
 An existing villa nearby proves nothing. It may predate the current spatial plan, it may be unlicensed, or it may sit in a different designation. Every parcel is assessed on its own.
 
 ## Access rights catch people
 
-A plot reached across a neighbour's land, on the strength of a long-standing arrangement, is a plot with no registered right of way. That arrangement holds until the neighbour sells, dies, or changes their mind. Then you own land you cannot reach, which is worth a fraction of what you paid.
+A plot reached across a neighbour's land, on the strength of a long-standing arrangement, is a plot with no registered right of way. That arrangement holds until the neighbour sells, dies, or changes their mind. Then you own land you can't reach, which is worth a fraction of what you paid.
 
-Access road width matters separately: construction vehicles need more room than a scooter, and a lane that cannot take a concrete truck adds significant cost to any build.
+Access road width matters separately: construction vehicles need more room than a scooter, and a lane that can't take a concrete truck adds significant cost to any build.
 
 ## Costs to budget
 
@@ -95,7 +95,7 @@ Access road width matters separately: construction vehicles need more room than 
 
 Transfer by bank, traceably, to the registered owner. Not in cash, not to a third party, not to an agent's account "for convenience". Condition every payment on a verification milestone that has actually been met.
 
-If you are told a deposit must be paid today or the plot goes, that is a sales technique, not a market condition. Land that has sat for eight months does not become urgent because you looked at it.
+If you're told a deposit must be paid today or the plot goes, that's a sales technique, not a market condition. Land that has sat for eight months doesn't become urgent because you looked at it.
 
 ## Common questions
 
@@ -103,7 +103,7 @@ If you are told a deposit must be paid today or the plot goes, that is a sales t
 Not as freehold in a personal name. Land is held through a leasehold, Hak Pakai where you qualify, or HGB through an Indonesian company such as a PT PMA.
 
 ### How do you buy land in Bali safely?
-Verify the certificate at the land office, check zoning against what you intend to build, confirm access rights and boundaries on the ground, and use your own independent notary rather than the seller's.
+Verify the certificate at the land office, check zoning against what you intend to build, confirm access rights and boundaries on the ground, and use your own independent notary, not the seller's.
 
 ### What should you check before buying land in Bali?
 Title type and remaining term, zoning colour, road access width, drainage and flood behaviour, setbacks from rivers and the coast, and whether the seller is the registered owner.

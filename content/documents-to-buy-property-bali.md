@@ -10,19 +10,19 @@ applies: Every buyer, before signing anything
 verified: 2026-09-21
 ---
 
-Buyers arrive expecting a large paperwork burden on their side. In practice what you need to supply is minimal. The serious document work is on the seller's side, and it is where transactions fail.
+Buyers arrive expecting a large paperwork burden on their side. In practice what you need to supply is minimal. The serious document work is on the seller's side, and it's where transactions fail.
 
 ## What you need to provide
 
 **Passport.** Valid, with reasonable time remaining. This is the core identity document for a foreign buyer.
 
-**A visa or stay permit**, depending on the route. For a straightforward leasehold, a tourist visa is sufficient — you can sign a lease on a visa on arrival. For **Hak Pakai** you need a KITAS or KITAP, because the title is only available to holders of residency. For a purchase through a **PT PMA**, the company is the buyer and the company documents carry the transaction.
+**A visa or stay permit**, depending on the route. For a straightforward leasehold, a tourist visa is sufficient. You can sign a lease on a visa on arrival. For **Hak Pakai** you need a KITAS or KITAP, because the title is only available to holders of residency. For a purchase through a **PT PMA**, the company is the buyer and the company documents carry the transaction.
 
-**NPWP**, an Indonesian tax number, is required for titled transactions and for anything the tax office needs to see. Since 2024 the NPWP has been integrated with the national identity numbering, and Coretax now requires the linked identifier for filings. If you are buying through a company or taking a registered title, get this arranged early rather than at signing.
+**NPWP**, an Indonesian tax number, is required for titled transactions and for anything the tax office needs to see. Since 2024 the NPWP has been integrated with the national identity numbering, and Coretax now requires the linked identifier for filings. If you're buying through a company or taking a registered title, get this arranged early, not at signing.
 
 **An Indonesian bank account**, if you intend to pay domestically or receive rental income. Not strictly required to buy, and much easier to open once you hold a KITAS.
 
-**A prenuptial or postnuptial agreement**, if you are married to an Indonesian citizen and intend to take a registered title in your own name. Without one, Indonesian marital property rules treat assets as jointly held, which collides with the rule that a foreigner cannot hold Hak Milik. This catches people, and it is not fixable retroactively without difficulty.
+**A prenuptial or postnuptial agreement**, if you're married to an Indonesian citizen and intend to take a registered title in your own name. Without one, Indonesian marital property rules treat assets as jointly held, which collides with the rule that a foreigner can't hold Hak Milik. This catches people, and it isn't fixable retroactively without difficulty.
 
 ## What the seller must produce
 
@@ -30,11 +30,11 @@ This is the part that decides whether the deal is real.
 
 **The original land certificate.** Not a photocopy, not a photograph. The original, inspected by your notary, with the details checked against the land office record.
 
-**Proof of the seller's identity and authority.** The name on the certificate must match the person selling. If it does not, you need to see exactly what connects them — a power of attorney, an inheritance document, a company resolution — and your notary needs to validate it.
+**Proof of the seller's identity and authority.** The name on the certificate must match the person selling. If it doesn't, you need to see exactly what connects them (a power of attorney, an inheritance document, a company resolution) and your notary needs to validate it.
 
 **PBB receipts.** The annual land and building tax, paid and current. Arrears transfer with the land.
 
-**PBG and SLF** for any building. The building approval and the certificate of fitness. If the building exists and these do not, you are buying an unpermitted structure and the cost of regularising it is yours.
+**PBG and SLF** for any building. The building approval and the certificate of fitness. If the building exists and these don't, you're buying an unpermitted structure and the cost of regularising it is yours.
 
 **Marital consent** where the seller is married, since a spouse's consent is required to dispose of jointly held property.
 
@@ -50,9 +50,9 @@ This is the part that decides whether the deal is real.
 
 ## What to translate and what to sign
 
-Every operative document will be in Indonesian. Get a **sworn translation** of anything you are signing. A sworn translator's version is the one that carries weight if a dispute arises, and an agent's informal translation is not a substitute.
+Every operative document will be in Indonesian. Get a **sworn translation** of anything you are signing. A sworn translator's version is the one that carries weight if a dispute arises, and an agent's informal translation isn't a substitute.
 
-Read the Indonesian version's numbers yourself even if you cannot read the text. Dates, areas, sums and terms are legible in any language, and a mismatch between the English summary and the Indonesian figures is one of the more common problems in this market.
+Read the Indonesian version's numbers yourself even if you can't read the text. Dates, areas, sums and terms are legible in any language, and a mismatch between the English summary and the Indonesian figures is one of the more common problems in this market.
 
 ## The sequence that works
 
@@ -66,13 +66,13 @@ The order matters. Money moving before verification is how most of the losses in
 Not for a leasehold, which you can sign on a tourist visa. You do need a KITAS or KITAP for Hak Pakai, because that title is only available to holders of residency.
 
 ### Do I need an NPWP to buy property in Bali?
-For titled transactions and anything requiring a tax filing, yes. Since the Coretax rollout the linked national identity numbering is required, so arrange it early rather than at signing.
+For titled transactions and anything requiring a tax filing, yes. Since the Coretax rollout the linked national identity numbering is required, so arrange it early, not at signing.
 
 ### What documents must the seller provide?
 The original land certificate, proof of identity and authority to sell, current PBB receipts, PBG and SLF for any building, spousal consent where applicable, and any existing lease or management agreement.
 
 ### Do I need a prenuptial agreement to buy in Bali?
-If you are married to an Indonesian citizen and want to take a registered title in your own name, yes. Indonesian marital property rules otherwise treat assets as jointly held, which conflicts with the restriction on foreign ownership.
+If you're married to an Indonesian citizen and want to take a registered title in your own name, yes. Indonesian marital property rules otherwise treat assets as jointly held, which conflicts with the restriction on foreign ownership.
 
 ### Which language version of the contract counts?
 The Indonesian one, always. Get a sworn translation of anything you sign, and check the dates, areas, sums and terms against the Indonesian original yourself.

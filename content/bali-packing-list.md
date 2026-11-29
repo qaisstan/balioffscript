@@ -18,9 +18,9 @@ Bali is hot, humid, wet half the year, conservative at temples and casual everyw
 - **Something with sleeves and long trousers or a long skirt** for temples, ceremonies and evenings when mosquitoes arrive.
 - **A sarong.** Buy one here for a few dollars; it works as temple dress, a beach towel, a blanket on a cold bus and a curtain.
 - **Two swimsuits.** Nothing dries properly in wet season.
-- **A light rain layer**, not a heavy one. It is warm rain.
+- **A light rain layer**, not a heavy one. It's warm rain.
 - **Something smart-casual** if you plan on the better restaurants or beach clubs, some of which have a dress code and none of which want flip-flops at dinner.
-- **A jumper or fleece** if you are going to Munduk, Bedugul or up a volcano before dawn. Batur at 4am is genuinely cold.
+- **A jumper or fleece** if you're going to Munduk, Bedugul or up a volcano before dawn. Batur at 4am is really cold.
 
 ## Shoes
 
@@ -34,7 +34,7 @@ Bali is hot, humid, wet half the year, conservative at temples and casual everyw
 - **After-sun and aloe.**
 - **Insect repellent with DEET or picaridin.** Dengue is endemic. The bracelets and citronella candles are decorative.
 - **Oral rehydration salts** and a basic stomach remedy.
-- **Any prescription medicine in its original packaging**, with a copy of the prescription. Indonesia's rules on some medications, including common codeine-based painkillers and certain sleeping tablets and ADHD medication, are strict. Check before you fly; this is one of the few areas where getting it wrong is genuinely serious.
+- **Any prescription medicine in its original packaging**, with a copy of the prescription. Indonesia's rules on some medications, including common codeine-based painkillers and certain sleeping tablets and ADHD medication, are strict. Check before you fly; this is one of the few areas where getting it wrong is really serious.
 - **Plasters and antiseptic.** Small scooter grazes in this climate infect quickly.
 
 ## Tech
@@ -43,7 +43,7 @@ Bali is hot, humid, wet half the year, conservative at temples and casual everyw
 - **A power bank**, for long days out and occasional power cuts.
 - **A waterproof phone pouch or dry bag**, for boats to Nusa Penida and the Gilis, where the landing is often wet.
 - **An eSIM arranged before you fly**, or plan to buy a SIM on arrival.
-- **A torch or headtorch** if you are trekking before dawn.
+- **A torch or headtorch** if you're trekking before dawn.
 
 ## What not to bother with
 
@@ -59,15 +59,15 @@ Sarongs, beachwear, sandals, yoga mats, toiletries, straw bags and anything ratt
 
 ## For families
 
-Nappies, formula and baby food are available in the supermarkets in the south, at prices similar to home for the international brands. Bring your own sunscreen and any specific medication. A carrier is more useful than a pushchair: footpaths here are not built for wheels.
+Nappies, formula and baby food are available in the supermarkets in the south, at prices similar to home for the international brands. Bring your own sunscreen and any specific medication. A carrier is more useful than a pushchair: footpaths here aren't built for wheels.
 
 ## For surfers
 
-Boards travel fine on most carriers and rentals are everywhere and good. Bring your own leash and wax if you are particular, plus reef boots if you are going anywhere near Uluwatu or Padang Padang at low tide. The reef here takes skin.
+Boards travel fine on most carriers and rentals are everywhere and good. Bring your own leash and wax if you're particular, plus reef boots if you're going anywhere near Uluwatu or Padang Padang at low tide. The reef here takes skin.
 
 ## The document layer
 
-Keep photographs of your passport, insurance policy and vaccination records on your phone and in your email. Carry a photocopy of the passport for day-to-day identification and leave the original in the villa safe, except when you genuinely need it.
+Keep photographs of your passport, insurance policy and vaccination records on your phone and in your email. Carry a photocopy of the passport for day-to-day identification and leave the original in the villa safe, except when you really need it.
 
 ## Common questions
 

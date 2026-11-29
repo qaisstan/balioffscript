@@ -10,13 +10,13 @@ applies: Anyone running or budgeting a PT PMA
 verified: 2026-09-21
 ---
 
-The formation cost of a PT PMA is quoted constantly. The running cost is quoted rarely, and it is the number that actually matters, because it recurs every year for as long as the company exists.
+The formation cost of a PT PMA is quoted constantly. The running cost is quoted rarely, and it's the number that actually matters, because it recurs every year for as long as the company exists.
 
 ## The monthly obligations
 
 **Employee withholding tax (PPh 21)**, if the company has staff. Calculated, withheld, paid and reported monthly.
 
-**Withholding on payments to third parties (PPh 23, PPh 4(2))** — services, rent, certain contractor payments. Withheld at source and reported monthly.
+**Withholding on payments to third parties (PPh 23, PPh 4(2))**: services, rent, certain contractor payments. Withheld at source and reported monthly.
 
 **VAT (PPN)**, if the company is registered as a taxable enterprise. Monthly returns, and e-faktur invoicing through the system.
 
@@ -26,9 +26,9 @@ Every one of these has a deadline and every missed deadline generates a penalty.
 
 ## The quarterly obligation
 
-**LKPM** — the investment activity report — is filed quarterly by PMA companies. It reports realised investment and employment.
+**LKPM**, the investment activity report, is filed quarterly by PMA companies. It reports realised investment and employment.
 
-It is easy to overlook because it is not a tax filing and it comes from a different authority. It is also genuinely enforced, and a company with a history of missed LKPM filings has a standing problem that surfaces at licence renewal.
+It's easy to overlook because it isn't a tax filing and it comes from a different authority. It's also really enforced, and a company with a history of missed LKPM filings has a standing problem that surfaces at licence renewal.
 
 ## The annual obligations
 
@@ -38,7 +38,7 @@ It is easy to overlook because it is not a tax filing and it comes from a differ
 
 **An audit**, where the company exceeds the thresholds requiring one. Below them, unaudited statements are acceptable.
 
-**Annual shareholder meeting (RUPS)** and the minutes, which are a company law requirement rather than a tax one and are frequently forgotten by single-shareholder companies.
+**Annual shareholder meeting (RUPS)** and the minutes, which are a company law requirement, not a tax one and are frequently forgotten by single-shareholder companies.
 
 **Personal returns** for directors and commissioners who are Indonesian tax residents.
 
@@ -46,33 +46,33 @@ It is easy to overlook because it is not a tax filing and it comes from a differ
 
 A small, low-activity PT PMA with a handful of transactions and no staff typically runs **USD 2,000 to USD 5,000 a year** for bookkeeping, monthly filings, LKPM and the annual return.
 
-A company with staff, VAT registration, meaningful transaction volume and an audit requirement runs considerably more — USD 6,000 to USD 15,000 and upward depending on complexity.
+A company with staff, VAT registration, meaningful transaction volume and an audit requirement runs considerably more: USD 6,000 to USD 15,000 and upward depending on complexity.
 
 Add corporate secretarial work for any change to the company, and a virtual office or registered address if you use one.
 
-This is the number that makes a PT PMA material at USD 300,000 of property value and immaterial at USD 1 million. It is also permanent: it does not stop because the company stopped trading.
+This is the number that makes a PT PMA material at USD 300,000 of property value and immaterial at USD 1 million. It's also permanent: it doesn't stop because the company stopped trading.
 
 ## Coretax changed the tolerance
 
 Indonesia's tax administration now runs through Coretax, and the practical difference is that it **matches data strictly and rejects rather than queries**.
 
-A name spelled differently between documents, an address that does not match, an unlinked NPWP, or a missing **NITKU** — the business unit identifier issued per registered place of business — produces a failed filing rather than a phone call.
+A name spelled differently between documents, an address that doesn't match, an unlinked NPWP, or a missing **NITKU**, the business unit identifier issued per registered place of business, produces a failed filing, not a phone call.
 
-Companies registered before the change frequently have a NITKU gap, and invoices referencing the wrong one cause problems. Have your consultant confirm the registration is clean rather than assuming it migrated correctly.
+Companies registered before the change frequently have a NITKU gap, and invoices referencing the wrong one cause problems. Have your consultant confirm the registration is clean instead of assuming it migrated correctly.
 
 ## The dormant company trap
 
-A PT PMA that stops trading does not stop filing.
+A PT PMA that stops trading doesn't stop filing.
 
-Monthly returns, quarterly LKPM and the annual return remain due. Penalties accumulate against a company nobody is watching. Two or three years later, the cost of regularising exceeds what maintaining it would have cost, and the company cannot be cleanly closed until the arrears are cleared.
+Monthly returns, quarterly LKPM and the annual return remain due. Penalties accumulate against a company nobody is watching. Two or three years later, the cost of regularising exceeds what maintaining it would have cost, and the company can't be cleanly closed until the arrears are cleared.
 
 If a company has served its purpose, close it deliberately through the proper process. Abandoning it is the most expensive option available.
 
 ## Choosing a consultant
 
-Not the cheapest. The cost of a bad one is penalties and a company that cannot pass a licence renewal.
+Not the cheapest. The cost of a bad one is penalties and a company that can't pass a licence renewal.
 
-Ask what is included and what is extra, specifically: monthly filings, LKPM, the annual return, financial statements, audit coordination, corporate secretarial work and responding to tax office correspondence. That last one is commonly excluded and commonly needed.
+Ask what is included and what's extra, specifically: monthly filings, LKPM, the annual return, financial statements, audit coordination, corporate secretarial work and responding to tax office correspondence. That last one is commonly excluded and commonly needed.
 
 Ask for a monthly reporting pack you can actually read, and ask who is accountable if a deadline is missed.
 
@@ -82,7 +82,7 @@ Ask for a monthly reporting pack you can actually read, and ask who is accountab
 USD 2,000 to USD 5,000 for a small, low-activity company, and USD 6,000 to USD 15,000 or more with staff, VAT registration, meaningful volume and an audit requirement.
 
 ### What is LKPM?
-The quarterly investment activity report required of PMA companies, reporting realised investment and employment. It is separate from tax filings and is genuinely enforced.
+The quarterly investment activity report required of PMA companies, reporting realised investment and employment. It's separate from tax filings and is really enforced.
 
 ### Does a dormant PT PMA still have to file?
 Yes. Monthly tax filings, quarterly LKPM and the annual return remain due whether or not the company trades, and penalties accumulate.

@@ -10,7 +10,7 @@ applies: Frequent travellers, families and anyone arriving at peak
 verified: 2026-09-21
 ---
 
-Ngurah Rai operates close to its designed capacity at peak times, and the queues reflect it. There is a paid way around them.
+Ngurah Rai operates close to its designed capacity at peak times, and the queues reflect it. There's a paid way around them.
 
 ## What the services do
 
@@ -30,17 +30,17 @@ Offered by the airport's own service and by a number of established private oper
 
 **With small children**, after a long flight. This is the case where people who would never otherwise pay for it are glad they did.
 
-**With elderly or mobility-limited travellers**, where standing in a long queue is not a minor inconvenience.
+**With elderly or mobility-limited travellers**, where standing in a long queue isn't a minor inconvenience.
 
 **Tight connections**, domestic or international.
 
-**Business arrivals** where time genuinely has a value.
+**Business arrivals** where time really has a value.
 
 **First trip for guests** you are hosting, if you want the experience to start well.
 
 ## When it is not
 
-**Off-peak arrivals**, when the hall is quiet and you will clear in fifteen minutes anyway.
+**Off-peak arrivals**, when the hall is quiet and you'll clear in fifteen minutes anyway.
 
 **Departures**, generally, where the time saving is smaller and the process is less painful.
 
@@ -48,19 +48,19 @@ Offered by the airport's own service and by a number of established private oper
 
 ## Book through the right channel
 
-There is a substantial industry of intermediaries reselling these services at a markup, and a smaller number selling things that do not exist.
+There's a substantial industry of intermediaries reselling these services at a markup, and a smaller number selling things that don't exist.
 
-**Use the airport's official service or an established operator** with a verifiable presence. Confirm what is actually included — immigration only, or baggage and transfer as well — and what happens if your flight is delayed.
+**Use the airport's official service or an established operator** with a verifiable presence. Confirm what is actually included (immigration only, or baggage and transfer as well) and what happens if your flight is delayed.
 
 Same principle as **e-VOA**: apply through the **official immigration portal**, not a lookalike site charging a fee for the same application.
 
 ## For a villa owner
 
-This is worth knowing as an operator rather than a traveller.
+This is worth knowing as an operator, not a traveller.
 
-**Arrival experience shapes the review.** A guest who spent ninety minutes in an immigration hall and then an hour in traffic arrives at your villa in a different mood from one who did not.
+**Arrival experience shapes the review.** A guest who spent ninety minutes in an immigration hall and then an hour in traffic arrives at your villa in a different mood from one who didn't.
 
-Offering to arrange fast track and a driver, as a paid extra or included at the top end, is a genuine differentiator that costs you nothing and improves the first impression — which is disproportionately what gets written about.
+Offering to arrange fast track and a driver, as a paid extra or included at the top end, is a genuine differentiator that costs you nothing and improves the first impression, which is disproportionately what gets written about.
 
 **It also makes airport proximity a commercial asset.** Jimbaran at fifteen minutes, Sanur at twenty-five and the Tuban corridor at ten are meaningfully different propositions from Uluwatu or Canggu at forty-five to ninety, and the difference shows up in reviews.
 
@@ -77,7 +77,7 @@ Offering to arrange fast track and a driver, as a paid extra or included at the 
 ## Common questions
 
 ### Is Bali airport fast track worth it?
-At peak arrival times, with children, with elderly travellers or on a tight connection, yes. Off-peak, when the hall clears in fifteen minutes, it is not.
+At peak arrival times, with children, with elderly travellers or on a tight connection, yes. Off-peak, when the hall clears in fifteen minutes, it isn't.
 
 ### How do I book fast track at Bali airport?
 Through the airport's official service or an established operator with a verifiable presence. Confirm exactly what is included and what happens if your flight is delayed.
@@ -86,7 +86,7 @@ Through the airport's official service or an established operator with a verifia
 Partly. Applying for e-VOA in advance through the official immigration portal removes the payment queue, which is a substantial part of what fast track saves.
 
 ### Should I offer fast track to villa guests?
-It is a genuine differentiator that costs the owner nothing to arrange and improves the first impression, which is disproportionately what ends up in reviews.
+It's a genuine differentiator that costs the owner nothing to arrange and improves the first impression, which is disproportionately what ends up in reviews.
 
 ### Where should I apply for an e-VOA?
 The official Indonesian immigration portal. Many lookalike sites charge a markup for the same application and some are worse than that.

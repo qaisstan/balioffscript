@@ -16,31 +16,31 @@ Furnishing is the most consistently underestimated line in a Bali project, partl
 
 For a villa furnished to a standard that rents well and photographs properly:
 
-**One bedroom** — USD 12,000 to USD 20,000.
+**One bedroom**: USD 12,000 to USD 20,000.
 
-**Two bedrooms** — USD 18,000 to USD 30,000.
+**Two bedrooms**: USD 18,000 to USD 30,000.
 
-**Three bedrooms** — USD 25,000 to USD 50,000.
+**Three bedrooms**: USD 25,000 to USD 50,000.
 
-**Four bedrooms** — USD 35,000 to USD 70,000.
+**Four bedrooms**: USD 35,000 to USD 70,000.
 
 The ranges are wide because the difference between adequate and excellent is large, and it shows in the photographs, which is what sells the booking.
 
-It is almost never included in a build quote. Check explicitly rather than assuming.
+It's almost never included in a build quote. Check explicitly instead of assuming.
 
 ## Where the money goes
 
-**Beds and mattresses.** Do not save here. A bad mattress produces bad reviews faster than anything else in a villa, and reviews drive both ranking and rate.
+**Beds and mattresses.** Don't save here. A bad mattress produces bad reviews faster than anything else in a villa, and reviews drive both ranking and rate.
 
 **Sofas and soft furnishings**, which take the heaviest wear and are the first things to look tired.
 
 **Outdoor furniture**, sun loungers and dining, which is what appears in the photographs and which degrades fastest.
 
-**Kitchen**, equipped properly for a group who will cook, because that is a genuine differentiator for family and group bookings.
+**Kitchen**, equipped properly for a group who will cook, because that's a genuine differentiator for family and group bookings.
 
-**Aircon**, at the capacity a rental villa needs rather than the minimum specified.
+**Aircon**, at the capacity a rental villa needs, not the minimum specified.
 
-**Linen and towels**, in sufficient sets to cover turnover — three sets per bed is the working figure — plus replacements, which are a recurring cost rather than a one-off.
+**Linen and towels**, in sufficient sets to cover turnover, three sets per bed is the working figure, plus replacements, which are a recurring cost, not a one-off.
 
 **Lighting**, which is underrated and transforms evening photographs.
 
@@ -70,13 +70,13 @@ It is almost never included in a build quote. Check explicitly rather than assum
 
 ## The lifespan point everyone misses
 
-Furniture in a Bali rental villa does not last the way it would in a house at home.
+Furniture in a Bali rental villa doesn't last the way it would in a house at home.
 
-Humidity, salt near the coast, constant use by guests who are not careful, sun on outdoor pieces, and mould. Soft furnishings look tired in two to three years. Outdoor furniture degrades faster. Timber survives well if treated; anything with foam, fabric or particle board does not.
+Humidity, salt near the coast, constant use by guests who aren't careful, sun on outdoor pieces, and mould. Soft furnishings look tired in two to three years. Outdoor furniture degrades faster. Timber survives well if treated; anything with foam, fabric or particle board doesn't.
 
 **Budget replacement as an operating cost**, not a surprise. Roughly ten to fifteen percent of the original fit-out value per year is a working figure for a busy villa, held in the capital reserve.
 
-Cheap furniture is not cheap. It is replaced twice as often and photographs worse throughout.
+Cheap furniture isn't cheap. It's replaced twice as often and photographs worse throughout.
 
 ## Doing it well
 
@@ -84,7 +84,7 @@ Cheap furniture is not cheap. It is replaced twice as often and photographs wors
 
 **Get the photography in mind from the start.** A villa is sold by images. Which pieces appear, what colour they are, how the light falls on them and what the outdoor setting looks like determine your rate.
 
-**Do not over-furnish.** Space photographs well. A cluttered room reads smaller.
+**Don't over-furnish.** Space photographs well. A cluttered room reads smaller.
 
 **Allow time.** Custom work takes weeks and makers are busy. Ordering furniture after the build completes delays your first booking by a month or more, during which the villa costs money and earns nothing.
 
@@ -96,7 +96,7 @@ Cheap furniture is not cheap. It is replaced twice as often and photographs wors
 Roughly USD 25,000 to USD 50,000 for a three bedroom to a standard that rents and photographs well, with one bedrooms from USD 12,000 and four bedrooms up to USD 70,000.
 
 ### Is furniture included in a Bali build quote?
-Almost never. Check explicitly, because it is one of the largest omissions from a construction price.
+Almost never. Check explicitly, because it's one of the largest omissions from a construction price.
 
 ### How long does furniture last in a Bali villa?
 Soft furnishings look tired in two to three years and outdoor pieces degrade faster, because of humidity, salt, sun and constant guest use. Budget ten to fifteen percent of fit-out value per year for replacement.

@@ -20,13 +20,13 @@ In Australia or the UK, a domestic builder is licensed, insured and covered by a
 
 **Talk to past clients you found yourself**, not ones the contractor introduced. Ask what was late, what differed from the drawings, what failed in year one, and how the contractor responded.
 
-**Check their permit record.** Have their projects obtained PBG and SLF without difficulty? That is a practical measure of technical competence.
+**Check their permit record.** Have their projects obtained PBG and SLF without difficulty? That's a practical measure of technical competence.
 
 **Ask who actually builds it.** Some contractors subcontract everything, which is fine if managed and a problem if not.
 
 ## The two contract types
 
-**Fixed price against a complete specification.** The safest structure and it depends entirely on the specification being genuinely complete. A fixed price against vague drawings becomes a variations argument, and variations are where budgets die.
+**Fixed price against a complete specification.** The safest structure and it depends entirely on the specification being really complete. A fixed price against vague drawings becomes a variations argument, and variations are where budgets die.
 
 **Cost plus**, where you pay actual costs plus a margin. Works with a contractor you trust and close supervision. Exposes you to overrun.
 
@@ -48,7 +48,7 @@ For most foreign clients, fixed price against a properly detailed specification,
 
 **Insurance obligations.** Contract works insurance and public liability during construction, with evidence provided.
 
-**Permit responsibility.** Who obtains what, and what happens if the build deviates from the approved drawings — because the deviation is what fails at SLF.
+**Permit responsibility.** Who obtains what, and what happens if the build deviates from the approved drawings, because the deviation is what fails at SLF.
 
 **Termination rights**, and what happens to work in progress, materials on site and money paid.
 
@@ -66,11 +66,11 @@ For most foreign clients, fixed price against a properly detailed specification,
 
 **Keep the final payment meaningful.** A structure where ninety-five percent is paid before handover leaves you with no leverage at the moment you most need it.
 
-The money you have not yet paid is the only enforcement mechanism you actually control. Everything else requires a system that is slow and uncertain.
+The money you haven't yet paid is the only enforcement mechanism you actually control. Everything else requires a system that is slow and uncertain.
 
 ## Supervision is not optional
 
-A build supervised closely finishes better and cheaper than one run remotely. Not marginally — substantially.
+A build supervised closely finishes better and cheaper than one run remotely. Not marginally, substantially.
 
 Either be in Bali for much of it, or pay an architect or project manager for genuine site supervision at five to ten percent of construction cost.
 
@@ -80,18 +80,18 @@ Clients who do neither get a building that varies from the drawings in ways they
 
 Build the pauses in. **Nyepi** stops everything island-wide. Village ceremonies pause work locally, sometimes for several days. The wet season slows groundwork and pours.
 
-A programme assuming continuous work will overrun, and blaming the contractor for a ceremony is not a productive conversation.
+A programme assuming continuous work will overrun, and blaming the contractor for a ceremony isn't a productive conversation.
 
 ## Common questions
 
 ### Are builders licensed in Indonesia?
-There is no contractor licensing regime for residential building, no mandatory warranty insurance and no specialist tribunal. Your protection is the contract and the retention.
+There's no contractor licensing regime for residential building, no mandatory warranty insurance and no specialist tribunal. Your protection is the contract and the retention.
 
 ### How should I pay a Bali contractor?
 Against verified milestones inspected by your architect or project manager, never ahead of completed work and never against calendar dates or the contractor's own certification.
 
 ### How much retention should I hold?
-Five to ten percent through a defects liability period of at least six months, preferably twelve. It is the only leverage that survives handover.
+Five to ten percent through a defects liability period of at least six months, preferably twelve. It's the only leverage that survives handover.
 
 ### What causes most Bali building disputes?
 Verbal variations priced afterwards. Require written instruction with an agreed price and time impact before any variation is carried out.

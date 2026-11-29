@@ -10,7 +10,7 @@ applies: Anyone booking a first trip
 verified: 2026-09-25
 ---
 
-Bali is not a destination, it is nine of them, and they are separated by roads that move at 25 kilometres an hour. Choosing the wrong base is how people end up spending a holiday in a car, and it is entirely avoidable.
+Bali isn't a destination, it's nine of them, and they're separated by roads that move at 25 kilometres an hour. Choosing the wrong base is how people end up spending a holiday in a car, and it's entirely avoidable.
 
 ## The short answer
 
@@ -30,7 +30,7 @@ Bali is not a destination, it is nine of them, and they are separated by roads t
 
 The centre of gravity for anyone under 40. Surf at Batu Bolong and Echo Beach, cafes built for laptops, gyms, night markets, and a beach club every few hundred metres. Also: heavy traffic on lanes built for scooters, constant construction, and a beach with strong currents and dark sand.
 
-**Stay here if** you surf, work remotely, or want the social version of Bali. **Avoid if** you want quiet, or you are travelling with small children.
+**Stay here if** you surf, work remotely, or want the social version of Bali. **Avoid if** you want quiet, or you're travelling with small children.
 
 ## Seminyak and Petitenget
 
@@ -40,7 +40,7 @@ The polished end. The best restaurant scene on the island, boutique shopping, be
 
 ## Ubud
 
-Inland, green, cooler, and culturally the heart of the island. Rice terraces, river gorges, temples, yoga, spas, the monkey forest, and a restaurant scene that rivals the south. It rains more, and it is 90 minutes from a beach.
+Inland, green, cooler, and culturally the heart of the island. Rice terraces, river gorges, temples, yoga, spas, the monkey forest, and a restaurant scene that rivals the south. It rains more, and it's 90 minutes from a beach.
 
 **Stay here if** you want culture, nature and wellness. **Avoid if** you came for the sea.
 

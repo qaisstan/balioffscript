@@ -16,7 +16,7 @@ Reviews drive platform ranking, ranking drives visibility, visibility drives occ
 
 In rough order of frequency in Bali:
 
-**Aircon that does not cool.** Usually an undersized unit or a dirty filter. Both avoidable.
+**Aircon that doesn't cool.** Usually an undersized unit or a dirty filter. Both avoidable.
 
 **Slow or unreliable internet**, which for the remote worker segment that fills February and March is the whole booking.
 
@@ -24,9 +24,9 @@ In rough order of frequency in Bali:
 
 **Slow response** when something breaks.
 
-**Noise** — a road, a bar, a construction site, roosters. Some of it is unfixable and all of it should be disclosed.
+**Noise**: a road, a bar, a construction site, roosters. Some of it is unfixable and all of it should be disclosed.
 
-**A listing that overstated something.** "Ten minutes from Canggu" when it is thirty-five at the times guests travel. Mismatch between expectation and reality produces worse reviews than a modest property honestly described.
+**A listing that overstated something.** "Ten minutes from Canggu" when it's thirty-five at the times guests travel. Mismatch between expectation and reality produces worse reviews than a modest property honestly described.
 
 **Mosquitoes.**
 
@@ -36,11 +36,11 @@ In rough order of frequency in Bali:
 
 **Being met.** Someone there on arrival, with a cold drink, who shows them the villa. This costs nothing and it appears in reviews constantly.
 
-**Responsiveness.** Problems get solved fast. Guests forgive faults and do not forgive being ignored.
+**Responsiveness.** Problems get solved fast. Guests forgive faults and don't forgive being ignored.
 
 **Anticipation.** The thing they needed before they asked.
 
-**Local knowledge.** A genuinely useful guide to the area — where to eat that is not on every list, where the good waves are for their level, which beach is calm for children.
+**Local knowledge.** A really useful guide to the area, where to eat that isn't on every list, where the good waves are for their level, which beach is calm for children.
 
 **Cleanliness**, to a standard above what the rate suggests.
 
@@ -48,9 +48,9 @@ In rough order of frequency in Bali:
 
 Physical or digital, and it does disproportionate work.
 
-**Wifi details**, prominently, because it is the first thing every guest looks for.
+**Wifi details**, prominently, because it's the first thing every guest looks for.
 
-**How everything works** — aircon, pool, safe, hot water, the gate.
+**How everything works**: aircon, pool, safe, hot water, the gate.
 
 **Who to call**, with a name and a number that answers.
 
@@ -58,7 +58,7 @@ Physical or digital, and it does disproportionate work.
 
 **House notes**: pool depth, whether the water is drinkable, which lights are on timers, how the rubbish works.
 
-**Ceremonies.** If **Nyepi** falls during their stay, tell them well in advance — a guest who books without knowing they cannot leave the property for a day has a bad experience, and one who knows and plans for it usually finds it remarkable.
+**Ceremonies.** If **Nyepi** falls during their stay, tell them well in advance: a guest who books without knowing they can't leave the property for a day has a bad experience, and one who knows and plans for it usually finds it remarkable.
 
 **Safety**: where the first aid kit is, scooter advice, and that valuables belong in the safe.
 
@@ -78,9 +78,9 @@ Physical or digital, and it does disproportionate work.
 
 **Pool toys** for a family booking.
 
-**Board storage and an outdoor drying area** if you are near a break. Surf guests value it and almost no villa provides it.
+**Board storage and an outdoor drying area** if you're near a break. Surf guests value it and almost no villa provides it.
 
-**A proper desk and chair** if you are in a nomad area, rather than a dining table.
+**A proper desk and chair** if you're in a nomad area, not a dining table.
 
 Each of these costs very little and several appear by name in reviews.
 
@@ -90,13 +90,13 @@ A guest who spent ninety minutes in an immigration hall and an hour in traffic a
 
 **Offer to arrange airport fast track and a driver**, as a paid extra or included at the top end. It costs you nothing to arrange and it improves the first impression, which is disproportionately what gets written about.
 
-This also makes **airport proximity a commercial asset** — Jimbaran at fifteen minutes and Sanur at twenty-five are meaningfully different from Uluwatu or Canggu at forty-five to ninety.
+This also makes **airport proximity a commercial asset**: Jimbaran at fifteen minutes and Sanur at twenty-five are meaningfully different from Uluwatu or Canggu at forty-five to ninety.
 
 ## Manage expectations honestly
 
 **Disclose the drive times** at the hours guests actually travel, not the map estimate.
 
-**Disclose noise** if there is any.
+**Disclose noise** if there's any.
 
 **Photograph accurately.** Wide-angle photographs that make rooms look larger than they are produce arrival disappointment, which is the hardest review to recover from.
 
@@ -104,7 +104,7 @@ A modest property honestly described gets better reviews than a good one oversol
 
 ## Asking for the review
 
-**Ask.** Politely, once, after checkout. Most guests who had a good stay do not think to write.
+**Ask.** Politely, once, after checkout. Most guests who had a good stay don't think to write.
 
 **Respond to every review**, including the bad ones, calmly and specifically. Prospective guests read the responses, and a measured reply to an unfair review does more good than the review did harm.
 
@@ -113,7 +113,7 @@ A modest property honestly described gets better reviews than a good one oversol
 ## Common questions
 
 ### What do guests complain about most in Bali villas?
-Aircon that does not cool, unreliable internet, the pool not being clean, slow response to problems, undisclosed noise, and listings that overstated proximity.
+Aircon that doesn't cool, unreliable internet, the pool not being clean, slow response to problems, undisclosed noise, and listings that overstated proximity.
 
 ### What should a villa welcome pack include?
 Wifi details prominently, how everything works, who to call with a number that answers, a genuine area guide, house notes, safety information and warning of Nyepi if it falls during the stay.

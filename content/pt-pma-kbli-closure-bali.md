@@ -10,7 +10,7 @@ applies: Anyone forming a PT PMA to run nightly rentals in Bali
 verified: 2026-08-14
 ---
 
-If you are being sold a Bali villa on the basis that you will put it in a PT PMA and rent it nightly, the structure you are being sold may no longer be available.
+If you're being sold a Bali villa on the basis that you'll put it in a PT PMA and rent it nightly, the structure you are being sold may no longer be available.
 
 On **22 July 2026** Bali closed 18 low-risk business classifications to new PT PMA registration. Four of them are the codes the villa investment market was built on.
 
@@ -23,7 +23,7 @@ On **22 July 2026** Bali closed 18 low-risk business classifications to new PT P
 | `68111` | Real estate | Closed |
 | `70209` | Management consultancy | Closed |
 
-This does not stop a foreigner holding land, and it does not touch an existing licensed company. It stops a **new** foreign-owned company registering these activities.
+This doesn't stop a foreigner holding land, and it doesn't touch an existing licensed company. It stops a **new** foreign-owned company registering these activities.
 
 > If an agent tells you "we will set up the PT PMA and licence it as a villa," ask them which KBLI code they intend to register, and when they last checked it was open.
 
@@ -37,7 +37,7 @@ Indonesia's licensing system grades every activity by risk. The grade decides ho
 | Medium | Document verification | Check current list |
 | High | Verification plus inspection | Check current list |
 
-Villa and homestay were **low-risk, self-declared**. You ticked a box and were licensed. That is precisely why they were closed. The categories that survive are the ones requiring real verification.
+Villa and homestay were **low-risk, self-declared**. You ticked a box and were licensed. That's precisely why they were closed. The categories that survive are the ones requiring real verification.
 
 ## What is still open
 
@@ -46,13 +46,13 @@ Villa and homestay were **low-risk, self-declared**. You ticked a box and were l
 | `55204` | Apartment hotel | Any size |
 | `5510` | Hotel, star or non-star | Above 6,000 m² only |
 
-For a single villa on a normal plot, neither is a comfortable fit. A standalone villa does not become an apartment hotel because you registered that code. The classification has to match what the building actually is and how it actually operates. Registering a code that does not describe your business is a licensing problem waiting to surface.
+For a single villa on a normal plot, neither is a comfortable fit. A standalone villa doesn't become an apartment hotel because you registered that code. The classification has to match what the building actually is and how it actually operates. Registering a code that doesn't describe your business is a licensing problem waiting to surface.
 
 ## The lawful structure, and the one that is not
 
 Land ownership and business operation are separate questions. The closure hits operation, not ownership.
 
-A PT PMA can still hold HGB over the land. It can still develop, if it holds a development classification. What it cannot do is operate short-term accommodation under a closed code.
+A PT PMA can still hold HGB over the land. It can still develop, if it holds a development classification. What it can't do is operate short-term accommodation under a closed code.
 
 That leaves a genuine owner–operator split:
 
@@ -61,9 +61,9 @@ That leaves a genuine owner–operator split:
 | PT PMA holds the land, leases the building to a licensed local operator at market rent | Yes | Real lease, disclosed, arm's length. The operator holds their own licence. |
 | PT PMA develops, then signs a documented management agreement with a licensed operator | Potentially | Depends on where control and revenue actually sit. |
 | A local person is named on the licence while you run the business | No | This is a nominee. |
-| A local company holds the shares, you control it by side letter or power of attorney | No | Also a nominee. A side agreement does not override the statute. |
+| A local company holds the shares, you control it by side letter or power of attorney | No | Also a nominee. A side agreement doesn't override the statute. |
 
-The difference between the first two rows and the last two is not paperwork. It is whether the operator is a real business bearing real risk, or a name on a document.
+The difference between the first two rows and the last two isn't paperwork. It's whether the operator is a real business bearing real risk, or a name on a document.
 
 > Since **Perda Bali 4/2026**, acting as an intermediary or facilitator in a nominee arrangement is itself prohibited, and regional authorities can issue warnings, suspend operations and close premises directly.
 
@@ -84,15 +84,15 @@ Separately from the closure, the classification system was renumbered. The migra
 | `55199` | `55209` | Other short-term accommodation |
 | `55110` / `55120` | `5510` | Hotel, star or non-star |
 
-Renumbering alone does not cancel an existing licence where the underlying business has not changed. But the definition of homestay narrowed. It now requires owner-occupancy.
+Renumbering alone doesn't cancel an existing licence where the underlying business hasn't changed. But the definition of homestay narrowed. It now requires owner-occupancy.
 
-If a seller shows you an NIB still displaying 2020 codes and tells you it is fine, that is worth checking before you rely on it.
+If a seller shows you an NIB still displaying 2020 codes and tells you it is fine, that's worth checking before you rely on it.
 
 ## What to verify before you commit
 
 - The NIB is active on OSS, not suspended or revoked
 - The codes have migrated to KBLI 2025
-- The classification is genuinely open for new registration, today
+- The classification is really open for new registration, today
 - The NIB covers the **project location**, not just company domicile
 - The registered activity honestly describes the business you intend to run
 
@@ -107,10 +107,10 @@ Not under the villa or homestay classifications. Bali closed KBLI 55203 and 5520
 55203 villa, 55201 homestay, 68111 real estate and 70209 management consultancy, as part of 18 low-risk classifications closed to new PT PMA registration.
 
 ### Does the closure affect existing PT PMA companies?
-No. It stops new foreign-owned companies registering these activities. An existing licensed company with a valid NIB is not retroactively cancelled.
+No. It stops new foreign-owned companies registering these activities. An existing licensed company with a valid NIB isn't retroactively cancelled.
 
 ### Can you register the PT PMA in Jakarta to avoid the Bali closure?
 No. Land can be held through a PT PMA registered anywhere in Indonesia, but business licensing follows the project location. A villa in Pererenan is a Bali project regardless of company domicile.
 
 ### What structures are still available for villa rental in Bali?
-A PT PMA can hold the land under HGB and lease the building to a genuinely licensed local operator at arm's length, or sign a documented management agreement with one. What is not available is a nominee holding the licence while you run the business.
+A PT PMA can hold the land under HGB and lease the building to a really licensed local operator at arm's length, or sign a documented management agreement with one. What isn't available is a nominee holding the licence while you run the business.

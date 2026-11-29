@@ -10,13 +10,13 @@ applies: Anyone with an Indonesian parent or grandparent
 verified: 2026-09-21
 ---
 
-Indonesia's golden visa framework includes designations recognising connection to the country, and the people they apply to frequently do not know they exist.
+Indonesia's golden visa framework includes designations recognising connection to the country, and the people they apply to frequently don't know they exist.
 
 ## Who it covers
 
-**Former Indonesian citizens** — people who held Indonesian nationality and lost it, typically by naturalising elsewhere, since Indonesia does not generally permit dual nationality.
+**Former Indonesian citizens**: people who held Indonesian nationality and lost it, typically by naturalising elsewhere, since Indonesia doesn't generally permit dual nationality.
 
-**Descendants of Indonesian citizens** — children and in some routes grandchildren of someone who held Indonesian nationality, who never held it themselves or lost it under the mixed-marriage rules.
+**Descendants of Indonesian citizens**: children and in some routes grandchildren of someone who held Indonesian nationality, who never held it themselves or lost it under the mixed-marriage rules.
 
 Both may access routes more straightforward than those open to an unconnected foreign national, because the qualifying basis is the connection rather than capital or employment.
 
@@ -24,7 +24,7 @@ Both may access routes more straightforward than those open to an unconnected fo
 
 Substantial Indonesian diaspora communities exist in the **Netherlands, the United States, Australia and Singapore**, built over decades. People emigrated, naturalised, and lost Indonesian citizenship as a consequence. Their children, born abroad, frequently have a documented connection they have never explored.
 
-Separately, the **2006 citizenship law** created limited dual citizenship for children of mixed marriages until eighteen plus a declaration period. **Children who missed that deadline lost their Indonesian citizenship** — and that group is now an ex-citizen category with its own route.
+Separately, the **2006 citizenship law** created limited dual citizenship for children of mixed marriages until eighteen plus a declaration period. **Children who missed that deadline lost their Indonesian citizenship**: and that group is now an ex-citizen category with its own route.
 
 A great many people in that second group have no idea the deadline existed, let alone that it passed.
 
@@ -42,13 +42,13 @@ Categories, durations and index codes change. Verify the current position before
 
 This is the bottleneck.
 
-You will need to evidence the connection — a **former Indonesian passport**, a **birth certificate**, a **naturalisation record**, or the parent's or grandparent's documents.
+You'll need to evidence the connection: a **former Indonesian passport**, a **birth certificate**, a **naturalisation record**, or the parent's or grandparent's documents.
 
 **Records from decades ago are hard to obtain.** Indonesian civil registry records, old passports and family documents held abroad all take time.
 
-**Documents from abroad need legalisation** — by apostille, since Indonesia is a party to the Hague Convention — and **sworn translation** by a *penerjemah tersumpah*.
+**Documents from abroad need legalisation** (by apostille, since Indonesia is a party to the Hague Convention) and **sworn translation** by a *penerjemah tersumpah*.
 
-Where a **marriage or birth occurred abroad** involving an Indonesian citizen, it generally must have been reported to the Indonesian representative in that country and registered here, within time limits. A relationship never reported is one Indonesia does not formally recognise.
+Where a **marriage or birth occurred abroad** involving an Indonesian citizen, it generally must have been reported to the Indonesian representative in that country and registered here, within time limits. A relationship never reported is one Indonesia doesn't formally recognise.
 
 **Start this months rather than weeks ahead.** It is the step that decides whether the route is available at all.
 
@@ -56,15 +56,15 @@ Where a **marriage or birth occurred abroad** involving an Indonesian citizen, i
 
 This is the part worth understanding before you commit capital to anything.
 
-**An Indonesian citizen can hold Hak Milik — freehold. No foreigner can, ever, under any structure.**
+**An Indonesian citizen can hold Hak Milik: freehold. No foreigner can, ever, under any structure.**
 
-For someone with a genuine path back to citizenship, that is not an immigration question. It is the difference between holding a wasting thirty year leasehold and holding land outright.
+For someone with a genuine path back to citizenship, that isn't an immigration question. It's the difference between holding a wasting thirty year leasehold and holding land outright.
 
-**Recovering citizenship is demanding** and it means giving up your current nationality, since Indonesia does not generally permit dual nationality. That is a large decision with consequences well beyond property, and it is not one to make for a villa.
+**Recovering citizenship is demanding** and it means giving up your current nationality, since Indonesia doesn't generally permit dual nationality. That's a large decision with consequences well beyond property, and it isn't one to make for a villa.
 
-But it is worth knowing the option exists **before** you sign a lease, because the two positions are not comparable and one of them cannot be reached afterwards.
+But it's worth knowing the option exists **before** you sign a lease, because the two positions aren't comparable and one of them can't be reached afterwards.
 
-**Residency alone**, without citizenship, still makes **Hak Pakai** available — a registered right of use in your own name at the land office, which is the strongest position available to a non-citizen and considerably better than an unregistered leasehold with a running term.
+**Residency alone**, without citizenship, still makes **Hak Pakai** available: a registered right of use in your own name at the land office, which is the strongest position available to a non-citizen and considerably better than an unregistered leasehold with a running term.
 
 ## What to do
 
@@ -74,7 +74,7 @@ But it is worth knowing the option exists **before** you sign a lease, because t
 
 **Treat the citizenship question separately** from the visa question. Different processes, different consequences, and the property implications of the first are substantial.
 
-**Do not assume the connection is too distant.** Descendant routes reach further than people expect, and the cost of asking is a conversation.
+**Don't assume the connection is too distant.** Descendant routes reach further than people expect, and the cost of asking is a conversation.
 
 ## Common questions
 
@@ -88,7 +88,7 @@ Only as a citizen. A foreign descendant faces the same restrictions as any forei
 A former Indonesian passport, birth certificate, naturalisation record or a parent's or grandparent's documents, legalised by apostille and translated by a sworn translator.
 
 ### Can I recover Indonesian citizenship?
-There is a process and it is demanding, requiring you to give up your current nationality since Indonesia does not generally permit dual nationality.
+There's a process and it's demanding, requiring you to give up your current nationality since Indonesia doesn't generally permit dual nationality.
 
 ### Why does citizenship matter more than the visa?
-Because an Indonesian citizen can hold Hak Milik freehold and no foreigner can. That is the difference between a wasting leasehold and owning land outright.
+Because an Indonesian citizen can hold Hak Milik freehold and no foreigner can. That's the difference between a wasting leasehold and owning land outright.

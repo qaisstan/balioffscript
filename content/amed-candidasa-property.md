@@ -10,7 +10,7 @@ applies: Buyers prioritising price and quiet over yield
 verified: 2026-09-21
 ---
 
-The east coast around Amed and Candidasa is Bali's diving coast, and it is priced at a fraction of the south for reasons that are entirely rational.
+The east coast around Amed and Candidasa is Bali's diving coast, and it's priced at a fraction of the south for reasons that are entirely rational.
 
 ## What it is
 
@@ -32,11 +32,11 @@ Existing stock is small hotels, dive resorts and guesthouses rather than villa p
 
 **Thin, seasonal and specific.**
 
-The guest is a diver or a snorkeller. That is the core of the demand and it is a genuinely loyal market — divers return to sites they like, they book direct, and they stay several nights.
+The guest is a diver or a snorkeller. That's the core of the demand and it's a really loyal market: divers return to sites they like, they book direct, and they stay several nights.
 
 Beyond diving there is a small quiet-seeking market, and traffic from people on multi-day Bali itineraries.
 
-What is absent: any nomad market, any meaningful long-stay foreign resident base, any walkable amenity of the Canggu type, and any year-round demand floor. The quiet months are genuinely quiet.
+What's absent: any nomad market, any meaningful long-stay foreign resident base, any walkable amenity of the Canggu type, and any year-round demand floor. The quiet months are really quiet.
 
 Occupancy that would be a failure in the south is normal here. A well-presented property with a sea view and easy dive access can hold decent rates because quality supply is limited, but filling the calendar is the constraint.
 
@@ -44,11 +44,11 @@ Occupancy that would be a failure in the south is normal here. A well-presented 
 
 **Mount Agung** is an active volcano and the 2017 to 2019 eruption sequence closed the airport repeatedly and emptied the east of visitors for an extended period.
 
-Amed sits close to it. Hazard zones are mapped and building within them is restricted — establish where your parcel sits relative to them before committing, because this is specific, checkable information that is not always volunteered.
+Amed sits close to it. Hazard zones are mapped and building within them is restricted: establish where your parcel sits relative to them before committing, because this is specific, checkable information that isn't always volunteered.
 
-Insurance in the east is more expensive and harder to place, and **volcanic events are frequently excluded**. Read the exclusions rather than assuming cover.
+Insurance in the east is more expensive and harder to place, and **volcanic events are frequently excluded**. Read the exclusions instead of assuming cover.
 
-This is not a reason to avoid the east. It is a reason to know exactly what you are taking on and to price it.
+This isn't a reason to avoid the east. It's a reason to know exactly what you're taking on and to price it.
 
 ## The other constraints
 
@@ -64,7 +64,7 @@ This is not a reason to avoid the east. It is a reason to know exactly what you 
 
 ## Who it suits
 
-Buyers who want land, a view and quiet at a price that makes the purchase a small part of their position, and who are not relying on rental income.
+Buyers who want land, a view and quiet at a price that makes the purchase a small part of their position, and who aren't relying on rental income.
 
 Anyone building a personal home on the coast.
 
@@ -83,10 +83,10 @@ Volcanic hazard zoning for the parcel. Karangasem zoning generally, including ag
 ## Common questions
 
 ### Is East Bali coast worth buying?
-As a lifestyle purchase or a long-horizon land position at very low prices, it can be. As a yield investment it is not — demand is thin, seasonal and driven almost entirely by diving.
+As a lifestyle purchase or a long-horizon land position at very low prices, it can be. As a yield investment it isn't: demand is thin, seasonal and driven almost entirely by diving.
 
 ### Why is Amed so cheap?
-It is two to two and a half hours from the airport, has no walkable amenity or resident base, and sits close to an active volcano whose 2017 to 2019 eruptions emptied the region for an extended period.
+It's two to two and a half hours from the airport, has no walkable amenity or resident base, and sits close to an active volcano whose 2017 to 2019 eruptions emptied the region for an extended period.
 
 ### What drives tourism in Amed?
 Diving and snorkelling, particularly the USAT Liberty wreck at Tulamben which is accessible from shore and is one of the most dived sites in Indonesia.

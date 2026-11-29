@@ -18,21 +18,21 @@ Vietnam is the Southeast Asian market most often compared to Indonesia on growth
 
 **Foreigners may own apartments and houses** in eligible commercial housing projects, for a term commonly stated as **fifty years**, renewable subject to approval.
 
-**Quotas apply.** A foreign buyer cannot simply buy any unit. There are limits on the proportion of units in a building and the proportion of houses in a ward that may be foreign-owned, and once a project hits its quota, no further foreign purchases are permitted there.
+**Quotas apply.** A foreign buyer can't simply buy any unit. There are limits on the proportion of units in a building and the proportion of houses in a ward that may be foreign-owned, and once a project hits its quota, no further foreign purchases are permitted there.
 
 **Only eligible projects qualify.** Older buildings, projects in restricted areas, and land near sites of defence or security significance are excluded.
 
 ## The renewal question
 
-The fifty year term is renewable "subject to approval". That phrasing is doing a lot of work and it is the central uncertainty in Vietnamese foreign ownership.
+The fifty year term is renewable "subject to approval". That phrasing is doing a lot of work and it's the central uncertainty in Vietnamese foreign ownership.
 
-The framework is relatively young. A large cohort of foreign-owned units has not yet reached renewal, which means there is limited practical precedent for how renewals will be handled at scale, on what terms, and at what cost.
+The framework is relatively young. A large cohort of foreign-owned units hasn't yet reached renewal, which means there is limited practical precedent for how renewals will be handled at scale, on what terms, and at what cost.
 
-Buyers should treat this the way I would treat an Indonesian lease with a prioritas extension clause: assume you hold the initial term, and treat the renewal as an upside rather than a certainty.
+Buyers should treat this the way I would treat an Indonesian lease with a prioritas extension clause: assume you hold the initial term, and treat the renewal as an upside, not a certainty.
 
 ## Versus Indonesia
 
-**Registration.** A Vietnamese foreign ownership certificate — the "pink book" — is a registered document. An Indonesian leasehold is registered nowhere. Vietnam's instrument is structurally stronger.
+**Registration.** A Vietnamese foreign ownership certificate, the "pink book", is a registered document. An Indonesian leasehold is registered nowhere. Vietnam's instrument is structurally stronger.
 
 **Term.** Fifty years in Vietnam against twenty-five to thirty per Indonesian lease term, though Indonesian practice reaches similar totals through agreed extensions.
 
@@ -42,13 +42,13 @@ Buyers should treat this the way I would treat an Indonesian lease with a priori
 
 **Yield.** Vietnamese residential gross yields in Hanoi and Ho Chi Minh City are commonly in the low to mid single digits, which is considerably below what a well-run Bali villa nets. Vietnam is a capital growth market; Bali is an income market.
 
-**Exit.** Selling a foreign-owned Vietnamese unit means selling to another foreigner within the quota, or to a Vietnamese buyer, with the term reduced by however long you held it. That is a narrower pool than it first appears.
+**Exit.** Selling a foreign-owned Vietnamese unit means selling to another foreigner within the quota, or to a Vietnamese buyer, with the term reduced by however long you held it. That's a narrower pool than it first appears.
 
 ## What Vietnam has going for it
 
 A large, young, urbanising population. Sustained manufacturing investment. Genuine economic growth. Infrastructure being built at pace.
 
-Those are real structural drivers of long-term property demand, and they are stronger in Vietnam than in Bali, whose demand is tourism-dependent and therefore more exposed to flight capacity, sentiment and regulation.
+Those are real structural drivers of long-term property demand, and they're stronger in Vietnam than in Bali, whose demand is tourism-dependent and therefore more exposed to flight capacity, sentiment and regulation.
 
 ## What to be careful about
 
@@ -62,11 +62,11 @@ Those are real structural drivers of long-term property demand, and they are str
 
 ## Which suits which buyer
 
-**Vietnam** for a capital growth position in a genuinely growing economy, in an apartment, accepting a fifty year term with an uncertain renewal and a modest yield.
+**Vietnam** for a capital growth position in a really growing economy, in an apartment, accepting a fifty year term with an uncertain renewal and a modest yield.
 
 **Bali** for income from a property you will use, accepting a shorter term, no registration, and dependence on tourism.
 
-They are not substitutes and buyers choosing between them are usually optimising for different things without having said so.
+They aren't substitutes and buyers choosing between them are usually optimising for different things without having said so.
 
 ## Common questions
 
@@ -77,10 +77,10 @@ Yes, apartments and houses in eligible commercial housing projects, for a term c
 No, and neither do Vietnamese citizens. Land is state-owned and everyone holds land use rights, with foreigners on shorter terms and tighter conditions.
 
 ### What happens after 50 years in Vietnam?
-The term is renewable subject to approval. The framework is young and there is limited practical precedent at scale, so treat renewal as upside rather than certainty.
+The term is renewable subject to approval. The framework is young and there's limited practical precedent at scale, so treat renewal as upside rather than certainty.
 
 ### Is Vietnam or Bali better for property investment?
-Vietnam for capital growth in a genuinely growing economy, at low yields, in apartments. Bali for income from a usable villa, at higher yields, with a weaker ownership position.
+Vietnam for capital growth in a really growing economy, at low yields, in apartments. Bali for income from a usable villa, at higher yields, with a weaker ownership position.
 
 ### What is the pink book in Vietnam?
 The certificate evidencing ownership and land use rights. For foreign buyers it can be significantly delayed on some projects, leaving you paid up but without a registered document.

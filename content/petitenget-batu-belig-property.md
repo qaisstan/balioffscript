@@ -10,7 +10,7 @@ applies: Buyers looking at the Seminyak–Canggu corridor
 verified: 2026-09-21
 ---
 
-Petitenget and Batu Belig occupy the stretch between Seminyak's northern edge and the Canggu river mouth. They are frequently skipped by buyers who look at Seminyak and then at Canggu and never stop in between.
+Petitenget and Batu Belig occupy the stretch between Seminyak's northern edge and the Canggu river mouth. They're frequently skipped by buyers who look at Seminyak and then at Canggu and never stop in between.
 
 ## What the area is
 
@@ -18,7 +18,7 @@ Petitenget runs north from Seminyak along Jalan Petitenget, a continuous run of 
 
 The character is more grown-up than Canggu and less relentless than Seminyak's centre. The guest profile skews older and higher-spending: couples, families, people who want walkable dining without the scooter density of Berawa.
 
-Beach access at Batu Belig is genuinely good, and the sunset stretch here is one of the better ones in the south.
+Beach access at Batu Belig is really good, and the sunset stretch here is one of the better ones in the south.
 
 ## Why it is underrated
 
@@ -34,7 +34,7 @@ Three things.
 
 Stock is largely existing villas rather than new development, because the area is built out. That has an advantage and a cost: what you buy exists and can be inspected, but new-build opportunities are rare and land rarely trades.
 
-Villas here are often ten to twenty years old. The build quality of that generation is variable and renovation is frequently part of the purchase. Budget for it rather than discovering it.
+Villas here are often ten to twenty years old. The build quality of that generation is variable and renovation is frequently part of the purchase. Budget for it instead of discovering it.
 
 Lease terms are commonly mid-length, since much of the stock was leased for thirty years a decade or more ago. Remaining term is the first thing to establish.
 
@@ -48,15 +48,15 @@ The property type that works best here is three and four bedrooms with a proper 
 
 ## The traffic reality
 
-Jalan Petitenget and the Batu Belig road are both busy, and the Kerobokan junctions are among the worst in south Bali at peak times. This is not a quiet area.
+Jalan Petitenget and the Batu Belig road are both busy, and the Kerobokan junctions are among the worst in south Bali at peak times. This isn't a quiet area.
 
-It is, however, a walkable one in a way most of Bali is not, which offsets a good deal of it. Guests who can reach dinner on foot care less about the traffic they are not sitting in.
+It is, however, a walkable one in a way most of Bali isn't, which offsets a good deal of it. Guests who can reach dinner on foot care less about the traffic they aren't sitting in.
 
 ## What to check
 
 Remaining term, because much of the stock is mid-lease and the years left vary enormously between apparently similar properties.
 
-Building condition and age properly, including the pool structure, roof, electrics and drainage. A twenty-year-old Bali villa that has not been maintained is a renovation project priced as a villa.
+Building condition and age properly, including the pool structure, roof, electrics and drainage. A twenty-year-old Bali villa that hasn't been maintained is a renovation project priced as a villa.
 
 Zoning for the parcel, given the mix of commercial and residential along the main roads.
 

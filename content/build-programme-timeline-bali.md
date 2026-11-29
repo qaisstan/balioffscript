@@ -14,7 +14,7 @@ Almost every Bali build overruns, and the reasons are predictable enough that a 
 
 ## The realistic sequence
 
-**Land search and due diligence: one to three months.** Finding the parcel, then one to three weeks of verification on a clean title, longer where there is an undivided inheritance, an encumbrance or a records discrepancy.
+**Land search and due diligence: one to three months.** Finding the parcel, then one to three weeks of verification on a clean title, longer where there's an undivided inheritance, an encumbrance or a records discrepancy.
 
 **Design: two to four months.** Concept, developed design, technical drawings and structural calculations. Rushing this is how you get a building that costs more to construct and earns less.
 
@@ -34,7 +34,7 @@ Model your returns on that, not on construction finishing.
 
 ## The pauses to build in
 
-**Nyepi** stops everything island-wide for a day — no vehicles, no work, nobody leaving their property.
+**Nyepi** stops everything island-wide for a day: no vehicles, no work, nobody leaving their property.
 
 **Galungan and Kuningan**, the major celebrations ten days apart, pause work and staff have genuine obligations.
 
@@ -44,7 +44,7 @@ Model your returns on that, not on construction finishing.
 
 **The wet season**, roughly November to March, slows groundwork, pours and external finishing.
 
-A programme that assumes continuous work is wrong before it starts, and blaming a contractor for a ceremony is not a productive conversation. Put the pauses in the schedule and everyone's expectations stay aligned.
+A programme that assumes continuous work is wrong before it starts, and blaming a contractor for a ceremony isn't a productive conversation. Put the pauses in the schedule and everyone's expectations stay aligned.
 
 ## What actually causes overruns
 
@@ -56,7 +56,7 @@ A programme that assumes continuous work is wrong before it starts, and blaming 
 
 **Material lead times**, particularly for anything imported or custom-made. Custom joinery and furniture take weeks and makers are busy ahead of the season.
 
-**Utility connections.** Upgrading PLN capacity takes time and in some areas needs infrastructure work. Water, where a bore is required, can be expensive and uncertain. Start these early rather than at the end.
+**Utility connections.** Upgrading PLN capacity takes time and in some areas needs infrastructure work. Water, where a bore is required, can be expensive and uncertain. Start these early, not at the end.
 
 **Permit deviation.** Building something different from the approved drawings surfaces at SLF, and fixing it then is the most expensive version of every problem.
 
@@ -72,11 +72,11 @@ A programme that assumes continuous work is wrong before it starts, and blaming 
 
 **Hold five to ten percent retention** through a defects liability period.
 
-**Order long-lead items early** — furniture, custom joinery, imported fittings, utility upgrades.
+**Order long-lead items early**: furniture, custom joinery, imported fittings, utility upgrades.
 
 **Visit, or have someone visit weekly** and report with photographs.
 
-**Add a genuine contingency** — ten to fifteen percent on cost, and two to three months on time. You will use both, and a programme with no float is a programme that fails on the first ordinary delay.
+**Add a genuine contingency**: ten to fifteen percent on cost, and two to three months on time. You'll use both, and a programme with no float is a programme that fails on the first ordinary delay.
 
 ## Common questions
 

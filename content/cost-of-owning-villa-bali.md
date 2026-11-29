@@ -12,7 +12,7 @@ verified: 2026-10-06
 
 What does it cost to own a villa in Bali each year? On a villa you rent out, running costs take **40 to 50 percent of gross income** before income tax. On top of that sits the cost almost nobody budgets: the value a lease loses every year.
 
-Here is the full list. For the one-off costs when you buy, see [the hidden costs of buying](/ownership/bali-hidden-costs-buying/).
+Here's the full list. For the one-off costs when you buy, see [the hidden costs of buying](/ownership/bali-hidden-costs-buying/).
 
 ## The yearly costs of a rented villa
 
@@ -36,7 +36,7 @@ Some of these overlap depending on what your management agreement includes. Read
 
 A typical two-bedroom villa grosses roughly **USD 20,000 to 22,700 a year** at island-average occupancy. Running costs of 40 to 50 percent take **USD 8,000 to 11,000** of that, before income tax.
 
-That is why an advertised 8 to 15 percent gross yield usually lands at **4 to 6 percent net** on average stock. Prime, well-run villas do better. See [the real yield numbers](/rental/villa-rental-licensing-roi/).
+That's why an advertised 8 to 15 percent gross yield usually lands at **4 to 6 percent net** on average stock. Prime, well-run villas do better. See [the real yield numbers](/rental/villa-rental-licensing-roi/).
 
 ## The cost that never appears on a bill
 
@@ -47,11 +47,11 @@ So the term itself is a yearly cost:
 - USD 300,000 on a **25-year** lease: about **USD 12,000 a year**
 - USD 300,000 on a **30-year** lease: about **USD 10,000 a year**
 
-It never shows on a statement, and on many villas it is the largest single cost of ownership. A strong, priced [extension clause](/ownership/leasehold-extension-clause/) reduces it. A weak one does not.
+It never shows on a statement, and on many villas it is the largest single cost of ownership. A strong, priced [extension clause](/ownership/leasehold-extension-clause/) reduces it. A weak one doesn't.
 
 ## If you do not rent it out
 
-A villa used only as a holiday home carries most of the same costs, staff, pool, utilities, maintenance, insurance, tax and the cost of the term, with no income to offset them. Buildings here also deteriorate faster when they stand empty. If you will not rent, budget the running costs as a fixed yearly amount and decide whether that beats [renting when you come](/living/rent-or-buy-bali/).
+A villa used only as a holiday home carries most of the same costs, staff, pool, utilities, maintenance, insurance, tax and the cost of the term, with no income to offset them. Buildings here also deteriorate faster when they stand empty. If you won't rent, budget the running costs as a fixed yearly amount and decide whether that beats [renting when you come](/living/rent-or-buy-bali/).
 
 ## The first year costs more
 

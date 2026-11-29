@@ -16,7 +16,7 @@ Grab and Gojek are the two super-apps of Southeast Asia, and in Bali they do car
 
 **Car.** A standard private car with a fixed price shown before you book, typically far below what a street taxi will quote.
 
-**Motorbike taxi.** A rider arrives with a spare helmet and takes you pillion. Cheap, fast in traffic, and genuinely the quickest way across Canggu at 6pm. Not for luggage, and not if you would rather not ride.
+**Motorbike taxi.** A rider arrives with a spare helmet and takes you pillion. Cheap, fast in traffic, and really the quickest way across Canggu at 6pm. Not for luggage, and not if you would rather not ride.
 
 **Food delivery.** GrabFood and GoFood cover almost every restaurant in the south, which is worth remembering the first time it rains for three hours.
 
@@ -28,7 +28,7 @@ Pay by app wallet where you can. Topping up GoPay or the Grab wallet at a conven
 
 ## The part nobody tells you
 
-In parts of Bali, local transport cooperatives have long-standing arrangements that restrict app drivers from picking up in their territory. You will see signs to this effect near some beaches, markets and villages, most commonly around **parts of Ubud, Uluwatu and some beach car parks**, and in a few residential areas.
+In parts of Bali, local transport cooperatives have long-standing arrangements that restrict app drivers from picking up in their territory. You'll see signs to this effect near some beaches, markets and villages, most commonly around **parts of Ubud, Uluwatu and some beach car parks**, and in a few residential areas.
 
 In practice this means:
 
@@ -36,7 +36,7 @@ In practice this means:
 - Some drivers will decline the job once they see the pickup pin.
 - Drop-offs are usually less of a problem than pickups.
 
-This is not a scam and it is not aimed at you. It is a dispute about local livelihoods that has been running since the apps arrived. Walk the two minutes, or use a local driver in those spots — often for a price that is fair anyway.
+This isn't a scam and it isn't aimed at you. It's a dispute about local livelihoods that has been running since the apps arrived. Walk the two minutes, or use a local driver in those spots, often for a price that is fair anyway.
 
 ## When the app is the wrong tool
 
@@ -51,7 +51,7 @@ Short hops within Canggu or Seminyak run 15,000 to 35,000 rupiah by bike and 30,
 
 ## Safety and sense
 
-Check the plate and the driver's name before you get in, which the app shows. Wear the helmet you are handed. Share your trip if you are alone at night. Rate honestly, because the drivers live on those ratings.
+Check the plate and the driver's name before you get in, which the app shows. Wear the helmet you are handed. Share your trip if you're alone at night. Rate honestly, because the drivers live on those ratings.
 
 ## Food delivery, which is the underrated half
 
@@ -61,7 +61,7 @@ Two details that help. Set your delivery pin carefully, because villa entrances 
 
 ## Sending things across the island
 
-Both apps also move parcels. If you leave a jacket in a restaurant in Seminyak and you are in Ubud, a bike courier will collect it and deliver it for the price of a coffee. Residents use this constantly and visitors almost never think of it.
+Both apps also move parcels. If you leave a jacket in a restaurant in Seminyak and you're in Ubud, a bike courier will collect it and deliver it for the price of a coffee. Residents use this constantly and visitors almost never think of it.
 
 ## Common questions
 
@@ -78,4 +78,4 @@ Yes, though wallet payment is easier and avoids the change problem. Top up at an
 Almost always, and the fare is fixed in advance. Bluebird is the reputable metered taxi alternative and has its own app.
 
 ### Do I need an Indonesian phone number for Grab in Bali?
-It is much easier with one. Foreign numbers sometimes fail verification, and an eSIM solves it in minutes.
+It's much easier with one. Foreign numbers sometimes fail verification, and an eSIM solves it in minutes.

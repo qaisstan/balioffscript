@@ -40,11 +40,11 @@ The smallest and quietest, with a salt lake in the middle, a turtle hatchery, an
 
 **Size:** about 2 by 1 kilometres; 45 minutes to walk round.
 
-**The honest version:** genuinely quiet, with limited food options and mosquitoes near the salt lake. Bring a book and repellent.
+**The honest version:** really quiet, with limited food options and mosquitoes near the salt lake. Bring a book and repellent.
 
 ## What they all have
 
-**Turquoise water and white sand**, which is the reason people come and which Bali's main beaches do not have.
+**Turquoise water and white sand**, which is the reason people come and which Bali's main beaches don't have.
 
 **Snorkelling with green turtles**, which are common and easily seen from the shore, particularly off Gili Air and Meno.
 
@@ -56,7 +56,7 @@ The smallest and quietest, with a salt lake in the middle, a turtle hatchery, an
 
 ## Getting there
 
-Fast boats from **Padang Bai** on Bali's east coast, roughly 1.5 to 2.5 hours, and from **Sanur** and **Serangan**, longer. Also from **Bangsal** on Lombok, a 15 to 30-minute local boat, which is what you use if you are coming from Lombok or flying into Lombok airport.
+Fast boats from **Padang Bai** on Bali's east coast, roughly 1.5 to 2.5 hours, and from **Sanur** and **Serangan**, longer. Also from **Bangsal** on Lombok, a 15 to 30-minute local boat, which is what you use if you're coming from Lombok or flying into Lombok airport.
 
 Crossings are weather-dependent, and the open-sea stretch between Bali and the Gilis is exposed. Wet season crossings are rougher and cancellations happen.
 

@@ -10,11 +10,11 @@ applies: Anyone wanting more than beaches
 verified: 2026-09-25
 ---
 
-Bali's interior is rivers, gorges and volcanic ridges, and there is a well-developed adventure industry built on it. Quality varies, and the difference between operators is mostly about equipment and guide ratios.
+Bali's interior is rivers, gorges and volcanic ridges, and there's a well-developed adventure industry built on it. Quality varies, and the difference between operators is mostly about equipment and guide ratios.
 
 ## White-water rafting
 
-**The Ayung River**, near Ubud, is the gentle one: class II to III, about two hours on the water, through a gorge with carved rock walls and waterfalls. Suitable for families and complete beginners, and genuinely scenic.
+**The Ayung River**, near Ubud, is the gentle one: class II to III, about two hours on the water, through a gorge with carved rock walls and waterfalls. Suitable for families and complete beginners, and really scenic.
 
 **The Telaga Waja**, in the east near Sidemen, is more exciting: class III to IV depending on water level, faster, with a drop at the end.
 
@@ -26,7 +26,7 @@ Bali's interior is rivers, gorges and volcanic ridges, and there is a well-devel
 
 Descending gorges by abseil, jump and slide, with guides and full kit, in the rivers around Gitgit, Munduk and Ubud. Several routes at different difficulty levels, from gentle half days to serious full days.
 
-This is the activity where operator quality matters most: ropes, helmets, guide certification and group size. Use the established operators, ask what qualifications the guides hold, and do not choose on price.
+This is the activity where operator quality matters most: ropes, helmets, guide certification and group size. Use the established operators, ask what qualifications the guides hold, and don't choose on price.
 
 **Cost:** roughly 1,000,000 to 1,800,000 rupiah per person.
 
@@ -42,7 +42,7 @@ This is the activity where operator quality matters most: ropes, helmets, guide 
 
 ## ATV and buggy
 
-Widely advertised, usually on purpose-built tracks through mud, jungle and rice fields near Ubud. Fun, muddy, and the safety standards vary considerably. Check that helmets are provided and fitted, that there is a briefing, and what the guide-to-rider ratio is.
+Widely advertised, usually on purpose-built tracks through mud, jungle and rice fields near Ubud. Fun, muddy, and the safety standards vary considerably. Check that helmets are provided and fitted, that there's a briefing, and what the guide-to-rider ratio is.
 
 ## Other things
 
@@ -84,7 +84,7 @@ The cheapest operator in any of these categories is cheap for a reason, and in r
 
 ## Booking and cost
 
-Book directly with operators or through your accommodation rather than a street agent, and confirm what the price includes: transfers, gear, insurance, lunch and park or village fees. Most activities in Bali are cheaper booked the day before on the ground than through an international platform, and the operator keeps more of it.
+Book directly with operators or through your accommodation, not a street agent, and confirm what the price includes: transfers, gear, insurance, lunch and park or village fees. Most activities in Bali are cheaper booked the day before on the ground than through an international platform, and the operator keeps more of it.
 
 ## Common questions
 

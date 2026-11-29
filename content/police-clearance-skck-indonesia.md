@@ -10,7 +10,7 @@ applies: Anyone applying for permits, employment or licensing in Indonesia
 verified: 2026-09-21
 ---
 
-The **SKCK** — *Surat Keterangan Catatan Kepolisian* — is the Indonesian police certificate confirming an absence of recorded criminal history. It appears in more processes than people expect and it is rarely arranged in advance.
+The **SKCK** (*Surat Keterangan Catatan Kepolisian*) is the Indonesian police certificate confirming an absence of recorded criminal history. It appears in more processes than people expect and it's rarely arranged in advance.
 
 ## When it is needed
 
@@ -24,29 +24,29 @@ The **SKCK** — *Surat Keterangan Catatan Kepolisian* — is the Indonesian pol
 
 **Volunteer placements**, especially those involving vulnerable people, where a clearance is both a requirement and a sign that the organisation is operating properly.
 
-Requirements change and differ by process. Confirm what the specific application actually needs rather than obtaining one speculatively — though obtaining one early is generally better than discovering you need it.
+Requirements change and differ by process. Confirm what the specific application actually needs instead of obtaining one speculatively, though obtaining one early is generally better than discovering you need it.
 
 ## Getting one in Indonesia
 
-Applied for through the police, at a level appropriate to the purpose — local, regency, provincial or national depending on what the receiving authority requires. A certificate issued at too low a level will be rejected.
+Applied for through the police, at a level appropriate to the purpose: local, regency, provincial or national depending on what the receiving authority requires. A certificate issued at too low a level will be rejected.
 
-You will generally need your **passport**, your **stay permit**, address documentation such as the **SKTT**, photographs to a specified standard, and fingerprinting.
+You'll generally need your **passport**, your **stay permit**, address documentation such as the **SKTT**, photographs to a specified standard, and fingerprinting.
 
-It has a **validity period**, after which it expires and must be reissued. Obtaining one a year ahead of when you need it is not useful.
+It has a **validity period**, after which it expires and must be reissued. Obtaining one a year ahead of when you need it isn't useful.
 
 ## The clearance from your home country
 
 Separately, many Indonesian processes want a police certificate from your **country of nationality or previous residence**, not just an Indonesian one.
 
-That is obtained from your home authority — a national police check in Australia, an ACRO certificate in the UK, an FBI identity history summary in the United States — and it then needs:
+That's obtained from your home authority (a national police check in Australia, an ACRO certificate in the UK, an FBI identity history summary in the United States) and it then needs:
 
 **Legalisation** by apostille, since Indonesia is a party to the Hague Convention, or consular legalisation where applicable.
 
 **Sworn translation** by a *penerjemah tersumpah*.
 
-This chain is the slow part. An FBI check with an apostille and a sworn translation is a matter of weeks to months, not days, and it is the step that most often delays an application.
+This chain is the slow part. An FBI check with an apostille and a sworn translation is a matter of weeks to months, not days, and it's the step that most often delays an application.
 
-**Start it early.** If you are planning a permit application, a company formation involving directorships, or employment, begin the home-country clearance before anything else.
+**Start it early.** If you're planning a permit application, a company formation involving directorships, or employment, begin the home-country clearance before anything else.
 
 ## Order of operations
 
@@ -68,13 +68,13 @@ Confirm the sequence with the authority that will receive it, because practice v
 
 **Establish what is actually required** for your specific application, in writing, before obtaining anything.
 
-**Start the home-country clearance first**, because it is the longest chain.
+**Start the home-country clearance first**, because it's the longest chain.
 
 **Check the validity period** against your realistic submission date.
 
 **Match the name exactly** to your passport, including middle names and their order.
 
-**Keep the legalised original and the sworn translation** together, somewhere reachable from another country. You will very likely need them again.
+**Keep the legalised original and the sworn translation** together, somewhere reachable from another country. You'll very likely need them again.
 
 ## Common questions
 
@@ -88,7 +88,7 @@ For some immigration applications, employment particularly in regulated sectors 
 Frequently yes, in addition to an Indonesian one, legalised by apostille and translated by a sworn translator. This chain takes weeks to months.
 
 ### How long is an SKCK valid?
-It has a defined validity period after which it must be reissued, so obtaining one far in advance of when you need it is not useful.
+It has a defined validity period after which it must be reissued, so obtaining one far in advance of when you need it isn't useful.
 
 ### What order should I legalise and translate a police certificate?
 Legalise first, then translate, in most cases. Confirm the sequence with the receiving authority, because doing it in the wrong order often means paying twice.

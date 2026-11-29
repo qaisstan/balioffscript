@@ -10,7 +10,7 @@ applies: Anyone choosing dates
 verified: 2026-09-25
 ---
 
-Every Bali weather chart shows the same thing: thirty degrees, every month, forever. That is true and useless. Here is what actually differs.
+Every Bali weather chart shows the same thing: thirty degrees, every month, forever. That's true and useless. Here's what actually differs.
 
 ## The four things that change
 
@@ -35,7 +35,7 @@ Rain tapers through the month. The second half often feels like early dry season
 
 ## April
 
-The transition month, and an underrated one. Rain is mostly gone, humidity is dropping, crowds have not arrived and rates are still below peak. Sea clarity improves week by week.
+The transition month, and an underrated one. Rain is mostly gone, humidity is dropping, crowds haven't arrived and rates are still below peak. Sea clarity improves week by week.
 
 ## May
 
@@ -71,7 +71,7 @@ Wet, humid and cheap until about the 18th, then the most expensive and most crow
 
 ## What the numbers hide
 
-Bali's rain is not distributed evenly across the island. The **south — Canggu, Seminyak, the Bukit — is drier than Ubud**, which is drier than the central highlands. Munduk and Bedugul can be wet while Uluwatu is in full sun, forty kilometres apart. A wet-season trip that plans two nights in the mountains is planning to be rained on.
+Bali's rain isn't distributed evenly across the island. The **south (Canggu, Seminyak, the Bukit) is drier than Ubud**, which is drier than the central highlands. Munduk and Bedugul can be wet while Uluwatu is in full sun, forty kilometres apart. A wet-season trip that plans two nights in the mountains is planning to be rained on.
 
 ## Common questions
 

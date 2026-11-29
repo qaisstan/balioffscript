@@ -816,6 +816,14 @@ def title_tag(t):
 
 
 NOINDEX_SECTIONS = ("/travel/", "/islands/")
+NOINDEX_PAGES = {"/search/", "/partnership/"}
+# Kai, 29 Nov 2026: the pages Google barely showed stay out of its index (pruned.txt says why and how to bring one back).
+PRUNED = {l.strip() for l in open(os.path.join(ROOT, "pruned.txt"), encoding="utf-8")
+          if l.strip().startswith("/")} if os.path.exists(os.path.join(ROOT, "pruned.txt")) else set()
+
+
+def indexable(path):
+    return not (path in NOINDEX_PAGES or path in PRUNED or path.startswith(NOINDEX_SECTIONS))
 
 
 def robots_meta(path):
@@ -823,7 +831,7 @@ def robots_meta(path):
     stops them being counted as thin content against the site."""
     # Kai, 15 Nov 2026: tourist pages (travel, islands) got 3 clicks in 90 days and pull the site away from
     # property. Out of the index and the sitemap so Google reads the site as a property expert.
-    if path in ("/search/", "/partnership/") or path.startswith(NOINDEX_SECTIONS):
+    if not indexable(path):
         return '\n<meta name="robots" content="noindex,follow">'
     return ""
 
@@ -1490,15 +1498,15 @@ ABOUT_FAQ = [
      "the lease, the rental licence and the real return after costs."),
     ("Is Bali Off Script a real estate agency?",
      "No. Bali Off Script is an independent guide to buying, building and living in Bali, written by Kai. "
-     "Kai works in Bali property, so he is not a neutral party, and he says so. He will still tell you "
-     "when a deal is not worth doing."),
+     "Kai works in Bali property, so he isn't neutral, and he says so. He'll still tell you "
+     "when a deal isn't worth doing."),
     ("Can a foreigner buy a villa in Bali?",
      "Yes, but not as freehold. Foreigners can hold a leasehold, Hak Pakai with residency, or HGB through "
      "a PT PMA company. Nominee arrangements are void. Kai helps buyers pick the structure that fits what "
      "they actually want to do with the property."),
     ("What does a first conversation with Kai cost?",
      "Nothing. Send the location, the title type, the zoning you were told and any permits you were shown, "
-     "and Kai will tell you which link in the chain he would check first."),
+     "and Kai will tell you what he'd check first."),
     ("Which languages does Bali Off Script cover?",
      "The site has guides in English, French, German, Dutch, Swedish and Norwegian, written for how buyers "
      "from each country think about Bali. Kai replies on WhatsApp in English or Swedish."),
@@ -1558,14 +1566,14 @@ def about_page():
 {nav()}
 <main class="wrap article">
 <p class="eyebrow">About</p>
-<h1>Kai, strategic investment adviser for buyers in Bali</h1>
-<p class="standfirst">I help foreigners decide whether a villa, a plot of land or an off-plan project in Bali is worth their money, and how to hold it legally, before they sign anything.</p>
+<h1>I'm Kai. I check Bali property deals before foreign buyers sign.</h1>
+<p class="standfirst">Thinking about a villa, a plot of land or an off-plan project here? I'll tell you if it's worth your money and how to hold it legally, before you sign anything.</p>
 
 <div class="who who-about">
 {portrait("who-photo")}
 <div>
 <h2 class="who-h">{AUTHOR}</h2>
-<p class="who-b">{AUTHOR_ROLE}, based in Bali. I work with foreign buyers and investors on property here: what can actually be owned, what can legally be built and rented, what a deal returns once every cost is counted, and which structures fall apart when someone looks at them properly.</p>
+<p class="who-b">{AUTHOR_ROLE}, based in Bali. I work with foreign buyers and investors here. What can you actually own? What can you legally build and rent out? What does the deal return once every cost is in? And which setups fall apart the moment someone looks at them closely?</p>
 </div>
 </div>
 
@@ -1576,40 +1584,40 @@ def about_page():
 <li><strong>Land and title due diligence.</strong> The certificate (SHM, SHGB or Hak Pakai), the BPN check, the owner and the heirs, the access road and the boundaries</li>
 <li><strong>Zoning and permits.</strong> The RDTR zone colour, KDB and KLB, setbacks, PBG building approval and SLF, and how long each really takes in each regency</li>
 <li><strong>Off-plan villas and developers.</strong> Whether the developer controls the land, how payments are tied to construction, and what happens if a project stops</li>
-<li><strong>Rental yields and licensing.</strong> Net rather than gross returns, management and platform costs, and whether a villa may legally take paying guests at all</li>
+<li><strong>Rental yields and licensing.</strong> Net returns, not gross, management and platform costs, and whether a villa may legally take paying guests at all</li>
 <li><strong>Where to buy.</strong> Canggu, Berawa, Pererenan, Seminyak, Umalas, Uluwatu and the Bukit, Sanur, Ubud, Tabanan, Nusa Penida and Lombok, and the rule that breaks deals in each</li>
 <li><strong>Residency linked to property.</strong> The Second Home visa, investor KITAS and the permits that decide which title you can hold</li>
 <li><strong>Exit planning.</strong> Selling the remaining years of a lease, extensions, and what the property is worth with ten years left instead of twenty-five</li>
 </ul>
-<p>Different islands are not interchangeable. Spatial rules, permit timelines and enforcement vary by regency and province, and an assumption carried from Canggu to Lombok is a common and expensive mistake.</p>
+<p>Every island plays by its own rules. Spatial plans, permit times and enforcement change from one regency to the next, and copying what worked in Canggu over to Lombok is a common and expensive mistake.</p>
 
 <h2>Who I work with</h2>
-<p>Buyers from Australia, the UK, the US, Singapore and across Europe. Many of them compare Bali with what they know from home: Spain and Portugal, Mauritius and Dubai, Thailand and Mallorca. So the site also has guides written for buyers from specific countries, in their own language:</p>
+<p>Buyers from Australia, the UK, the US, Singapore and all over Europe. Most of them compare Bali with what they know from home: Spain and Portugal, Mauritius and Dubai, Thailand and Mallorca. That's why parts of this site are written for buyers from specific countries, in their own language:</p>
 <ul>{langs}</ul>
 
 <h2>Why this site exists</h2>
-<p>Most Bali property information is published by people selling Bali property. That is not a conspiracy, it is an incentive, and it means the honest answers to the hardest questions tend not to get written down.</p>
-<p>Foreigners cannot own freehold land in Indonesia. Nominee arrangements, still the most commonly sold structure on the island, have been void since 1960 and criminal in Bali since February 2026. Advertised rental yields are gross figures that ignore platform commission, regional tax, management, staffing and, on a lease, the fact that the asset expires. None of that is secret. It is simply inconvenient to the sale.</p>
-<p>This site publishes it anyway. There are {n_pages} answers here, each with the regulation it relies on and the date it was last checked. The videos that started Bali Off Script reached more than 1.7 million views in a single month, most of them from people asking the questions these pages answer.</p>
+<p>Most of what you read about Bali property is written by people selling Bali property. Nothing sinister about that, it's their job. But it means the uncomfortable answers rarely get written down.</p>
+<p>So here they are. Foreigners can't own freehold land in Indonesia. Nominee deals, still the most common setup sold on the island, have been void since 1960 and a crime in Bali since February 2026. The rental yields in the ads are gross: no platform commission, no regional tax, no management, no staff and, on a lease, no mention that the asset runs out. None of this is secret. It just doesn't help close a sale.</p>
+<p>Every page names the regulation it relies on and the date I last checked it. The videos that started Bali Off Script reached more than 1.7 million views in one month, mostly from people asking the questions these pages answer.</p>
 
-<h2>How to judge whether I am any use</h2>
-<p>Not by testimonials, which anyone can write. By whether the reasoning holds up when you check it:</p>
+<h2>How to judge whether I'm any use</h2>
+<p>Not by testimonials. Anyone can write those. Check whether the reasoning holds up:</p>
 <ul>
-<li>Regulations are named by number in the text where one exists, so you can look it up rather than take my word for it</li>
-<li>Pages are rewritten when the rules change, not left to rot</li>
-<li>Where rules are ambiguous, recently changed, or applied differently between regencies, the page says so instead of picking the convenient reading</li>
-<li>Where a figure is commonly cited but subject to revision, it is presented that way rather than as settled fact</li>
-<li>Nothing here is framed as a workaround for foreign ownership restrictions</li>
+<li>Where there's a regulation, I name it by number, so you can look it up yourself instead of taking my word for it</li>
+<li>When the rules change, the page gets rewritten</li>
+<li>When a rule is unclear, new, or applied differently from one regency to the next, the page says so</li>
+<li>When a number gets quoted a lot but could change, I say that too</li>
+<li>Nothing here is a workaround for the foreign ownership rules</li>
 </ul>
-<p>The <a href="{BASE}/calculator/">return calculator</a> is the clearest example. It shows what a property actually returns after every cost, including the lease amortisation that turns an advertised 12% into something very different. Someone only trying to sell you a villa would not publish that tool.</p>
+<p>The <a href="{BASE}/calculator/">return calculator</a> is the best example. It shows what a property really returns after every cost, including the lease running down, which turns an advertised 12% into something very different. Someone who only wanted to sell you a villa wouldn't build that.</p>
 
 <h2>How I work</h2>
-<p>Send me a deal and I will tell you which link in the chain breaks first: the zoning, the licence, the lease term or the numbers. The <a href="{BASE}/check/">intake list is here</a>, and the <a href="{BASE}/buyers-kit/">Buyer's Kit</a> is the full checklist I use. A first look costs you nothing.</p>
-<p>The most useful thing I can tell someone is often &ldquo;not this one&rdquo;. A deal that cannot survive being checked properly is not a deal worth doing, whoever is selling it.</p>
+<p>Send me a deal and I'll tell you which link breaks first: the zoning, the licence, the lease term or the numbers. Here's the <a href="{BASE}/check/">intake list</a>, and the <a href="{BASE}/buyers-kit/">Buyer's Kit</a> is the full checklist I use. The first look is free.</p>
+<p>Often the most useful thing I can say is &ldquo;not this one&rdquo;. If a deal can't survive a proper check, it isn't worth doing, whoever is selling it.</p>
 
 <h2>What this is not</h2>
-<p>It is not legal advice, tax advice or financial advice, and reading it does not create an adviser relationship. I am not a notary, a lawyer or a tax consultant. Indonesian regulations change often and are administered inconsistently between regencies and between individual offices. Before you sign anything or transfer any money, verify it with your own licensed Indonesian notary or PPAT, your own lawyer and your own registered tax consultant, not the seller's. The <a href="{BASE}/disclaimer/">full disclaimer is here</a>.</p>
-<p>I work in Bali property, which is how I know what goes wrong. That also means I am not a neutral party, so check what I tell you against your own notary, lawyer and tax consultant, exactly as you would with anyone else in this market.</p>
+<p>This isn't legal, tax or financial advice, and reading it doesn't make me your adviser. I'm not a notary, a lawyer or a tax consultant. Indonesian rules change often, and every regency and office applies them a little differently. Before you sign anything or send any money, check it with your own licensed notary or PPAT, your own lawyer and your own registered tax consultant. Not the seller's. The <a href="{BASE}/disclaimer/">full disclaimer is here</a>.</p>
+<p>I work in Bali property. That's how I know what goes wrong, and it also means I'm not neutral. So check what I tell you with your own notary, lawyer and tax consultant, the same way you would with anyone else here.</p>
 </div>
 
 <section class="faqs"><h2 id="common-questions">Common questions</h2>{faq_rows}</section>
@@ -1977,7 +1985,7 @@ def map_widget(focus=None, compact=False):
     return f"""<section class="mp{' mp-compact' if compact else ''}" id="map" data-focus="{focus or ''}">
 <div class="mp-top">
 <h2 class="mp-h">{"Where this sits" if compact else "Where things actually differ"}</h2>
-<p class="mp-sub">{"Every regency runs its own spatial rules and its own permit queue. Hover any area for what governs it there." if compact else "Every regency runs its own spatial rules and its own permit queue. Hover an area &mdash; or tap on a phone &mdash; for what governs it there."}</p>
+<p class="mp-sub">{"Every regency runs its own spatial rules and its own permit queue. Hover any area for what governs it there." if compact else "Every regency runs its own spatial rules and its own permit queue. Hover an area (or tap it on a phone) to see the rules there."}</p>
 </div>
 <div class="mp-stage">
 <svg viewBox="0 0 1000 470" class="mp-svg" role="img" aria-label="Schematic map of Bali showing investment areas">
@@ -2735,12 +2743,19 @@ def main():
     # lastmod is how Google decides what is worth recrawling. Articles carry
     # their own verified date; everything else moves when the build does.
     today = __import__("datetime").date.today().isoformat()
-    mod = {f'/{p["category"]}/{p["slug"]}/': p.get("verified", today) for p in pages}
+    # Kai, 29 Nov 2026: a page whose text was edited after its verified date reports the edit date, so Google
+    # recrawls the pages we improve.
+    import datetime as _dt
+    def _edited(p):
+        f = os.path.join(CONTENT, p["slug"] + ".md")
+        d = _dt.date.fromtimestamp(os.path.getmtime(f)).isoformat() if os.path.exists(f) else ""
+        return max(p.get("verified", today), d)
+    mod = {f'/{p["category"]}/{p["slug"]}/': _edited(p) for p in pages}
     mod.update({u: d for u, d in lang_urls})
 
     sm = "".join(
         f"<url><loc>{SITE_URL}{u}</loc><lastmod>{mod.get(u, today)}</lastmod></url>"
-        for u in urls if not u.startswith(NOINDEX_SECTIONS))
+        for u in urls if indexable(u))
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
     # Answer engines are a real referral source now. A wildcard allow already

@@ -10,13 +10,13 @@ applies: Divers, snorkellers and anyone wanting quiet
 verified: 2026-09-25
 ---
 
-Amed is not one village but a seven-kilometre string of them along the northeast coast, below Mount Agung, with black sand coves, traditional outrigger fishing boats pulled up on the beach, and calm water almost all year.
+Amed isn't one village but a seven-kilometre string of them along the northeast coast, below Mount Agung, with black sand coves, traditional outrigger fishing boats pulled up on the beach, and calm water almost all year.
 
 ## Why people come
 
 **The diving.** The east coast has the clearest, calmest water on the Bali mainland, with a coral wall, drop-offs, muck diving and one of the most accessible wreck dives anywhere.
 
-**The USAT Liberty wreck at Tulamben**, 20 minutes north, is a US Army transport torpedoed in 1942 and pushed into the sea by the 1963 eruption of Agung. It lies 30 metres offshore in five to 30 metres of water, **which means you can snorkel it from the beach**. It is one of the most dived wrecks in the world for exactly that reason, and it is genuinely extraordinary.
+**The USAT Liberty wreck at Tulamben**, 20 minutes north, is a US Army transport torpedoed in 1942 and pushed into the sea by the 1963 eruption of Agung. It lies 30 metres offshore in five to 30 metres of water, **which means you can snorkel it from the beach**. It's one of the most dived wrecks in the world for exactly that reason, and it's really extraordinary.
 
 **Japanese Wreck** at Banyuning, small and shallow, good for beginners.
 
@@ -26,7 +26,7 @@ Amed is not one village but a seven-kilometre string of them along the northeast
 
 ## Snorkelling from the beach
 
-This is the thing that makes Amed unusual. At Jemeluk, Lipah and Tulamben you walk in from black sand and there is reef within 30 metres. No boat, no tour, no schedule. Bring or rent a mask and go.
+This is the thing that makes Amed unusual. At Jemeluk, Lipah and Tulamben you walk in from black sand and there's reef within 30 metres. No boat, no tour, no schedule. Bring or rent a mask and go.
 
 Currents are usually mild and visibility is generally good in dry season. Take reef shoes: the beaches are stone and pebble rather than sand in many coves.
 
@@ -56,7 +56,7 @@ Prices are the lowest of any coastal area in Bali for the quality. A good sea-vi
 
 ## Practicalities
 
-**Getting there:** three to three and a half hours from the airport, two and a half from Ubud, two from Sanur. It is a long drive and a bad day trip; stay two nights minimum.
+**Getting there:** three to three and a half hours from the airport, two and a half from Ubud, two from Sanur. It's a long drive and a bad day trip; stay two nights minimum.
 
 **Getting around:** scooter. The coast road is winding, steep in places and quiet.
 
@@ -66,7 +66,7 @@ Prices are the lowest of any coastal area in Bali for the quality. A good sea-vi
 
 ## Who it suits
 
-Divers, freedivers, snorkellers, and people who want the opposite of Canggu. It is not a party town, there is no nightlife, and the beaches are stone rather than sand. For anyone who wants to be in the water every day at low cost, it is the best value in Bali.
+Divers, freedivers, snorkellers, and people who want the opposite of Canggu. It isn't a party town, there's no nightlife, and the beaches are stone rather than sand. For anyone who wants to be in the water every day at low cost, it's the best value in Bali.
 
 ## Common questions
 

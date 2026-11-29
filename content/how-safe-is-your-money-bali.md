@@ -10,19 +10,19 @@ applies: Anyone about to transfer funds
 verified: 2026-08-16
 ---
 
-People arrive here having read a horror story and assume the whole market is a trap. It is not. But the protections that exist in your home country mostly do not exist here, and the ones that do have to be arranged deliberately.
+People arrive here having read a horror story and assume the whole market is a trap. It isn't. But the protections that exist in your home country mostly don't exist here, and the ones that do have to be arranged deliberately.
 
 ## The four things that actually protect you
 
 **1. Your own notary.** Not the seller's, not the agent's, not the developer's. This is the single highest-value protection available and the one most commonly skipped because the seller's notary is already there and seems easier.
 
-**2. Verification at the land office.** The certificate is checked at the source. Photographs and photocopies mean nothing. Second certificates over the same parcel exist. So do sellers who are not the owner.
+**2. Verification at the land office.** The certificate is checked at the source. Photographs and photocopies mean nothing. Second certificates over the same parcel exist. So do sellers who aren't the owner.
 
 **3. A written refund trigger.** Before the deposit moves, in the agreement: what fails, who returns it, from which account, by when.
 
 **4. Payment by bank transfer, never cash.** Traceable, dated, provable.
 
-Do those four and most of what goes wrong here cannot happen to you.
+Do those four and most of what goes wrong here can't happen to you.
 
 ## Where money actually disappears
 
@@ -30,7 +30,7 @@ Do those four and most of what goes wrong here cannot happen to you.
 
 **Deposits with no refund mechanism.** Paid to hold a property, with nothing in writing about what happens if the checks fail.
 
-**Off-plan against a company that owns nothing.** If your only protection is a contract with an entity holding no assets, that is the risk in one sentence.
+**Off-plan against a company that owns nothing.** If your only protection is a contract with an entity holding no assets, that's the risk in one sentence.
 
 **Permits that were always coming.** Not a status. Ask for the application number.
 
@@ -38,13 +38,13 @@ Do those four and most of what goes wrong here cannot happen to you.
 
 It will enforce a genuine, properly documented lease. It will recognise a registered right held correctly.
 
-It will not rescue an arrangement designed to work around the rules. There is no version where a court helps you enforce a structure the statute voids.
+It won't rescue an arrangement designed to work around the rules. There's no version where a court helps you enforce a structure the statute voids.
 
 ## The realistic summary
 
-This market is not more dangerous than others. It is less forgiving of skipped steps, because the informal version of every step is available and cheaper.
+This market isn't more dangerous than others. It's less forgiving of skipped steps, because the informal version of every step is available and cheaper.
 
-Before you transfer anything, [run through the list](/check/). If something on it cannot be answered, that is the answer.
+Before you transfer anything, [run through the list](/check/). If something on it can't be answered, that's the answer.
 
 Send me the deal first. It costs you nothing to have someone look.
 
@@ -55,33 +55,33 @@ The losses in this market are rarely exotic. They cluster in a handful of ordina
 | Failure | How it happens |
 | --- | --- |
 | Deposit paid too early | Money moves before verification, on the strength of urgency |
-| Paid to the wrong party | An agent's account, a company you cannot identify, a relative |
+| Paid to the wrong party | An agent's account, a company you can't identify, a relative |
 | No refund condition | The contract is silent, so the deposit is simply gone |
-| Seller does not own it | The person signing is not the registered holder |
-| Structure is unlawful | A nominee arrangement that cannot be enforced |
+| Seller doesn't own it | The person signing isn't the registered holder |
+| Structure is unlawful | A nominee arrangement that can't be enforced |
 | Off-plan non-completion | A newly formed developer with no assets behind the contract |
 
 ## The rules that prevent almost all of it
 
-**Verify before you pay, not after.** Every check that matters can be completed in one to three weeks on a clean title. Nobody who is genuinely selling will lose a deal over that.
+**Verify before you pay, not after.** Every check that matters can be completed in one to three weeks on a clean title. Nobody who is really selling will lose a deal over that.
 
 **Pay the registered owner, traceably.** Bank transfer, from your account, to the person named on the certificate. No cash, no third parties, no accounts held "for convenience" by an intermediary.
 
 **Condition every payment.** Each tranche should be tied to a verification milestone that has actually been met, with the refund position written down.
 
-**Appoint your own people.** Your notary, your legal review. The party introducing the property should not also be the party confirming it is sound.
+**Appoint your own people.** Your notary, your legal review. The party introducing the property shouldn't also be the party confirming it is sound.
 
 ## On urgency
 
 Manufactured urgency is the most reliable warning sign in this market. Another buyer is looking, the price rises Monday, the owner needs to close this week.
 
-Land that has been listed for months does not become urgent because you walked onto it. If a seller will not allow the time for standard verification, the verification is the reason.
+Land that has been listed for months doesn't become urgent because you walked onto it. If a seller won't allow the time for standard verification, the verification is the reason.
 
 ## Off-plan needs more
 
-Buying something that does not exist yet stacks every risk above on top of construction and counterparty risk. If you go ahead, tie payments to independently inspected milestones, confirm the land title and PBG exist before any deposit, and look hard at what the developer has actually completed before, under the same company name.
+Buying something that doesn't exist yet stacks every risk above on top of construction and counterparty risk. If you go ahead, tie payments to independently inspected milestones, confirm the land title and PBG exist before any deposit, and look hard at what the developer has actually completed before, under the same company name.
 
-A render is not a building, and a company incorporated last year has nothing behind its promises.
+A render isn't a building, and a company incorporated last year has nothing behind its promises.
 
 ## Common questions
 
@@ -89,10 +89,10 @@ A render is not a building, and a company incorporated last year has nothing beh
 Transfer traceably to the registered owner, never in cash and never to a third party. Condition every payment on a verification milestone, and appoint your own notary and legal reviewer.
 
 ### What is the most common way buyers lose money in Bali?
-Deposits paid before due diligence, into accounts they cannot identify, with no written refund condition. The structure fails before the property is ever the problem.
+Deposits paid before due diligence, into accounts they can't identify, with no written refund condition. The structure fails before the property is ever the problem.
 
 ### Can you get your deposit back in Bali?
-Only if the contract says so, in specific terms tied to defined conditions. Verbal assurance from an agent is not a refund mechanism.
+Only if the contract says so, in specific terms tied to defined conditions. Verbal assurance from an agent isn't a refund mechanism.
 
 ### Is escrow available for Bali property purchases?
-Escrow-style arrangements exist but are not the default here, and quality varies. Whatever the mechanism, the release conditions should be written and objective.
+Escrow-style arrangements exist but aren't the default here, and quality varies. Whatever the mechanism, the release conditions should be written and objective.

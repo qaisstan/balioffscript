@@ -10,7 +10,7 @@ applies: Surfers planning beyond Bali
 verified: 2026-09-25
 ---
 
-Indonesia holds more quality waves than any country on earth, and Bali is the entry point rather than the destination for most serious surf trips.
+Indonesia holds more quality waves than any country on earth, and Bali is the entry point, not the destination for most serious surf trips.
 
 ## The Mentawai Islands
 
@@ -22,7 +22,7 @@ Off the west coast of Sumatra, and the most consistent high-quality wave concent
 
 **Season:** April to October for the biggest swell, with March and November quieter and still good.
 
-**The waves are reef breaks and many are heavy.** This is not a beginner destination. Malaria is present and medical help is a long way away.
+**The waves are reef breaks and many are heavy.** This isn't a beginner destination. Malaria is present and medical help is a long way away.
 
 ## Sumbawa
 
@@ -71,15 +71,15 @@ Off Sumatra's west coast, with **Lagundri Bay**, a right-hand point that is one 
 
 **Boards.** Bring what you need; rentals outside Bali and Lombok are limited and usually poor.
 
-**Respect the lineups.** Many of these breaks have small local communities and established camp rotations. Politeness gets you waves; entitlement does not.
+**Respect the lineups.** Many of these breaks have small local communities and established camp rotations. Politeness gets you waves; entitlement doesn't.
 
 ## Boat trip or land camp
 
-**Charter boats** move with the swell and wind, which is the entire argument for them: if the wind turns, the boat relocates overnight and you surf a different island. They are expensive, and you are on a boat with the same people for two weeks.
+**Charter boats** move with the swell and wind, which is the entire argument for them: if the wind turns, the boat relocates overnight and you surf a different island. They're expensive, and you're on a boat with the same people for two weeks.
 
 **Land camps** are cheaper, more comfortable and fixed in place, which means some days you surf the wave in front of you whatever it is doing. For a first Mentawai trip with a moderate budget, a good land camp is the better purchase.
 
-**In Sumbawa, Rote and Nias**, you stay in losmen and guesthouses at ordinary Indonesian prices and walk or ride to the break. That is how most of Indonesian surf travel actually happens, and it costs a fraction of the boat version.
+**In Sumbawa, Rote and Nias**, you stay in losmen and guesthouses at ordinary Indonesian prices and walk or ride to the break. That's how most of Indonesian surf travel actually happens, and it costs a fraction of the boat version.
 
 ## Planning a trip around swell
 
@@ -99,7 +99,7 @@ Roughly 2,500 to 5,000 USD per person for 10 to 12 nights all inclusive, with la
 April to October for the Indian Ocean-facing coasts, which covers most of the famous waves.
 
 ### Can beginners surf in the Mentawais?
-No. They are heavy reef breaks in a remote location with limited medical access.
+No. They're heavy reef breaks in a remote location with limited medical access.
 
 ### Is there malaria in Indonesian surf destinations?
-In the Mentawais, Sumba and parts of Sumatra and Nusa Tenggara, yes. Bali is not a malaria area. Take medical advice for the others.
+In the Mentawais, Sumba and parts of Sumatra and Nusa Tenggara, yes. Bali isn't a malaria area. Take medical advice for the others.

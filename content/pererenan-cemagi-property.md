@@ -11,11 +11,11 @@ verified: 2026-08-14
 
 Pererenan is the value trade off Canggu. **USD 55,000–75,000 per are** against Berawa's 82,500, with better beach access and less traffic.
 
-It is also where more of the land is green.
+It's also where more of the land is green.
 
 ## The green zone problem
 
-Green is agricultural or protected. It is not a colour you negotiate with.
+Green is agricultural or protected. It isn't a colour you negotiate with.
 
 Buyers get shown a plot with rice fields, a beautiful outlook, and a price that looks like a bargain compared to Berawa. The bargain is the zoning. Development and accommodation are heavily restricted, and where agro-tourism is conditionally allowed, the buildable ratios often make the project pointless.
 
@@ -40,7 +40,7 @@ Pererenan is in Badung. Same enforcement posture, same permit timelines: 5–6 m
 
 - The RDTR designation and the actual KDB and KLB figures for the parcel
 - Whether LP2B or subak irrigation protections apply
-- Coastal setback (sempadan pantai) if you are anywhere near the beach
+- Coastal setback (sempadan pantai) if you're anywhere near the beach
 - That the access road is a legal right of way, in writing, with a recorded width
 
 Cheap land in Pererenan is usually cheap for a reason that appears in the spatial plan.
@@ -57,7 +57,7 @@ The corridor was rice fields until roughly 2019. Everything you see was built in
 | --- | --- |
 | Canggu saturation | Buyers priced out or put off by traffic moved north |
 | Land availability | Larger plots, still subdividable, still cheaper than Berawa |
-| New schools | Families anchoring here rather than commuting |
+| New schools | Families anchoring here instead of commuting |
 | Road access | Improving, though still the corridor's main constraint |
 | Beach | Uncrowded compared with Batu Bolong |
 
@@ -65,7 +65,7 @@ The corridor was rice fields until roughly 2019. Everything you see was built in
 
 The honest problem with Pererenan is that a large number of very similar properties are being built at once. Three-bedroom villa, private pool, open-plan living, black-and-wood finish, rice-field view. When two hundred of them list on the same platform in the same six-month window, they compete on price, because nothing else distinguishes them.
 
-That does not make the area a bad buy. It makes the generic product a bad buy. A plot with an unrepeatable outlook, a design that is not the standard template, or a size the market is not building at all sits in a different competitive position entirely.
+That doesn't make the area a bad buy. It makes the generic product a bad buy. A plot with an unrepeatable outlook, a design that isn't the standard template, or a size the market isn't building at all sits in a different competitive position entirely.
 
 ## Verify before you commit
 
@@ -78,7 +78,7 @@ That does not make the area a bad buy. It makes the generic product a bad buy. A
 ## Common questions
 
 ### Is Pererenan a good place to buy in Bali?
-It is currently the most actively developed corridor on the west coast, which cuts both ways: infrastructure and demand are arriving, and so is a large volume of near-identical villa supply.
+It's currently the most actively developed corridor on the west coast, which cuts both ways: infrastructure and demand are arriving, and so is a large volume of near-identical villa supply.
 
 ### What is the difference between Pererenan and Canggu?
 Pererenan is the quieter continuation of the same coastline, north of the Perancak river. It has more land, newer construction and less traffic, though the gap narrows every year.
@@ -90,4 +90,4 @@ Prices step down sharply moving north and inland from the beach. The same rice-f
 Zoning colour, road access width for construction vehicles, drainage in wet season, and how many comparable villas are being built within a kilometre of the plot.
 
 ### Is Pererenan oversupplied?
-In the nightly rental segment, the supply of three-bedroom pool villas is growing faster than demand in some pockets. Underwrite occupancy conservatively rather than assuming the last three years repeat.
+In the nightly rental segment, the supply of three-bedroom pool villas is growing faster than demand in some pockets. Underwrite occupancy conservatively instead of assuming the last three years repeat.

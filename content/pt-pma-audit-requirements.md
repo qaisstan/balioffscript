@@ -14,23 +14,23 @@ Foreign owners of Indonesian companies frequently know their tax filings are han
 
 ## When an audit is mandatory
 
-Indonesian company law requires an audit of annual financial statements where a company meets defined criteria — broadly relating to **asset size, turnover, the nature of the business, public fundraising, or specific regulatory sectors**.
+Indonesian company law requires an audit of annual financial statements where a company meets defined criteria, broadly relating to **asset size, turnover, the nature of the business, public fundraising, or specific regulatory sectors**.
 
-**Thresholds change.** Confirm the current criteria with a local accountant rather than relying on a figure someone mentioned years ago.
+**Thresholds change.** Confirm the current criteria with a local accountant instead of relying on a figure someone mentioned years ago.
 
-A company below the thresholds does not require an audit. It still requires **financial statements prepared to Indonesian standards**, and it still files an annual corporate tax return with those statements attached.
+A company below the thresholds doesn't require an audit. It still requires **financial statements prepared to Indonesian standards**, and it still files an annual corporate tax return with those statements attached.
 
 ## What "the accounts exist" actually means
 
 A surprising number of small PT PMAs operate with a bookkeeper producing enough to file a tax return and nothing that functions as a proper set of accounts.
 
-That is adequate until it is not, and the moments it stops being adequate are predictable:
+That's adequate until it isn't, and the moments it stops being adequate are predictable:
 
 **Selling the company.** A buyer's lawyer and accountant read the accounts. Weak records, unexplained balances and unsupported transactions become findings, and findings become discounts or a dead transaction.
 
 **A tax review.** Positions taken in returns have to be supportable from the underlying records.
 
-**Distributing profit.** A dividend requires the accounts to support it and a shareholder resolution authorising it. A director transferring company funds to a personal account abroad is not a distribution, and it creates problems at audit and at sale.
+**Distributing profit.** A dividend requires the accounts to support it and a shareholder resolution authorising it. A director transferring company funds to a personal account abroad isn't a distribution, and it creates problems at audit and at sale.
 
 **Borrowing.** A bank lending to a PT PMA wants audited accounts and a trading history.
 
@@ -46,9 +46,9 @@ That is adequate until it is not, and the moments it stops being adequate are pr
 
 **The annual corporate tax return**, with statements attached.
 
-**The annual shareholder meeting (RUPS)** approving the accounts, minuted properly. This is a company law requirement that single-shareholder companies routinely forget, and it is part of what a buyer reviews.
+**The annual shareholder meeting (RUPS)** approving the accounts, minuted properly. This is a company law requirement that single-shareholder companies routinely forget, and it's part of what a buyer reviews.
 
-**Quarterly LKPM** investment activity reports, which are separate from tax and genuinely enforced.
+**Quarterly LKPM** investment activity reports, which are separate from tax and really enforced.
 
 ## What it costs
 
@@ -56,11 +56,11 @@ A small, low-activity PT PMA with few transactions and no staff typically runs *
 
 With staff, VAT registration, meaningful transaction volume and an audit requirement, **USD 6,000 to USD 15,000 and upward** depending on complexity.
 
-This is the number that makes a company material at USD 300,000 of property value and immaterial at USD 1 million. It is also permanent — **it does not stop because the company stopped trading.**
+This is the number that makes a company material at USD 300,000 of property value and immaterial at USD 1 million. It's also permanent. **It doesn't stop because the company stopped trading.**
 
 ## Choosing an accountant
 
-Not the cheapest. The cost of a bad one is penalties, a failed licence renewal and a company that cannot be sold cleanly.
+Not the cheapest. The cost of a bad one is penalties, a failed licence renewal and a company that can't be sold cleanly.
 
 **Ask what is in scope**, specifically: bookkeeping, monthly filings, LKPM, the annual return, financial statements, audit coordination, corporate secretarial work including the RUPS, and responding to tax office correspondence. That last one is commonly excluded and commonly needed.
 
@@ -72,22 +72,22 @@ Not the cheapest. The cost of a bad one is penalties, a failed licence renewal a
 
 Indonesian tax administration now runs through **Coretax**, which matches data strictly and **rejects rather than queries**.
 
-A name spelled differently between documents, an address that does not reconcile, an unlinked NPWP or a missing **NITKU** — the business unit identifier issued per registered place of business — produces a failed filing rather than a phone call.
+A name spelled differently between documents, an address that doesn't reconcile, an unlinked NPWP or a missing **NITKU**, the business unit identifier issued per registered place of business, produces a failed filing, not a phone call.
 
-Companies registered before the change frequently have a NITKU gap. Have your accountant confirm the registration data is clean rather than assuming it migrated correctly.
+Companies registered before the change frequently have a NITKU gap. Have your accountant confirm the registration data is clean instead of assuming it migrated correctly.
 
 ## The dormant company
 
-A PT PMA that stops trading does not stop filing.
+A PT PMA that stops trading doesn't stop filing.
 
 Monthly returns, quarterly LKPM and the annual return remain due, with penalties accumulating against a company nobody is watching. The arrears must be cleared before it can be dissolved.
 
-If it has served its purpose, close it deliberately, keep it compliant with someone appointed, or sell it. Abandoning it is the most expensive option and it is the one people take by default.
+If it has served its purpose, close it deliberately, keep it compliant with someone appointed, or sell it. Abandoning it is the most expensive option and it's the one people take by default.
 
 ## Common questions
 
 ### Does a PT PMA need an audit?
-Where it meets defined criteria relating to asset size, turnover, sector or public fundraising. Below those thresholds an audit is not required but financial statements still are.
+Where it meets defined criteria relating to asset size, turnover, sector or public fundraising. Below those thresholds an audit isn't required but financial statements still are.
 
 ### What does it cost to run a PT PMA annually?
 USD 2,000 to USD 5,000 for a small low-activity company, and USD 6,000 to USD 15,000 or more with staff, VAT registration, volume and an audit requirement.
@@ -99,4 +99,4 @@ They matter at a tax review, when distributing profit, when borrowing, and if an
 Ask specifically. Bookkeeping, monthly filings, LKPM, the annual return, statements, audit coordination, corporate secretarial work and responding to tax correspondence are often not all included.
 
 ### Does a dormant PT PMA still need accounts?
-Yes. Monthly filings, quarterly LKPM and the annual return remain due whether or not it trades, with penalties accumulating until it is closed properly.
+Yes. Monthly filings, quarterly LKPM and the annual return remain due whether or not it trades, with penalties accumulating until it's closed properly.

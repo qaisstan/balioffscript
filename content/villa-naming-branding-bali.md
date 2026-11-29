@@ -10,15 +10,15 @@ applies: Owners preparing a property to let
 verified: 2026-09-21
 ---
 
-Every Bali villa has a name and almost none of them were chosen deliberately. It is the cheapest piece of positioning available and it does more work than owners expect.
+Every Bali villa has a name and almost none of them were chosen deliberately. It's the cheapest piece of positioning available and it does more work than owners expect.
 
 ## What a name actually does
 
-**It is what a returning guest searches for.** A guest who stayed two years ago and wants to book again types a name into Google. If yours is "Villa Sunrise" — one of several hundred — they will not find you, and that repeat booking goes to a platform instead of direct.
+**It's what a returning guest searches for.** A guest who stayed two years ago and wants to book again types a name into Google. If yours is "Villa Sunrise", one of several hundred, they won't find you, and that repeat booking goes to a platform instead of direct.
 
-**It is what a guest tells a friend.** Word of mouth is a real channel in Bali, and it runs on names.
+**It's what a guest tells a friend.** Word of mouth is a real channel in Bali, and it runs on names.
 
-**It is your direct booking asset.** A distinctive name that ranks for itself is the foundation of every direct booking you will ever take, and direct bookings save the fifteen to twenty percent platform commission.
+**It's your direct booking asset.** A distinctive name that ranks for itself is the foundation of every direct booking you will ever take, and direct bookings save the fifteen to twenty percent platform commission.
 
 **It sets an expectation** before anyone reads a word of the listing.
 
@@ -40,7 +40,7 @@ Every Bali villa has a name and almost none of them were chosen deliberately. It
 
 **Short and spellable.** Two words, easy to say once and repeat.
 
-**Connected to something real** — the street, the village, a local landmark, a genuine feature of the property, a word with actual meaning.
+**Connected to something real**: the street, the village, a local landmark, a genuine feature of the property, a word with actual meaning.
 
 **Consistent with the property.** A name implying luxury on a modest two-bedroom sets an expectation you will fail.
 
@@ -54,7 +54,7 @@ Every Bali villa has a name and almost none of them were chosen deliberately. It
 
 **Consistency across channels.** Same name, same photographs, same description on every platform and on your own site. Guests cross-reference.
 
-**A simple website**, which exists to be somewhere to send past guests rather than to be found. One page, the same photographs, rates and a way to enquire.
+**A simple website**, which exists to be somewhere to send past guests, not to be found. One page, the same photographs, rates and a way to enquire.
 
 **Signage**, if the property is in a findable location.
 
@@ -62,7 +62,7 @@ Every Bali villa has a name and almost none of them were chosen deliberately. It
 
 **A logo**, beyond something simple. Nobody books on a logo.
 
-**A social media presence** for a single villa, unless you genuinely enjoy it. It absorbs time and produces very few bookings relative to the effort, and the same hours spent on photography and pricing return more.
+**A social media presence** for a single villa, unless you really enjoy it. It absorbs time and produces very few bookings relative to the effort, and the same hours spent on photography and pricing return more.
 
 **An elaborate brand story.** Guests want to know how far the beach is and whether the internet works.
 
@@ -76,20 +76,20 @@ Worth doing if the current name is generic, and it has a cost.
 
 **Returning guests** search for what they remember.
 
-The rule: rename if the current name is genuinely generic and the property has not built a repeat base yet. If it has a body of reviews and returning guests, keep it and improve everything else.
+The rule: rename if the current name is really generic and the property hasn't built a repeat base yet. If it has a body of reviews and returning guests, keep it and improve everything else.
 
 ## The trademark question
 
 For a single villa, formal trademark registration is usually disproportionate.
 
-For a small portfolio, a brand you intend to grow, or anything where the name will appear on signage, print and a website, it is worth taking advice on protection in Indonesia — particularly before investing in the name.
+For a small portfolio, a brand you intend to grow, or anything where the name will appear on signage, print and a website, it's worth taking advice on protection in Indonesia, particularly before investing in the name.
 
-At minimum: **check the name is not already in use** by an Indonesian business before you print anything.
+At minimum: **check the name isn't already in use** by an Indonesian business before you print anything.
 
 ## Common questions
 
 ### Does a Bali villa name matter?
-It is what a returning guest searches for and what they tell a friend, which makes it the foundation of direct bookings that save fifteen to twenty percent platform commission.
+It's what a returning guest searches for and what they tell a friend, which makes it the foundation of direct bookings that save fifteen to twenty percent platform commission.
 
 ### What makes a bad Bali villa name?
 Generic tropical words used hundreds of times, anything hard to spell from hearing it, anything with an unintended meaning in Indonesian, and anything tied to a feature that might change.
@@ -98,7 +98,7 @@ Generic tropical words used hundreds of times, anything hard to spell from heari
 Search it with "Bali" in Google, check platform listings, check the domain and check Instagram. A name already in use costs you traffic and causes confusion.
 
 ### Should I rename an existing villa?
-If the current name is genuinely generic and the property has not built a repeat base, yes. If it has a body of reviews and returning guests, keep it and improve everything else.
+If the current name is really generic and the property hasn't built a repeat base, yes. If it has a body of reviews and returning guests, keep it and improve everything else.
 
 ### Does a villa need a social media presence?
 Rarely worth it for a single property. The same hours spent on photography and pricing discipline return considerably more.

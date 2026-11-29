@@ -14,15 +14,15 @@ Most Bali sales that fall over do so at the document stage, weeks after a price 
 
 ## Start with the documents, three months out
 
-**Find the original certificate.** Not a copy. If it is with a notary, a bank or a family member, retrieve it now. If it is lost, replacement takes months and will stop a sale dead.
+**Find the original certificate.** Not a copy. If it's with a notary, a bank or a family member, retrieve it now. If it's lost, replacement takes months and will stop a sale dead.
 
 **Check the land office record matches.** Name, area, boundaries, encumbrances. Discrepancies between the certificate and the register are more common than buyers assume and take time to resolve.
 
 **Bring PBB current.** Arrears transfer with the land, and a buyer's notary will find them. Clear them and keep the receipts.
 
-**Locate the PBG and SLF.** If the building exists and these do not, you have a choice: regularise before listing, or discount for it. Regularising is usually cheaper than the discount a buyer will demand, and much cheaper than losing the sale at week six.
+**Locate the PBG and SLF.** If the building exists and these don't, you have a choice: regularise before listing, or discount for it. Regularising is usually cheaper than the discount a buyer will demand, and much cheaper than losing the sale at week six.
 
-**Read your own lease, if you are selling a leasehold.** Specifically whether it permits assignment, whether the landowner's consent is required, and on what terms. If consent is needed, get it in principle before you list. A seller who discovers mid-sale that the landowner wants a fee to consent has lost their negotiating position entirely.
+**Read your own lease, if you're selling a leasehold.** Specifically whether it permits assignment, whether the landowner's consent is required, and on what terms. If consent is needed, get it in principle before you list. A seller who discovers mid-sale that the landowner wants a fee to consent has lost their negotiating position entirely.
 
 **Resolve anything outstanding.** Boundary disagreements, unpaid contractors, disputes with neighbours over access. All of it surfaces in due diligence.
 
@@ -32,11 +32,11 @@ If the property has been rented, a buyer will want to see performance, and vague
 
 Assemble two to three years of occupancy and revenue by month, the actual operating costs, the management agreement, and tax filings. A seller who produces this credibly commands a meaningfully better price than one who says the villa "does about USD 60,000 a year".
 
-If the numbers are poor, you have a decision. Sell on the property rather than the income, and price accordingly. Or spend a season fixing the operation and sell afterwards. A year of good numbers is frequently worth more than the year costs.
+If the numbers are poor, you have a decision. Sell on the property, not the income, and price accordingly. Or spend a season fixing the operation and sell afterwards. A year of good numbers is frequently worth more than the year costs.
 
 ## Then the presentation
 
-**Fix the obvious defects.** Cracked tiles, stained grout, failing aircon, a tired pool surface, dead plants, anything visibly broken. These are cheap and they set the buyer's assumption about everything they cannot see.
+**Fix the obvious defects.** Cracked tiles, stained grout, failing aircon, a tired pool surface, dead plants, anything visibly broken. These are cheap and they set the buyer's assumption about everything they can't see.
 
 **Repaint.** The highest return per dollar of any work on a Bali villa.
 
@@ -50,11 +50,11 @@ If the numbers are poor, you have a decision. Sell on the property rather than t
 
 ## Pricing
 
-Price against what comparable villas have actually sold for, not what they are listed at. Asking prices in Bali carry a lot of optimism and properties sit for a long time.
+Price against what comparable villas have actually sold for, not what they're listed at. Asking prices in Bali carry a lot of optimism and properties sit for a long time.
 
 For a leasehold, the remaining term dominates. A buyer is paying for years of use, and the value declines with the term, faster near the end. Price against the term you actually have, not what you paid for a longer one.
 
-Above USD 750,000, expect the process to take twelve to twenty-four months. Price and plan for that rather than being surprised by it.
+Above USD 750,000, expect the process to take twelve to twenty-four months. Price and plan for that instead of being surprised by it.
 
 ## Choose the agent deliberately
 
@@ -66,13 +66,13 @@ An exclusive with a good agent and a written marketing commitment outperforms an
 Commonly three to nine months under USD 500,000, and twelve to twenty-four months above USD 750,000 where the buyer pool is small.
 
 ### What stops Bali villa sales from completing?
-Missing or mismatched documents, most often a missing PBG or SLF, PBB arrears, a certificate that does not match the land office record, or a lease that requires landowner consent to assign.
+Missing or mismatched documents, most often a missing PBG or SLF, PBB arrears, a certificate that doesn't match the land office record, or a lease that requires landowner consent to assign.
 
 ### Should I renovate before selling a villa in Bali?
-Fix visible defects and repaint, which return more than they cost. Major renovation rarely returns its cost at sale unless the property is genuinely unsaleable as-is.
+Fix visible defects and repaint, which return more than they cost. Major renovation rarely returns its cost at sale unless the property is really unsaleable as-is.
 
 ### Does professional photography change the sale price?
-Yes, and it is the highest-return expenditure in the process. It routinely moves the sale price by more than the entire agent commission.
+Yes, and it's the highest-return expenditure in the process. It routinely moves the sale price by more than the entire agent commission.
 
 ### Can I sell a leasehold villa in Bali?
 Only if the lease permits assignment. Check whether the landowner's consent is required and secure it in principle before listing, or you lose your negotiating position mid-sale.

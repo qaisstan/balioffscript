@@ -10,7 +10,7 @@ applies: Buyers looking at this area specifically
 verified: 2026-09-21
 ---
 
-Kuta and Legian are the oldest tourist areas in Bali and the cheapest developed coastline in the south. Unfashionable is not the same as unprofitable.
+Kuta and Legian are the oldest tourist areas in Bali and the cheapest developed coastline in the south. Unfashionable isn't the same as unprofitable.
 
 ## What they are
 
@@ -24,7 +24,7 @@ Both are entirely built out, with a mix of hotels, guesthouses, shophouses, rest
 
 Fashion moved. Foreign buyers went to Seminyak, then Canggu, then Pererenan, and the money and attention followed.
 
-Kuta's association with budget tourism, nightlife and crowds is entrenched, and it is the area foreign buyers most consistently dismiss without visiting.
+Kuta's association with budget tourism, nightlife and crowds is entrenched, and it's the area foreign buyers most consistently dismiss without visiting.
 
 The 2002 bombings are part of the area's history and part of its reputation, and it took a long time to recover.
 
@@ -32,9 +32,9 @@ The 2002 bombings are part of the area's history and part of its reputation, and
 
 **A long, wide, swimmable beach** with a genuine beginner wave, which is a real asset. Kuta beach is objectively better for swimming and learning to surf than most of the Canggu coast.
 
-**Infrastructure** that was built decades ago and works — roads, drainage, power, water — in noticeably better condition than the newer corridors.
+**Infrastructure** that was built decades ago and works (roads, drainage, power, water) in noticeably better condition than the newer corridors.
 
-**Airport proximity**, at ten to fifteen minutes, which is a commercial asset and one that Canggu's forty-five to ninety minute run increasingly is not.
+**Airport proximity**, at ten to fifteen minutes, which is a commercial asset and one that Canggu's forty-five to ninety minute run increasingly isn't.
 
 **Genuine volume demand.** Kuta fills. It fills with a different guest at a lower rate, and it fills.
 
@@ -48,13 +48,13 @@ The 2002 bombings are part of the area's history and part of its reputation, and
 
 **Long-term rental** to workers in the tourism industry, which is substantial and year-round.
 
-What does not work is trying to run a premium villa product here. The guest paying USD 400 a night is in Seminyak or Canggu, and the area's reputation prevents you reaching them regardless of how good the property is.
+What doesn't work is trying to run a premium villa product here. The guest paying USD 400 a night is in Seminyak or Canggu, and the area's reputation prevents you reaching them regardless of how good the property is.
 
 ## The competition
 
 Hotel supply in Kuta and Legian is enormous, and it operates at low rates with real efficiency. A small villa competing on price against a well-run three-star hotel with a pool, breakfast and a front desk is a difficult position.
 
-The villa product that works is the one hotels cannot match: several bedrooms, a private pool, and a group who want to be together.
+The villa product that works is the one hotels can't match: several bedrooms, a private pool, and a group who want to be together.
 
 ## Who it suits
 
@@ -62,13 +62,13 @@ Buyers who want **volume income at a low entry price** and are indifferent to pr
 
 Anyone buying commercial property in a high-footfall location.
 
-Long-horizon buyers taking a view that the area eventually gentrifies, as has happened to formerly unfashionable areas elsewhere. That is speculative and it is not unreasonable given the beach and the infrastructure.
+Long-horizon buyers taking a view that the area eventually gentrifies, as has happened to formerly unfashionable areas elsewhere. That's speculative and it isn't unreasonable given the beach and the infrastructure.
 
 ## Who it does not
 
 Anyone wanting a premium villa, a quiet lifestyle property, or an address.
 
-Anyone who has not actually been. The reputation and the current reality differ, and both are worth seeing in person.
+Anyone who hasn't actually been. The reputation and the current reality differ, and both are worth seeing in person.
 
 ## What to check here specifically
 
@@ -93,10 +93,10 @@ For volume income at a low entry price, commercial property in a high-footfall l
 Fashion moved north, and Kuta's association with budget tourism and nightlife is entrenched. The beach and the infrastructure are objectively better than the price implies.
 
 ### Is Kuta beach good?
-It is long, wide and swimmable with a consistent beginner wave, which makes it better for swimming and learning to surf than most of the Canggu coast.
+It's long, wide and swimmable with a consistent beginner wave, which makes it better for swimming and learning to surf than most of the Canggu coast.
 
 ### What kind of property works in Legian?
-Mid-market accommodation, apartments and guesthouses serving volume demand, commercial property on the main roads, and multi-bedroom villas that hotels cannot match.
+Mid-market accommodation, apartments and guesthouses serving volume demand, commercial property on the main roads, and multi-bedroom villas that hotels can't match.
 
 ### What should I check before buying in Kuta?
 Zoning for the exact parcel, coastal setback, building condition on older stock, evening noise levels street by street, and flood history.

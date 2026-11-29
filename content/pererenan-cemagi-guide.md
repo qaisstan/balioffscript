@@ -16,7 +16,7 @@ Pererenan sits immediately west of Canggu across the Perancak river, and it has 
 
 A main road running from the rice fields down to the beach, with cafes, restaurants, small hotels and villa lanes either side. Wider and calmer than Canggu, with rice fields still visible between the buildings, and a beach with a good river-mouth break and far fewer people.
 
-Development is rapid. What is quiet now will not be in three years, which is the same sentence that was written about Canggu and about Berawa before that.
+Development is rapid. What's quiet now won't be in three years, which is the same sentence that was written about Canggu and about Berawa before that.
 
 ## The beach
 
@@ -28,7 +28,7 @@ Development is rapid. What is quiet now will not be in three years, which is the
 
 ## Eating and drinking
 
-Pererenan now has a serious cluster of restaurants and cafes, several of them among the better places on the island, plus the warungs that were always there. It is genuinely walkable along the main road, which Canggu is not.
+Pererenan now has a serious cluster of restaurants and cafes, several of them among the better places on the island, plus the warungs that were always there. It's really walkable along the main road, which Canggu isn't.
 
 Evenings are quieter. The beach clubs and late venues are back in Canggu and Berawa, ten minutes away.
 
@@ -42,7 +42,7 @@ Evenings are quieter. The beach clubs and late venues are back in Canggu and Ber
 
 **Getting there:** 22 kilometres from the airport, 60 to 100 minutes depending on traffic. Ten minutes to Canggu, 90 to Ubud, 90 to Uluwatu.
 
-**Getting around:** a scooter, realistically. The main road is walkable; everything else is not.
+**Getting around:** a scooter, realistically. The main road is walkable; everything else isn't.
 
 **Construction.** There is a lot of it. Check recent reviews and satellite imagery before booking a villa, because the quiet lane in the photographs may now be a site.
 
@@ -64,9 +64,9 @@ This is one of the most actively traded areas in Bali right now, with the constr
 
 **Along the main Pererenan road** for walkability to the cafes and a five-minute ride to the beach.
 
-**The rice-field lanes inland** at Munggu and Tumbak Bayuh, where villas are larger and cheaper and you will ride everywhere.
+**The rice-field lanes inland** at Munggu and Tumbak Bayuh, where villas are larger and cheaper and you'll ride everywhere.
 
-**Seseh and Cemagi** for something genuinely quiet with almost nothing around it, and a 15-minute ride to the nearest cluster of restaurants.
+**Seseh and Cemagi** for something really quiet with almost nothing around it, and a 15-minute ride to the nearest cluster of restaurants.
 
 **Nyanyi and Kedungu**, 20 minutes further, where a handful of larger properties sit on an almost empty coast.
 
@@ -74,7 +74,7 @@ This is one of the most actively traded areas in Bali right now, with the constr
 
 Surf or walk on the beach at first light, breakfast on the main road, the rice-field lanes inland by scooter before it gets hot, an afternoon at the pool, and sunset either at the beach warungs or at Tanah Lot 20 minutes west. Dinner is either walkable or ten minutes back into Canggu.
 
-That is the argument for the area in one paragraph: everything Canggu offers is within ten minutes, and you do not have to live in it.
+That's the argument for the area in one paragraph: everything Canggu offers is within ten minutes, and you don't have to live in it.
 
 ## Common questions
 

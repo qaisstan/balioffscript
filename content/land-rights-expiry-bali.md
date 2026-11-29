@@ -33,7 +33,7 @@ Note the difference in the HGB rows. HGB granted over **state land** carries the
 
 It means 30 years, then an application, then 20 more, then another application, then 30 more.
 
-**Extension and renewal are subject to government approval and capped by law. They are not automatic and not perpetual.** Each step has requirements, a cost, and a window in which it must be applied for.
+**Extension and renewal are subject to government approval and capped by law. They aren't automatic and not perpetual.** Each step has requirements, a cost, and a window in which it must be applied for.
 
 Anyone selling you "80 years" as though it were a single term is describing a best case as a certainty.
 
@@ -50,9 +50,9 @@ This is why [amortisation belongs in any honest yield calculation](/calculator/)
 A lease reverts to the landowner at the end of its term. The extension clause is therefore the entire investment, and it must be:
 
 - **Unconditional**, not "subject to agreement at the time"
-- **Priced, or formula-based**. "at market rate to be agreed" is not a right, it is a future negotiation from a weak position
-- **Binding on heirs and successors**. The owner will not necessarily be alive, and their children inherit no obligation you did not write down
-- **Explicit on transfer and sublease**, if the lease does not permit it, you cannot sell your position
+- **Priced, or formula-based**. "at market rate to be agreed" isn't a right, it's a future negotiation from a weak position
+- **Binding on heirs and successors**. The owner won't necessarily be alive, and their children inherit no obligation you didn't write down
+- **Explicit on transfer and sublease**, if the lease doesn't permit it, you can't sell your position
 
 Sublease or transfer is allowed **only where the agreement expressly permits it**. Silence is a no.
 
@@ -64,13 +64,13 @@ Rights are lost by missing an application deadline far more often than by refusa
 
 ## Why expiry is the quiet risk
 
-Every title a foreigner can hold in Indonesia is term-limited. HGB, Hak Pakai and leaseholds all run out. Freehold does not, and freehold is not available to you.
+Every title a foreigner can hold in Indonesia is term-limited. HGB, Hak Pakai and leaseholds all run out. Freehold doesn't, and freehold isn't available to you.
 
-That makes the remaining term a core valuation input rather than a detail on the certificate. A property with a long remaining term and the same property with a short one are different assets at very different prices, because whoever buys from you inherits the expiry.
+That makes the remaining term a core valuation input, not a detail on the certificate. A property with a long remaining term and the same property with a short one are different assets at very different prices, because whoever buys from you inherits the expiry.
 
 ## How value decays
 
-The decline is not linear. A right with thirty years to run trades close to its underlying value. The same right with eight years to run trades far below half, because the buyer pool narrows to people who can either extend it or accept losing it.
+The decline isn't linear. A right with thirty years to run trades close to its underlying value. The same right with eight years to run trades far below half, because the buyer pool narrows to people who can either extend it or accept losing it.
 
 The practical consequence is that the last years of a term are the years in which selling becomes hardest and extending becomes most expensive. Both problems arrive together.
 
@@ -92,7 +92,7 @@ For leaseholds there is no fallback at all. If the extension clause is weak, not
 - Diarise the extension window well before it opens, not when it closes
 - For leaseholds, confirm the extension clause fixes term, price, notice and successor binding
 - Factor the remaining term into your exit price from the day you buy
-- If you are buying a right with a short remaining term, price it as a wasting asset, because it is one
+- If you're buying a right with a short remaining term, price it as a wasting asset, because it's one
 
 ## The question to ask a seller
 
@@ -104,7 +104,7 @@ Not "how long is the lease" but "how many years remain, and what exactly does th
 The right ends and the land reverts. Extensions and renewals exist but they have deadlines and conditions, and missing them is the most avoidable loss in this market.
 
 ### How do you check the remaining term on a Bali title?
-It is stated on the certificate. Have a notary verify it against the land office record rather than relying on a photocopy or a seller's summary.
+It's stated on the certificate. Have a notary verify it against the land office record instead of relying on a photocopy or a seller's summary.
 
 ### Can you extend HGB or Hak Pakai?
 Both have defined extension and renewal paths. The mechanics differ and the timing is unforgiving, so the process should start well before expiry, not at it.

@@ -10,7 +10,7 @@ applies: Anyone whose marriage or child's birth occurred outside Indonesia
 verified: 2026-09-21
 ---
 
-A marriage or a birth that happened in Australia, the UK or anywhere else is not automatically recognised in Indonesia. It has to be reported, and the reporting has deadlines.
+A marriage or a birth that happened in Australia, the UK or anywhere else isn't automatically recognised in Indonesia. It has to be reported, and the reporting has deadlines.
 
 ## Why it matters
 
@@ -18,11 +18,11 @@ A marriage or a birth that happened in Australia, the UK or anywhere else is not
 
 **For a child's citizenship**, where one parent is Indonesian, the birth has to be reported for the child's Indonesian status to be registered. Missing this can compromise the dual citizenship position, which under the **2006 citizenship law** runs until age eighteen plus a declaration period.
 
-**For property**, because an Indonesian citizen can hold **Hak Milik** freehold and a foreigner cannot. A child whose Indonesian citizenship was never properly registered may lose an entitlement that matters enormously later.
+**For property**, because an Indonesian citizen can hold **Hak Milik** freehold and a foreigner can't. A child whose Indonesian citizenship was never properly registered may lose an entitlement that matters enormously later.
 
 **For inheritance**, where establishing who is entitled depends on recognised relationships.
 
-**For the marital property agreement**, which determines whether an Indonesian spouse can hold freehold cleanly at all — and which sits on top of a marriage that has to be recognised first.
+**For the marital property agreement**, which determines whether an Indonesian spouse can hold freehold cleanly at all, and which sits on top of a marriage that has to be recognised first.
 
 ## Reporting a marriage contracted abroad
 
@@ -30,7 +30,7 @@ Where an Indonesian citizen marries abroad, the marriage generally must be **rep
 
 **There are time limits**, and late reporting is considerably more difficult than timely reporting.
 
-Documents required typically include the foreign marriage certificate, **legalised** — by apostille, since Indonesia is a party to the Hague Convention — and **translated by a sworn translator**, along with both parties' identity documents.
+Documents required typically include the foreign marriage certificate, **legalised** (by apostille, since Indonesia is a party to the Hague Convention) and **translated by a sworn translator**, along with both parties' identity documents.
 
 ## Reporting a birth abroad
 
@@ -38,13 +38,13 @@ Where a child is born abroad to an Indonesian citizen parent, the birth is repor
 
 Again there are **time limits**, and again the documents need legalisation and sworn translation.
 
-For a child of a mixed marriage, this is the step that establishes the dual citizenship position. It is not optional if you want the child to hold Indonesian nationality.
+For a child of a mixed marriage, this is the step that establishes the dual citizenship position. It isn't optional if you want the child to hold Indonesian nationality.
 
 ## The pattern that causes problems
 
 A couple meets abroad, marries there, has a child there, and moves to Bali some years later.
 
-Neither event was reported. The foreign spouse applies for a spouse KITAS and discovers the marriage is not recognised. The child, who should have had Indonesian citizenship, does not.
+Neither event was reported. The foreign spouse applies for a spouse KITAS and discovers the marriage isn't recognised. The child, who should have had Indonesian citizenship, doesn't.
 
 Both are fixable and both are harder and slower than doing them at the time. Late registration processes exist and they involve more evidence, more discretion and more delay.
 
@@ -54,7 +54,7 @@ For anything from abroad, the sequence is generally:
 
 **The original document**, issued by the foreign authority.
 
-**Legalisation** — apostille where both countries are Hague Convention parties, which now includes Indonesia, or consular legalisation where they are not.
+**Legalisation**: apostille where both countries are Hague Convention parties, which now includes Indonesia, or consular legalisation where they aren't.
 
 **Sworn translation** by a *penerjemah tersumpah*.
 
@@ -68,7 +68,7 @@ Then submission.
 
 **Death** abroad of an Indonesian citizen, relevant for inheritance.
 
-**A name change**, which matters because Indonesian systems match data strictly and a name inconsistency between documents produces a rejection rather than a query.
+**A name change**, which matters because Indonesian systems match data strictly and a name inconsistency between documents produces a rejection, not a query.
 
 ## Practical advice
 

@@ -40,17 +40,17 @@ Bali has an enormous number of attractions and a much smaller number of things t
 
 **Tirta Empul**, at opening, with a guide who explains the purification sequence.
 
-**Tanah Lot**, at sunrise or mid-morning rather than in the sunset crush.
+**Tanah Lot**, at sunrise or mid-morning, not in the sunset crush.
 
 **Ubud Monkey Forest**, with nothing loose in your hands or on your head.
 
-**The Gili Islands**, if you have three nights rather than a day trip.
+**The Gili Islands**, if you have three nights, not a day trip.
 
-**Lempuyang**, for the temple complex rather than the gates photograph, which involves a mirror and a two-hour queue.
+**Lempuyang**, for the temple complex, not the gates photograph, which involves a mirror and a two-hour queue.
 
-**A beach club**, once, arriving by 4pm rather than at sunset.
+**A beach club**, once, arriving by 4pm, not at sunset.
 
-**Waterfalls**, choosing one cluster rather than driving between three regions.
+**Waterfalls**, choosing one cluster instead of driving between three regions.
 
 ## Things that are better than their reputation
 
@@ -68,7 +68,7 @@ Bali has an enormous number of attractions and a much smaller number of things t
 
 ## Things that are worse
 
-**Luwak coffee plantation stops**, which usually involve caged civets and coffee that is not good.
+**Luwak coffee plantation stops**, which usually involve caged civets and coffee that isn't good.
 
 **Elephant rides and elephant "sanctuaries"**, which should be avoided entirely.
 

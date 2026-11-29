@@ -10,7 +10,7 @@ applies: Families with young children
 verified: 2026-09-25
 ---
 
-Bali is a genuinely good family destination, for a reason that has nothing to do with facilities: children are welcome everywhere here, and staff will pick up your toddler and take them for a walk while you eat. That cultural fact changes the trip more than any kids club.
+Bali is a really good family destination, for a reason that has nothing to do with facilities: children are welcome everywhere here, and staff will pick up your toddler and take them for a walk while you eat. That cultural fact changes the trip more than any kids club.
 
 ## Where to base yourselves
 
@@ -18,7 +18,7 @@ Bali is a genuinely good family destination, for a reason that has nothing to do
 
 **Nusa Dua.** Resort Bali. Manicured, safe, calm water, big hotels with pools and kids clubs, and the toll road to the airport. Not the real island, and for a family with small children that is often the point.
 
-**Ubud.** Green, cooler, good for rice-field walks, monkeys, swimming pools and short outings. Long drives to the beach, so treat it as its own base rather than a day trip.
+**Ubud.** Green, cooler, good for rice-field walks, monkeys, swimming pools and short outings. Long drives to the beach, so treat it as its own base, not a day trip.
 
 **Jimbaran.** Beach with calm water, seafood on the sand in the evening, close to the airport.
 
@@ -28,7 +28,7 @@ Bali is a genuinely good family destination, for a reason that has nothing to do
 
 ## What works with children
 
-- **Bali Safari and Marine Park**, and the **Bali Zoo**, both a genuinely good day.
+- **Bali Safari and Marine Park**, and the **Bali Zoo**, both a really good day.
 - **Waterbom Bali** in Kuta, one of the better water parks anywhere.
 - **The Ubud Monkey Forest**, with a firm warning: keep nothing in hands or pockets, and small children on your hip.
 - **Rice terrace walks** at Tegalalang or Jatiluwih early in the morning.
@@ -40,7 +40,7 @@ Bali is a genuinely good family destination, for a reason that has nothing to do
 
 **Heat.** Midday with small children is difficult. Plan mornings and late afternoons and keep the middle of the day for the pool.
 
-**Traffic.** Car seats are not standard in taxis or with drivers. If you want one, bring it or arrange it in advance, and expect it to take negotiation.
+**Traffic.** Car seats aren't standard in taxis or with drivers. If you want one, bring it or arrange it in advance, and expect it to take negotiation.
 
 **Sea safety.** Bali's west coast has powerful rip currents and most beaches are unpatrolled. Swim between flags where they exist, use the calm east-coast beaches with young children, and treat the ocean here as serious. This is the single biggest risk on a family trip.
 
@@ -56,9 +56,9 @@ Bring your own sunscreen, any prescription medicine in its original packaging, a
 
 ## Villas versus hotels
 
-A villa with a private pool is the reason many families come, and it is also the risk: **most Bali villa pools have no fence, no alarm and a step straight into deep water from the living room.** If you are booking a villa with a toddler, ask specifically about pool fencing, gates and whether the pool has a shallow end, and do not accept "the pool is very safe" as an answer.
+A villa with a private pool is the reason many families come, and it's also the risk: **most Bali villa pools have no fence, no alarm and a step straight into deep water from the living room.** If you're booking a villa with a toddler, ask specifically about pool fencing, gates and whether the pool has a shallow end, and don't accept "the pool is very safe" as an answer.
 
-Hotels solve this and provide the cots, high chairs and kids clubs that villas usually cannot.
+Hotels solve this and provide the cots, high chairs and kids clubs that villas usually can't.
 
 ## Common questions
 

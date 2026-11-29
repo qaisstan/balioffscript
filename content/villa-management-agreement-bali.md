@@ -23,20 +23,20 @@ Establish the base in writing, with a worked example attached to the contract.
 
 Ask for the list, explicitly:
 
-- Staff wages, and whether they are your cost or theirs
+- Staff wages, and whether they're your cost or theirs
 - Utilities, pool and garden maintenance
 - Linen, amenities, consumables
 - Listing photography and channel management
 - Maintenance call-outs, and the threshold above which they need your approval
 - Marketing contributions
 
-An attractive percentage with everything billed separately is not attractive.
+An attractive percentage with everything billed separately isn't attractive.
 
 ## The clauses that matter more than the fee
 
 **Term and exit.** How long are you locked in, what notice is required, and can you leave for underperformance? A three-year term with no performance exit is a long time to be wrong.
 
-**Reporting.** Monthly statements showing gross revenue, each deduction, and occupancy, with access to the underlying booking data. If you cannot see the platform account, you cannot verify the revenue you are being paid a share of.
+**Reporting.** Monthly statements showing gross revenue, each deduction, and occupancy, with access to the underlying booking data. If you can't see the platform account, you can't verify the revenue you are being paid a share of.
 
 **Who holds the money.** Do guest payments land in your account or theirs? If theirs, when do they remit, and what happens on insolvency?
 
@@ -44,27 +44,27 @@ An attractive percentage with everything billed separately is not attractive.
 
 **Owner use.** How many nights can you use your own villa, in which seasons, and with what notice?
 
-**Maintenance and reserves.** Who funds the refurbishment a rental property needs every few years? This is routinely absent, and it is a real annual cost, the [calculator](/calculator/) treats it as one.
+**Maintenance and reserves.** Who funds the refurbishment a rental property needs every few years? This is routinely absent, and it's a real annual cost, the [calculator](/calculator/) treats it as one.
 
 ## Guaranteed returns
 
 Some agreements offer a fixed return regardless of occupancy.
 
-Ask what backs the guarantee. If it is funded from your own sale proceeds or from new buyers' deposits, it is not a return. Ask what happens to the guarantee if the operator's licence lapses, and whether the guaranteeing entity has assets.
+Ask what backs the guarantee. If it's funded from your own sale proceeds or from new buyers' deposits, it isn't a return. Ask what happens to the guarantee if the operator's licence lapses, and whether the guaranteeing entity has assets.
 
 ## The licensing question underneath all of it
 
-A management agreement does not create the right to operate short-term accommodation. That comes from zoning, the business classification and the permits.
+A management agreement doesn't create the right to operate short-term accommodation. That comes from zoning, the business classification and the permits.
 
 If the operator holds the accommodation licence and you hold the property, the relationship must be a genuine, documented, arm's-length arrangement, a real lease or a real management contract with a properly licensed operator.
 
-> What it cannot be is a local name on a licence while a foreign owner directs the business. Since Perda Bali 4/2026 that is a nominee arrangement, and facilitating one is prohibited in its own right.
+> What it can't be is a local name on a licence while a foreign owner directs the business. Since Perda Bali 4/2026 that is a nominee arrangement, and facilitating one is prohibited in its own right.
 
 Ask to see the operator's NIB, confirm the classification covers this location rather than only their company domicile, and confirm the codes have been migrated to KBLI 2025.
 
 ## What the agreement decides
 
-The management agreement determines how much of your revenue you actually keep, how much visibility you have, and how trapped you are if the relationship goes wrong. It is negotiated once and lived with for years.
+The management agreement determines how much of your revenue you actually keep, how much visibility you have, and how trapped you are if the relationship goes wrong. It's negotiated once and lived with for years.
 
 ## The clauses that matter
 
@@ -83,7 +83,7 @@ The management agreement determines how much of your revenue you actually keep, 
 
 ## Why listing ownership is the critical one
 
-If the manager owns the platform listing, the reviews and the calendar, changing manager means starting from zero: no reviews, no ranking, no forward bookings. That is enormous leverage, and owners hand it over without noticing because the manager sets the listing up during onboarding.
+If the manager owns the platform listing, the reviews and the calendar, changing manager means starting from zero: no reviews, no ranking, no forward bookings. That's enormous leverage, and owners hand it over without noticing because the manager sets the listing up during onboarding.
 
 Insist the accounts are created in your name, with the manager granted access. It costs nothing at the start and is close to impossible to recover later.
 
@@ -95,7 +95,7 @@ The only way to see the real number is to ask for a full sample month of actual 
 
 ## Before you sign
 
-Talk to two current owners the manager has not selected for you. Ask what surprised them, how long payouts take, and how disputes over maintenance spending were resolved. Those three answers tell you more than the contract does.
+Talk to two current owners the manager hasn't selected for you. Ask what surprised them, how long payouts take, and how disputes over maintenance spending were resolved. Those three answers tell you more than the contract does.
 
 ## Common questions
 
@@ -103,10 +103,10 @@ Talk to two current owners the manager has not selected for you. Ask what surpri
 Fee basis and everything excluded from it, who holds the booking accounts, revenue reporting frequency, spending authority limits, termination notice, and what happens to forward bookings when the agreement ends.
 
 ### How much do villa managers in Bali charge?
-A percentage of revenue is standard, but the headline percentage is rarely the full cost. Ask for a sample month of actual statements from a comparable property rather than a fee schedule.
+A percentage of revenue is standard, but the headline percentage is rarely the full cost. Ask for a sample month of actual statements from a comparable property, not a fee schedule.
 
 ### Can you terminate a villa management agreement?
 Only on the terms written in it. Long notice periods, automatic renewals and control of the listing accounts are the clauses that make a manager hard to replace.
 
 ### Who should own the booking listings?
-You should. If the manager owns the listing, the reviews and the calendar, changing manager means starting from zero, and that is leverage you gave away in the contract.
+You should. If the manager owns the listing, the reviews and the calendar, changing manager means starting from zero, and that's leverage you gave away in the contract.

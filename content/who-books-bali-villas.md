@@ -10,7 +10,7 @@ applies: Anyone buying, building or pricing a rental villa
 verified: 2026-09-21
 ---
 
-Bali is not one rental market. It is several, and they behave differently enough that a villa which fills easily in one area would struggle two corridors away.
+Bali isn't one rental market. It's several, and they behave differently enough that a villa which fills easily in one area would struggle two corridors away.
 
 ## The main guest groups
 
@@ -22,7 +22,7 @@ Bali is not one rental market. It is several, and they behave differently enough
 
 **Digital nomads and long-stayers.** Concentrated in Canggu, Pererenan and Ubud. Monthly bookings, price-sensitive, care about internet and workspace far more than pool size. They fill low season, which is precisely when you need filling.
 
-**Surf travellers.** The Bukit — Uluwatu, Bingin, Padang Padang, Balangan — and the Canggu-to-Seseh coast. Season-driven by swell rather than holidays, which means they fill different weeks than everyone else. Loyal, repeat-heavy, and often book direct.
+**Surf travellers.** The Bukit (Uluwatu, Bingin, Padang Padang, Balangan) and the Canggu-to-Seseh coast. Season-driven by swell rather than holidays, which means they fill different weeks than everyone else. Loyal, repeat-heavy, and often book direct.
 
 **Wellness and retreat visitors.** Ubud primarily. Book through programmes and retreats rather than platforms, which changes how you reach them entirely.
 
@@ -34,7 +34,7 @@ Bali is not one rental market. It is several, and they behave differently enough
 
 **Seminyak and Petitenget.** Older, higher-spending, shorter stays, strong Asian regional presence. Walkability is the draw. Three and four bedrooms with good service do well; budget product competes against a wall of hotel supply.
 
-**Ubud.** Wellness, retreats, couples and Europeans on longer stays. Much less price-sensitive at the top end, and a genuinely different booking channel mix — programmes and direct, not just platforms.
+**Ubud.** Wellness, retreats, couples and Europeans on longer stays. Much less price-sensitive at the top end, and a really different booking channel mix: programmes and direct, not just platforms.
 
 **Sanur and Nusa Dua.** Families, older travellers, and the most stable year-round occupancy on the island at lower peak rates. Less exciting and less volatile.
 
@@ -66,7 +66,7 @@ Canggu and Pererenan, because the guest mix is the broadest. Digital nomads fill
 Three and four bedrooms serving surf groups and families, and anything with a genuine ocean view. Repeat and direct bookings are unusually high in this area.
 
 ### Do digital nomads make good villa guests?
-They fill low season with monthly bookings, which is exactly when occupancy is hardest to hold. They care more about internet and workspace than pool size, and they are price-sensitive.
+They fill low season with monthly bookings, which is exactly when occupancy is hardest to hold. They care more about internet and workspace than pool size, and they're price-sensitive.
 
 ### How do I increase direct bookings in Bali?
 Capture guest emails and contact them ahead of the season they visited last year. Repeat rates are high, particularly in surf areas and Ubud, and a direct booking saves the fifteen to twenty percent platform cost.

@@ -10,7 +10,7 @@ applies: Anyone considering Rinjani
 verified: 2026-09-25
 ---
 
-Rinjani is the second-highest volcano in Indonesia and the trek to its crater rim, lake and summit is the main reason many travellers come to Lombok. It is a serious multi-day hike, not a sunrise walk.
+Rinjani is the second-highest volcano in Indonesia and the trek to its crater rim, lake and summit is the main reason many travellers come to Lombok. It's a serious multi-day hike, not a sunrise walk.
 
 ## The routes
 
@@ -32,7 +32,7 @@ Rinjani is the second-highest volcano in Indonesia and the trek to its crater ri
 
 ## The summit push
 
-This is the hard part. You leave camp around 2am in the cold, and climb roughly 1,000 vertical metres on loose volcanic scree where each step slides back. It takes three to four hours up, and it is relentless. The last section is a slog that breaks a lot of people.
+This is the hard part. You leave camp around 2am in the cold, and climb roughly 1,000 vertical metres on loose volcanic scree where each step slides back. It takes three to four hours up, and it's relentless. The last section is a slog that breaks a lot of people.
 
 Sunrise from 3,726 metres, over the caldera, the lake and the sea, with Bali's Agung on the horizon, is the payoff. Then you go back down the same scree, which is fast and brutal on the knees.
 
@@ -46,7 +46,7 @@ Guides and porters are compulsory and locally organised through the park and tre
 
 ## What you need
 
-- **Fitness.** Hill walking fitness, not general fitness. You will climb well over 2,000 metres in total.
+- **Fitness.** Hill walking fitness, not general fitness. You'll climb well over 2,000 metres in total.
 - **Proper boots**, broken in, with ankle support. Not trainers on the scree.
 - **Warm layers.** The rim at night is near freezing with wind. A fleece, a shell, a hat and gloves.
 - **A head torch** for the summit push.
@@ -58,11 +58,11 @@ Guides and porters are compulsory and locally organised through the park and tre
 
 **April to November.** The park closes in wet season, usually around January to March, and closures also follow volcanic activity, landslides and earthquakes. The area was hit by major earthquakes in 2018 and routes have changed since.
 
-Check the current status before booking flights, because the park does close and operators will not always volunteer that.
+Check the current status before booking flights, because the park does close and operators won't always volunteer that.
 
 ## The ethics bit
 
-Porters carry enormous loads in flip-flops for modest pay. Tip properly, do not overload them with unnecessary gear, and choose operators who pay and equip their crews decently. Carry your own rubbish out; the mountain has a litter problem that porters get blamed for.
+Porters carry enormous loads in flip-flops for modest pay. Tip properly, don't overload them with unnecessary gear, and choose operators who pay and equip their crews decently. Carry your own rubbish out; the mountain has a litter problem that porters get blamed for.
 
 ## If Rinjani is too much
 

@@ -21,7 +21,7 @@ Nusa Penida sits in **Klungkung regency, Bali province**. Everything that applie
 - Perda Bali 4/2026 on nominee arrangements, including facilitator liability
 - Bali provincial spatial policy
 
-Unlike [Lombok](/areas/lombok-property-foreigners/), this is not a different regulatory environment. It is the same one, administered by a smaller office.
+Unlike [Lombok](/areas/lombok-property-foreigners/), this isn't a different regulatory environment. It's the same one, administered by a smaller office.
 
 ## Permits take longest here
 
@@ -32,15 +32,15 @@ Klungkung is the slowest regency in Bali for building approvals:
 | PBG from empty land | **5–6 months** | 3–5 months |
 | PBG + SLF for an existing building | **10–12 months** | 8–10 months |
 
-The reasons are structural rather than temporary: a smaller technical team, longer queues for evaluation and inspection, and, specific to the Nusas, **marine and spatial coordination** that mainland projects do not trigger.
+The reasons are structural rather than temporary: a smaller technical team, longer queues for evaluation and inspection, and, specific to the Nusas, **marine and spatial coordination** that mainland projects don't trigger.
 
 Coastal and cliff-edge sites, which is most of what gets marketed here, are precisely the ones that attract that additional review.
 
 ## The constraint that decides projects
 
-Infrastructure, and it is not a permitting question.
+Infrastructure, and it isn't a permitting question.
 
-**Water** is the binding limit on Nusa Penida. Supply is genuinely scarce, and a villa with a pool and guest turnover is a heavy consumer. Establish the actual water source and its reliability across a dry season before anything else. This is the constraint most likely to make an otherwise sound project unworkable.
+**Water** is the binding limit on Nusa Penida. Supply is really scarce, and a villa with a pool and guest turnover is a heavy consumer. Establish the actual water source and its reliability across a dry season before anything else. This is the constraint most likely to make an otherwise sound project unworkable.
 
 **Power** stability, **waste** handling, and **access roads** all need checking in person. Boat dependency for materials makes construction slower and more expensive than the equivalent mainland build, and that gap belongs in your budget.
 
@@ -59,13 +59,13 @@ Visitor numbers are rising and the coastline is exceptional. The demand case is 
 
 The delivery case is harder than the mainland in every dimension: longer permits, scarcer water, costlier construction, thinner rental season, and a much narrower resale market.
 
-> Frontier pricing usually reflects frontier delivery risk rather than a market that has not noticed yet. Price the delivery, not the view.
+> Frontier pricing usually reflects frontier delivery risk, not a market that hasn't noticed yet. Price the delivery, not the view.
 
 ## What buying on Nusa Penida actually involves
 
 Nusa Penida is a separate island forty-five minutes by fast boat from Sanur. It has genuine and growing tourism demand, spectacular coastline, and infrastructure that lags the mainland by a wide margin.
 
-The legal framework is identical to Bali. No freehold in a foreign name, with leasehold, Hak Pakai or HGB through a company as the available routes. The difference is not the law, it is everything around the law.
+The legal framework is identical to Bali. No freehold in a foreign name, with leasehold, Hak Pakai or HGB through a company as the available routes. The difference isn't the law, it's everything around the law.
 
 ## The infrastructure reality
 
@@ -82,7 +82,7 @@ Water is the item that decides whether a project works. A villa with a pool, on 
 
 ## The demand pattern
 
-Most Nusa Penida visitors are day-trippers from Bali. They arrive at nine, photograph Kelingking, and leave at four. The overnight market is real but much smaller than the visitor numbers suggest, and it is concentrated near the northern harbours.
+Most Nusa Penida visitors are day-trippers from Bali. They arrive at nine, photograph Kelingking, and leave at four. The overnight market is real but much smaller than the visitor numbers suggest, and it's concentrated near the northern harbours.
 
 Sea conditions affect crossings, which affects arrivals, which affects a booking calendar in a way mainland properties never experience. A rough week cancels bookings you had already counted.
 
@@ -100,7 +100,7 @@ Sea conditions affect crossings, which affects arrivals, which affects a booking
 The same rules apply as on the Bali mainland: no freehold in a foreign name, with leasehold or a properly structured company holding the usual routes.
 
 ### Is Nusa Penida a good investment?
-It is an early-stage market with genuine tourism demand and genuinely limited infrastructure. Electricity, water and waste are the constraints that decide whether a project works.
+It's an early-stage market with genuine tourism demand and really limited infrastructure. Electricity, water and waste are the constraints that decide whether a project works.
 
 ### What are the risks of buying on Nusa Penida?
 Utilities, boat-dependent logistics, thinner legal and notary infrastructure, and a much shallower resale market. Everything takes longer and costs more than the mainland equivalent.

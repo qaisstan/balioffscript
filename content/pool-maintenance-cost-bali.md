@@ -10,19 +10,19 @@ applies: Owners and anyone budgeting operating costs
 verified: 2026-09-21
 ---
 
-In a Bali villa the pool is not an amenity, it is the product. It is the cover image, it is why the booking happened, and it is the thing guests photograph. It is also the item most likely to be visibly wrong.
+In a Bali villa the pool isn't an amenity, it's the product. It's the cover image, it's why the booking happened, and it's the thing guests photograph. It's also the item most likely to be visibly wrong.
 
 ## What it costs to run
 
-**A pool service** — two to three visits a week, chemicals, brushing, skimming, filter cleaning — is an ordinary monthly cost and modest relative to the rest of the operation. Most villas contract it rather than employing someone directly.
+**A pool service** (two to three visits a week, chemicals, brushing, skimming, filter cleaning) is an ordinary monthly cost and modest relative to the rest of the operation. Most villas contract it instead of employing someone directly.
 
-**Electricity for the pump** is the larger ongoing number and it is frequently overlooked. A pump running an unnecessarily long daily cycle is a meaningful share of a villa's power bill.
+**Electricity for the pump** is the larger ongoing number and it's frequently overlooked. A pump running an unnecessarily long daily cycle is a meaningful share of a villa's power bill.
 
 **Water**, for topping up. Evaporation in this climate is substantial, and on the Bukit where water is trucked, pool top-up is a genuine cost that scales with sun and occupancy.
 
 **Chemicals**, continuously, because the tropical combination of heat, sun, rain and bathers is hard on water balance.
 
-**Periodic resurfacing**, which is the capital item. Pool surfaces have a finite life and resurfacing is a several-thousand-dollar job that takes the pool — and effectively the villa — out of service for a period.
+**Periodic resurfacing**, which is the capital item. Pool surfaces have a finite life and resurfacing is a several-thousand-dollar job that takes the pool, and effectively the villa, out of service for a period.
 
 ## Why it is harder here
 
@@ -54,11 +54,11 @@ In a Bali villa the pool is not an amenity, it is the product. It is the cover i
 
 **Check the water level holds overnight.** Mark it and come back.
 
-**Look at the surface** — cracks, staining, rough patches, failing grout on tiled pools.
+**Look at the surface**: cracks, staining, rough patches, failing grout on tiled pools.
 
 **Ask when it was last resurfaced**, and treat an unknown answer as meaning it is due.
 
-**Ask who services it and how often**, and whether there is a maintenance record.
+**Ask who services it and how often**, and whether there's a maintenance record.
 
 **Check the equipment housing** for corrosion and improvised repairs.
 
@@ -82,9 +82,9 @@ A pool needing resurfacing is a legitimate and quantifiable reason to reduce an 
 
 **Brief your manager** to report early, because green water is a process that starts days before it is visible.
 
-**Keep spares** — a pump seal, a spare pump if the property is remote — because a two-day outage with guests in residence costs more than the part.
+**Keep spares** (a pump seal, a spare pump if the property is remote) because a two-day outage with guests in residence costs more than the part.
 
-**Photograph the pool regularly** as part of your own property checks. It is the single best indicator of whether the property is being looked after.
+**Photograph the pool regularly** as part of your own property checks. It's the single best indicator of whether the property is being looked after.
 
 ## Common questions
 
@@ -98,7 +98,7 @@ Heat and sun accelerate chlorine loss, rain unbalances the water and organic loa
 Two to three times a week as a minimum, and daily attention in peak season when a full villa loads the pool heavily and the margin for error shrinks.
 
 ### How do I reduce pool running costs?
-Shorter well-scheduled pump cycles rather than continuous running, a pool cover where practical, sensible planting that does not drop into the water, and properly sized filtration.
+Shorter well-scheduled pump cycles rather than continuous running, a pool cover where practical, sensible planting that doesn't drop into the water, and properly sized filtration.
 
 ### What should I check about a pool before buying a villa?
 Whether the water level holds overnight, the surface condition, when it was last resurfaced, who services it and how often, and the state of the pump and equipment housing.

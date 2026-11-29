@@ -10,13 +10,13 @@ applies: Buyers above roughly USD 250,000 choosing a structure
 verified: 2026-09-21
 ---
 
-Below about USD 250,000 almost everyone buys leasehold, because the alternatives cost more to set up than they save. Above it, this becomes the most consequential decision in the purchase, and it is usually made last.
+Below about USD 250,000 almost everyone buys leasehold, because the alternatives cost more to set up than they save. Above it, this becomes the most consequential decision in the purchase, and it's usually made last.
 
 ## What each one is
 
 **Hak Pakai** is a right of use, registered at the land office in your own name. It requires a KITAS or KITAP, applies to houses and apartments above a minimum value that varies by region and property type, and is granted for a defined term with a defined extension mechanism.
 
-It is a personal right. You hold it, not a company. That is its main strength.
+It's a personal right. You hold it, not a company. That's its main strength.
 
 **HGB held by a PT PMA** is a building right, registered in the name of an Indonesian foreign-investment company that you own. No residency requirement for you personally. The company holds the asset; you hold the company.
 
@@ -36,15 +36,15 @@ It is a personal right. You hold it, not a company. That is its main strength.
 
 ## When Hak Pakai is right
 
-You hold residency or will. You intend to live in the property, or use it personally with occasional letting. You want the asset in your own name rather than behind a corporate structure. You do not want annual compliance.
+You hold residency or will. You intend to live in the property, or use it personally with occasional letting. You want the asset in your own name rather than behind a corporate structure. You don't want annual compliance.
 
-It is the strongest position available to a foreign individual in Indonesia, and its limitation is that it is for living in, not for running a business from.
+It's the strongest position available to a foreign individual in Indonesia, and its limitation is that it's for living in, not for running a business from.
 
 ## When PT PMA is right
 
-The property is genuinely a business — a villa complex, a commercial operation, something with staff and revenue. You do not have and do not want residency. You are buying several properties and want them in one structure. You want a vehicle that can hold, trade, employ and contract.
+The property is really a business: a villa complex, a commercial operation, something with staff and revenue. You don't have and don't want residency. You're buying several properties and want them in one structure. You want a vehicle that can hold, trade, employ and contract.
 
-The critical caveat: **Bali closed new foreign-owned villa and homestay registration on 22 July 2026.** If the plan was a PT PMA to run short-let villas, the classification you need has to be confirmed as available before the structure means anything. A company holding a property it cannot lawfully operate is the worst of both worlds — full compliance cost, no commercial benefit.
+The critical caveat: **Bali closed new foreign-owned villa and homestay registration on 22 July 2026.** If the plan was a PT PMA to run short-let villas, the classification you need has to be confirmed as available before the structure means anything. A company holding a property it can't lawfully operate is the worst of both worlds: full compliance cost, no commercial benefit.
 
 ## The cost difference is not the deciding factor
 
@@ -52,23 +52,23 @@ A PT PMA carries real ongoing cost: accounting, monthly and annual tax filings, 
 
 That gap is significant at USD 300,000 and much less significant at USD 1 million, where the annual compliance is a small percentage of the asset. So cost argues for Hak Pakai at the lower end and stops arguing much at the upper end.
 
-But cost is not the real question. The real question is what the property is for. A business needs a company. A home needs a personal right. Choosing the cheap structure for a commercial property, or the complex one for a house, creates problems that are expensive to unwind later.
+But cost isn't the real question. The real question is what the property is for. A business needs a company. A home needs a personal right. Choosing the cheap structure for a commercial property, or the complex one for a house, creates problems that are expensive to unwind later.
 
 ## The mistake I see most
 
-Buyers set up a PT PMA because someone told them it was "how foreigners own property in Bali", then discover they have a company with capital requirements, annual filings and a KBLI classification that does not permit what they actually wanted to do. Meanwhile they had a KITAS the whole time and Hak Pakai would have given them a registered right in their own name for a fraction of the cost.
+Buyers set up a PT PMA because someone told them it was "how foreigners own property in Bali", then discover they have a company with capital requirements, annual filings and a KBLI classification that doesn't permit what they actually wanted to do. Meanwhile they had a KITAS the whole time and Hak Pakai would have given them a registered right in their own name for a fraction of the cost.
 
-The reverse also happens: someone takes Hak Pakai on a property they intend to rent commercially, which Hak Pakai does not support.
+The reverse also happens: someone takes Hak Pakai on a property they intend to rent commercially, which Hak Pakai doesn't support.
 
 Establish what the property is for, then pick the structure. Not the other way round.
 
 ## Common questions
 
 ### Is Hak Pakai better than a PT PMA for a Bali villa?
-For a home you will live in and hold residency for, yes. It is a registered right in your own name with no annual compliance. For a genuine business, a PT PMA is the correct structure.
+For a home you will live in and hold residency for, yes. It's a registered right in your own name with no annual compliance. For a genuine business, a PT PMA is the correct structure.
 
 ### Do I need a KITAS for Hak Pakai?
-Yes. Hak Pakai is only available to foreigners holding a KITAS or KITAP, and there is a minimum property value that varies by region and property type.
+Yes. Hak Pakai is only available to foreigners holding a KITAS or KITAP, and there's a minimum property value that varies by region and property type.
 
 ### Can a PT PMA run a villa rental business in Bali?
 Only if the KBLI classification is open. Bali closed new foreign-owned villa and homestay registration on 22 July 2026, so confirm current availability before building a plan around it.

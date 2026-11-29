@@ -14,11 +14,11 @@ Nusa Ceningan is the smallest and least developed of the three Nusa islands, con
 
 ## What it is
 
-A very small island — roughly four square kilometres — between Lembongan and Penida, with a small permanent population, seaweed farming in the channel, a handful of beaches and cliff viewpoints, and a growing but still limited accommodation offer.
+A very small island, roughly four square kilometres, between Lembongan and Penida, with a small permanent population, seaweed farming in the channel, a handful of beaches and cliff viewpoints, and a growing but still limited accommodation offer.
 
 The **Blue Lagoon** cliff jump, Secret Point and Mahana Point are the recognisable spots. Development is concentrated near the bridge and along the western side.
 
-It is genuinely quiet in a way Lembongan no longer entirely is, which is the appeal.
+It's really quiet in a way Lembongan no longer entirely is, which is the appeal.
 
 ## The proposition
 
@@ -50,9 +50,9 @@ Thin and highly seasonal.
 
 The guest is someone seeking quiet, cliffs and water, usually for a few nights, often as an extension of a Lembongan or Penida trip. Day visitors come for the Blue Lagoon and leave.
 
-There is no long-stay market, no nomad base, no year-round demand floor. The quiet months are genuinely empty.
+There's no long-stay market, no nomad base, no year-round demand floor. The quiet months are really empty.
 
-Small, well-presented properties with a cliff or ocean view are what works. Anything large will not fill.
+Small, well-presented properties with a cliff or ocean view are what works. Anything large won't fill.
 
 ## The honest framing
 
@@ -60,17 +60,17 @@ Ceningan is a **land position with a long horizon**, not an income investment.
 
 If you buy cheaply, hold a long term, and the Nusa islands continue developing as they have, you do well eventually. If development takes fifteen years rather than five, you have held an asset producing very little while a leasehold term ran down.
 
-That is a legitimate position with capital you do not need working. It is a poor position if you are relying on the income.
+That's a legitimate position with capital you don't need working. It's a poor position if you're relying on the income.
 
 ## What to check, with unusual care
 
-**Title.** This is the biggest practical risk on the Nusa islands. Landholding patterns are frequently informal, with family divisions that never reached the certificate. Verifying that the seller holds what they claim requires a notary with genuine local experience, and it is the step most worth paying properly for.
+**Title.** This is the biggest practical risk on the Nusa islands. Landholding patterns are frequently informal, with family divisions that never reached the certificate. Verifying that the seller holds what they claim requires a notary with genuine local experience, and it's the step most worth paying properly for.
 
 **Klungkung zoning** for the exact parcel, which differs from Badung's framework.
 
 **Coastal setback**, which on a small island with cliff and beach development is frequently the binding constraint.
 
-**Water** — source, capacity, annual cost, peak behaviour — in writing.
+**Water** (source, capacity, annual cost, peak behaviour) in writing.
 
 **Power capacity.**
 
@@ -82,7 +82,7 @@ That is a legitimate position with capital you do not need working. It is a poor
 
 ## Who it suits
 
-Buyers taking a genuine long-horizon position with money they do not need, who understand they are buying land rather than income.
+Buyers taking a genuine long-horizon position with money they don't need, who understand they are buying land rather than income.
 
 People who want to be there. Which is, honestly, most of the buyers here and not an unreasonable motivation.
 
@@ -93,10 +93,10 @@ Anyone needing income, liquidity or the ability to exit within a defined period.
 ## Common questions
 
 ### Can foreigners buy property on Nusa Ceningan?
-Under the same Indonesian rules as anywhere — leasehold, Hak Pakai with residency, or HGB through a PT PMA — with Klungkung regency zoning applying.
+Under the same Indonesian rules as anywhere (leasehold, Hak Pakai with residency, or HGB through a PT PMA) with Klungkung regency zoning applying.
 
 ### Is Nusa Ceningan a good investment?
-As a long-horizon land position with capital you do not need working, possibly. As an income investment, no — demand is thin, highly seasonal and has no year-round floor.
+As a long-horizon land position with capital you don't need working, possibly. As an income investment, no: demand is thin, highly seasonal and has no year-round floor.
 
 ### How hard is it to build on Nusa Ceningan?
 The hardest of anywhere covered here. Materials come by boat to Lembongan then across a weight-limited bridge, so costs and timelines run well above the mainland.

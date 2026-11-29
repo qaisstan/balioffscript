@@ -10,7 +10,7 @@ applies: Anyone considering retirement or a long self-funded stay
 verified: 2026-08-16
 ---
 
-Yes, and the route is more straightforward than most people expect. It is also not the one most people are told about.
+Yes, and the route is more straightforward than most people expect. It's also not the one most people are told about.
 
 ## The route
 
@@ -24,25 +24,25 @@ What you get is **five or ten years**, which is what makes it attractive against
 
 Within that same family there are dedicated senior or elderly tiers, commonly cited at a minimum age of 55 or 60 depending on the sub-index, with income, pension or deposit conditions instead of the full standard threshold.
 
-If you are over 55, ask about these specifically before defaulting to the standard tier. Agents frequently do not mention them.
+If you're over 55, ask about these specifically before defaulting to the standard tier. Agents frequently don't mention them.
 
 ## The thing that catches people
 
-**Buying a villa does not let you stay.** Property and immigration are unrelated systems in Indonesia. You can own a house here and have no right to be in it beyond a tourist stay.
+**Buying a villa doesn't let you stay.** Property and immigration are unrelated systems in Indonesia. You can own a house here and have no right to be in it beyond a tourist stay.
 
-That surprises people constantly, and it is the most expensive misunderstanding in this market.
+That surprises people constantly, and it's the most expensive misunderstanding in this market.
 
 ## What to think about beyond the visa
 
 **Healthcare.** Routine care locally is fine. Serious care usually means Singapore. Comprehensive international insurance, and check the age limits on the policy before you commit to the move.
 
-**Tax.** Presence, not passport. Beyond 183 days you are an Indonesian tax resident. That has consequences for pension income depending on your home country's treaty position, and it is a conversation to have before you arrive.
+**Tax.** Presence, not passport. Beyond 183 days you are an Indonesian tax resident. That has consequences for pension income depending on your home country's treaty position, and it's a conversation to have before you arrive.
 
-**The deposit is not a fee.** Confirm whether it must be maintained continuously, and in what account type, before you move the money.
+**The deposit isn't a fee.** Confirm whether it must be maintained continuously, and in what account type, before you move the money.
 
 ## If the plan involves buying
 
-Do the visa first. It costs less to discover a problem before you have committed capital, and the visa question is answerable in weeks while a property question is not.
+Do the visa first. It costs less to discover a problem before you have committed capital, and the visa question is answerable in weeks while a property question isn't.
 
 If you want a second opinion on a specific plan, send it over.
 
@@ -59,7 +59,7 @@ The age and financial tests for the retirement route have both been revised more
 
 ## What it actually costs to live
 
-The visa threshold is not the budget. Plan the real one.
+The visa threshold isn't the budget. Plan the real one.
 
 | | Monthly, USD |
 | --- | --- |
@@ -79,16 +79,16 @@ For anyone retiring here, that clause is more important than the visa.
 
 ## The ownership advantage
 
-Holding valid residency opens Hak Pakai, the only route by which a foreigner holds a registered land right in their own name. That is a genuine practical benefit of a retirement permit over repeated visitor stays, and it is often overlooked in the visa comparison.
+Holding valid residency opens Hak Pakai, the only route by which a foreigner holds a registered land right in their own name. That's a genuine practical benefit of a retirement permit over repeated visitor stays, and it's often overlooked in the visa comparison.
 
 ## Practical advice
 
-Rent for a year first, including a wet season. Choose the area for hospital access and quiet rather than for the beach. Sanur is where most retirees end up, for reasons that become obvious the first time somebody needs a doctor at short notice.
+Rent for a year first, including a wet season. Choose the area for hospital access and quiet, not for the beach. Sanur is where most retirees end up, for reasons that become obvious the first time somebody needs a doctor at short notice.
 
 ## Common questions
 
 ### Can you retire in Bali as a foreigner?
-Yes. There is a retirement route with age and financial requirements, alongside the Second Home visa and Golden Visa for those who meet the higher thresholds.
+Yes. There's a retirement route with age and financial requirements, alongside the Second Home visa and Golden Visa for those who meet the higher thresholds.
 
 ### What is the age requirement to retire in Bali?
 The retirement permit carries a minimum age alongside income or savings evidence. Confirm the current figures, because both the age and the financial tests have been revised.
@@ -97,7 +97,7 @@ The retirement permit carries a minimum age alongside income or savings evidence
 Beyond the visa threshold, plan the real budget: comfortable single living runs around USD 1,800 to 2,500 a month, plus health insurance with evacuation cover, which becomes more expensive with age.
 
 ### Can retirees buy property in Bali?
-Holding valid residency opens Hak Pakai, which is the cleanest personal ownership route. That is one of the practical advantages of holding a retirement permit rather than repeated tourist stays.
+Holding valid residency opens Hak Pakai, which is the cleanest personal ownership route. That's one of the practical advantages of holding a retirement permit rather than repeated tourist stays.
 
 ### What is the biggest issue for retirees in Bali?
 Healthcare. Routine care is good and cheap, complex care is limited, and evacuation to Singapore runs USD 55,000 to 100,000. Insurance is the whole plan, and age limits on policies matter.

@@ -10,7 +10,7 @@ applies: Travellers looking for somewhere unvisited
 verified: 2026-09-25
 ---
 
-Sumba is an hour from Bali by plane and has almost no tourism outside a handful of resorts. It is dry, hilly and culturally unlike anywhere else in Indonesia: the **Marapu** ancestral religion is still practised, villages are built around megalithic tombs, and the ikat weaving is among the finest in the country.
+Sumba is an hour from Bali by plane and has almost no tourism outside a handful of resorts. It's dry, hilly and culturally unlike anywhere else in Indonesia: the **Marapu** ancestral religion is still practised, villages are built around megalithic tombs, and the ikat weaving is among the finest in the country.
 
 ## What there is
 
@@ -22,7 +22,7 @@ Sumba is an hour from Bali by plane and has almost no tourism outside a handful 
 
 **Traditional villages.** Ratenggaro, Praijing, Tarung and others, with high thatched roofs and megalithic stone tombs in the central plaza. These are living villages, not museums, and you should come with a guide, bring betel nut as a gift, and ask before photographing.
 
-**Pasola**, in February and March, a ritual mounted spear-fighting festival between clans, held on specific beaches after the sea worms appear. It is genuine, it is occasionally violent, and dates are not fixed far ahead.
+**Pasola**, in February and March, a ritual mounted spear-fighting festival between clans, held on specific beaches after the sea worms appear. It's genuine, it's occasionally violent, and dates aren't fixed far ahead.
 
 **Ikat weaving**, hand-dyed and woven over months, sold in villages around Waingapu and in the west.
 
@@ -38,7 +38,7 @@ Crossing between them takes four to five hours on improving roads.
 
 At the top end, Sumba has one of the most expensive resorts in Asia on its southwest coast, which is what put the island on the map for a certain kind of traveller.
 
-Below that there is a growing set of small guesthouses, surf camps and simple hotels at ordinary Indonesian prices. The middle is thin.
+Below that there's a growing set of small guesthouses, surf camps and simple hotels at ordinary Indonesian prices. The middle is thin.
 
 ## Getting there
 
@@ -54,7 +54,7 @@ Hire a car and driver on the island, roughly 700,000 to 1,000,000 rupiah a day. 
 
 **Water is scarce** in the dry season in the east.
 
-**Beaches are unpatrolled** and some have severe currents. Do not swim alone.
+**Beaches are unpatrolled** and some have severe currents. Don't swim alone.
 
 **Cultural sensitivity matters more here than almost anywhere in Indonesia.** Villages are religious sites, tombs are ancestors, and visitors who wander in with a camera are intruding. Go with a local guide and follow their lead.
 
@@ -64,13 +64,13 @@ Hire a car and driver on the island, roughly 700,000 to 1,000,000 rupiah a day. 
 
 ## How long
 
-Five to seven days, split between east and west, or three or four days for one side. It is a long way to come for a short trip.
+Five to seven days, split between east and west, or three or four days for one side. It's a long way to come for a short trip.
 
 ## Surfing in Sumba
 
 The south and west coasts pick up the same Indian Ocean swell as Bali with none of the crowd. **Nihiwatu**, the wave in front of the famous resort, is limited to resort guests, which is unusual in Indonesia and a long-running local argument. **Tarimbang**, **Pero**, **Marosi** and **Kerewei** are open, with simple surf camps and warungs.
 
-Conditions are serious. Reef, remote locations, no patrols and a hospital hours away. This is not a place to surf beyond your level or alone.
+Conditions are serious. Reef, remote locations, no patrols and a hospital hours away. This isn't a place to surf beyond your level or alone.
 
 ## A week in Sumba
 

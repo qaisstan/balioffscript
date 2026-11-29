@@ -10,7 +10,7 @@ applies: Owners and anyone underwriting a rental projection
 verified: 2026-09-21
 ---
 
-Pricing is the highest-leverage thing an owner controls and the thing most owners spend the least time on. A twelve percent improvement in average rate is a twelve percent improvement in revenue with no additional cost, and it is routinely available.
+Pricing is the highest-leverage thing an owner controls and the thing most owners spend the least time on. A twelve percent improvement in average rate is a twelve percent improvement in revenue with no additional cost, and it's routinely available.
 
 ## Stop pricing off listed rates
 
@@ -18,19 +18,19 @@ The most common method in Bali is to look at three similar villas nearby, see wh
 
 That fails because listed rates are asking prices. A villa listing at USD 250 might be averaging USD 165 after discounts, long-stay rates, direct bookings and empty nights. Pricing "just under" its listing means pricing well above what it actually achieves, which is why so many well-presented Bali villas sit at forty percent occupancy wondering why.
 
-What you want is achieved rate, not listed rate. You get it by watching a set of comparable villas' availability calendars over six to eight weeks and noting which dates fill and at what price. Tedious, and it is the only reliable source.
+What you want is achieved rate, not listed rate. You get it by watching a set of comparable villas' availability calendars over six to eight weeks and noting which dates fill and at what price. Tedious, and it's the only reliable source.
 
 ## Build the rate from the calendar, not the year
 
-Bali does not have one rate. It has at least four.
+Bali doesn't have one rate. It has at least four.
 
-**Peak** — July, August, and roughly 20 December to 5 January. Demand exceeds supply. Rates run forty to seventy percent above base, minimum stays go to three to five nights, and you should be close to full.
+**Peak**: July, August, and roughly 20 December to 5 January. Demand exceeds supply. Rates run forty to seventy percent above base, minimum stays go to three to five nights, and you should be close to full.
 
-**High** — May, June, September, early October. Strong demand, rates ten to twenty-five percent above base, occupancy in the eighties for a well-run property.
+**High**: May, June, September, early October. Strong demand, rates ten to twenty-five percent above base, occupancy in the eighties for a well-run property.
 
-**Base** — March, April, mid-October, November.
+**Base**: March, April, mid-October, November.
 
-**Low** — late January, February. The rainy season trough. Rates fifteen to twenty-five percent below base, and this is where occupancy is won or lost.
+**Low**: late January, February. The rainy season trough. Rates fifteen to twenty-five percent below base, and this is where occupancy is won or lost.
 
 Setting one rate for the year means you undercharge for a third of it and overcharge for another third. That single error costs more than most owners' entire management fee.
 
@@ -46,7 +46,7 @@ Below that number, an empty night is better than a booked one. Above it, in a lo
 
 Monthly bookings in Bali typically run at forty to sixty percent of the equivalent nightly rate.
 
-That looks like a heavy discount and it often is not. A month booked at fifty percent of nightly is guaranteed revenue with one changeover, one cleaning cycle, no platform commission if booked direct, no gap nights and much less wear per occupied night. Against a nightly strategy averaging sixty percent occupancy, the long stay frequently nets more.
+That looks like a heavy discount and it often isn't. A month booked at fifty percent of nightly is guaranteed revenue with one changeover, one cleaning cycle, no platform commission if booked direct, no gap nights and much less wear per occupied night. Against a nightly strategy averaging sixty percent occupancy, the long stay frequently nets more.
 
 The rule I use: take long stays in low and base season without hesitation. Refuse them across peak. Decide case by case in high season based on how your calendar is filling.
 

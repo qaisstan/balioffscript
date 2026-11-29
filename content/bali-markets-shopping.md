@@ -42,7 +42,7 @@ The road from Denpasar to Ubud runs through them, and stopping is worth an hour.
 
 **Where it applies:** markets, street stalls, souvenir shops, and some art and furniture dealers.
 
-**Where it does not:** boutiques, supermarkets, restaurants, fixed-price shops and anywhere with price tags. Trying to haggle in a boutique is mildly rude.
+**Where it doesn't:** boutiques, supermarkets, restaurants, fixed-price shops and anywhere with price tags. Trying to haggle in a boutique is mildly rude.
 
 **How it works:** the opening price to a foreign visitor is often two to four times what the seller expects to accept. Counter at somewhere around a third, settle in the middle, stay cheerful, and be willing to walk. Walking away is the strongest and most normal move in the routine; being called back is part of it.
 
@@ -52,7 +52,7 @@ The road from Denpasar to Ubud runs through them, and stopping is worth an hour.
 
 Bali is a genuine furniture manufacturing centre, and buying teak, rattan or custom pieces here can be very good value even after shipping. Exporters in Kerobokan, Tegallalang and Gianyar handle containers routinely.
 
-If you are shipping, get a written quote covering packing, freight, insurance, destination charges and customs clearance before paying for the goods. The freight is usually the larger number and the surprise is always at the destination end.
+If you're shipping, get a written quote covering packing, freight, insurance, destination charges and customs clearance before paying for the goods. The freight is usually the larger number and the surprise is always at the destination end.
 
 ## What is worth buying
 
@@ -88,7 +88,7 @@ Opening prices at tourist markets are often two to four times the expected price
 Sukawati for range and price, Ubud Art Market for convenience, Badung Market in Denpasar for real local shopping.
 
 ### Can you ship furniture home from Bali?
-Yes, and it is a large local industry. Get a written quote covering freight, insurance and destination customs before you pay.
+Yes, and it's a large local industry. Get a written quote covering freight, insurance and destination customs before you pay.
 
 ### What should I buy in Bali?
 Textiles, silver, ceramics, rattan, coffee and local designer clothing. Avoid anything made from coral, turtle shell or protected species.

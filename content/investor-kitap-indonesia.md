@@ -10,11 +10,11 @@ applies: Shareholders in an Indonesian company
 verified: 2026-09-21
 ---
 
-KITAP — *Kartu Izin Tinggal Tetap* — is Indonesia's permanent stay permit, and the investor route is the one most relevant to someone who has built a business or holds property through a company here.
+KITAP (*Kartu Izin Tinggal Tetap*) is Indonesia's permanent stay permit, and the investor route is the one most relevant to someone who has built a business or holds property through a company here.
 
 ## What KITAP gives you
 
-**Longer validity** than a KITAS, with simpler renewal cycles rather than an annual scramble.
+**Longer validity** than a KITAS, with simpler renewal cycles, not an annual scramble.
 
 **Stability.** A KITAS is tied to a sponsor and to a basis that can change. KITAP is a more settled position, which matters if you have built a life, a business and assets here.
 
@@ -24,23 +24,23 @@ KITAP — *Kartu Izin Tinggal Tetap* — is Indonesia's permanent stay permit, a
 
 ## The investor route
 
-Broadly, it is reached by holding an **investor KITAS** continuously for a qualifying period, on the basis of shareholding in an Indonesian company meeting an investment threshold.
+Broadly, it's reached by holding an **investor KITAS** continuously for a qualifying period, on the basis of shareholding in an Indonesian company meeting an investment threshold.
 
-Three things to establish currently rather than from older guidance, because all three have moved:
+Three things to establish currently, not from older guidance, because all three have moved:
 
 **The investment threshold**, which is set by regulation and has changed.
 
 **The qualifying period** of continuous KITAS holding before KITAP becomes available, which varies by category.
 
-**What the permit actually permits.** An investor permit is granted on the basis of an investment. It is not a general work authorisation, and the scope of what you may personally do in the company is narrower than many holders assume. Holding shares is not authorisation to work.
+**What the permit actually permits.** An investor permit is granted on the basis of an investment. It isn't a general work authorisation, and the scope of what you may personally do in the company is narrower than many holders assume. Holding shares isn't authorisation to work.
 
 ## "Continuous" is doing real work
 
 The qualifying period requires **continuous** KITAS holding.
 
-A gap — caused by a late extension, a lapsed sponsor relationship, a period outside the country beyond what the permit allows, or an administrative failure — can reset the clock.
+A gap (caused by a late extension, a lapsed sponsor relationship, a period outside the country beyond what the permit allows, or an administrative failure) can reset the clock.
 
-If KITAP is the objective, treat every renewal date as consequential rather than routine. People lose years to a two-week gap they did not think mattered.
+If KITAP is the objective, treat every renewal date as consequential rather than routine. People lose years to a two-week gap they didn't think mattered.
 
 ## What the underlying company has to be
 
@@ -48,17 +48,17 @@ This is the part that catches investors whose own paperwork is immaculate.
 
 The permit rests on the company, so the company's standing matters. A PT PMA with **missed LKPM quarterly reports, outstanding tax filings, an inactive NIB or a KBLI classification that no longer matches what it does** is a problem that attaches to the permits it sponsors.
 
-If you are working toward KITAP through an investor route, the company's compliance is part of your immigration position, not a separate administrative chore. Keep it clean from the start rather than cleaning it up under deadline.
+If you're working toward KITAP through an investor route, the company's compliance is part of your immigration position, not a separate administrative chore. Keep it clean from the start instead of cleaning it up under deadline.
 
 ## The tax consequence people miss
 
-Holding KITAP and living here means you are almost certainly an **Indonesian tax resident** — broadly, presence of 183 days in a twelve month period, or presence with intent to reside.
+Holding KITAP and living here means you are almost certainly an **Indonesian tax resident**, broadly, presence of 183 days in a twelve month period, or presence with intent to reside.
 
 That changes your rental income rate from twenty percent non-resident to ten percent final resident on Indonesian-source property income, which is favourable.
 
 It also brings you into the Indonesian system properly, and interacts with your home country's worldwide income rules. Several European jurisdictions apply exit taxation on relocation, and the United States taxes citizens on worldwide income regardless of where they live.
 
-This is worth planning deliberately, ideally before the residency position is established rather than after.
+This is worth planning deliberately, ideally before the residency position is established, not after.
 
 ## The alternative routes
 
@@ -66,7 +66,7 @@ KITAP is also reached through **marriage to an Indonesian citizen**, which is th
 
 And through **employment**, on a work KITAS held continuously for a qualifying period.
 
-The investor route suits someone whose connection to Indonesia is a business or an asset rather than a family or a job.
+The investor route suits someone whose connection to Indonesia is a business or an asset, not a family or a job.
 
 ## Common questions
 
@@ -77,7 +77,7 @@ The permanent stay permit, offering longer validity and simpler renewals than a 
 Yes, generally by holding an investor KITAS continuously for a qualifying period on the basis of a shareholding meeting an investment threshold. Verify current thresholds and periods.
 
 ### Does an investor KITAP let me work in Indonesia?
-It is granted on the basis of an investment rather than as a general work authorisation. Confirm the current scope rather than assuming it permits any role.
+It's granted on the basis of an investment, not as a general work authorisation. Confirm the current scope instead of assuming it permits any role.
 
 ### Can a gap in my KITAS affect KITAP eligibility?
 Yes. The qualifying period requires continuous holding, and a gap from a late extension or lapsed sponsor relationship can reset the clock.

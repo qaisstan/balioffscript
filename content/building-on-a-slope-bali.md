@@ -14,25 +14,25 @@ The views are on the slopes, which is why slopes get bought. The cost of buildin
 
 ## Why sloped land is cheaper
 
-Because it is harder to build on, and the local market prices that in.
+Because it's harder to build on, and the local market prices that in.
 
 A flat parcel supports a straightforward build. A sloped parcel requires retaining, deeper or stepped foundations, more complex access, more drainage and more engineering. Every one of those costs money.
 
-The discount on the land is the market telling you what the build will cost extra. Frequently it is not telling you enough.
+The discount on the land is the market telling you what the build will cost extra. Frequently it isn't telling you enough.
 
 ## Where the money goes
 
 **Retaining walls.** The dominant cost. Structural retaining to hold a cut or fill is expensive per metre, and a steep site can need a great deal of it. On some Bukit and Ubud valley plots, retaining alone runs to a substantial fraction of the total build.
 
-**Foundations.** Stepped or piled rather than a simple slab, designed for the ground conditions and the slope.
+**Foundations.** Stepped or piled, not a simple slab, designed for the ground conditions and the slope.
 
 **Site works.** Cutting, filling, compaction, and removing spoil from a site with difficult access.
 
-**Access.** Getting materials and machinery onto a steep site. Where a truck cannot reach, everything is moved by hand or small vehicle, which multiplies labour.
+**Access.** Getting materials and machinery onto a steep site. Where a truck can't reach, everything is moved by hand or small vehicle, which multiplies labour.
 
 **Drainage.** Water runs downhill and finds every weakness. Slope drainage is a design problem, not an afterthought, and failure here damages the building and the slope.
 
-**Structural engineering.** A sloped site needs proper calculations, which are required for the PBG in any case and are genuinely necessary here rather than a formality.
+**Structural engineering.** A sloped site needs proper calculations, which are required for the PBG in any case and are really necessary here, not a formality.
 
 As a working expectation, a steep site can add **twenty to fifty percent** to a build cost against the equivalent house on flat land, and more in difficult cases.
 
@@ -44,7 +44,7 @@ Before buying a sloped parcel:
 
 **Get a qualified engineer to assess it.** Soil type, slope angle, groundwater, and what stabilisation the intended build would require.
 
-**Ask locally.** The banjar and the neighbours will know whether that slope has moved, when, and what happened. No document records this and it is the most valuable information available.
+**Ask locally.** The banjar and the neighbours will know whether that slope has moved, when, and what happened. No document records this and it's the most valuable information available.
 
 **Look at what is uphill.** Development above you changes drainage and loading, and a neighbour's cut can destabilise your slope.
 
@@ -70,7 +70,7 @@ Have the setbacks drawn on a site plan before you value the parcel. Price per **
 
 ## What you get in return
 
-A genuine view, which is the single largest rate multiplier available in Bali — commonly thirty to fifty percent on nightly rate, and considerably more for a protected ocean outlook from elevation.
+A genuine view, which is the single largest rate multiplier available in Bali, commonly thirty to fifty percent on nightly rate, and considerably more for a protected ocean outlook from elevation.
 
 Privacy, because slopes separate properties naturally.
 
@@ -78,15 +78,15 @@ Drainage away from the building, if designed properly.
 
 Cooler air at elevation.
 
-Those are real and they are why people do it. The point is to price them against the build cost rather than against the land discount.
+Those are real and they're why people do it. The point is to price them against the build cost rather than against the land discount.
 
 ## How to decide
 
 Get a **structural engineer's assessment** and a **build cost estimate for the specific site** before committing, not after.
 
-Compare the total — land plus the sloped build cost — against a flat parcel plus a simpler build in the same area.
+Compare the total, land plus the sloped build cost, against a flat parcel plus a simpler build in the same area.
 
-If the sloped site still wins on the view premium it delivers, proceed. If it only wins on the land price, it does not win.
+If the sloped site still wins on the view premium it delivers, proceed. If it only wins on the land price, it doesn't win.
 
 ## Common questions
 
@@ -97,7 +97,7 @@ Commonly twenty to fifty percent more than the equivalent house on flat land, dr
 It can be, particularly in the highlands, the Ubud valleys and the east during heavy wet season rainfall. Get an engineer's assessment and ask the banjar about the slope's history.
 
 ### Why is hillside land cheaper in Bali?
-Because the local market prices in the additional build cost. The discount is an estimate of what construction will cost extra, and it is frequently not enough.
+Because the local market prices in the additional build cost. The discount is an estimate of what construction will cost extra, and it's frequently not enough.
 
 ### What setbacks affect sloped Bali land?
 The river setback on valley parcels, which is strictly enforced, and the coastal setback on clifftop parcels. Both reduce buildable area substantially.

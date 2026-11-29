@@ -10,11 +10,11 @@ applies: Anyone booking a first night's accommodation
 verified: 2026-09-25
 ---
 
-Distances in Bali are short and journey times are not. The island has one functional motorway, the toll road across the bay to Nusa Dua, and everything else is a single-carriageway road shared by trucks, scooters, ceremonies and dogs.
+Distances in Bali are short and journey times aren't. The island has one functional motorway, the toll road across the bay to Nusa Dua, and everything else is a single-carriageway road shared by trucks, scooters, ceremonies and dogs.
 
 ## Real times from the airport
 
-Times below assume a car, and give the normal range rather than the best case. Add 30 minutes to anything in the 4pm to 8pm window, and to anything on a Friday or Sunday.
+Times below assume a car, and give the normal range, not the best case. Add 30 minutes to anything in the 4pm to 8pm window, and to anything on a Friday or Sunday.
 
 | Destination | Distance | Realistic time |
 |---|---|---|
@@ -35,9 +35,9 @@ Times below assume a car, and give the normal range rather than the best case. A
 
 ## Why Canggu is the worst of them
 
-Canggu is 18 kilometres from the airport and can take an hour and a half. The reason is that the route funnels through Kerobokan and Umalas on roads built for a village, and Canggu's own internal roads — Batu Bolong, Pantai Berawa, the shortcut everyone uses — are single lane with parked cars on both sides.
+Canggu is 18 kilometres from the airport and can take an hour and a half. The reason is that the route funnels through Kerobokan and Umalas on roads built for a village, and Canggu's own internal roads (Batu Bolong, Pantai Berawa, the shortcut everyone uses) are single lane with parked cars on both sides.
 
-If you are landing in the afternoon and staying in Canggu, budget 90 minutes and be pleasantly surprised.
+If you're landing in the afternoon and staying in Canggu, budget 90 minutes and be pleasantly surprised.
 
 ## The airport toll road
 
@@ -45,7 +45,7 @@ The Bali Mandara toll road crosses the bay from Benoa to Nusa Dua and is the one
 
 ## What actually causes the delays
 
-- **Ceremonies.** Processions close roads with no notice and no diversion. You wait. It is not negotiable and it is not a problem to be annoyed about.
+- **Ceremonies.** Processions close roads with no notice and no diversion. You wait. It isn't negotiable and it isn't a problem to be annoyed about.
 - **School runs** at about 7am and 1pm.
 - **Rain**, which floods specific junctions and halves everyone's speed.
 - **Single-lane bottlenecks** at Canggu's Batu Bolong junction, Kerobokan's main road, and the Ubud approach through Mas and Peliatan.
@@ -57,25 +57,25 @@ The Bali Mandara toll road crosses the bay from Benoa to Nusa Dua and is the one
 
 **Cluster by region.** South (Canggu, Seminyak, Uluwatu) is one trip. Centre (Ubud, Sidemen, the highlands) is another. East and north are a third.
 
-**Fly into Bali, out of Lombok** if you are doing both. Or take the fast boat one way and fly the other.
+**Fly into Bali, out of Lombok** if you're doing both. Or take the fast boat one way and fly the other.
 
 **Do the long drives early.** Leaving Ubud for the airport at 5am is a 75-minute drive. Leaving at 4pm is a two-hour gamble.
 
-**For anything over an hour, hire a driver for the day** rather than a one-way transfer. The rate is often similar and you keep the car.
+**For anything over an hour, hire a driver for the day**, not a one-way transfer. The rate is often similar and you keep the car.
 
 ## Common questions
 
 ### How long from Bali airport to Ubud?
-Between 75 minutes and two hours depending on time of day. Leave before 7am or after 8pm and it is at the fast end.
+Between 75 minutes and two hours depending on time of day. Leave before 7am or after 8pm and it's at the fast end.
 
 ### How long from Bali airport to Canggu?
 Typically 45 to 90 minutes for 18 kilometres. Afternoon arrivals should assume the higher number.
 
 ### Is there a train or bus from Bali airport?
-No train. There is a limited public bus network, Trans Metro Dewata, which is cheap and slow and not practical with luggage. Cars are how everyone moves here.
+No train. There's a limited public bus network, Trans Metro Dewata, which is cheap and slow and not practical with luggage. Cars are how everyone moves here.
 
 ### Is the toll road worth it from the airport?
-It is the only road on the island where traffic reliably flows, and it is the reason Nusa Dua is quicker to reach than Seminyak.
+It's the only road on the island where traffic reliably flows, and it's the reason Nusa Dua is quicker to reach than Seminyak.
 
 ### Should I book an airport transfer in advance in Bali?
 For late arrivals, families and anything beyond the south, yes. For a daytime arrival to Kuta or Seminyak, the official taxi counter or a ride app is fine.

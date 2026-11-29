@@ -10,37 +10,37 @@ applies: Owners with a high daytime electricity load
 verified: 2026-09-21
 ---
 
-Solar in Bali looks like an obvious win — equatorial sun, expensive electricity, a villa with a large roof — and the economics are better than most people expect and worse than the installers' projections.
+Solar in Bali looks like an obvious win (equatorial sun, expensive electricity, a villa with a large roof) and the economics are better than most people expect and worse than the installers' projections.
 
 ## Why the case is strong here
 
-**Irradiance.** Bali sits close to the equator with consistent sun and relatively short seasonal variation. Generation is predictable in a way it is not at higher latitudes.
+**Irradiance.** Bali sits close to the equator with consistent sun and relatively short seasonal variation. Generation is predictable in a way it isn't at higher latitudes.
 
 **Electricity is expensive relative to local costs**, and a villa with multiple aircon units, a pool pump and a water pump uses a lot of it. Pool pumps in particular run during daylight hours, which aligns almost perfectly with solar generation.
 
-**Load matches generation.** Daytime aircon, pool filtration and water pumping all happen when the sun is up. This is the single best argument for solar on a rental villa and it is why the payback is better here than on a house that is empty all day.
+**Load matches generation.** Daytime aircon, pool filtration and water pumping all happen when the sun is up. This is the single best argument for solar on a rental villa and it's why the payback is better here than on a house that is empty all day.
 
 ## Why it is not as good as the pitch
 
 **Export is limited.** PLN's arrangements for rooftop solar and net metering have changed, and the ability to export surplus to the grid for credit is considerably more constrained than it was.
 
-That matters enormously. A system sized to cover your peak load generates surplus at midday, and if you cannot export it for meaningful credit, that generation is simply wasted unless you store it.
+That matters enormously. A system sized to cover your peak load generates surplus at midday, and if you can't export it for meaningful credit, that generation is simply wasted unless you store it.
 
-**Batteries change the economics badly.** Storage makes surplus useful and roughly doubles the system cost while adding a component with a finite life. On most villa projects the arithmetic does not support batteries unless you are off-grid or supply is genuinely unreliable.
+**Batteries change the economics badly.** Storage makes surplus useful and roughly doubles the system cost while adding a component with a finite life. On most villa projects the arithmetic doesn't support batteries unless you're off-grid or supply is really unreliable.
 
-**Rain and cloud.** The wet season from roughly November to March reduces output meaningfully. Annual generation is not the dry season figure extrapolated across twelve months, and some projections quietly do exactly that.
+**Rain and cloud.** The wet season from roughly November to March reduces output meaningfully. Annual generation isn't the dry season figure extrapolated across twelve months, and some projections quietly do exactly that.
 
 **Humidity, salt and dust.** Panels degrade and soil faster in this climate, particularly near the coast. Cleaning is a recurring maintenance item rather than optional, and dirty panels lose output quickly.
 
-**Roof suitability.** Traditional Balinese roofs, thatch, complex pitches and heavy shading from mature planting all reduce usable area. The roof that looks large frequently is not.
+**Roof suitability.** Traditional Balinese roofs, thatch, complex pitches and heavy shading from mature planting all reduce usable area. The roof that looks large frequently isn't.
 
 ## How to size it properly
 
 **Size to your daytime base load**, not to your total consumption and not to the roof area.
 
-The right system covers what you actually use while the sun is shining — aircon, pool pump, water pump, lighting, kitchen — and does not generate large surpluses you cannot use or export.
+The right system covers what you actually use while the sun is shining (aircon, pool pump, water pump, lighting, kitchen) and doesn't generate large surpluses you can't use or export.
 
-Get twelve months of **actual PLN bills** and look at consumption, not just cost. Size against that. An installer sizing against your roof rather than your load is selling panels, not savings.
+Get twelve months of **actual PLN bills** and look at consumption, not just cost. Size against that. An installer sizing against your roof, not your load is selling panels, not savings.
 
 ## Realistic payback
 
@@ -48,11 +48,11 @@ For a well-sized grid-connected system on a villa with genuine daytime load, pay
 
 Installer projections of three to four years generally assume full export credit, dry-season generation across the year, no soiling losses and no maintenance. Discount them.
 
-With batteries, payback extends substantially and frequently does not work at all on a grid-connected property.
+With batteries, payback extends substantially and frequently doesn't work at all on a grid-connected property.
 
 ## Where it genuinely makes sense
 
-**Villas with high daytime load** — multiple aircon units, a large pool, water pumping.
+**Villas with high daytime load**: multiple aircon units, a large pool, water pumping.
 
 **Properties in areas with unreliable supply**, where solar plus a modest battery is partly a resilience purchase rather than purely a financial one.
 
@@ -62,15 +62,15 @@ With batteries, payback extends substantially and frequently does not work at al
 
 ## The guest angle
 
-It is worth saying that a solar installation has some marketing value with the segment of guests who care, and Bali attracts a fair number of them.
+It's worth saying that a solar installation has some marketing value with the segment of guests who care, and Bali attracts a fair number of them.
 
-It is not worth overstating. Guests book on photographs, location, pool and reviews. Solar is a nice line in the listing, not a rate driver.
+It isn't worth overstating. Guests book on photographs, location, pool and reviews. Solar is a nice line in the listing, not a rate driver.
 
 ## What to check before committing
 
 Twelve months of actual consumption data.
 
-The **current PLN position on rooftop solar and export**, confirmed directly rather than from an installer.
+The **current PLN position on rooftop solar and export**, confirmed directly, not from an installer.
 
 Usable roof area after shading, pitch and structure.
 
@@ -89,7 +89,7 @@ For a villa with genuine daytime load from aircon, a pool pump and water pumping
 Export arrangements have been constrained, which significantly affects the economics of a system sized above your daytime load. Confirm the current PLN position directly.
 
 ### Do I need batteries for solar in Bali?
-On a grid-connected property with good supply, usually not — batteries roughly double the cost and extend payback substantially. They make sense off-grid or where supply is unreliable.
+On a grid-connected property with good supply, usually not: batteries roughly double the cost and extend payback substantially. They make sense off-grid or where supply is unreliable.
 
 ### How much does rain affect solar in Bali?
 The wet season from roughly November to March reduces output meaningfully, so annual generation is well below a dry season figure extrapolated across the year.

@@ -22,7 +22,7 @@ Then look for the clause most buyers miss: **your right to cancel and get your m
 
 ## Check what is really happening on site
 
-Do not rely on progress photos from the developer. Someone you trust should visit and look at:
+Don't rely on progress photos from the developer. Someone you trust should visit and look at:
 
 - whether work is happening every day, and how many workers are there;
 - what stage the building is really at (structure, roof, windows, finishing, pool);
@@ -47,7 +47,7 @@ A fair addendum has a **clear new long-stop date**, penalties that keep running 
 
 - An **Indonesian notary or lawyer** for formal notices and anything in court.
 - The **other buyers** in your project.
-- An **independent review**: someone who reads your contract, visits the site, checks the developer's other projects and the real market value of your unit, and tells you which option makes sense in numbers. That is part of what I do for buyers in this situation.
+- An **independent review**: someone who reads your contract, visits the site, checks the developer's other projects and the real market value of your unit, and tells you which option makes sense in numbers. That's part of what I do for buyers in this situation.
 
 ## Common questions
 

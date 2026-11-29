@@ -16,11 +16,11 @@ Nusa Lembongan is the small, easy one: a 30-minute boat from Sanur, eight square
 
 A handful of villages, a main strip at Jungutbatu facing Bali, a quieter south and east coast, a mangrove forest at the northern tip, and seaweed farms in the shallows that have been part of the economy here for decades.
 
-You can cross the island by scooter in 15 minutes. There is no traffic in the Bali sense. The pace drops within an hour of arriving, which is the reason people extend their stay.
+You can cross the island by scooter in 15 minutes. There's no traffic in the Bali sense. The pace drops within an hour of arriving, which is the reason people extend their stay.
 
 ## The main sights
 
-**Devil's Tear.** A rocky point on the southwest where swell explodes through blowholes. Best at high tide with a big swell. Do not stand where the water has obviously been.
+**Devil's Tear.** A rocky point on the southwest where swell explodes through blowholes. Best at high tide with a big swell. Don't stand where the water has obviously been.
 
 **Dream Beach.** White sand in a small bay below the cliffs, with strong shore break. Beautiful, and not a gentle swim.
 
@@ -36,9 +36,9 @@ You can cross the island by scooter in 15 minutes. There is no traffic in the Ba
 
 **Snorkelling.** Boat trips run several times daily to Manta Point, Crystal Bay, Gamat Bay and Mangrove Point, usually three or four stops for 150,000 to 400,000 rupiah per person. Mantas are seen year-round at Manta Point in the right conditions.
 
-**Diving.** Excellent, with the same sites plus deeper walls. Currents are strong and this is not a beginner's location; use an established operator.
+**Diving.** Excellent, with the same sites plus deeper walls. Currents are strong and this isn't a beginner's location; use an established operator.
 
-**Surfing.** Three reef breaks off Jungutbatu — Shipwrecks, Lacerations and Playgrounds — that work in dry season. Intermediate and up, over shallow reef.
+**Surfing.** Three reef breaks off Jungutbatu (Shipwrecks, Lacerations and Playgrounds) that work in dry season. Intermediate and up, over shallow reef.
 
 **Paddleboarding** in the mangroves and the lagoon on calm mornings.
 
@@ -54,7 +54,7 @@ Scooter, at roughly 70,000 to 100,000 rupiah a day, or a bicycle. There are a fe
 
 ## Where to stay and eat
 
-Everything from simple guesthouses at 20 USD to a few genuinely good boutique places on the cliffs. Jungutbatu for the main strip and the sunset, Mushroom Bay for quiet and calm water, the southern cliffs for views.
+Everything from simple guesthouses at 20 USD to a few really good boutique places on the cliffs. Jungutbatu for the main strip and the sunset, Mushroom Bay for quiet and calm water, the southern cliffs for views.
 
 Food is better than on Penida: a decent spread of warungs, beach cafes and a few good restaurants. Nothing is expensive.
 
@@ -87,4 +87,4 @@ Yes, over the yellow suspension bridge, which takes pedestrians and scooters onl
 Yes. Boat trips visit Manta Point, Crystal Bay, Gamat Bay and Mangrove Point daily.
 
 ### How many days do you need on Nusa Lembongan?
-Two to three nights. It is small, and the point is the pace rather than a list of sights.
+Two to three nights. It's small, and the point is the pace, not a list of sights.

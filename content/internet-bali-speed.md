@@ -10,27 +10,27 @@ applies: Remote workers and villa owners
 verified: 2026-09-21
 ---
 
-Internet is the single most consequential utility for a Bali rental property, because the guests who fill your quiet months are the ones who cannot stay without it.
+Internet is the single most consequential utility for a Bali rental property, because the guests who fill your quiet months are the ones who can't stay without it.
 
 ## Why it matters more than owners think
 
 Digital nomads and long-stay remote workers are what keep Canggu and Pererenan occupancy stable through February and March, which is where the annual number is decided.
 
-That guest **will not book a property with unreliable internet**, and they check. Listings that state a speed get booked by them; listings that do not, do not.
+That guest **won't book a property with unreliable internet**, and they check. Listings that state a speed get booked by them; listings that don't, don't.
 
-For a villa in a nomad area, internet is not a utility. It is a feature you market.
+For a villa in a nomad area, internet isn't a utility. It's a feature you market.
 
 ## The options
 
-**Fibre.** Where it reaches, it is the answer — fast, reliable and inexpensive by international standards. Coverage is good across the developed south: Canggu, Seminyak, Kerobokan, Umalas, Sanur, Denpasar, and increasingly Pererenan and parts of the Bukit.
+**Fibre.** Where it reaches, it's the answer: fast, reliable and inexpensive by international standards. Coverage is good across the developed south: Canggu, Seminyak, Kerobokan, Umalas, Sanur, Denpasar, and increasingly Pererenan and parts of the Bukit.
 
-Availability is **address-specific**, not area-specific. A street with fibre may not have it on both sides, and a property three hundred metres from a connected one may need infrastructure that does not exist.
+Availability is **address-specific**, not area-specific. A street with fibre may not have it on both sides, and a property three hundred metres from a connected one may need infrastructure that doesn't exist.
 
-**Where fibre does not reach**, getting it to the property can be a significant one-off cost, and sometimes is simply not possible.
+**Where fibre doesn't reach**, getting it to the property can be a significant one-off cost, and sometimes is simply not possible.
 
-**Mobile data.** 4G coverage is broad and 5G is available in parts of the south. As a primary connection it is workable in some locations and unreliable in others, and it degrades when the local cell is busy — which in a tourist area is exactly when your guests are there.
+**Mobile data.** 4G coverage is broad and 5G is available in parts of the south. As a primary connection it is workable in some locations and unreliable in others, and it degrades when the local cell is busy, which in a tourist area is exactly when your guests are there.
 
-**Satellite.** Low-earth-orbit services have changed what is possible in remote areas. Availability, regulatory status and pricing in Indonesia should be verified currently rather than assumed, but for genuinely remote parcels it has become a real option where nothing else exists.
+**Satellite.** Low-earth-orbit services have changed what is possible in remote areas. Availability, regulatory status and pricing in Indonesia should be verified currently rather than assumed, but for really remote parcels it has become a real option where nothing else exists.
 
 ## What to check before buying
 
@@ -38,17 +38,17 @@ Availability is **address-specific**, not area-specific. A street with fibre may
 
 **The actual speed delivered**, tested, not the advertised package.
 
-**Whether there is a backup option**, because a single connection with no alternative is a single point of failure.
+**Whether there's a backup option**, because a single connection with no alternative is a single point of failure.
 
 **What the previous owner or manager used** and what the guest complaints were.
 
-If you are buying in an emerging corridor — Seseh, Kedungu, the interior Bukit, the highlands — treat this as a serious diligence item rather than an assumption. It affects what your property can charge and who will book it.
+If you're buying in an emerging corridor (Seseh, Kedungu, the interior Bukit, the highlands) treat this as a serious diligence item, not an assumption. It affects what your property can charge and who will book it.
 
 ## Setting it up properly
 
 **Get the fastest available package**, because the marginal cost is small and the marginal benefit for a rental property is large.
 
-**Use proper networking.** A single provider-supplied router in a villa with thick walls, several buildings and an outdoor area will not cover it. Mesh access points across the property cost little and eliminate the most common complaint, which is not "the internet is slow" but "it does not work by the pool".
+**Use proper networking.** A single provider-supplied router in a villa with thick walls, several buildings and an outdoor area won't cover it. Mesh access points across the property cost little and eliminate the most common complaint, which isn't "the internet is slow" but "it doesn't work by the pool".
 
 **Provide a wired option** in at least one room. Remote workers on video calls value it.
 
@@ -60,13 +60,13 @@ If you are buying in an emerging corridor — Seseh, Kedungu, the interior Bukit
 
 Outages happen. Heavy rain, infrastructure work and provider issues all cause them, and the wet season is worse.
 
-For a property marketing itself to remote workers, a redundant connection is not excessive. It is the difference between a minor inconvenience and a guest who could not work and says so publicly.
+For a property marketing itself to remote workers, a redundant connection isn't excessive. It's the difference between a minor inconvenience and a guest who couldn't work and says so publicly.
 
 ## The wider point
 
-If your property is in an area without a nomad market — the east, the north, the islands, the highlands — internet matters less commercially, because that guest is not booking there anyway.
+If your property is in an area without a nomad market (the east, the north, the islands, the highlands) internet matters less commercially, because that guest isn't booking there anyway.
 
-If it is in Canggu, Pererenan, Umalas or Ubud, internet quality is directly connected to your low season occupancy, which is directly connected to your annual return.
+If it's in Canggu, Pererenan, Umalas or Ubud, internet quality is directly connected to your low season occupancy, which is directly connected to your annual return.
 
 ## Common questions
 
@@ -74,10 +74,10 @@ If it is in Canggu, Pererenan, Umalas or Ubud, internet quality is directly conn
 Fibre is fast, reliable and inexpensive where it reaches, which covers most of the developed south. Availability is address-specific rather than area-specific.
 
 ### How fast is internet in Canggu?
-Fibre packages in the developed south deliver speeds that comfortably support remote work and video calls. Test the actual delivered speed at the specific property rather than relying on the advertised package.
+Fibre packages in the developed south deliver speeds that comfortably support remote work and video calls. Test the actual delivered speed at the specific property instead of relying on the advertised package.
 
 ### Does internet affect villa bookings in Bali?
-Substantially in nomad areas. Remote workers and long-stay guests fill the quiet months and will not book a property with unreliable connectivity.
+Substantially in nomad areas. Remote workers and long-stay guests fill the quiet months and won't book a property with unreliable connectivity.
 
 ### What internet options exist outside the main areas?
 Mobile data, which is workable in some locations and unreliable in others, and low-earth-orbit satellite services where availability and regulatory status should be verified currently.

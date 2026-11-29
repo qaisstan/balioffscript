@@ -10,13 +10,13 @@ applies: Anyone with a PT PMA that has stopped trading
 verified: 2026-09-21
 ---
 
-A company that stops trading does not stop existing, and a PT PMA left to lapse becomes considerably more expensive than one closed deliberately.
+A company that stops trading doesn't stop existing, and a PT PMA left to lapse becomes considerably more expensive than one closed deliberately.
 
 ## What keeps accruing
 
 **Monthly tax filings.** Employee withholding, third-party withholding, VAT where registered, and corporate income tax instalments. Each has a deadline and each missed deadline generates a penalty.
 
-**Quarterly LKPM** investment activity reports, required of PMA companies and genuinely enforced.
+**Quarterly LKPM** investment activity reports, required of PMA companies and really enforced.
 
 **Annual corporate income tax return** with financial statements.
 
@@ -38,9 +38,9 @@ Two or three years of that typically costs more than keeping the company complia
 
 **Settling liabilities.** Creditors, employees, taxes.
 
-**Employee termination**, which is the part foreign owners underestimate. Indonesian labour law requires severance, service appreciation pay and compensation calculated on length of service. For long-serving staff this can be many months of salary each, and it is not negotiable down by agreement.
+**Employee termination**, which is the part foreign owners underestimate. Indonesian labour law requires severance, service appreciation pay and compensation calculated on length of service. For long-serving staff this can be many months of salary each, and it isn't negotiable down by agreement.
 
-**Tax clearance.** The tax office must confirm there is nothing outstanding. This requires all filings to be current — including the ones you did not make — and it is usually the longest step.
+**Tax clearance.** The tax office must confirm there is nothing outstanding. This requires all filings to be current, including the ones you didn't make, and it's usually the longest step.
 
 **Deregistration** through OSS and cancellation of the NIB and licences.
 
@@ -52,7 +52,7 @@ Two or three years of that typically costs more than keeping the company complia
 
 Months rather than weeks, and frequently longer than a year where filings are in arrears or a tax position is unresolved.
 
-Cost depends entirely on how clean the company is. A compliant company with no staff and no liabilities is a manageable professional exercise. A company with three years of missed filings, penalties and staff is a substantially larger one.
+Cost depends entirely on how clean the company is. A compliant company with no staff and no liabilities is a manageable professional exercise. A company with three years of missed filings, penalties and staff is a much larger one.
 
 ## The immigration connection
 
@@ -60,7 +60,7 @@ If the company sponsored anyone's **KITAS**, those permits are tied to it.
 
 Closing the company ends the sponsorship. Anyone holding a permit through it needs to arrange an alternative or an **EPO** to close the permit properly. Leaving permits open against a dissolved company creates a record problem that surfaces at the next application.
 
-If you are working toward **KITAP** through an investor or work route, dissolving the sponsoring company breaks the continuity, which resets the qualifying clock.
+If you're working toward **KITAP** through an investor or work route, dissolving the sponsoring company breaks the continuity, which resets the qualifying clock.
 
 Plan the immigration position before the company position, not after.
 
@@ -68,11 +68,11 @@ Plan the immigration position before the company position, not after.
 
 This is the important one for anyone reading this site.
 
-A PT PMA holding **HGB** over land cannot simply be dissolved while holding it. The property has to be dealt with first — sold, or transferred — and both have tax consequences and require the title position to be in order.
+A PT PMA holding **HGB** over land can't simply be dissolved while holding it. The property has to be dealt with first (sold, or transferred) and both have tax consequences and require the title position to be in order.
 
-There is also an alternative that is frequently better: **sell the company rather than close it.** A buyer takes the shares and the asset, which can be cleaner and faster for the right purchaser. It narrows the buyer pool to those willing to take on an Indonesian company with its history and liabilities, which is precisely why the accounts need to be clean well in advance.
+There's also an alternative that is frequently better: **sell the company rather than close it.** A buyer takes the shares and the asset, which can be cleaner and faster for the right purchaser. It narrows the buyer pool to those willing to take on an Indonesian company with its history and liabilities, which is precisely why the accounts need to be clean well in advance.
 
-A company with current filings and clean books is saleable. One with three years of arrears is not, and that difference is worth more than the cost of staying compliant.
+A company with current filings and clean books is saleable. One with three years of arrears isn't, and that difference is worth more than the cost of staying compliant.
 
 ## If you are leaving Indonesia
 
@@ -80,11 +80,11 @@ Decide deliberately between three options, and take one.
 
 **Close it properly**, accepting the cost and the time.
 
-**Keep it compliant**, appointing someone to handle filings, if there is a reason to retain it.
+**Keep it compliant**, appointing someone to handle filings, if there's a reason to retain it.
 
 **Sell it**, if it holds something worth buying.
 
-**Abandoning it is not a fourth option.** It is the most expensive version of the first one, deferred.
+**Abandoning it isn't a fourth option.** It is the most expensive version of the first one, deferred.
 
 ## Common questions
 
@@ -101,4 +101,4 @@ Months, and frequently over a year where filings are in arrears or a tax positio
 Not while it holds the property. The asset must be sold or transferred first, with the tax consequences and title position resolved.
 
 ### Is it better to sell or close a PT PMA?
-Selling can be faster and recovers value, but only if the accounts and filings are clean. A company with years of arrears is not saleable.
+Selling can be faster and recovers value, but only if the accounts and filings are clean. A company with years of arrears isn't saleable.

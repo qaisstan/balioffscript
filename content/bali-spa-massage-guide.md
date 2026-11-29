@@ -20,7 +20,7 @@ Massage in Bali is cheap, everywhere, and generally very good. The price range i
 - **Beach massage on a mat under an umbrella:** 100,000 to 150,000.
 - **Two to three-hour packages** with massage, scrub and flower bath: 300,000 to 700,000 at a good local spa.
 
-The difference between the first and the third is the room, the robe and the tea, and sometimes the therapist's training. It is not usually five times the massage.
+The difference between the first and the third is the room, the robe and the tea, and sometimes the therapist's training. It isn't usually five times the massage.
 
 ## The treatments
 
@@ -28,19 +28,19 @@ The difference between the first and the third is the room, the robe and the tea
 
 **Lulur.** A scrub of turmeric, rice powder and spices, traditionally used before a wedding, followed by a yoghurt application and a bath.
 
-**Boreh.** A warming paste of ginger, clove and other spices applied to the body, used traditionally by farmers for aching muscles. Not relaxing; genuinely effective.
+**Boreh.** A warming paste of ginger, clove and other spices applied to the body, used traditionally by farmers for aching muscles. Not relaxing; really effective.
 
 **Flower bath.** A soak in a bath covered with frangipani and hibiscus, usually finishing a package.
 
 **Reflexology.** Foot massage, widely available and often the best value hour in Bali.
 
-**Kerokan.** Coin scraping along the back, a household Indonesian remedy. It leaves red marks and it is not a spa treatment in the western sense.
+**Kerokan.** Coin scraping along the back, a household Indonesian remedy. It leaves red marks and it isn't a spa treatment in the western sense.
 
 **Four-hands massage.** Two therapists working simultaneously, which is either wonderful or disorienting.
 
 ## Choosing a spa
 
-**Ask what training the therapists have.** The better local spas train their staff formally; the very cheapest often do not.
+**Ask what training the therapists have.** The better local spas train their staff formally; the very cheapest often don't.
 
 **Look at the room.** Curtained cubicles are normal and fine. Cleanliness of linen is the thing worth checking.
 
@@ -50,7 +50,7 @@ The difference between the first and the third is the room, the robe and the tea
 
 ## Etiquette and tipping
 
-You will usually be given a sarong or disposable underwear and left to change. Modesty is handled with towels throughout.
+You'll usually be given a sarong or disposable underwear and left to change. Modesty is handled with towels throughout.
 
 **Tip 20,000 to 50,000 rupiah** for an hour at a local spa, more at a resort. The therapist's share of the listed price is small, and this is one of the most appreciated tips in Bali.
 
@@ -70,9 +70,9 @@ Bali also has establishments where massage is a front for something else, genera
 
 ## Building a spa day
 
-The standard package at a good independent spa is two to three hours: a body scrub, a massage, a face treatment and a flower bath, for 300,000 to 700,000 rupiah. It is one of the better ways to spend a wet afternoon and costs less than a single treatment would at home.
+The standard package at a good independent spa is two to three hours: a body scrub, a massage, a face treatment and a flower bath, for 300,000 to 700,000 rupiah. It's one of the better ways to spend a wet afternoon and costs less than a single treatment would at home.
 
-Book the late afternoon, when the heat is at its worst outside, and eat afterwards rather than before.
+Book the late afternoon, when the heat is at its worst outside, and eat afterwards, not before.
 
 ## For sore surfers and long-haul arrivals
 
@@ -93,10 +93,10 @@ Every spa treats male clients as routine, which surprises some visitors. Couples
 A firm oil massage combining long strokes, palm and thumb pressure, acupressure and gentle stretching.
 
 ### Should you tip at a spa in Bali?
-Yes, 20,000 to 50,000 rupiah for an hour is normal and genuinely appreciated, since the therapist's share of the price is small.
+Yes, 20,000 to 50,000 rupiah for an hour is normal and really appreciated, since the therapist's share of the price is small.
 
 ### What is a lulur treatment?
 A traditional scrub of turmeric, rice powder and spices, historically used before weddings, usually followed by a flower bath.
 
 ### Are beach massages in Bali any good?
-They are cheap, informal and often surprisingly good. Agree the price and duration before you lie down.
+They're cheap, informal and often surprisingly good. Agree the price and duration before you lie down.

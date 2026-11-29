@@ -10,7 +10,7 @@ applies: Anyone building or buying a villa with a pool
 verified: 2026-09-06
 ---
 
-Almost every villa here has a pool, because almost every guest expects one. It is also one of the largest single line items in a build and one of the most persistent running costs afterwards.
+Almost every villa here has a pool, because almost every guest expects one. It's also one of the largest single line items in a build and one of the most persistent running costs afterwards.
 
 ## Build cost
 
@@ -37,7 +37,7 @@ Premium here means glass edges, water features, elaborate tiling, integrated spa
 
 ## The running cost people forget
 
-A pool is not a one-off purchase. Monthly, in USD:
+A pool isn't a one-off purchase. Monthly, in USD:
 
 | Item | Monthly |
 | --- | --- |
@@ -46,7 +46,7 @@ A pool is not a one-off purchase. Monthly, in USD:
 | Electricity for pumps | 40 to 90 |
 | Water top-up | Varies with evaporation and season |
 
-That is roughly USD 100 to 200 a month before anything breaks. Pumps have a finite life in this climate, salt systems corrode, and heaters fail. Budget a replacement cycle rather than treating each failure as a surprise.
+That's roughly USD 100 to 200 a month before anything breaks. Pumps have a finite life in this climate, salt systems corrode, and heaters fail. Budget a replacement cycle instead of treating each failure as a surprise.
 
 Resurfacing is the big one. Depending on finish and water chemistry, expect to resurface somewhere between year five and year ten, and expect it to cost several thousand dollars.
 
@@ -58,9 +58,9 @@ Most villas here run salt for guest comfort. Just budget for cell replacement an
 
 ## Does a pool pay for itself?
 
-In the nightly rental market, a private pool is close to mandatory rather than a differentiator. A three-bedroom villa without one competes badly regardless of how good the rest of it is.
+In the nightly rental market, a private pool is close to mandatory, not a differentiator. A three-bedroom villa without one competes badly regardless of how good the rest of it is.
 
-So the question is not whether the pool adds revenue, it is whether the property is viable without it. Usually it is not, which makes the pool a cost of entry rather than an upgrade.
+So the question isn't whether the pool adds revenue, it's whether the property is viable without it. Usually it isn't, which makes the pool a cost of entry, not an upgrade.
 
 ## Before you commit
 
@@ -79,7 +79,7 @@ A standard 4m by 8m pool with good tiling, filtration and a deck runs USD 15,000
 Roughly USD 100 to 200 a month covering service, chemicals, pump electricity and water top-up. That excludes equipment replacement and eventual resurfacing.
 
 ### Does a villa in Bali need a pool?
-For nightly rental, effectively yes. Most guests booking a private villa here expect one, and a villa without a pool competes on price rather than on merit.
+For nightly rental, effectively yes. Most guests booking a private villa here expect one, and a villa without a pool competes on price, not on merit.
 
 ### How long does a pool take to build in Bali?
 Typically six to twelve weeks for a standard pool, longer for complex designs, and slower through wet season.

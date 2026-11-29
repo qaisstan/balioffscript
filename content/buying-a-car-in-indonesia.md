@@ -16,15 +16,15 @@ Buying a vehicle in Indonesia is straightforward with residency and awkward with
 
 Two documents matter.
 
-**BPKB** — the vehicle ownership book, the equivalent of a title document.
+**BPKB**: the vehicle ownership book, the equivalent of a title document.
 
-**STNK** — the registration certificate, renewed annually, with tax paid.
+**STNK**: the registration certificate, renewed annually, with tax paid.
 
 Both carry a name and an identity reference, which means registration requires identity documentation the registry accepts.
 
 ## With a KITAS or KITAP
 
-Straightforward. You can register a vehicle in your own name, with your passport, stay permit and address documentation — usually the **SKTT** certificate of residence.
+Straightforward. You can register a vehicle in your own name, with your passport, stay permit and address documentation, usually the **SKTT** certificate of residence.
 
 The annual **STNK renewal** and vehicle tax are ordinary administration, and a five-yearly process applies for plate renewal.
 
@@ -32,13 +32,13 @@ The annual **STNK renewal** and vehicle tax are ordinary administration, and a f
 
 This is where it gets difficult, and where the common practice is a problem.
 
-Registering in someone else's name — a local friend, a staff member, an agent — is widespread. It is also the **same pattern as nominee land holding**: the vehicle legally belongs to the person named, and whatever agreement you have with them is a private arrangement.
+Registering in someone else's name (a local friend, a staff member, an agent) is widespread. It's also the **same pattern as nominee land holding**: the vehicle legally belongs to the person named, and whatever agreement you have with them is a private arrangement.
 
 If they sell it, if they fall out with you, if they die, or if their creditors reach it, your position is a contract rather than ownership.
 
-For a scooter worth a modest sum this is a risk many people accept. For a car worth tens of thousands it is a poor decision, and the honest framing is that you do not own the vehicle.
+For a scooter worth a modest sum this is a risk many people accept. For a car worth tens of thousands it is a poor decision, and the honest framing is that you don't own the vehicle.
 
-**Renting long term** is the alternative and it is frequently the better answer. Monthly rental for a car or scooter is inexpensive, includes maintenance and registration, and avoids the ownership question entirely. For anyone here less than a couple of years, it is usually the right choice.
+**Renting long term** is the alternative and it's frequently the better answer. Monthly rental for a car or scooter is inexpensive, includes maintenance and registration, and avoids the ownership question entirely. For anyone here less than a couple of years, it's usually the right choice.
 
 ## Buying new or used
 
@@ -48,7 +48,7 @@ For a scooter worth a modest sum this is a risk many people accept. For a car wo
 
 On a used purchase, check:
 
-**BPKB and STNK present and matching** the vehicle — engine and chassis numbers physically checked against the documents.
+**BPKB and STNK present and matching** the vehicle: engine and chassis numbers physically checked against the documents.
 
 **The seller is the registered owner**, or holds documented authority.
 
@@ -66,7 +66,7 @@ For almost every private buyer, purchasing locally is simpler and cheaper than i
 
 ## Scooters
 
-The default transport for most residents, and the practical points are elsewhere on this site: a **valid licence for the vehicle** — an international permit with a motorcycle endorsement, or an Indonesian SIM C — is what determines whether your insurance responds after an accident.
+The default transport for most residents, and the practical points are elsewhere on this site: a **valid licence for the vehicle** (an international permit with a motorcycle endorsement, or an Indonesian SIM C) is what determines whether your insurance responds after an accident.
 
 Bali's road injury rate is high, foreign visitors are disproportionately represented, and a serious accident with a declined insurance claim means paying for medical evacuation yourself.
 
@@ -74,7 +74,7 @@ Buy the vehicle however you like. Get the licence regardless.
 
 ## For a villa owner
 
-If you provide a vehicle to guests, understand your position — a guest riding without a valid licence and having an accident creates a situation you do not want to be part of, and your insurance position on a vehicle you supplied is worth checking.
+If you provide a vehicle to guests, understand your position: a guest riding without a valid licence and having an accident creates a situation you don't want to be part of, and your insurance position on a vehicle you supplied is worth checking.
 
 Most operators recommend a local rental company instead, which keeps the arrangement and its liability between the guest and the operator.
 
@@ -86,10 +86,10 @@ If you employ a driver, the usual employment obligations apply: BPJS, THR, overt
 With a KITAS or KITAP, yes, registered in your own name with your passport, stay permit and address documentation. Without residency it is considerably more difficult.
 
 ### Can I register a car in someone else's name in Indonesia?
-It is common and it means the vehicle legally belongs to them. Your position is a private agreement rather than ownership, which is the same weakness as nominee land holding.
+It's common and it means the vehicle legally belongs to them. Your position is a private agreement rather than ownership, which is the same weakness as nominee land holding.
 
 ### Should I buy or rent a vehicle in Bali?
-For stays under a couple of years, long-term rental is usually better — inexpensive, includes maintenance and registration, and avoids the ownership question entirely.
+For stays under a couple of years, long-term rental is usually better: inexpensive, includes maintenance and registration, and avoids the ownership question entirely.
 
 ### What documents should I check buying a used car in Indonesia?
 BPKB and STNK present and matching the engine and chassis numbers, the seller as registered owner, tax current, no outstanding finance, and proper transfer of registration.

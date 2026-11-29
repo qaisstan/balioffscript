@@ -10,13 +10,13 @@ applies: Anyone planning the Nusa Islands
 verified: 2026-09-25
 ---
 
-Nusa Penida is the largest of the three Nusa islands, 20 kilometres off Bali's southeast coast. It is limestone rather than volcanic, which is why the water is clear, the cliffs are white and the interior is dry scrub rather than rice fields.
+Nusa Penida is the largest of the three Nusa islands, 20 kilometres off Bali's southeast coast. It's limestone rather than volcanic, which is why the water is clear, the cliffs are white and the interior is dry scrub rather than rice fields.
 
 ## The famous sights
 
-**Kelingking Beach.** The T-Rex headland, and the most photographed view in Indonesia after Borobudur. The viewpoint is a short walk from the car park. **The descent to the beach is not a walk**: it is a steep scramble down a cliff on a rough staircase with rope handrails, taking about 45 minutes down and an hour or more back up in full sun. People are injured doing it every season. The view from the top is the photograph; the beach is for the fit and determined.
+**Kelingking Beach.** The T-Rex headland, and the most photographed view in Indonesia after Borobudur. The viewpoint is a short walk from the car park. **The descent to the beach isn't a walk**: it's a steep scramble down a cliff on a rough staircase with rope handrails, taking about 45 minutes down and an hour or more back up in full sun. People are injured doing it every season. The view from the top is the photograph; the beach is for the fit and determined.
 
-**Angel's Billabong.** A natural rock pool on the coast that fills from the sea. **People have been swept off it and killed** when a set arrived. Look at it, take the photograph, and do not get in unless a local guide tells you the conditions are safe.
+**Angel's Billabong.** A natural rock pool on the coast that fills from the sea. **People have been swept off it and killed** when a set arrived. Look at it, take the photograph, and don't get in unless a local guide tells you the conditions are safe.
 
 **Broken Beach (Pasih Uug).** A collapsed sea cave forming a natural arch, next to Angel's Billabong. Spectacular and safe.
 
@@ -34,7 +34,7 @@ Nusa Penida is the largest of the three Nusa islands, 20 kilometres off Bali's s
 
 **The distances.** The west sights (Kelingking, Angel's Billabong, Broken Beach, Crystal Bay) and the east sights (Diamond, Atuh, Thousand Islands viewpoint) are on opposite sides. Doing both in a day is a rush.
 
-**The scooter question.** Riding here is harder than on Bali: steep gradients, poor surfaces and long distances. Every season produces a queue of visitors with road rash. If you are not a confident rider, hire a driver for about 600,000 to 800,000 rupiah a day.
+**The scooter question.** Riding here is harder than on Bali: steep gradients, poor surfaces and long distances. Every season produces a queue of visitors with road rash. If you aren't a confident rider, hire a driver for about 600,000 to 800,000 rupiah a day.
 
 **The crowds.** Day-trip boats arrive together mid-morning and the west-coast sights are queued between about 10am and 2pm. Staying overnight gets you Kelingking at 7am with nobody there.
 
@@ -52,11 +52,11 @@ Nusa Penida is the largest of the three Nusa islands, 20 kilometres off Bali's s
 
 **ATMs** exist in the main village and are unreliable. Bring cash.
 
-**Medical facilities are limited.** There is a small clinic. Anything serious means a boat to Bali. This matters if you are riding a scooter here.
+**Medical facilities are limited.** There is a small clinic. Anything serious means a boat to Bali. This matters if you're riding a scooter here.
 
-**Accommodation** ranges from simple guesthouses to a handful of good clifftop places. Book ahead in high season; there is not much of it.
+**Accommodation** ranges from simple guesthouses to a handful of good clifftop places. Book ahead in high season; there isn't much of it.
 
-**Food** is warungs and simple restaurants. Do not come for the dining.
+**Food** is warungs and simple restaurants. Don't come for the dining.
 
 ## When to go
 
@@ -71,10 +71,10 @@ Yes. The coastline is the most dramatic in the region. Two nights beats a day tr
 Two nights to see both coasts properly. One day covers the west side only.
 
 ### Is the walk down to Kelingking Beach hard?
-Yes. It is a steep cliff scramble taking 45 minutes down and over an hour back, in heat, with rope handrails. The viewpoint at the top is where the photograph comes from.
+Yes. It's a steep cliff scramble taking 45 minutes down and over an hour back, in heat, with rope handrails. The viewpoint at the top is where the photograph comes from.
 
 ### Can you swim at Angel's Billabong?
 Only when a local guide says conditions allow. People have been swept out and killed there when swell arrived.
 
 ### Should I rent a scooter on Nusa Penida?
-Only if you are a confident rider. The roads are steep, rough and long, and injuries are common.
+Only if you're a confident rider. The roads are steep, rough and long, and injuries are common.

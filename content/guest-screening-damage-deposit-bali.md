@@ -10,7 +10,7 @@ applies: Owners running a nightly rental
 verified: 2026-09-21
 ---
 
-Serious guest damage in Bali villas is rare. Cumulative wear, small breakages and the occasional party that should not have happened are common, and both are manageable with a system.
+Serious guest damage in Bali villas is rare. Cumulative wear, small breakages and the occasional party that shouldn't have happened are common, and both are manageable with a system.
 
 ## What actually goes wrong
 
@@ -18,7 +18,7 @@ Serious guest damage in Bali villas is rare. Cumulative wear, small breakages an
 
 **Pool and water damage.** Guests who put the wrong things in the pool, or leave taps running, or flood a bathroom.
 
-**Parties.** The genuine risk. A villa booked by four people that hosts forty is where real damage, noise complaints and neighbour problems come from, and it is the scenario worth screening for.
+**Parties.** The genuine risk. A villa booked by four people that hosts forty is where real damage, noise complaints and neighbour problems come from, and it's the scenario worth screening for.
 
 **Smoking indoors**, which in a tropical villa with soft furnishings is expensive to remediate.
 
@@ -26,7 +26,7 @@ Serious guest damage in Bali villas is rare. Cumulative wear, small breakages an
 
 ## Screening
 
-**Read the guest profile and reviews.** Platforms show previous host reviews. A guest with no reviews is not disqualifying; a guest with a history of complaints is.
+**Read the guest profile and reviews.** Platforms show previous host reviews. A guest with no reviews isn't disqualifying; a guest with a history of complaints is.
 
 **Ask about the trip.** A short message asking who is coming and what brings them to Bali is normal hospitality and it tells you a great deal. Evasive answers about group size are the signal.
 
@@ -40,7 +40,7 @@ Serious guest damage in Bali villas is rare. Cumulative wear, small breakages an
 
 **Platforms handle this differently** and the mechanisms change, so check the current position for each one. Broadly, platforms offer some form of host damage protection and the practical experience of claiming varies.
 
-**For direct bookings**, take a deposit yourself — a refundable sum by transfer, or a card authorisation. Refund promptly after checkout when nothing is wrong, because a slow refund produces a bad review regardless of how clean the villa was.
+**For direct bookings**, take a deposit yourself: a refundable sum by transfer, or a card authorisation. Refund promptly after checkout when nothing is wrong, because a slow refund produces a bad review regardless of how clean the villa was.
 
 **Set it proportionate.** A deposit large enough to matter and small enough not to deter. For most villas, the equivalent of one to two nights is the working range.
 
@@ -50,25 +50,25 @@ Serious guest damage in Bali villas is rare. Cumulative wear, small breakages an
 
 **A written inventory** of what is in the property, particularly anything valuable or easily damaged.
 
-**Check on the same day as checkout**, not two days later. A claim raised promptly with dated photographs is credible; one raised a week later is not.
+**Check on the same day as checkout**, not two days later. A claim raised promptly with dated photographs is credible; one raised a week later isn't.
 
-Without a condition record you cannot evidence that damage happened during a specific stay, which means you cannot claim it from anyone.
+Without a condition record you can't evidence that damage happened during a specific stay, which means you can't claim it from anyone.
 
 ## Insurance sits behind it
 
 **Public liability** matters more than damage cover. Someone injured at your pool is a larger exposure than a broken table.
 
-**Check your policy covers commercial letting.** A villa insured as a private residence while taking paying guests is a claim waiting to be refused, and it is the most common reason Bali claims fail.
+**Check your policy covers commercial letting.** A villa insured as a private residence while taking paying guests is a claim waiting to be refused, and it's the most common reason Bali claims fail.
 
-**Read the exclusions.** Guest damage, wear and deterioration are frequently excluded, which means your deposit and your maintenance reserve carry them rather than your insurer.
+**Read the exclusions.** Guest damage, wear and deterioration are frequently excluded, which means your deposit and your maintenance reserve carry them, not your insurer.
 
 ## The practical position
 
 Chasing small damage is usually not worth the review risk. A guest who breaks two glasses and is charged for them leaves a worse review than the glasses cost.
 
-**Absorb the small stuff** into your maintenance budget — ten to fifteen percent of gross covers it — and reserve claims for genuine damage.
+**Absorb the small stuff** into your maintenance budget, ten to fifteen percent of gross covers it, and reserve claims for genuine damage.
 
-**Have a capital reserve** for the cumulative replacement that guest use causes. Soft furnishings in a Bali rental villa look tired in two to three years and outdoor furniture faster. That is not damage, it is the cost of operating, and budgeting ten to fifteen percent of fit-out value annually keeps the property photographing well.
+**Have a capital reserve** for the cumulative replacement that guest use causes. Soft furnishings in a Bali rental villa look tired in two to three years and outdoor furniture faster. That isn't damage, it's the cost of operating, and budgeting ten to fifteen percent of fit-out value annually keeps the property photographing well.
 
 ## The one thing to be firm about
 
@@ -85,7 +85,7 @@ For direct bookings yes, at roughly one to two nights' value, refunded promptly.
 Minimum stay settings do most of the work, since parties book one night and holidays book five. Add stated maximum occupancy, explicit rules and a short message before accepting.
 
 ### What is the most common guest damage in Bali?
-Cumulative wear — stains, chips, breakages and outdoor furniture degradation — rather than dramatic incidents, which is why it belongs in the maintenance budget.
+Cumulative wear (stains, chips, breakages and outdoor furniture degradation) rather than dramatic incidents, which is why it belongs in the maintenance budget.
 
 ### Does insurance cover guest damage in Bali?
 Frequently excluded, along with wear and deterioration. Public liability matters more, and a villa insured as a private residence while letting commercially risks refusal of any claim.

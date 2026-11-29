@@ -16,7 +16,7 @@ Every Bali trip reaches the point where someone says "we should do an island". T
 
 **Nusa Lembongan.** 30 minutes by boat from Sanur. Small, calm, good snorkelling, decent food, easy. Two to three nights. The best first island.
 
-**Nusa Ceningan.** Attached to Lembongan by a bridge, an afternoon rather than a destination.
+**Nusa Ceningan.** Attached to Lembongan by a bridge, an afternoon, not a destination.
 
 **Nusa Penida.** 30 to 45 minutes from Sanur. The most dramatic coastline in the region, with rough roads, cliff staircases and simple accommodation. One long day or, much better, two nights.
 
@@ -64,7 +64,7 @@ Every Bali trip reaches the point where someone says "we should do an island". T
 
 ## The rules that apply to all of them
 
-**Do not cross back on the day of an international flight.** Boats cancel and flights are missed.
+**Don't cross back on the day of an international flight.** Boats cancel and flights are missed.
 
 **Take the morning boat.** Calmer sea, and the afternoon crossings are where the seasickness stories come from.
 
@@ -87,7 +87,7 @@ Per person, excluding your Bali accommodation, for the minimum sensible stay:
 
 ## The one most people should pick
 
-For a first Bali trip with a spare three nights, take the boat from Sanur to Nusa Lembongan. It is the cheapest, easiest and least weather-dependent of all of them, and it delivers the clear water that Bali's own beaches do not have.
+For a first Bali trip with a spare three nights, take the boat from Sanur to Nusa Lembongan. It's the cheapest, easiest and least weather-dependent of all of them, and it delivers the clear water that Bali's own beaches don't have.
 
 ## Common questions
 
@@ -98,7 +98,7 @@ Nusa Lembongan, 30 minutes by boat from Sanur, with easy logistics and good food
 The Gili Islands and Nusa Penida, both far clearer than Bali's own west coast.
 
 ### Can you visit Komodo from Bali in a short trip?
-Yes, with a 90-minute flight to Labuan Bajo and three nights minimum. It is the most expensive option after Raja Ampat.
+Yes, with a 90-minute flight to Labuan Bajo and three nights minimum. It's the most expensive option after Raja Ampat.
 
 ### Is Lombok or the Gilis better?
 Lombok for space, beaches and trekking. The Gilis for turquoise water, snorkelling and no traffic. Many people do both in one trip.

@@ -16,17 +16,17 @@ Both are required. Both are frequently missing on villas that have been sold and
 
 ## What missing paperwork actually costs you
 
-Without a PBG and SLF you cannot obtain a rental licence, which means you cannot legally list the property, and after the **31 March 2026** deadline, platform listings without a licence face delisting.
+Without a PBG and SLF you can't obtain a rental licence, which means you can't legally list the property, and after the **31 March 2026** deadline, platform listings without a licence face delisting.
 
-You also cannot cleanly sell to a buyer who does their diligence, you may not be able to connect certain utilities or insure the building properly, and you carry exposure to enforcement.
+You also can't cleanly sell to a buyer who does their diligence, you may not be able to connect certain utilities or insure the building properly, and you carry exposure to enforcement.
 
 That exposure stopped being theoretical in July 2025, when 48 structures at Bingin Beach were demolished under a Badung demolition warrant, with several hundred personnel involved. Enforcement teams have continued sealing unlicensed properties across Canggu, Uluwatu and Ubud.
 
 ## Retrospective permits
 
-Sometimes possible. Sometimes not, particularly where the building breaches zoning, height limits or setbacks, in which case no amount of process will fix it, because the building should not exist where it is.
+Sometimes possible. Sometimes not, particularly where the building breaches zoning, height limits or setbacks, in which case no amount of process will fix it, because the building shouldn't exist where it is.
 
-Where it is possible it takes months, costs real money, and may require physical modification to the building.
+Where it's possible it takes months, costs real money, and may require physical modification to the building.
 
 ## What to check before you buy
 
@@ -38,7 +38,7 @@ Where it is possible it takes months, costs real money, and may require physical
 
 ## The off-plan version
 
-Buying off-plan, insist the developer's PBG exists before you pay anything beyond a nominal booking fee. "The permit is in process" is the single most common line in Bali off-plan sales, and it is sometimes true and sometimes cover for a project that will never be permitted.
+Buying off-plan, insist the developer's PBG exists before you pay anything beyond a nominal booking fee. "The permit is in process" is the single most common line in Bali off-plan sales, and it's sometimes true and sometimes cover for a project that will never be permitted.
 
 Structure payments against verified construction milestones with retention held to completion and SLF issuance.
 
@@ -46,13 +46,13 @@ Structure payments against verified construction milestones with retention held 
 
 Realistic hard construction in 2026 runs roughly **USD 1,000–1,800 per square metre** for investment-grade work, excluding land. Below about USD 600 you are buying a building that will show rising damp and rusting reinforcement within three to five years.
 
-Budget overruns of 25–35% are normal. Rainy season adds 20–40% to structural phases. Use a licensed contractor with an NIB, a detailed bill of quantities, milestone payments, and an independent construction supervisor who works for you rather than for the builder.
+Budget overruns of 25–35% are normal. Rainy season adds 20–40% to structural phases. Use a licensed contractor with an NIB, a detailed bill of quantities, milestone payments, and an independent construction supervisor who works for you, not for the builder.
 
 ## The two documents
 
 **PBG** (Persetujuan Bangunan Gedung) is the building approval. It authorises construction against a specific approved design and must be obtained **before** work starts. It replaced the older IMB system.
 
-**SLF** (Sertifikat Laik Fungsi) certifies that the completed building is fit for its intended function. It is issued after construction, against the approved design and applicable technical standards.
+**SLF** (Sertifikat Laik Fungsi) certifies that the completed building is fit for its intended function. It's issued after construction, against the approved design and applicable technical standards.
 
 Together they establish that a building was lawfully approved and is lawfully usable. Almost everything else depends on them.
 
@@ -66,7 +66,7 @@ Together they establish that a building was lawfully approved and is lawfully us
 | Resale | An informed buyer will discount heavily or walk |
 | Utilities | Formal connections can require them |
 
-A villa without them is not merely irregular. It is an asset whose income, insurability and resale are all compromised at once.
+A villa without them isn't merely irregular. It's an asset whose income, insurability and resale are all compromised at once.
 
 ## Getting PBG
 
@@ -76,15 +76,15 @@ Incomplete submissions are the main cause of delay. Duration ranges from weeks t
 
 ## Building without it
 
-Construction without PBG risks stop-work orders and, where the building breaches zoning or setbacks, demolition. It also complicates every subsequent step: SLF cannot be issued against an unapproved building, and the operating licence rests on the SLF.
+Construction without PBG risks stop-work orders and, where the building breaches zoning or setbacks, demolition. It also complicates every subsequent step: SLF can't be issued against an unapproved building, and the operating licence rests on the SLF.
 
-Retrospective regularisation exists but it is slower, more expensive, and not available where the building itself breaches the plan.
+Retrospective regularisation exists but it's slower, more expensive, and not available where the building itself breaches the plan.
 
 ## Buying an existing villa
 
 Ask for both documents by name and check that they describe the building actually standing. Extensions, additional structures and converted spaces frequently sit outside what was originally approved.
 
-If they do not exist, price the property on land plus depreciated structure, with rental income treated as zero until a verified and costed regularisation path exists. Do not accept an assurance that it can be sorted out later.
+If they don't exist, price the property on land plus depreciated structure, with rental income treated as zero until a verified and costed regularisation path exists. Don't accept an assurance that it can be sorted out later.
 
 ## Common questions
 
@@ -92,10 +92,10 @@ If they do not exist, price the property on land plus depreciated structure, wit
 Persetujuan Bangunan Gedung is the building approval that replaced IMB. It authorises construction against an approved design and must be obtained before you build.
 
 ### What is SLF?
-Sertifikat Laik Fungsi certifies the completed building is fit for its intended function. It is the document that connects a finished structure to a lawful operating licence.
+Sertifikat Laik Fungsi certifies the completed building is fit for its intended function. It's the document that connects a finished structure to a lawful operating licence.
 
 ### Can you get PBG after building?
-Retrospective regularisation exists but it is slower, more expensive and not guaranteed. If the building breaches zoning or setbacks, no amount of paperwork fixes it.
+Retrospective regularisation exists but it's slower, more expensive and not guaranteed. If the building breaches zoning or setbacks, no amount of paperwork fixes it.
 
 ### Do you need PBG and SLF to rent out a villa?
 In practice yes. A rental licence rests on a building that is lawfully approved and certified. Without them, the operating permit is exposed.

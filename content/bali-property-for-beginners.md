@@ -10,41 +10,41 @@ applies: Anyone planning a purchase here
 verified: 2026-09-21
 ---
 
-There is a great deal to learn about this market and most of it does not matter yet. Here is the order that actually works.
+There's a great deal to learn about this market and most of it doesn't matter yet. Here's the order that actually works.
 
 ## First: accept the one constraint
 
-**You cannot own Indonesian land.** Hak Milik, freehold, is reserved to Indonesian citizens and no structure changes it.
+**You can't own Indonesian land.** Hak Milik, freehold, is reserved to Indonesian citizens and no structure changes it.
 
-Everything else in this market follows from that. If you find yourself being offered freehold, you are being offered a lease described inaccurately, a company holding a building right, or a nominee arrangement that is void in law.
+Everything else in this market follows from that. If you find yourself being offered freehold, you're being offered a lease described inaccurately, a company holding a building right, or a nominee arrangement that is void in law.
 
 Stop reading marketing until this is fully absorbed. It saves months.
 
 ## Second: learn three words
 
-**Hak Sewa** — leasehold. A contract for a defined term. Not registered, not on any certificate, not mortgageable. This is what most foreigners here actually hold.
+**Hak Sewa**: leasehold. A contract for a defined term. Not registered, not on any certificate, not mortgageable. This is what most foreigners here actually hold.
 
-**Hak Pakai** — a registered right of use in your own name, requiring a KITAS or KITAP.
+**Hak Pakai**: a registered right of use in your own name, requiring a KITAS or KITAP.
 
-**HGB** — a registered building right, held by a company, available to you through a PT PMA.
+**HGB**: a registered building right, held by a company, available to you through a PT PMA.
 
-That is the whole menu. Anything described differently is one of these three or is not lawful.
+That's the whole menu. Anything described differently is one of these three or isn't lawful.
 
 ## Third: decide what the property is for
 
 A home you will live in. An income property. A development. These point to different structures, and choosing the property before the structure is the most expensive common mistake in this market.
 
-Be honest here, including about mixed motives. "Mostly investment, six weeks a year for us" is a legitimate answer and it changes the numbers, because those six weeks are peak income you are not earning.
+Be honest here, including about mixed motives. "Mostly investment, six weeks a year for us" is a legitimate answer and it changes the numbers, because those six weeks are peak income you aren't earning.
 
 ## Fourth: learn the one calculation
 
 Over the years you actually hold, does the net income plus any use value exceed what you paid, with a margin?
 
-Realistic nightly rate for that specific street, from what comparable villas achieve rather than what they list. Times realistic occupancy — seventy to eighty percent for a well-run smaller property, sixty to seventy for larger. Less management at fifteen to twenty-five percent, maintenance at ten to fifteen, staff, utilities, licensing, platform commission and tax.
+Realistic nightly rate for that specific street, from what comparable villas achieve, not what they list. Times realistic occupancy: seventy to eighty percent for a well-run smaller property, sixty to seventy for larger. Less management at fifteen to twenty-five percent, maintenance at ten to fifteen, staff, utilities, licensing, platform commission and tax.
 
 Compare the total across the remaining term against the price plus roughly seven percent transaction costs plus furnishing.
 
-A headline fourteen percent gross routinely nets seven to nine. That is a good return and it is a different number.
+A headline fourteen percent gross routinely nets seven to nine. That's a good return and it's a different number.
 
 ## Fifth: learn the clause
 
@@ -60,9 +60,9 @@ One to three weeks for a clean title. Anyone pressuring you inside that window h
 
 ## What you can safely ignore at first
 
-The detail of PT PMA capital requirements, unless you are certain you need a company. Most first purchases are leasehold.
+The detail of PT PMA capital requirements, unless you're certain you need a company. Most first purchases are leasehold.
 
-KBLI classification codes, until you know whether you are operating commercially.
+KBLI classification codes, until you know whether you're operating commercially.
 
 Tax residency mechanics, until you know how much time you will spend here.
 
@@ -72,7 +72,7 @@ Off-plan projections. At the beginning they will teach you nothing true about th
 
 ## A sensible first move
 
-Rent in Bali for six to twelve months before buying anything. Live in two or three areas. Find out which one you actually like at 7am on a Tuesday rather than on a holiday.
+Rent in Bali for six to twelve months before buying anything. Live in two or three areas. Find out which one you actually like at 7am on a Tuesday, not on a holiday.
 
 The buyers who do badly here are overwhelmingly the ones who bought on their third visit, in the area they had holidayed in, from the first agent they met, on a deadline.
 
@@ -81,7 +81,7 @@ The ones who do well spent a year paying attention first.
 ## Common questions
 
 ### Where do I start with buying property in Bali?
-By accepting that foreigners cannot own Indonesian land, then learning the three lawful routes — leasehold, Hak Pakai with residency, and HGB through a company — and deciding what the property is for.
+By accepting that foreigners can't own Indonesian land, then learning the three lawful routes (leasehold, Hak Pakai with residency, and HGB through a company) and deciding what the property is for.
 
 ### Should I rent before buying in Bali?
 Yes, for six to twelve months if you can. Living in two or three areas tells you far more than viewings do, and most buyers who do badly bought on a short visit.

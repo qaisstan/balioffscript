@@ -10,7 +10,7 @@ applies: Buyers comparing southern Europe with Southeast Asia
 verified: 2026-09-21
 ---
 
-Spain and Bali attract overlapping buyers — sun, coast, a lower cost of living than northern Europe — and they differ on almost everything that matters commercially.
+Spain and Bali attract overlapping buyers (sun, coast, a lower cost of living than northern Europe) and they differ on almost everything that matters commercially.
 
 ## Ownership
 
@@ -32,17 +32,17 @@ Neither country now offers residency for buying a house. Anyone told otherwise a
 
 **Spain levies a wealth tax**, administered regionally with substantial variation between autonomous communities, alongside a national-level solidarity levy on large fortunes.
 
-That taxes the **value of what you own annually**, regardless of the income it produces — which is a materially different proposition from a tax on rental profit.
+That taxes the **value of what you own annually**, regardless of the income it produces, which is a materially different proposition from a tax on rental profit.
 
 **Indonesia has no wealth tax.** It taxes rental income and the transfer value on disposal, plus a modest annual land and building tax.
 
-For someone with assets rather than high income, this is the largest single difference between the two, and it is the reason a meaningful amount of European capital looks east.
+For someone with assets rather than high income, this is the largest single difference between the two, and it's the reason a meaningful amount of European capital looks east.
 
-The caveat that applies everywhere: **your home jurisdiction follows the asset.** If you remain tax resident in a jurisdiction taxing worldwide wealth, holding property in Indonesia does not remove it from scope. Only a genuine change of residence does that, and several European jurisdictions apply exit taxation on relocation.
+The caveat that applies everywhere: **your home jurisdiction follows the asset.** If you remain tax resident in a jurisdiction taxing worldwide wealth, holding property in Indonesia doesn't remove it from scope. Only a genuine change of residence does that, and several European jurisdictions apply exit taxation on relocation.
 
 ## Yield
 
-**Spain.** Long-term yields in the major cities are modest. Short-term letting has been subject to significant licensing restriction in pressured areas, with new registrations constrained — which materially changed the economics for buyers who had assumed a short-let model.
+**Spain.** Long-term yields in the major cities are modest. Short-term letting has been subject to significant licensing restriction in pressured areas, with new registrations constrained, which materially changed the economics for buyers who had assumed a short-let model.
 
 Coastal and island markets behave differently, with seasonal tourism demand.
 
@@ -74,11 +74,11 @@ Bali: tropical, cheaper day to day, a concentrated entrepreneurial and creative 
 
 **For a registered, liquid, financeable EU asset:** Spain, clearly, unless the wealth tax position is decisive against it.
 
-**For income and use from somewhere you want to be, accepting a term rather than a title:** Bali.
+**For income and use from somewhere you want to be, accepting a term, not a title:** Bali.
 
 **For residency through property:** neither, any more.
 
-**If the driver is the Spanish wealth tax**, the honest answer is that moving the asset does not move the taxpayer. Take advice on residence before assuming an offshore property solves it, because it usually does not.
+**If the driver is the Spanish wealth tax**, the honest answer is that moving the asset doesn't move the taxpayer. Take advice on residence before assuming an offshore property solves it, because it usually doesn't.
 
 ## Common questions
 

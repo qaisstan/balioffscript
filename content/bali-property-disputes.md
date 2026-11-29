@@ -14,13 +14,13 @@ Property disputes in Bali follow a small number of patterns, and the most useful
 
 ## The common disputes
 
-**Boundary.** The land you were shown, fenced and built on does not match the certificate. Extremely common on parcels informally divided within a family over generations, where the physical arrangement and the paper record diverged decades ago.
+**Boundary.** The land you were shown, fenced and built on doesn't match the certificate. Extremely common on parcels informally divided within a family over generations, where the physical arrangement and the paper record diverged decades ago.
 
-**Competing claims to the land.** A family member, a former owner, or someone with an inheritance claim asserts a right. The certificate is real; the seller's exclusive entitlement was not.
+**Competing claims to the land.** A family member, a former owner, or someone with an inheritance claim asserts a right. The certificate is real; the seller's exclusive entitlement wasn't.
 
 **Access.** A right of way used for years that exists in practice and not in any document, blocked when a neighbour sells or a relationship sours.
 
-**Landowner obstruction on a lease.** Refusing to sign permit applications, refusing consent to assign, or asserting the lease does not bind them after acquiring the land.
+**Landowner obstruction on a lease.** Refusing to sign permit applications, refusing consent to assign, or asserting the lease doesn't bind them after acquiring the land.
 
 **Extension refusal**, where the clause was *prioritas* rather than *jaminan* and the landowner is now pricing it at the point your alternative is abandoning a building.
 
@@ -34,19 +34,19 @@ Property disputes in Bali follow a small number of patterns, and the most useful
 
 **Cost**, relative to what is usually in dispute.
 
-**Language and system.** Proceedings are in Bahasa Indonesia under a civil law system. You will be entirely dependent on your lawyer's account of what is happening.
+**Language and system.** Proceedings are in Bahasa Indonesia under a civil law system. You'll be entirely dependent on your lawyer's account of what is happening.
 
 **Enforcement.** Winning and collecting are different things. A judgment against a party with no reachable assets is a document.
 
-**Foreign judgments are generally not directly enforceable** in Indonesia, so a decision obtained at home does not solve an Indonesian problem.
+**Foreign judgments are generally not directly enforceable** in Indonesia, so a decision obtained at home doesn't solve an Indonesian problem.
 
-**Unregistered interests.** If your lease is Hak Sewa, it is not registered anywhere. You are asserting a contractual right, which is a weaker starting position than asserting a registered one.
+**Unregistered interests.** If your lease is Hak Sewa, it isn't registered anywhere. You're asserting a contractual right, which is a weaker starting position than asserting a registered one.
 
 ## What actually resolves disputes here
 
-**The banjar.** The customary village organisation is the first and often the most effective forum for a neighbour, boundary or access dispute. It is informal, fast by comparison, and its outcomes carry real social weight locally.
+**The banjar.** The customary village organisation is the first and often the most effective forum for a neighbour, boundary or access dispute. It's informal, fast by comparison, and its outcomes carry real social weight locally.
 
-A foreigner with a good relationship with the banjar is in a substantially stronger position than one without. That relationship is built before there is a problem, by participating in community obligations rather than ignoring them.
+A foreigner with a good relationship with the banjar is in a much stronger position than one without. That relationship is built before there is a problem, by participating in community obligations instead of ignoring them.
 
 **Negotiation with a credible alternative.** Most disputes settle. What you settle at depends on whether the other side believes you will proceed.
 
@@ -66,7 +66,7 @@ Each of those is a fortnight of work and a few thousand dollars at purchase. Non
 
 **Get Indonesian legal advice** from someone you engaged, not from the agent or the counterparty's notary.
 
-**Assemble the documents** — deed, certificate, permits, payment records, correspondence. Your position is only as good as what you can evidence.
+**Assemble the documents**: deed, certificate, permits, payment records, correspondence. Your position is only as good as what you can evidence.
 
 **Try the banjar first** for anything local, neighbourly or boundary-related.
 
@@ -80,7 +80,7 @@ Each of those is a fortnight of work and a few thousand dollars at purchase. Non
 Most effectively through the banjar, the customary village organisation, for boundary, access and neighbour matters, and through negotiation or mediation. Litigation is slow and enforcement is uncertain.
 
 ### Can I enforce a foreign judgment in Indonesia?
-Generally not directly. A judgment obtained in your home country does not solve an Indonesian problem, which is why the dispute has to be handled here.
+Generally not directly. A judgment obtained in your home country doesn't solve an Indonesian problem, which is why the dispute has to be handled here.
 
 ### What is the most common property dispute in Bali?
 Boundary disputes, on parcels informally divided within families over generations where the physical arrangement and the certificate diverged long ago.

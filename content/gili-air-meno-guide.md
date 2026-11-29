@@ -16,11 +16,11 @@ If Gili Trawangan is the busy one, Air and Meno are the reasons people keep comi
 
 The closest of the three to Lombok, about 1.5 kilometres across, with a real village of a couple of thousand residents alongside the tourism.
 
-**What it is like.** A cluster of beach bars, cafes and dive shops on the southeast, quiet beaches on the north and west, sandy lanes through coconut palms in the interior, and almost no noise after 11pm.
+**What it's like.** A cluster of beach bars, cafes and dive shops on the southeast, quiet beaches on the north and west, sandy lanes through coconut palms in the interior, and almost no noise after 11pm.
 
 **The water.** Shallow, clear, and full of green turtles on the reef off the east and north coasts. You can snorkel straight off the beach and see them within minutes.
 
-**Eating.** The best range of the three quiet options: warungs, beach cafes, a few genuinely good restaurants, and the night warungs by the harbour.
+**Eating.** The best range of the three quiet options: warungs, beach cafes, a few really good restaurants, and the night warungs by the harbour.
 
 **Who it suits.** Almost everybody. Couples, families, divers, solo travellers, and anyone who found Trawangan too much and Meno too little.
 
@@ -28,15 +28,15 @@ The closest of the three to Lombok, about 1.5 kilometres across, with a real vil
 
 The smallest and quietest, between the other two, with a salt lake in the middle and a few hundred residents.
 
-**What it is like.** Very little: a scatter of guesthouses and small resorts, a handful of restaurants, a turtle hatchery, and long empty white beaches.
+**What it's like.** Very little: a scatter of guesthouses and small resorts, a handful of restaurants, a turtle hatchery, and long empty white beaches.
 
-**The water.** The best snorkelling of the three from the shore, with turtles on the east coast and the **underwater sculpture installation** — a ring of human figures on the seabed — a short swim or boat ride out, which is the single most photographed thing in the Gilis.
+**The water.** The best snorkelling of the three from the shore, with turtles on the east coast and the **underwater sculpture installation**, a ring of human figures on the seabed, a short swim or boat ride out, which is the single most photographed thing in the Gilis.
 
 **Eating.** Limited. Hotel restaurants and a few small places. Fine for three nights, thin for a week.
 
 **Who it suits.** Honeymooners, readers, snorkellers, and anyone actively trying to do nothing.
 
-**The caveat.** Mosquitoes near the salt lake, limited food, and if the weather turns there is genuinely nothing to do.
+**The caveat.** Mosquitoes near the salt lake, limited food, and if the weather turns there is really nothing to do.
 
 ## The comparison
 
@@ -65,7 +65,7 @@ The smallest and quietest, between the other two, with a salt lake in the middle
 
 ## Getting between the islands
 
-Public shuttle boats run a circuit between the three several times a day for a small fare, and private charters go on demand. Do not swim between islands: the channel currents are strong and this has killed people.
+Public shuttle boats run a circuit between the three several times a day for a small fare, and private charters go on demand. Don't swim between islands: the channel currents are strong and this has killed people.
 
 ## Getting there
 
@@ -75,7 +75,7 @@ Fast boats from **Padang Bai** on Bali, 1.5 to 2.5 hours, most of which stop at 
 
 **Gili Air.** The southeast corner has the concentration of bars and dive shops, and is the liveliest. The north and west coasts have quieter, better beaches, with a ten-minute walk into the busy side for dinner. The interior is cheaper and hotter.
 
-**Gili Meno.** The east coast faces the sunrise and has the best snorkelling, the west coast has the sunsets over Bali. Both are quiet. Avoid the immediate area around the salt lake unless mosquitoes do not bother you.
+**Gili Meno.** The east coast faces the sunrise and has the best snorkelling, the west coast has the sunsets over Bali. Both are quiet. Avoid the immediate area around the salt lake unless mosquitoes don't bother you.
 
 ## A three-night plan
 
@@ -95,7 +95,7 @@ Yes, green turtles feed on the seagrass off the east and north coasts and are re
 An installation of human figures on the seabed off Gili Meno, reachable by a short swim or a boat trip, and the most photographed sight in the islands.
 
 ### Are there ATMs on Gili Air and Meno?
-There are machines and they are unreliable. Bring cash from Bali or Lombok.
+There are machines and they're unreliable. Bring cash from Bali or Lombok.
 
 ### Can you swim between the Gili Islands?
 No. The channel currents are strong and people have died attempting it. Use the shuttle boats.

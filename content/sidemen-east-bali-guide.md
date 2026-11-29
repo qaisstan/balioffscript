@@ -10,13 +10,13 @@ applies: Anyone with more than a week
 verified: 2026-09-25
 ---
 
-Sidemen is a valley of terraced rice fields an hour and a half east of Ubud, under the southern flank of Mount Agung. It is the answer to the question people ask after three days in the south: where is the Bali in the pictures.
+Sidemen is a valley of terraced rice fields an hour and a half east of Ubud, under the southern flank of Mount Agung. It's the answer to the question people ask after three days in the south: where is the Bali in the pictures.
 
 ## What it is actually like
 
 A single main road winding through a valley, with rice terraces stacked up both sides, a river at the bottom, and villages of a few hundred people. Accommodation is small: guesthouses, a dozen very good boutique hotels, and a few luxury properties with views straight up to Agung.
 
-There is no strip, no beach club and very little to buy. Evenings are dark and quiet. Mobile signal works but is not fast everywhere.
+There's no strip, no beach club and very little to buy. Evenings are dark and quiet. Mobile signal works but isn't fast everywhere.
 
 ## What you do there
 
@@ -28,7 +28,7 @@ There is no strip, no beach club and very little to buy. Evenings are dark and q
 
 **River tubing or rafting** on the Telaga Waja, which runs nearby and is one of the better rafting rivers in Bali.
 
-**Watch Agung.** On a clear morning the volcano stands directly over the valley, and it is one of the great views in Indonesia. It is often in cloud by mid-morning, so look early.
+**Watch Agung.** On a clear morning the volcano stands directly over the valley, and it's one of the great views in Indonesia. It's often in cloud by mid-morning, so look early.
 
 ## When to go
 
@@ -56,21 +56,21 @@ Planting and harvest change the look of the valley completely. Terraces full of 
 
 Small hotels along the valley road and up the side ridges. The view is the product: pay for a room facing Agung and the terraces, and check on a map which way the hotel faces, because some of the best-known names sit on the wrong side of the ridge.
 
-Nights are cooler than the coast. Some properties have no air conditioning and do not need it.
+Nights are cooler than the coast. Some properties have no air conditioning and don't need it.
 
 ## Practicalities
 
 **Getting there:** two hours from the airport, 90 minutes from Ubud, 90 minutes from Sanur, two and a half hours from Canggu.
 
-**Getting around:** you need a scooter or a driver. There is nothing within walking distance except the valley itself, which is the point.
+**Getting around:** you need a scooter or a driver. There's nothing within walking distance except the valley itself, which is the point.
 
-**Food:** hotel restaurants and simple warungs. Do not come for the dining.
+**Food:** hotel restaurants and simple warungs. Don't come for the dining.
 
 **Cash:** ATMs exist in the larger villages, but bring cash.
 
 ## Who it suits
 
-People on a second trip, people who found Ubud too busy, photographers, walkers, and anyone who wants two or three days where nothing happens. It is not a base for a first week, and it is not for anyone who needs a beach or a bar.
+People on a second trip, people who found Ubud too busy, photographers, walkers, and anyone who wants two or three days where nothing happens. It isn't a base for a first week, and it isn't for anyone who needs a beach or a bar.
 
 ## Common questions
 
@@ -84,7 +84,7 @@ Quieter, greener and far less developed, with a fraction of the restaurants and 
 Two or three. Enough for morning walks, a rafting trip and a day out to the water palaces and Lempuyang.
 
 ### Can you see Mount Agung from Sidemen?
-Yes, directly, on clear mornings. It is usually clouded over by midday.
+Yes, directly, on clear mornings. It's usually clouded over by midday.
 
 ### Is there anything to do in Sidemen at night?
-Dinner at your hotel and stars. That is the appeal.
+Dinner at your hotel and stars. That's the appeal.

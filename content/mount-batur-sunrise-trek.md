@@ -10,7 +10,7 @@ applies: Anyone considering the climb
 verified: 2026-09-25
 ---
 
-Mount Batur is an active volcano in a huge caldera in the northeast, 1,717 metres high, and the sunrise trek is the most popular organised activity in Bali. It is also, done well, genuinely one of the best mornings you can have here.
+Mount Batur is an active volcano in a huge caldera in the northeast, 1,717 metres high, and the sunrise trek is the most popular organised activity in Bali. It's also, done well, really one of the best mornings you can have here.
 
 ## What actually happens
 
@@ -24,9 +24,9 @@ Mount Batur is an active volcano in a huge caldera in the northeast, 1,717 metre
 
 ## How hard is it
 
-Moderate. It is two hours of continuous uphill walking, steep in the last section, on loose ground, in the dark. Reasonably fit people with no hiking experience do it every day. It is not technical and there is no scrambling.
+Moderate. It's two hours of continuous uphill walking, steep in the last section, on loose ground, in the dark. Reasonably fit people with no hiking experience do it every day. It isn't technical and there's no scrambling.
 
-It is harder than the photographs suggest for anyone who does not walk regularly, and the descent on loose scree is where people slip.
+It's harder than the photographs suggest for anyone who doesn't walk regularly, and the descent on loose scree is where people slip.
 
 ## What to take
 
@@ -38,15 +38,15 @@ It is harder than the photographs suggest for anyone who does not walk regularly
 
 ## Guides, and the rule about them
 
-**A local guide is compulsory.** The trailhead is managed by the local guide association and climbing independently is not permitted and not sensible in the dark on an active volcano.
+**A local guide is compulsory.** The trailhead is managed by the local guide association and climbing independently isn't permitted and not sensible in the dark on an active volcano.
 
 Prices vary widely. Expect roughly 400,000 to 900,000 rupiah per person including hotel transfers and breakfast. Very cheap packages usually mean larger groups and a rushed pace.
 
 ## The honest bits
 
-**It is busy.** Several hundred people climb on a good morning in high season. The summit at sunrise is not a solitary experience and the path is a line of head torches.
+**It's busy.** Several hundred people climb on a good morning in high season. The summit at sunrise isn't a solitary experience and the path is a line of head torches.
 
-**The view depends on the weather.** Cloud can cover the caldera entirely, and there is no refund for weather. Wet season mornings are a genuine gamble; dry season, roughly May to September, is far more reliable.
+**The view depends on the weather.** Cloud can cover the caldera entirely, and there's no refund for weather. Wet season mornings are a genuine gamble; dry season, roughly May to September, is far more reliable.
 
 **Volcanic activity** occasionally closes routes. Batur is active and monitored, and the authorities close it when they need to.
 
@@ -66,7 +66,7 @@ Prices vary widely. Expect roughly 400,000 to 900,000 rupiah per person includin
 
 ## Should you do it
 
-If you are moderately fit and in Bali in dry season, yes. If your trip is short and you have one free day, be aware you will be tired for the rest of it. And if the weather forecast is poor, move it rather than spending 400,000 rupiah on a cloud.
+If you're moderately fit and in Bali in dry season, yes. If your trip is short and you have one free day, be aware you will be tired for the rest of it. And if the weather forecast is poor, move it instead of spending 400,000 rupiah on a cloud.
 
 ## Common questions
 

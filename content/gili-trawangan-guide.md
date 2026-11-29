@@ -14,9 +14,9 @@ Gili Trawangan, known universally as Gili T, is the largest of the three and the
 
 ## The two islands in one
 
-**The east strip** is the busy one: boat landing, dive shops, restaurants, bars, hotels, the night market and the crowd. It is where you arrive and where the island's reputation comes from.
+**The east strip** is the busy one: boat landing, dive shops, restaurants, bars, hotels, the night market and the crowd. It's where you arrive and where the island's reputation comes from.
 
-**The rest of it** — the north, west and interior — is quiet, undeveloped and beautiful, with sunset bars on the west coast facing Bali and Agung, and long stretches of beach with nobody on them.
+**The rest of it** (the north, west and interior) is quiet, undeveloped and beautiful, with sunset bars on the west coast facing Bali and Agung, and long stretches of beach with nobody on them.
 
 Fifteen minutes on a bicycle separates the two.
 
@@ -28,13 +28,13 @@ Trawangan is one of the cheapest and most popular places in Indonesia to learn t
 
 **Costs:** a fun dive is usually 500,000 to 700,000 rupiah, and an Open Water course runs roughly 5,000,000 to 6,500,000, among the lowest prices anywhere for equivalent quality.
 
-Prices are largely standardised across the island through a local operators' association, which means you should choose on the school rather than the price.
+Prices are largely standardised across the island through a local operators' association, which means you should choose on the school, not the price.
 
 ## Snorkelling
 
 Excellent and accessible from shore, particularly on the northeast and east coasts where green turtles feed on the seagrass. Boat trips do a three-island circuit including the underwater statues off Meno for around 150,000 to 250,000 rupiah.
 
-Watch the currents between the islands, which are strong, and do not swim across the channels.
+Watch the currents between the islands, which are strong, and don't swim across the channels.
 
 ## What else to do
 
@@ -52,7 +52,7 @@ Watch the currents between the islands, which are strong, and do not swim across
 
 The night market on the main strip is the good-value option, with grilled fish and local food.
 
-Nightlife rotates between a handful of venues on a nightly schedule that everyone knows. It is lively, and it is confined: staying on the north or west means you will hear nothing.
+Nightlife rotates between a handful of venues on a nightly schedule that everyone knows. It's lively, and it's confined: staying on the north or west means you will hear nothing.
 
 **The drinks warning matters here.** Methanol poisoning from counterfeit spirits has caused deaths in Indonesia, including on the Gilis. Drink beer or sealed branded bottles at established venues, and avoid free-pour spirits and buckets at the cheapest bars.
 
@@ -72,7 +72,7 @@ Nightlife rotates between a handful of venues on a nightly schedule that everyon
 
 Fast boat from **Padang Bai**, roughly 1.5 to 2.5 hours, or from **Sanur**. From **Lombok**, local boats from Bangsal take 15 to 30 minutes and cost a fraction of the tourist fast boats.
 
-Crossings are weather-dependent and cancellations happen in wet season. Do not plan to return on the day of an international flight.
+Crossings are weather-dependent and cancellations happen in wet season. Don't plan to return on the day of an international flight.
 
 ## Common questions
 

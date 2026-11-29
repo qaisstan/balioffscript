@@ -14,9 +14,9 @@ Electricity is the largest utility cost in a Bali villa and the one most likely 
 
 ## How PLN works
 
-**PLN** is the state electricity company, and supply comes at a **contracted capacity** measured in **VA** (volt-amperes). Your connection has a rating — 2,200 VA, 3,500 VA, 5,500 VA, 7,700 VA, 11,000 VA and upward — and drawing more than it trips the supply.
+**PLN** is the state electricity company, and supply comes at a **contracted capacity** measured in **VA** (volt-amperes). Your connection has a rating (2,200 VA, 3,500 VA, 5,500 VA, 7,700 VA, 11,000 VA and upward) and drawing more than it trips the supply.
 
-Tariffs are tiered by connection class. Higher capacity connections sit on different tariff bands, so the cost per unit is not uniform across all properties.
+Tariffs are tiered by connection class. Higher capacity connections sit on different tariff bands, so the cost per unit isn't uniform across all properties.
 
 Most homes are on **prepaid** metering, topped up by token, or **postpaid** with monthly billing.
 
@@ -32,48 +32,48 @@ As a working guide: a two-bedroom villa with a pool needs a meaningfully higher 
 
 ## Upgrading capacity
 
-It is possible and it takes time and money.
+It's possible and it takes time and money.
 
-There is an application, a fee scaled to the capacity increase, and depending on the area, infrastructure work. In some locations — the interior Bukit, remote parcels, emerging corridors — the local network may not support a large connection without upgrade work that costs real money.
+There's an application, a fee scaled to the capacity increase, and depending on the area, infrastructure work. In some locations (the interior Bukit, remote parcels, emerging corridors) the local network may not support a large connection without upgrade work that costs real money.
 
-**Check the existing connection capacity before you buy**, not after. It is a number on the meter and on the bill, and it is one of the cheapest checks available.
+**Check the existing connection capacity before you buy**, not after. It's a number on the meter and on the bill, and it's one of the cheapest checks available.
 
-If you are building, **specify the capacity at design stage** and confirm the local network supports it, because retrofitting is considerably more expensive than getting it right initially.
+If you're building, **specify the capacity at design stage** and confirm the local network supports it, because retrofitting is considerably more expensive than getting it right initially.
 
 ## What it costs to run
 
-Electricity in Indonesia is not especially cheap by regional standards, and a villa with heavy aircon use produces bills that surprise owners modelling from a residential assumption.
+Electricity in Indonesia isn't especially cheap by regional standards, and a villa with heavy aircon use produces bills that surprise owners modelling from a residential assumption.
 
 A busy three or four bedroom villa with aircon running across occupied rooms, a pool pump on a daily cycle and water heating will produce a meaningful monthly bill in peak season, and a much smaller one in a quiet month.
 
 Two points that follow.
 
-**Electricity scales with occupancy**, so it belongs in your variable cost assumptions rather than as a fixed monthly figure.
+**Electricity scales with occupancy**, so it belongs in your variable cost assumptions, not as a fixed monthly figure.
 
 **Ask for twelve months of actual bills** when buying, not an estimate. They tell you both the real cost and whether the connection has been running near its limit.
 
 ## Reducing it
 
-**Inverter aircon units**, which use substantially less than older fixed-speed units. On a villa with five or six units this is the single largest saving available and it pays back quickly.
+**Inverter aircon units**, which use much less than older fixed-speed units. On a villa with five or six units this is the single largest saving available and it pays back quickly.
 
 **Pool pump timing.** Running filtration on a shorter, well-scheduled daily cycle rather than continuously saves a great deal. It also aligns with solar generation if you have it.
 
-**Solar**, where the daytime load justifies it. A villa's aircon, pool pump and water pump all run during daylight, which is the best possible match for solar. Payback of five to eight years is realistic on a well-sized grid-connected system — with the caveat that export arrangements have been constrained, so size to your daytime load rather than to your roof.
+**Solar**, where the daytime load justifies it. A villa's aircon, pool pump and water pump all run during daylight, which is the best possible match for solar. Payback of five to eight years is realistic on a well-sized grid-connected system, with the caveat that export arrangements have been constrained, so size to your daytime load, not to your roof.
 
 **Water heating**, where solar or heat pump options replace electric elements.
 
-**Guest behaviour**, which you cannot control. Guests leave aircon running in empty rooms with doors open. Key-card systems help; asking politely does not.
+**Guest behaviour**, which you can't control. Guests leave aircon running in empty rooms with doors open. Key-card systems help; asking politely doesn't.
 
 ## Reliability
 
 Outages happen, more frequently in some areas than others and more often in the wet season.
 
-For a villa taking paying guests, a **generator or battery backup** for essentials — lights, fridge, internet, and ideally one aircon unit — is worth considering. A four-hour outage with guests in residence is a manageable inconvenience with backup and a review without it.
+For a villa taking paying guests, a **generator or battery backup** for essentials (lights, fridge, internet, and ideally one aircon unit) is worth considering. A four-hour outage with guests in residence is a manageable inconvenience with backup and a review without it.
 
 ## Common questions
 
 ### How much does electricity cost for a Bali villa?
-It scales with occupancy and aircon use, and a busy three or four bedroom villa produces meaningful bills in peak season. Ask for twelve months of actual bills rather than an estimate.
+It scales with occupancy and aircon use, and a busy three or four bedroom villa produces meaningful bills in peak season. Ask for twelve months of actual bills, not an estimate.
 
 ### What is VA in Indonesian electricity?
 The contracted supply capacity in volt-amperes. Your connection has a rating and drawing more than it trips the supply, which is why villas are commonly undersized.

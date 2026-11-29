@@ -10,9 +10,9 @@ applies: Long-term residents considering permanent status
 verified: 2026-08-14
 ---
 
-People ask for "KITAP" as though it were a product you can buy. It is not. **ITAP is a conversion from a qualifying ITAS**, and whether that conversion is available depends entirely on what your current permit is based on.
+People ask for "KITAP" as though it were a product you can buy. It isn't. **ITAP is a conversion from a qualifying ITAS**, and whether that conversion is available depends entirely on what your current permit is based on.
 
-First, the vocabulary, because it is used carelessly everywhere:
+First, the vocabulary, because it's used carelessly everywhere:
 
 | Term | What it actually is |
 | --- | --- |
@@ -35,7 +35,7 @@ First, the vocabulary, because it is used carelessly everywhere:
 
 The marriage route is the shortest and the most commonly used. Two consecutive years of a valid E31A, with the marriage properly registered.
 
-> Conversion is not automatic when the clock runs out. It is an application, with a timing window, and the rules attach to your specific underlying category.
+> Conversion isn't automatic when the clock runs out. It's an application, with a timing window, and the rules attach to your specific underlying category.
 
 ## The 2026 development: GCI
 
@@ -45,14 +45,14 @@ It applies to former Indonesian citizens, descendants of former citizens up to t
 
 Two limits worth knowing before anyone gets excited:
 
-- **GCI does not confer work rights.** A holder who wants to work still needs separate work authorisation.
+- **GCI doesn't confer work rights.** A holder who wants to work still needs separate work authorisation.
 - **Not every E31 or E32 applicant qualifies.** It is its own eligibility track within those families, principally the E32E–E32H sub-indices alongside qualifying spousal categories.
 
-Applications go through `evisa.imigrasi.go.id`. Implementing details were still being finalised after launch, so verify current eligibility rather than relying on a summary, including this one.
+Applications go through `evisa.imigrasi.go.id`. Implementing details were still being finalised after launch, so verify current eligibility instead of relying on a summary, including this one.
 
 ## What property ownership does not do
 
-Owning a villa creates no immigration status of any kind. It is not an investment basis for E28, it is not an ancestry basis, and it does not shorten any ITAP clock.
+Owning a villa creates no immigration status of any kind. It isn't an investment basis for E28, it isn't an ancestry basis, and it doesn't shorten any ITAP clock.
 
 This is the single most common misunderstanding among foreign buyers in Bali. The property and the permit are unrelated systems.
 
@@ -80,19 +80,19 @@ Not every KITAS category leads to KITAP, and the qualifying periods differ betwe
 
 The qualifying years generally need to be consecutive and properly maintained. A gap, a lapsed renewal, or a change of category can reset the clock.
 
-People who move between permit types for practical reasons sometimes discover they have restarted a count they were years into. If KITAP is the destination, plan the route rather than improvising it.
+People who move between permit types for practical reasons sometimes discover they have restarted a count they were years into. If KITAP is the destination, plan the route instead of improvising it.
 
 ## Permanent is not unconditional
 
-KITAP can be revoked. Extended absence from Indonesia, breach of the conditions on which it was granted, and criminal matters are all grounds. It also requires periodic reporting and re-endorsement rather than being entirely hands-off.
+KITAP can be revoked. Extended absence from Indonesia, breach of the conditions on which it was granted, and criminal matters are all grounds. It also requires periodic reporting and re-endorsement instead of being entirely hands-off.
 
-For marriage-based KITAP, divorce affects the basis on which it was granted, and that is worth understanding in advance rather than at the point it becomes relevant.
+For marriage-based KITAP, divorce affects the basis on which it was granted, and that's worth understanding in advance, not at the point it becomes relevant.
 
 ## Why it matters for property
 
-Hak Pakai requires valid residency. Holding it on a permit renewed annually means your registered land right depends on a process you repeat every year. Holding it on KITAP does not.
+Hak Pakai requires valid residency. Holding it on a permit renewed annually means your registered land right depends on a process you repeat every year. Holding it on KITAP doesn't.
 
-For anyone whose plan involves owning a home here in their own name over a long period, that stability is the practical argument for pursuing KITAP rather than settling into indefinite KITAS renewals.
+For anyone whose plan involves owning a home here in their own name over a long period, that stability is the practical argument for pursuing KITAP instead of settling into indefinite KITAS renewals.
 
 ## Before you apply
 
@@ -101,7 +101,7 @@ Have the record straight: continuous permit history, correct category, current t
 ## Common questions
 
 ### What is KITAP?
-It is the permanent stay permit, the longest-term residence status short of citizenship, available after qualifying periods on KITAS or through marriage to an Indonesian citizen.
+It's the permanent stay permit, the longest-term residence status short of citizenship, available after qualifying periods on KITAS or through marriage to an Indonesian citizen.
 
 ### How do you qualify for KITAP?
 Generally through consecutive years holding the appropriate KITAS, or through a qualifying marriage. The exact path depends on which KITAS category you hold.

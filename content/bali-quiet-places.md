@@ -61,13 +61,13 @@ Even in the south, quiet exists at the right time and place:
 
 ## What quiet costs you
 
-Fewer restaurants, simpler accommodation, longer drives, limited medical facilities, unreliable ATMs, and nothing much to do after dark. That is the trade, and for a lot of people it is the better half of the deal.
+Fewer restaurants, simpler accommodation, longer drives, limited medical facilities, unreliable ATMs, and nothing much to do after dark. That's the trade, and for a lot of people it is the better half of the deal.
 
-It also costs less. Accommodation and food in the north, east and west are substantially cheaper than in the south for equivalent quality.
+It also costs less. Accommodation and food in the north, east and west are much cheaper than in the south for equivalent quality.
 
 ## Building a trip around it
 
-Three or four nights in the south for the arrival and the food, then a week moving between two or three of the quiet places, then a last night near the airport. That is the trip returning visitors design, and almost nobody does it first time round.
+Three or four nights in the south for the arrival and the food, then a week moving between two or three of the quiet places, then a last night near the airport. That's the trip returning visitors design, and almost nobody does it first time round.
 
 ## How to find quiet on your own
 
@@ -97,7 +97,7 @@ The crowding is concentrated in a small area. Twenty kilometres from the strip, 
 Tabanan's coast, the far west near Medewi, the north around Pemuteran, the east at Amed, and Nyang Nyang on the Bukit.
 
 ### Is Ubud quiet?
-The centre is not. Fifteen minutes out, in Penestanan, Sayan or the villages north, it is.
+The centre isn't. Fifteen minutes out, in Penestanan, Sayan or the villages north, it is.
 
 ### When is Bali least crowded?
 February, and the first three weeks of December before Christmas.

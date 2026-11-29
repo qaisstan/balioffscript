@@ -10,11 +10,11 @@ applies: Buyers with patience and capital they do not need working
 verified: 2026-09-21
 ---
 
-North Bali has the cheapest coastal land on the island and a rental market that has not arrived. Whether that is an opportunity depends entirely on your time horizon.
+North Bali has the cheapest coastal land on the island and a rental market that hasn't arrived. Whether that's an opportunity depends entirely on your time horizon.
 
 ## What it is
 
-The northern coast around **Lovina**, in **Buleleng regency**, with Singaraja as the regional centre — Bali's second city and its former colonial capital.
+The northern coast around **Lovina**, in **Buleleng regency**, with Singaraja as the regional centre: Bali's second city and its former colonial capital.
 
 Black sand beaches, calm water on the Bali Sea side, dolphin trips at dawn, hot springs, waterfalls, and the Menjangan diving to the west. Quiet, unhurried, and almost entirely without the development pressure of the south.
 
@@ -34,7 +34,7 @@ Buleleng has its own spatial plan and the regency's approach differs from Badung
 
 Visitor numbers to the north are a small fraction of the south. The guest is someone on a multi-day Bali itinerary spending a night or two, a diver heading to Menjangan, or someone specifically seeking quiet.
 
-There is no nomad market, no long-stay foreign resident base of meaningful size, and no walkable amenity of the Canggu type. Occupancy that would be a failure in the south is normal here.
+There's no nomad market, no long-stay foreign resident base of meaningful size, and no walkable amenity of the Canggu type. Occupancy that would be a failure in the south is normal here.
 
 Nightly rates for a good property with a sea view can be reasonable, because supply of quality stock is very limited and competition is thin. Filling the calendar is the constraint, not the rate.
 
@@ -42,23 +42,23 @@ Nightly rates for a good property with a sea view can be reasonable, because sup
 
 A **north Bali airport** has been discussed for many years and periodically re-enters the news.
 
-It would transform the region if built. It is also a project that has been proposed, studied, shelved and revived repeatedly without breaking ground.
+It would transform the region if built. It's also a project that has been proposed, studied, shelved and revived repeatedly without breaking ground.
 
 Treat it as a **long-horizon possibility, not a plan**. Anyone selling north Bali land primarily on the basis of an airport should be asked exactly what stage the project is at and what has actually been committed, and the answer is usually less than the pitch implies.
 
-Buying here on the assumption of an airport is buying a speculation. Buying here because the land is cheap, the coast is beautiful and you are patient is a different and more defensible decision.
+Buying here on the assumption of an airport is buying a speculation. Buying here because the land is cheap, the coast is beautiful and you're patient is a different and more defensible decision.
 
 ## The honest framing
 
 North Bali is a **long-horizon land position**, not an income investment.
 
-Buy cheaply, hold a long term, and if the region develops — through the airport, through the south's congestion pushing people north, or through the Menjangan and diving market growing — you do well eventually.
+Buy cheaply, hold a long term, and if the region develops (through the airport, through the south's congestion pushing people north, or through the Menjangan and diving market growing) you do well eventually.
 
-If it takes fifteen years, you have held an asset producing little while a leasehold term ran down. That argues for buying land on the longest term available, or for buying with a structure that does not decay, rather than for buying a villa and hoping to rent it.
+If it takes fifteen years, you have held an asset producing little while a leasehold term ran down. That argues for buying land on the longest term available, or for buying with a structure that doesn't decay, not for buying a villa and hoping to rent it.
 
 ## What to check
 
-**Buleleng zoning** for the exact parcel, including whether it is classified agricultural.
+**Buleleng zoning** for the exact parcel, including whether it's classified agricultural.
 
 **Water and power**, which are more constrained than the south.
 
@@ -74,9 +74,9 @@ If it takes fifteen years, you have held an asset producing little while a lease
 
 ## Who it suits
 
-Patient buyers with capital they do not need working, buying land rather than income.
+Patient buyers with capital they don't need working, buying land rather than income.
 
-Owner-occupiers who want quiet, space, a beach and a view at a price the south cannot offer, and who are not relying on rental returns.
+Owner-occupiers who want quiet, space, a beach and a view at a price the south can't offer, and who aren't relying on rental returns.
 
 Divers and people with a specific reason to be on that coast.
 
@@ -87,10 +87,10 @@ Anyone needing income or liquidity. The resale market is very thin and a sale ca
 ## Common questions
 
 ### Is North Bali a good investment?
-As a long-horizon land position at the cheapest coastal prices on the island, potentially. As an income investment it is not — visitor numbers are a small fraction of the south.
+As a long-horizon land position at the cheapest coastal prices on the island, potentially. As an income investment it isn't: visitor numbers are a small fraction of the south.
 
 ### Is there an airport planned for North Bali?
-It has been proposed, studied, shelved and revived repeatedly over many years without breaking ground. Treat it as a long-horizon possibility rather than a plan to underwrite against.
+It has been proposed, studied, shelved and revived repeatedly over many years without breaking ground. Treat it as a long-horizon possibility, not a plan to underwrite against.
 
 ### How far is Lovina from the airport?
 Two and a half to three hours over the mountains, which is the defining commercial constraint on the region.

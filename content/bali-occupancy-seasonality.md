@@ -10,7 +10,7 @@ applies: Anyone modelling rental income
 verified: 2026-09-21
 ---
 
-Occupancy is the number that decides whether a Bali investment works, and it is the number most commonly overstated in the projection that justified the price.
+Occupancy is the number that decides whether a Bali investment works, and it's the number most commonly overstated in the projection that justified the price.
 
 ## Realistic figures
 
@@ -40,15 +40,15 @@ Owners focus on peak. Peak takes care of itself.
 
 The annual number is set in **February, March, November and early December**. These are the months where a well-priced, well-marketed property runs at sixty-five percent and an averagely-run one runs at thirty-five.
 
-That thirty-point gap across four months is roughly ten points of annual occupancy, which on a USD 70,000 gross is USD 7,000 — more than most owners' entire management fee.
+That thirty-point gap across four months is roughly ten points of annual occupancy, which on a USD 70,000 gross is USD 7,000: more than most owners' entire management fee.
 
-The lever is long stays, monthly rates and the nomad market, which is why areas with walkable working infrastructure hold up through the trough and areas without it do not.
+The lever is long stays, monthly rates and the nomad market, which is why areas with walkable working infrastructure hold up through the trough and areas without it don't.
 
 ## How area changes the shape
 
 **Canggu and Pererenan** have the broadest guest mix and therefore the steadiest year. Nomads fill the quiet months while holidaymakers fill the peaks.
 
-**The Bukit** is surf-driven, so the season follows swell rather than school holidays. Higher peaks, deeper troughs, and weeks that fill when Canggu's do not. Underwriting a Bukit property with Canggu comparables gets both the level and the timing wrong.
+**The Bukit** is surf-driven, so the season follows swell rather than school holidays. Higher peaks, deeper troughs, and weeks that fill when Canggu's don't. Underwriting a Bukit property with Canggu comparables gets both the level and the timing wrong.
 
 **Seminyak** has an older, shorter-stay guest and a shallower February trough, competing against substantial hotel supply.
 
@@ -56,27 +56,27 @@ The lever is long stays, monthly rates and the nomad market, which is why areas 
 
 **Sanur and Nusa Dua** have the steadiest year-round occupancy on the island at lower peak rates.
 
-**Emerging corridors** — Seseh, Kedungu, the west coast — have real but thinner demand and much deeper troughs, because there is no resident or nomad base.
+**Emerging corridors** (Seseh, Kedungu, the west coast) have real but thinner demand and much deeper troughs, because there's no resident or nomad base.
 
 ## Listing maturity
 
-A new listing does not perform like an established one.
+A new listing doesn't perform like an established one.
 
 Platform ranking rewards booking history and review volume. A villa with two reviews sits below a comparable villa with a hundred and forty, regardless of quality.
 
-Expect six to twelve months to reach a property's sustainable occupancy. Model year one at a discount to your steady-state assumption, because the alternative is a first year that looks like a failure when it is actually normal.
+Expect six to twelve months to reach a property's sustainable occupancy. Model year one at a discount to your steady-state assumption, because the alternative is a first year that looks like a failure when it's actually normal.
 
 ## Where to get real numbers
 
 Not from a projection, and not from listed rates.
 
-Watch four or five comparable villas' **availability calendars over six to eight weeks** and record which dates fill and at what price. That is the only reliable source available to you and it is genuinely predictive.
+Watch four or five comparable villas' **availability calendars over six to eight weeks** and record which dates fill and at what price. That's the only reliable source available to you and it's really predictive.
 
-Do it for properties on the same street, with the same bedroom count, in the same price band. Area averages are not useful at this level of decision.
+Do it for properties on the same street, with the same bedroom count, in the same price band. Area averages aren't useful at this level of decision.
 
 ## What moves your occupancy
 
-Photography, which is the cheapest fix and the one most rarely redone. Pricing across four seasons rather than one annual rate. Response time to enquiries. Review scores, which slide quietly as maintenance is deferred. Minimum stay settings tuned by season. And direct booking to returning guests, which in surf areas and Ubud is a larger share of the market than owners assume.
+Photography, which is the cheapest fix and the one most rarely redone. Pricing across four seasons, not one annual rate. Response time to enquiries. Review scores, which slide quietly as maintenance is deferred. Minimum stay settings tuned by season. And direct booking to returning guests, which in surf areas and Ubud is a larger share of the market than owners assume.
 
 ## Common questions
 
@@ -93,4 +93,4 @@ July, August, and roughly 20 December to 5 January, when rates run forty to seve
 Six to twelve months to reach sustainable occupancy, because platform ranking rewards booking history and review volume. Model year one at a discount.
 
 ### How do I find real occupancy data for Bali?
-Watch four or five comparable villas' availability calendars over six to eight weeks and record which dates fill at what price. Listed rates and projections are not evidence.
+Watch four or five comparable villas' availability calendars over six to eight weeks and record which dates fill at what price. Listed rates and projections aren't evidence.

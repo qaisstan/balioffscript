@@ -10,7 +10,7 @@ applies: Anyone buying property or running a company here
 verified: 2026-09-21
 ---
 
-The NPWP — *Nomor Pokok Wajib Pajak* — is Indonesia's taxpayer identification number. Most things that involve the tax office require one, and getting it early is considerably easier than getting it under deadline pressure.
+The NPWP (*Nomor Pokok Wajib Pajak*) is Indonesia's taxpayer identification number. Most things that involve the tax office require one, and getting it early is considerably easier than getting it under deadline pressure.
 
 ## When you need one
 
@@ -30,7 +30,7 @@ A straightforward leasehold purchase where you declare no Indonesian income has 
 
 **A passport**, valid, with your name exactly as it appears on every other document you will use.
 
-**A stay permit** — KITAS or KITAP — for an individual registration as a resident taxpayer. Registration routes exist for non-residents with Indonesian-source income, and they work differently.
+**A stay permit**, KITAS or KITAP, for an individual registration as a resident taxpayer. Registration routes exist for non-residents with Indonesian-source income, and they work differently.
 
 **Proof of address in Indonesia**, commonly a domicile letter or the SKTT that accompanies a stay permit, or a tenancy agreement.
 
@@ -38,7 +38,7 @@ A straightforward leasehold purchase where you declare no Indonesian income has 
 
 ## The process
 
-Registration is handled through the tax office covering your domicile, or online through the Coretax portal. In practice most foreigners use a tax consultant, and it is money well spent — not because the form is difficult, but because a rejected application over a data mismatch costs weeks.
+Registration is handled through the tax office covering your domicile, or online through the Coretax portal. In practice most foreigners use a tax consultant, and it's money well spent, not because the form is difficult, but because a rejected application over a data mismatch costs weeks.
 
 Allow two to four weeks from a complete application. Longer if any document has to be corrected.
 
@@ -46,11 +46,11 @@ Allow two to four weeks from a complete application. Longer if any document has 
 
 Since the NPWP–NIK integration and the Coretax rollout, the system **matches data strictly and rejects rather than queries**.
 
-The failures are almost always the same. A name spelled differently on the passport and the application — a missing middle name, a different order, an accent dropped. An address inconsistent between the stay permit and the tax registration. A passport renewed since an earlier registration, leaving two records that do not reconcile.
+The failures are almost always the same. A name spelled differently on the passport and the application: a missing middle name, a different order, an accent dropped. An address inconsistent between the stay permit and the tax registration. A passport renewed since an earlier registration, leaving two records that don't reconcile.
 
 To a person these look like obvious clerical variations. To the system they are different taxpayers.
 
-So: use the passport spelling exactly, everywhere, including middle names and their order. Keep the address consistent across every document. If your passport has been renewed, say so at registration rather than letting a duplicate record form.
+So: use the passport spelling exactly, everywhere, including middle names and their order. Keep the address consistent across every document. If your passport has been renewed, say so at registration instead of letting a duplicate record form.
 
 ## NPWP, NIK and NITKU
 
@@ -66,13 +66,13 @@ This is the most important thing on the page and the most commonly misunderstood
 
 Indonesian tax residency follows **presence and intent**, principally the 183 day test, not the possession of a tax number. Plenty of people hold an NPWP for a transaction without becoming Indonesian tax resident. Plenty of others become tax resident by spending enough time here without ever thinking about it, and then have a genuine problem with their home country.
 
-If you are spending substantial time in Indonesia, work out your residency position deliberately. It affects the rate on your rental income, your obligations in your home country, and whether a treaty applies. It is a far more consequential question than the registration itself.
+If you're spending substantial time in Indonesia, work out your residency position deliberately. It affects the rate on your rental income, your obligations in your home country, and whether a treaty applies. It's a far more consequential question than the registration itself.
 
 ## After you have it
 
 Filing obligations follow registration. An individual resident taxpayer files an annual return. A company files monthly and annually. Registering and then not filing creates penalties that accumulate quietly.
 
-If you registered for a single transaction and have no ongoing Indonesian income, discuss with a consultant whether the registration should remain active or be formally made non-active, rather than leaving it dormant and accruing filing obligations.
+If you registered for a single transaction and have no ongoing Indonesian income, discuss with a consultant whether the registration should remain active or be formally made non-active, instead of leaving it dormant and accruing filing obligations.
 
 ## Common questions
 
@@ -86,7 +86,7 @@ Two to four weeks from a complete application, longer if any document needs corr
 For registration as a resident taxpayer, yes. Separate routes exist for non-residents with Indonesian-source income and they work differently.
 
 ### Does having an NPWP make me an Indonesian tax resident?
-No. Residency follows presence and intent, principally the 183 day test. Holding a tax number for a transaction does not by itself make you resident.
+No. Residency follows presence and intent, principally the 183 day test. Holding a tax number for a transaction doesn't by itself make you resident.
 
 ### What happens if I register and never file?
-Filing obligations follow registration and penalties accumulate. If you registered for one transaction and have no ongoing Indonesian income, discuss formally deactivating rather than leaving it dormant.
+Filing obligations follow registration and penalties accumulate. If you registered for one transaction and have no ongoing Indonesian income, discuss formally deactivating instead of leaving it dormant.

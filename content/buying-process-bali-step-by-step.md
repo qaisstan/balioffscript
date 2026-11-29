@@ -31,9 +31,9 @@ A letter of intent or reservation form fixes the price and takes the unit off th
 
 A project management construction agreement or sale and purchase agreement governs specification, timeline, payment schedule and handover. Payments should be staged against verified construction milestones, not calendar dates.
 
-**4. Management, if you are letting it**
+**4. Management, if you're letting it**
 
-Usually signed before handover. [The clauses that matter are not the fee percentage.](/rental/villa-management-agreement-bali/)
+Usually signed before handover. [The clauses that matter aren't the fee percentage.](/rental/villa-management-agreement-bali/)
 
 **5. Completion**
 
@@ -48,7 +48,7 @@ The mechanics that make it real:
 - The window and the refund trigger are **written into the booking agreement** before you pay
 - A deal-stopper inside the window is an **automatic refund**, not a negotiation
 - After the window closes and due diligence has cleared, withdrawal is usually **no longer refundable**, refund terms then follow whatever the agreement says
-- If the **developer** fails a condition, the PBG never arrives, for instance, that is a developer-side failure and should trigger a refund on its own terms
+- If the **developer** fails a condition, the PBG never arrives, for instance, that's a developer-side failure and should trigger a refund on its own terms
 
 Fourteen days is tight for Bali due diligence. Certificate verification at BPN, zoning confirmation at the regency, and permit checks each depend on offices responding. If you can negotiate longer, do, and consider [the visa that gives you time to do it properly](/visas/visa-for-property-due-diligence/).
 
@@ -68,7 +68,7 @@ Fourteen days is tight for Bali due diligence. Certificate verification at BPN, 
 
 ## One thing about leasehold that surprises people
 
-On a lease, the **owner generally remains responsible for land and property tax**. That is normal, and it means the tax bill is not yours, but it also means an owner who stops paying creates a problem attached to land you are using.
+On a lease, the **owner generally remains responsible for land and property tax**. That's normal, and it means the tax bill isn't yours, but it also means an owner who stops paying creates a problem attached to land you are using.
 
 Confirm who pays what, in writing, and confirm the PBB receipts are current before you sign.
 
@@ -78,7 +78,7 @@ Confirm who pays what, in writing, and confirm the PBB receipts are current befo
 | --- | --- | --- |
 | Structure decision | Hak Pakai, leasehold, or PT PMA and HGB | Before you view anything |
 | Search and viewing | Plots or properties, ideally seen twice | Weeks to months |
-| Notary appointment | You appoint a PPAT; the seller does not choose yours | Days |
+| Notary appointment | You appoint a PPAT; the seller doesn't choose yours | Days |
 | Due diligence | Certificate, zoning, boundaries, access, charges | 1 to 3 weeks if clean |
 | Conditional agreement | Terms, price, payment schedule, refund conditions | Days |
 | Deposit | Only after diligence, only against written conditions | |
@@ -104,11 +104,11 @@ A clean titled transfer moves in weeks. Anything touching inheritance, unregiste
 
 Almost never at the deed. Almost always at the deposit, paid early, on trust, before verification, into an account nobody can identify, with no written condition allowing its return.
 
-A deposit should be refundable if a defined check fails, and the checks should be named in the document. If a seller will not agree to that, they are telling you something about what the checks would find.
+A deposit should be refundable if a defined check fails, and the checks should be named in the document. If a seller won't agree to that, they're telling you something about what the checks would find.
 
 ## Use your own people
 
-The agent introducing the property, the notary drafting the deed and the person verifying the title should not all be arranged by the seller. Independent review costs a small fraction of the purchase price and is the only line item that exists purely to protect you.
+The agent introducing the property, the notary drafting the deed and the person verifying the title shouldn't all be arranged by the seller. Independent review costs a small fraction of the purchase price and is the only line item that exists purely to protect you.
 
 ## Common questions
 

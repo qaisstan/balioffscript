@@ -13,9 +13,9 @@ Bali receives around seven million foreign arrivals a year and keeps a small fra
 
 ## What genuinely works
 
-**Cost against quality of life.** Household help, food, and services cost a fraction of what they do in Australia, Europe or Singapore. For someone earning foreign income, the arithmetic is real rather than marketing.
+**Cost against quality of life.** Household help, food, and services cost a fraction of what they do in Australia, Europe or Singapore. For someone earning foreign income, the arithmetic is real instead of marketing.
 
-**The community exists.** Canggu, Ubud and increasingly Uluwatu have established foreign populations, so you are not building a social life from nothing.
+**The community exists.** Canggu, Ubud and increasingly Uluwatu have established foreign populations, so you aren't building a social life from nothing.
 
 **Time zones.** Convenient for Asia and Australia, workable for Europe with early starts, hard for the US.
 
@@ -25,13 +25,13 @@ Bali receives around seven million foreign arrivals a year and keeps a small fra
 
 **Traffic.** The most common complaint from residents, and it has worsened faster than the roads have improved. A 12km trip in Canggu can take an hour. This affects daily life more than anything else on this page.
 
-**Healthcare.** Adequate for routine care in Denpasar, and serious cases are commonly flown to Singapore. Comprehensive international insurance is not optional.
+**Healthcare.** Adequate for routine care in Denpasar, and serious cases are commonly flown to Singapore. Comprehensive international insurance isn't optional.
 
-**Bureaucracy is continuous, not one-off.** Visa renewals, permits, tax filings. The paperwork does not end after you arrive. [it becomes a recurring feature of life](/visas/indonesia-visa-index-2026/).
+**Bureaucracy is continuous, not one-off.** Visa renewals, permits, tax filings. The paperwork doesn't end after you arrive. [it becomes a recurring feature of life](/visas/indonesia-visa-index-2026/).
 
-**Rainy season.** Roughly November to March. Humidity, flooding in low areas, and a genuine slowdown in social life. Six months of the year is not the postcard.
+**Rainy season.** Roughly November to March. Humidity, flooding in low areas, and a genuine slowdown in social life. Six months of the year isn't the postcard.
 
-**Everything is temporary.** You cannot own land, your permit is renewable rather than permanent, and [every land right except freehold expires](/ownership/land-rights-expiry-bali/). That impermanence bothers some people considerably more than they expect.
+**Everything is temporary.** You can't own land, your permit is renewable rather than permanent, and [every land right except freehold expires](/ownership/land-rights-expiry-bali/). That impermanence bothers some people considerably more than they expect.
 
 ## Who it suits
 
@@ -43,14 +43,14 @@ Bali receives around seven million foreign arrivals a year and keeps a small fra
 
 - Anyone needing regular specialist healthcare
 - People who dislike administrative friction
-- Anyone assuming property here creates security. [buying does not confer residency](/visas/kitap-itap-indonesia/), and the two systems are unrelated
-- Anyone treating it as a permanent escape rather than a place with its own frictions
+- Anyone assuming property here creates security. [buying doesn't confer residency](/visas/kitap-itap-indonesia/), and the two systems are unrelated
+- Anyone treating it as a permanent escape, not a place with its own frictions
 
 > The people who last here are usually the ones who arrived with realistic expectations, not the ones who arrived most enthusiastic.
 
 ## Before you commit
 
-Spend a rainy season here before deciding. A February visit tells you more than five dry-season trips, and it is the single cheapest piece of due diligence available.
+Spend a rainy season here before deciding. A February visit tells you more than five dry-season trips, and it's the single cheapest piece of due diligence available.
 
 ## What daily life is actually like
 
@@ -73,7 +73,7 @@ The rhythm is early. People surf or train at six, work through the morning, and 
 
 **Traffic.** The main corridors are congested and getting worse. It reshapes how you plan a day.
 
-**Impermanence.** You are here on a renewable permit, holding property you cannot own outright, in a regulatory environment that changes quickly. That sits differently on different people.
+**Impermanence.** You are here on a renewable permit, holding property you can't own outright, in a regulatory environment that changes quickly. That sits differently on different people.
 
 **Transience.** The friend group turns over constantly. Areas with the liveliest social scenes have the highest churn.
 
@@ -81,15 +81,15 @@ The rhythm is early. People surf or train at six, work through the morning, and 
 
 ## Who thrives here
 
-People with stable foreign income, a project or business that engages them, a realistic healthcare plan, and enough patience for a system that will not be hurried.
+People with stable foreign income, a project or business that engages them, a realistic healthcare plan, and enough patience for a system that won't be hurried.
 
 ## Who does not
 
-People who need certainty about the future, who require sophisticated medical care, who expect institutions to work like they do at home, or who arrived to escape rather than to build something.
+People who need certainty about the future, who require sophisticated medical care, who expect institutions to work like they do at home, or who arrived to escape, not to build something.
 
 ## The test worth applying
 
-Spend three months here in wet season, living rather than holidaying. If the answer is still yes in February, it is probably yes.
+Spend three months here in wet season, living instead of holidaying. If the answer is still yes in February, it's probably yes.
 
 ## Common questions
 

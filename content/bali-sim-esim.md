@@ -10,19 +10,19 @@ applies: Anyone who needs data on arrival
 verified: 2026-09-25
 ---
 
-Mobile data here is cheap, fast in the populated areas and essential, because almost everything a visitor does — ride apps, maps, restaurant bookings, the tourist levy QR code — runs through a phone.
+Mobile data here is cheap, fast in the populated areas and essential, because almost everything a visitor does (ride apps, maps, restaurant bookings, the tourist levy QR code) runs through a phone.
 
 ## The three options
 
 **eSIM, bought before you fly.** Activates the moment you land, no queue, no passport registration, no shop. Costs more per gigabyte than a local SIM but the difference on a two-week trip is a few dollars. This is what I would do for any trip under a month.
 
-**Local physical SIM.** Cheapest per gigabyte and gives you an Indonesian number, which matters if you want Grab, Gojek and local e-wallets to work smoothly. Registration requires your passport, which is why you buy it at an official counter or an operator store rather than a stall.
+**Local physical SIM.** Cheapest per gigabyte and gives you an Indonesian number, which matters if you want Grab, Gojek and local e-wallets to work smoothly. Registration requires your passport, which is why you buy it at an official counter or an operator store, not a stall.
 
 **Cafe wifi only.** Workable in Canggu and Ubud where cafes are built around remote workers. Miserable everywhere else, and useless the first time you need a map on a dark road.
 
 ## Networks
 
-**Telkomsel** has the widest coverage, including the north, the east and the islands, and is the one to pick if you are leaving the south. **Indosat Ooredoo** and **XL Axiata** are cheaper and perfectly good in the tourist areas.
+**Telkomsel** has the widest coverage, including the north, the east and the islands, and is the one to pick if you're leaving the south. **Indosat Ooredoo** and **XL Axiata** are cheaper and perfectly good in the tourist areas.
 
 Coverage in Canggu, Seminyak, Ubud, Sanur and the Bukit is solid. It thins in the highlands, in parts of the east and on Nusa Penida's interior roads, and it disappears in the usual places: deep valleys, the crater rim in bad weather, and the far corners of the north.
 
@@ -36,9 +36,9 @@ Indonesian SIMs are registered to a passport. Buy from an operator store or an o
 
 ## Wifi, honestly
 
-Villa and hotel wifi ranges from excellent to theatrical. Fibre has reached most of the south and is genuinely fast; older villas and anything rural may still run on a mobile router. If you need to work, check the listing for a stated speed and ask for a screenshot of a speed test rather than trusting the word "fast wifi".
+Villa and hotel wifi ranges from excellent to theatrical. Fibre has reached most of the south and is really fast; older villas and anything rural may still run on a mobile router. If you need to work, check the listing for a stated speed and ask for a screenshot of a speed test instead of trusting the word "fast wifi".
 
-Power cuts happen, usually short. A phone with data is the backup for a villa with wifi, which is another reason to have a local package rather than a single roaming line.
+Power cuts happen, usually short. A phone with data is the backup for a villa with wifi, which is another reason to have a local package, not a single roaming line.
 
 ## What to do before you fly
 
@@ -59,12 +59,12 @@ Power cuts happen, usually short. A phone with data is the backup for a villa wi
 
 ## Roaming, and why it usually is not the answer
 
-Roaming packages from home networks are convenient and cost several times a local package for a fraction of the data. The exception is a very short trip where you value the simplicity more than the money. Check whether your plan includes Indonesia at all, because many bundles that cover Europe and North America do not.
+Roaming packages from home networks are convenient and cost several times a local package for a fraction of the data. The exception is a very short trip where you value the simplicity more than the money. Check whether your plan includes Indonesia at all, because many bundles that cover Europe and North America don't.
 
 ## Common questions
 
 ### Is eSIM available in Bali?
-Yes, all the main operators support it and travel eSIM providers cover Indonesia. It is the fastest way to be connected on landing.
+Yes, all the main operators support it and travel eSIM providers cover Indonesia. It's the fastest way to be connected on landing.
 
 ### How much is a tourist SIM card in Bali?
 Roughly 100,000 to 250,000 rupiah for a package with 15 to 50 GB valid for a month, cheaper in town than at the airport.
@@ -76,4 +76,4 @@ Telkomsel, particularly outside the southern tourist areas and on the smaller is
 Yes. Indonesian SIM cards are registered to a passport, which is why you should buy from an official counter or operator store.
 
 ### Is wifi good in Bali?
-In the south, often very good. It is unreliable in rural areas and the highlands, and worth verifying before booking if you plan to work.
+In the south, often very good. It's unreliable in rural areas and the highlands, and worth verifying before booking if you plan to work.

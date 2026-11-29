@@ -10,13 +10,13 @@ applies: Anyone viewing property here
 verified: 2026-09-21
 ---
 
-There is no licensing regime for real estate agents in Indonesia. No professional standards body, no mandatory disclosure, no indemnity regime. Whatever you find out, you find out by asking and then verifying.
+There's no licensing regime for real estate agents in Indonesia. No professional standards body, no mandatory disclosure, no indemnity regime. Whatever you find out, you find out by asking and then verifying.
 
-Agents here are not generally dishonest. They answer what you ask, and they are paid on the sale, which means the questions you do not ask do not get answered.
+Agents here aren't generally dishonest. They answer what you ask, and they're paid on the sale, which means the questions you don't ask don't get answered.
 
 ## About the title
 
-**What exactly is being sold — leasehold, Hak Pakai, or shares in a company holding HGB?** If the answer is "freehold", stop.
+**What exactly is being sold: leasehold, Hak Pakai, or shares in a company holding HGB?** If the answer is "freehold", stop.
 
 **Whose name is on the certificate, and can I see the original?** Not a photocopy or a photograph.
 
@@ -26,7 +26,7 @@ Agents here are not generally dishonest. They answer what you ask, and they are 
 
 **How many years remain?** Exactly, from the deed, not approximately.
 
-**Is the extension jaminan or prioritas?** Ask it in those words. An agent who does not know the difference is telling you something useful.
+**Is the extension jaminan or prioritas?** Ask it in those words. An agent who doesn't know the difference is telling you something useful.
 
 **Is the extension price fixed now or determined later?**
 
@@ -36,7 +36,7 @@ Agents here are not generally dishonest. They answer what you ask, and they are 
 
 **What zone is the parcel in, and does it permit commercial accommodation?** The spatial plan, for that parcel, not the area.
 
-**What are the KDB and KLB, and what is the buildable area after setbacks?**
+**What are the KDB and KLB, and what's the buildable area after setbacks?**
 
 **Is there a PBG, and does it match the building that exists?**
 
@@ -50,7 +50,7 @@ Agents here are not generally dishonest. They answer what you ask, and they are 
 
 ## About the money
 
-**What is the price, and what does it include?** Furniture, staff, forward bookings.
+**What's the price, and what does it include?** Furniture, staff, forward bookings.
 
 **What are the transaction costs and who pays each?**
 
@@ -64,7 +64,7 @@ Agents here are not generally dishonest. They answer what you ask, and they are 
 
 **What did it actually gross and net, month by month, for the last two years?** Not a projection, and not an annual figure.
 
-**Can I see the tax filings and bank statements that support that?** If they do not exist, the reported revenue is unverified.
+**Can I see the tax filings and bank statements that support that?** If they don't exist, the reported revenue is unverified.
 
 **What licence does it hold to operate, and can I see it?**
 
@@ -96,21 +96,21 @@ That last one matters more than any other question on this page. If the answer i
 
 Every answer above is a starting point, not a conclusion. Your own notary checks the certificate at the land office, the zoning against the spatial plan, the permits against the building, and the deed clause by clause.
 
-An agent's answer is information. A notary's written report is evidence. Do not confuse the two.
+An agent's answer is information. A notary's written report is evidence. Don't confuse the two.
 
 ## Common questions
 
 ### Are real estate agents licensed in Bali?
-No. There is no licensing regime for real estate agents in Indonesia, no mandatory disclosure and no professional indemnity regime.
+No. There's no licensing regime for real estate agents in Indonesia, no mandatory disclosure and no professional indemnity regime.
 
 ### Who does a Bali property agent work for?
 Almost always the seller, who pays the commission. Ask directly, and assume nobody in the transaction is acting solely for you unless you engaged them.
 
 ### What is the most important question to ask an agent?
-Which notary is involved and who engaged them. If it is the seller's or the agent's, engage your own, because it is the only independent check available.
+Which notary is involved and who engaged them. If it's the seller's or the agent's, engage your own, because it's the only independent check available.
 
 ### How do I check what a villa actually earns?
-Ask for month-by-month gross and net for two years, supported by tax filings and bank statements. Annual figures and projections are not evidence.
+Ask for month-by-month gross and net for two years, supported by tax filings and bank statements. Annual figures and projections aren't evidence.
 
 ### What is the biggest warning sign when viewing property in Bali?
 Pressure to move faster than one to three weeks of due diligence. Urgency is the tool used to prevent verification.

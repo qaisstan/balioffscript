@@ -10,13 +10,13 @@ applies: Owners considering event hire
 verified: 2026-09-21
 ---
 
-A wedding at a Bali villa can generate more revenue in two days than a fortnight of ordinary bookings. It also introduces a set of issues that nightly letting does not, and the ones that matter most are not commercial.
+A wedding at a Bali villa can generate more revenue in two days than a fortnight of ordinary bookings. It also introduces a set of issues that nightly letting doesn't, and the ones that matter most aren't commercial.
 
 ## The commercial case
 
 **Rates are high.** Event hire is priced well above nightly accommodation, and a wedding typically books the villa for several days around the event.
 
-**Bali is a genuine wedding destination**, particularly for Australian and Asian regional couples, with an established supplier ecosystem — planners, caterers, florists, photographers, celebrants.
+**Bali is a genuine wedding destination**, particularly for Australian and Asian regional couples, with an established supplier ecosystem: planners, caterers, florists, photographers, celebrants.
 
 **It fills shoulder season**, because weddings are planned around availability and price rather than around school holidays, and they book far ahead.
 
@@ -24,17 +24,17 @@ A wedding at a Bali villa can generate more revenue in two days than a fortnight
 
 ## The licensing question
 
-This is where it gets complicated and where most operators are not where they think they are.
+This is where it gets complicated and where most operators aren't where they think they are.
 
-**Accommodation and events are different activities.** A villa licensed for accommodation — where that licensing exists at all — is not automatically permitted to operate as an event venue.
+**Accommodation and events are different activities.** A villa licensed for accommodation, where that licensing exists at all, isn't automatically permitted to operate as an event venue.
 
-Commercial event hosting may engage **separate licensing**, and the **KBLI classification** of the operating entity determines what it may lawfully do. A company classified for accommodation is not classified for event management.
+Commercial event hosting may engage **separate licensing**, and the **KBLI classification** of the operating entity determines what it may lawfully do. A company classified for accommodation isn't classified for event management.
 
 **Bali closed new foreign-owned villa and homestay registration to PMA companies on 22 July 2026**, which affects the underlying accommodation position for foreign investors before you even reach the event question.
 
 **Serving alcohol** at an event is a licensed activity in its own right, tiered by beverage category and tied to specific premises.
 
-Confirm the position for your property and your entity specifically, with a local adviser, before marketing the villa for events. "Other villas do it" is not a licence.
+Confirm the position for your property and your entity specifically, with a local adviser, before marketing the villa for events. "Other villas do it" isn't a licence.
 
 ## The neighbours, which matter more
 
@@ -46,11 +46,11 @@ This is the part that decides whether events work at your property long term.
 
 **Ceremonies.** Local temple ceremonies happen frequently and a wedding scheduled during one is a serious misjudgement.
 
-**Traffic and parking.** Eighty guests arriving in a narrow lane is disruptive in a way eight guests are not.
+**Traffic and parking.** Eighty guests arriving in a narrow lane is disruptive in a way eight guests aren't.
 
-The practical answer: **talk to the banjar before you start**, explain what you intend, agree what is acceptable — a cut-off time, a limit on numbers, a contribution to the community — and stick to it.
+The practical answer: **talk to the banjar before you start**, explain what you intend, agree what is acceptable (a cut-off time, a limit on numbers, a contribution to the community) and stick to it.
 
-A villa hosting events with the community's agreement operates indefinitely. One doing it against local objection does not, and no permit protects you from that.
+A villa hosting events with the community's agreement operates indefinitely. One doing it against local objection doesn't, and no permit protects you from that.
 
 ## The operational reality
 
@@ -60,23 +60,23 @@ A villa hosting events with the community's agreement operates indefinitely. One
 
 **Insurance.** Public liability with a limit appropriate to the number of people attending, and confirmation your policy covers event use. A policy written for accommodation may exclude it.
 
-**Damage deposits**, at a level proportionate to an event rather than a stay.
+**Damage deposits**, at a level proportionate to an event, not a stay.
 
-**Supplier coordination**, which a good planner handles and an owner should not be doing.
+**Supplier coordination**, which a good planner handles and an owner shouldn't be doing.
 
-**Restoration time.** The villa is not available the day after.
+**Restoration time.** The villa isn't available the day after.
 
 ## Where it works and where it does not
 
-**Works:** properties with space, a view, a large outdoor area, and — crucially — distance from neighbours. Clifftop Bukit, larger inland plots, estates. Villas built or repositioned for it.
+**Works:** properties with space, a view, a large outdoor area, and, crucially, distance from neighbours. Clifftop Bukit, larger inland plots, estates. Villas built or repositioned for it.
 
-**Does not work:** dense residential streets in Canggu or Seminyak, small plots, anywhere the noise reaches a neighbour's bedroom. The revenue does not compensate for a permanently difficult relationship with the people around you.
+**Doesn't work:** dense residential streets in Canggu or Seminyak, small plots, anywhere the noise reaches a neighbour's bedroom. The revenue doesn't compensate for a permanently difficult relationship with the people around you.
 
 ## The honest recommendation
 
-If your villa has the space, the setting and the distance from neighbours, events are a genuinely strong revenue line and worth pursuing properly — with the licensing confirmed, the insurance right, the banjar on side and a planner handling delivery.
+If your villa has the space, the setting and the distance from neighbours, events are a really strong revenue line and worth pursuing properly, with the licensing confirmed, the insurance right, the banjar on side and a planner handling delivery.
 
-If it does not, the money is not worth what it costs you locally. A villa that is unwelcome in its own street is a villa with a problem that appears every time you need cooperation on anything.
+If it doesn't, the money isn't worth what it costs you locally. A villa that is unwelcome in its own street is a villa with a problem that appears every time you need cooperation on anything.
 
 ## Common questions
 

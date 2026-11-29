@@ -14,13 +14,13 @@ Bali is an easy sell to teenagers and an easy place to get it wrong. The formula
 
 ## Where to stay
 
-**Canggu.** The best base by a distance. Surf, skate parks, cafes, gyms, night markets, and other teenagers everywhere. Fast wifi and a social atmosphere that does not require parents.
+**Canggu.** The best base by a distance. Surf, skate parks, cafes, gyms, night markets, and other teenagers everywhere. Fast wifi and a social atmosphere that doesn't require parents.
 
 **Seminyak.** Similar energy, more shopping and restaurants, a little older.
 
-**Uluwatu.** Excellent if they surf seriously. Spread out and isolating if they do not.
+**Uluwatu.** Excellent if they surf seriously. Spread out and isolating if they don't.
 
-**Ubud.** Good for a few days of activity — rafting, cycling, monkeys, waterfalls — and quiet at night.
+**Ubud.** Good for a few days of activity (rafting, cycling, monkeys, waterfalls) and quiet at night.
 
 **Nusa Lembongan.** Small, safe enough to let them roam, snorkelling and surf on a manageable scale.
 
@@ -30,7 +30,7 @@ Bali is an easy sell to teenagers and an easy place to get it wrong. The formula
 
 **Surf lessons.** The single best thing in Bali for this age group. Kuta, Canggu and Seminyak for beginners, with schools running daily.
 
-**White-water rafting** on the Ayung or Telaga Waja, half a day, safe and genuinely fun.
+**White-water rafting** on the Ayung or Telaga Waja, half a day, safe and really fun.
 
 **Waterfall days**, with jumps and slides at Aling-Aling under guides.
 
@@ -50,9 +50,9 @@ Being allowed to ride a bicycle to a warung by themselves in Sanur. Sitting on t
 
 ## The friction points
 
-**Scooters.** They will want one. The legal position requires a licence they almost certainly do not have, the insurance position is worse, and the roads are the biggest risk in Bali. This is a straightforward no, and pillion on a Gojek bike is the compromise.
+**Scooters.** They will want one. The legal position requires a licence they almost certainly don't have, the insurance position is worse, and the roads are the biggest risk in Bali. This is a straightforward no, and pillion on a Gojek bike is the compromise.
 
-**Alcohol.** The legal drinking age in Indonesia is 21 and it is enforced inconsistently at the tourist end. The methanol risk in counterfeit spirits is real and disproportionately affects young travellers at cheap venues. Have the conversation before the trip.
+**Alcohol.** The legal drinking age in Indonesia is 21 and it's enforced inconsistently at the tourist end. The methanol risk in counterfeit spirits is real and disproportionately affects young travellers at cheap venues. Have the conversation before the trip.
 
 **Sun and heat.** Teenagers burn on day one and then feel awful for three days.
 
@@ -74,7 +74,7 @@ Alternatively swap Ubud for three nights on Nusa Lembongan, where snorkelling, c
 
 Give them their own cash in rupiah and let them pay for things. Prices are low enough that a teenager can buy lunch, hire a board and get a Gojek across town on a small daily budget, which is a large part of what makes a trip here memorable at that age.
 
-Install Gojek or Grab on their phone with a topped-up wallet. It is safer than any alternative for getting home, and it costs a dollar or two.
+Install Gojek or Grab on their phone with a topped-up wallet. It's safer than any alternative for getting home, and it costs a dollar or two.
 
 ## Health notes for this age group
 
@@ -86,7 +86,7 @@ Sunburn on day one, dehydration on day two, and a scooter injury on day three is
 Very, particularly for surfing, diving and adventure activities, with Canggu as the best base for a social atmosphere.
 
 ### Can teenagers ride scooters in Bali?
-They need a valid licence for the machine, which most do not have, and insurance will not cover an unlicensed rider. It is not worth the risk.
+They need a valid licence for the machine, which most don't have, and insurance won't cover an unlicensed rider. It isn't worth the risk.
 
 ### What is the drinking age in Bali?
 21 in Indonesia. Enforcement varies, and counterfeit spirits at cheap venues are a genuine danger.

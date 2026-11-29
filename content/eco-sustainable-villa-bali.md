@@ -10,7 +10,7 @@ applies: Anyone building or repositioning a villa
 verified: 2026-09-21
 ---
 
-Sustainability in Bali villas ranges from genuinely useful engineering to bamboo-and-bare-concrete signalling. The useful version is mostly indistinguishable from good design for the climate, and it cuts your operating costs.
+Sustainability in Bali villas ranges from really useful engineering to bamboo-and-bare-concrete signalling. The useful version is mostly indistinguishable from good design for the climate, and it cuts your operating costs.
 
 ## Start with design, not equipment
 
@@ -36,13 +36,13 @@ Bali's water is under genuine strain from tourism, agriculture and development.
 
 **Rainwater harvesting** is straightforward here given the rainfall, and it reduces both cost and draw.
 
-**Greywater separation** — sink, shower and laundry water routed to irrigation rather than the septic system — reduces load, reduces cost and keeps the garden alive.
+**Greywater separation** (sink, shower and laundry water routed to irrigation, not the septic system) reduces load, reduces cost and keeps the garden alive.
 
 **A pool cover** cuts evaporation meaningfully in this climate and reduces chemical use. Underused in Bali.
 
 **Efficient fittings**, which cost little.
 
-**Proper wastewater treatment** rather than the cheapest compliant tank. Most of Bali has no mains sewer, effluent goes into the ground, and the Bukit's limestone lets inadequately treated water reach groundwater quickly.
+**Proper wastewater treatment**, not the cheapest compliant tank. Most of Bali has no mains sewer, effluent goes into the ground, and the Bukit's limestone lets inadequately treated water reach groundwater quickly.
 
 ## Energy
 
@@ -50,9 +50,9 @@ Bali's water is under genuine strain from tourism, agriculture and development.
 
 **Ceiling fans** everywhere, allowing a higher thermostat setting for the same comfort at almost no cost.
 
-**Solar**, sized to your **daytime load** rather than your roof. A villa's aircon, pool pump and water pump all run during daylight, which is the best possible match. Payback of five to eight years is realistic on a well-sized grid-connected system.
+**Solar**, sized to your **daytime load**, not your roof. A villa's aircon, pool pump and water pump all run during daylight, which is the best possible match. Payback of five to eight years is realistic on a well-sized grid-connected system.
 
-The caveat: **export arrangements have been constrained**, so a system generating surplus you cannot export or store is wasted generation. Size to what you use.
+The caveat: **export arrangements have been constrained**, so a system generating surplus you can't export or store is wasted generation. Size to what you use.
 
 **Solar or heat pump water heating**, replacing electric elements.
 
@@ -60,15 +60,15 @@ The caveat: **export arrangements have been constrained**, so a system generatin
 
 ## Materials
 
-**Local timber, stone, terrazzo, bamboo and natural fibre** — which are cheap here, suited to the climate, and have a fraction of the embodied transport of imported alternatives.
+**Local timber, stone, terrazzo, bamboo and natural fibre**: which are cheap here, suited to the climate, and have a fraction of the embodied transport of imported alternatives.
 
-**Bamboo** where it is appropriate, treated properly with boron, in open structures rather than throughout. A hybrid — masonry for enclosed air-conditioned rooms, bamboo for open pavilions — is what most successful examples do.
+**Bamboo** where it's appropriate, treated properly with boron, in open structures rather than throughout. A hybrid (masonry for enclosed air-conditioned rooms, bamboo for open pavilions) is what most successful examples do.
 
 **Avoid composites** that fail in humidity and become waste in two years. Cheap furniture replaced three times is worse environmentally and financially than good furniture bought once.
 
 ## Waste
 
-Bali's waste infrastructure has not kept pace with consumption, and the wet season carries the consequences onto the beaches — which guests photograph and mention.
+Bali's waste infrastructure hasn't kept pace with consumption, and the wet season carries the consequences onto the beaches, which guests photograph and mention.
 
 **Separation and reliable collection** at the property. **Composting**, which is easy here. **Reducing single-use plastic** for guests, with filtered drinking water provided rather than bottles.
 
@@ -88,18 +88,18 @@ This is visible to guests and increasingly asked about by the segment that fills
 
 The measures worth doing are the ones that reduce your operating costs: insulation, overhangs, ventilation, inverter aircon, correctly sized solar, water efficiency and proper wastewater treatment.
 
-They cost little at build stage, they are expensive to retrofit, and they pay back continuously. That they are also better for a place under genuine environmental pressure is the point, and it happens to align with the arithmetic.
+They cost little at build stage, they're expensive to retrofit, and they pay back continuously. That they're also better for a place under genuine environmental pressure is the point, and it happens to align with the arithmetic.
 
 ## Common questions
 
 ### How do you build a sustainable villa in Bali?
-Start with design for the climate — cross-ventilation, deep overhangs, orientation and roof insulation — then inverter aircon, correctly sized solar, water efficiency and proper wastewater treatment.
+Start with design for the climate (cross-ventilation, deep overhangs, orientation and roof insulation) then inverter aircon, correctly sized solar, water efficiency and proper wastewater treatment.
 
 ### Is solar worth it on a Bali villa?
-For a villa with genuine daytime load from aircon, a pool pump and water pumping, payback in five to eight years is realistic on a well-sized grid-connected system sized to your load rather than your roof.
+For a villa with genuine daytime load from aircon, a pool pump and water pumping, payback in five to eight years is realistic on a well-sized grid-connected system sized to your load, not your roof.
 
 ### What is the biggest environmental cost of a Bali villa?
-Cooling, which is why design that reduces the need for it — insulation, overhangs, shading and ventilation — matters more than any equipment you can buy.
+Cooling, which is why design that reduces the need for it (insulation, overhangs, shading and ventilation) matters more than any equipment you can buy.
 
 ### Do I need a permit for a well in Bali?
 Yes. Groundwater extraction is regulated and requires a permit, with enforcement increasing as depletion has become a recognised issue.

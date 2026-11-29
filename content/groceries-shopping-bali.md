@@ -14,7 +14,7 @@ The single largest variable in what living in Bali costs is how much of your sho
 
 ## The tiers
 
-**Traditional markets (pasar).** Fruit, vegetables, eggs, spices, fish and meat, at the lowest prices available. Early morning is when the produce is best. Prices are negotiable and foreigners are quoted higher until they are known — which is one more practical argument for learning some Bahasa Indonesia.
+**Traditional markets (pasar).** Fruit, vegetables, eggs, spices, fish and meat, at the lowest prices available. Early morning is when the produce is best. Prices are negotiable and foreigners are quoted higher until they're known, which is one more practical argument for learning some Bahasa Indonesia.
 
 **Local supermarkets and minimarkets.** Everyday Indonesian products at ordinary prices, on every corner.
 
@@ -26,9 +26,9 @@ The single largest variable in what living in Bali costs is how much of your sho
 
 ## The price gap
 
-**Local produce is genuinely cheap.** Tropical fruit, vegetables, rice, eggs, chicken, local fish and tofu cost a fraction of European or Australian prices.
+**Local produce is really cheap.** Tropical fruit, vegetables, rice, eggs, chicken, local fish and tofu cost a fraction of European or Australian prices.
 
-**Imported goods carry duty, freight and a premium.** Cheese, butter, beef, wine, spirits, breakfast cereals, chocolate and most branded Western products cost meaningfully more than at home — in some cases several times more.
+**Imported goods carry duty, freight and a premium.** Cheese, butter, beef, wine, spirits, breakfast cereals, chocolate and most branded Western products cost meaningfully more than at home, in some cases several times more.
 
 **Alcohol is expensive.** Indonesia applies substantial duties on imported alcohol, and wine and spirits in particular are considerably more expensive than in Australia or Europe. Local beer and arak are cheap.
 
@@ -40,29 +40,29 @@ That gap is where a Bali food budget is decided. Two people eating largely local
 
 **Mid-range restaurants** in the tourist areas are inexpensive by Western standards.
 
-**The top end** in Seminyak, Canggu and Ubud is priced internationally and is not cheap.
+**The top end** in Seminyak, Canggu and Ubud is priced internationally and isn't cheap.
 
 For many residents the practical pattern is warungs and local markets on ordinary days, with the expat supermarket and a good restaurant as occasional rather than default.
 
 ## What is hard to find
 
-Specific dietary products, certain medications, particular brands, and anything niche. Availability has improved enormously but it is not comprehensive.
+Specific dietary products, certain medications, particular brands, and anything niche. Availability has improved enormously but it isn't comprehensive.
 
-Bringing a small supply of anything genuinely important is sensible, within the rules — and **check the position on any prescribed medication before moving**, because some are unavailable or controlled differently and importing controlled substances without correct documentation is a serious matter.
+Bringing a small supply of anything really important is sensible, within the rules, and **check the position on any prescribed medication before moving**, because some are unavailable or controlled differently and importing controlled substances without correct documentation is a serious matter.
 
 ## For a villa owner
 
 Two practical points.
 
-**A kitchen a group can actually cook in** is a genuine differentiator for family and group bookings, because families cook. It is worth specifying properly.
+**A kitchen a group can actually cook in** is a genuine differentiator for family and group bookings, because families cook. It's worth specifying properly.
 
-**A welcome basket and a stocked start** — coffee, water, basics — is a small cost that appears in reviews disproportionately often.
+**A welcome basket and a stocked start** (coffee, water, basics) is a small cost that appears in reviews disproportionately often.
 
-**Provide filtered drinking water** rather than bottles. It costs less over time, it is what the segment that fills your quiet months asks about, and Bali's waste infrastructure has not kept pace with consumption.
+**Provide filtered drinking water** rather than bottles. It costs less over time, it's what the segment that fills your quiet months asks about, and Bali's waste infrastructure hasn't kept pace with consumption.
 
 ## Other shopping
 
-**Furniture** is a genuine advantage here — solid timber made to order at a fraction of imported prices, from workshops across Kerobokan, Denpasar and the Gianyar corridor.
+**Furniture** is a genuine advantage here: solid timber made to order at a fraction of imported prices, from workshops across Kerobokan, Denpasar and the Gianyar corridor.
 
 **Homeware and textiles**, locally made and inexpensive.
 
@@ -87,4 +87,4 @@ Substantial duties apply on imported alcohol, making wine and spirits considerab
 It depends almost entirely on how much is imported. Eating locally costs very little; replicating a Western supermarket basket costs close to home prices.
 
 ### Should a villa provide drinking water for guests?
-Filtered drinking water rather than bottles costs less over time, is what the long-stay segment asks about, and Bali's waste infrastructure has not kept pace with consumption.
+Filtered drinking water rather than bottles costs less over time, is what the long-stay segment asks about, and Bali's waste infrastructure hasn't kept pace with consumption.

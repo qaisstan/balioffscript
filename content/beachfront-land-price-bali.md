@@ -10,33 +10,33 @@ applies: Anyone considering a coastal purchase
 verified: 2026-09-21
 ---
 
-Beachfront is the most misunderstood category in the Bali market, because the thing being sold and the thing buyers think they are buying are not the same.
+Beachfront is the most misunderstood category in the Bali market, because the thing being sold and the thing buyers think they are buying aren't the same.
 
 ## You cannot own the beach
 
 The foreshore in Indonesia is state land. Nobody holds private title to the beach itself, and nobody can sell it to you.
 
-What exists is land adjacent to the beach, subject to a coastal setback — the *sempadan pantai* — within which building is restricted or prohibited. The setback is measured from the high water line and its width varies by regency and by the specific spatial plan, commonly in the range of tens of metres.
+What exists is land adjacent to the beach, subject to a coastal setback, the *sempadan pantai*, within which building is restricted or prohibited. The setback is measured from the high water line and its width varies by regency and by the specific spatial plan, commonly in the range of tens of metres.
 
-So a beachfront parcel includes a strip you own and cannot build on. On a shallow plot that strip can be most of the land. The advertised area and the buildable area are very different numbers, and the price is usually quoted against the first.
+So a beachfront parcel includes a strip you own and can't build on. On a shallow plot that strip can be most of the land. The advertised area and the buildable area are very different numbers, and the price is usually quoted against the first.
 
 ## What it costs
 
 Genuine beachfront land in Bali, September 2026, broadly:
 
-**Seminyak, Petitenget, Batu Belig** — the deepest established market. Very little changes hands. When it does, prices are set privately and are the highest on the island outside of specific Bukit clifftop positions.
+**Seminyak, Petitenget, Batu Belig**: the deepest established market. Very little changes hands. When it does, prices are set privately and are the highest on the island outside of specific Bukit clifftop positions.
 
-**Berawa, Batu Bolong, Echo Beach** — the Canggu coastal strip. Extremely tight supply, and much of what is described as beachfront is second or third row.
+**Berawa, Batu Bolong, Echo Beach**: the Canggu coastal strip. Extremely tight supply, and much of what is described as beachfront is second or third row.
 
-**Pererenan, Seseh, Cemagi, Kedungu** — the growth corridor. Coastal land here is where most current beachfront transactions actually happen, at a substantial discount to Canggu proper.
+**Pererenan, Seseh, Cemagi, Kedungu**: the growth corridor. Coastal land here is where most current beachfront transactions actually happen, at a substantial discount to Canggu proper.
 
-**Tabanan and the west coast** — materially cheaper, black sand, thinner rental demand, and the corridor most likely to reprice upward over the next decade.
+**Tabanan and the west coast**: materially cheaper, black sand, thinner rental demand, and the corridor most likely to reprice upward over the next decade.
 
-**Bukit clifftop** — not beachfront in the technical sense but priced above it, because a protected ocean view from a cliff is the scarcest position in Bali and is not subject to the same setback problem.
+**Bukit clifftop**: not beachfront in the technical sense but priced above it, because a protected ocean view from a cliff is the scarcest position in Bali and isn't subject to the same setback problem.
 
-**North and east Bali** — Lovina, Amed, Candidasa. Coastal land at a fraction of southern prices, with a rental market small enough to treat as a lifestyle purchase.
+**North and east Bali**: Lovina, Amed, Candidasa. Coastal land at a fraction of southern prices, with a rental market small enough to treat as a lifestyle purchase.
 
-I do not publish per-are figures for these because coastal pricing moves fast and is heavily parcel-specific. Get a current comparable from a notary against the actual certificate.
+I don't publish per-are figures for these because coastal pricing moves fast and is heavily parcel-specific. Get a current comparable from a notary against the actual certificate.
 
 ## What to check on a coastal parcel
 
@@ -46,24 +46,24 @@ I do not publish per-are figures for these because coastal pricing moves fast an
 
 **Access.** Coastal parcels frequently have awkward access, and a right of way over someone else's land that exists in practice but not in the certificate is a serious problem.
 
-**What is between you and the water.** A beachfront description sometimes means a beachfront view over land somebody else owns. Confirm the parcel boundary reaches the setback zone.
+**What's between you and the water.** A beachfront description sometimes means a beachfront view over land somebody else owns. Confirm the parcel boundary reaches the setback zone.
 
-**Zoning.** Coastal zoning is more restrictive than inland, and tourism classification is not automatic. A parcel you cannot commercially operate is a very different asset.
+**Zoning.** Coastal zoning is more restrictive than inland, and tourism classification isn't automatic. A parcel you can't commercially operate is a very different asset.
 
 ## Whether it is worth it
 
-Beachfront commands a large premium and the supply genuinely cannot expand. That is the strongest scarcity argument available in Bali property.
+Beachfront commands a large premium and the supply really can't expand. That's the strongest scarcity argument available in Bali property.
 
 Against that: the setback removes part of what you buy, the maintenance load in a salt environment is significantly higher, insurance is more expensive and harder to place, erosion is a real risk on parts of the coast, and the buyer pool at the resulting price is small.
 
 My view is that Bukit clifftop positions with a protected view are the better version of the same trade. You get the scarcity and the rate premium without the setback problem or the salt.
 
-If it must be sand, the west coast corridor from Seseh through Kedungu to Tabanan is where the arithmetic still works. Canggu and Seminyak beachfront are priced for buyers who are not optimising for return.
+If it must be sand, the west coast corridor from Seseh through Kedungu to Tabanan is where the arithmetic still works. Canggu and Seminyak beachfront are priced for buyers who aren't optimising for return.
 
 ## Common questions
 
 ### Can foreigners buy beachfront property in Bali?
-Under the same routes as any other property — leasehold, Hak Pakai with residency, or HGB through a PT PMA. The beach itself is state land and cannot be owned by anyone.
+Under the same routes as any other property: leasehold, Hak Pakai with residency, or HGB through a PT PMA. The beach itself is state land and can't be owned by anyone.
 
 ### What is the coastal setback in Bali?
 The sempadan pantai, measured from the high water line, within which building is restricted. The width varies by regency and spatial plan, so it must be checked for the specific parcel.

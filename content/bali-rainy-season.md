@@ -14,17 +14,17 @@ Rainy season runs roughly **November to March**. Almost every article about Bali
 
 ## What it is actually like
 
-It is not constant rain. That is the main misconception.
+It isn't constant rain. That's the main misconception.
 
-The pattern is typically heavy rain for a couple of hours, often in the afternoon, then it stops. Plenty of days are fine. Some weeks are genuinely wet.
+The pattern is typically heavy rain for a couple of hours, often in the afternoon, then it stops. Plenty of days are fine. Some weeks are really wet.
 
 What changes is everything around the rain:
 
 **Humidity.** Persistent and heavy. Anything left in a cupboard grows mould. This is a real, ongoing, slightly demoralising feature of life here in those months.
 
-**Flooding.** Low-lying areas and poorly drained streets flood quickly. This is worth knowing before you rent or buy somewhere, because you will not see it in a dry-season viewing.
+**Flooding.** Low-lying areas and poorly drained streets flood quickly. This is worth knowing before you rent or buy somewhere, because you won't see it in a dry-season viewing.
 
-**The roads.** Riding a scooter in heavy rain is genuinely unpleasant and meaningfully more dangerous.
+**The roads.** Riding a scooter in heavy rain is really unpleasant and meaningfully more dangerous.
 
 **The sea.** Rougher, and rubbish washes onto west coast beaches. Photos from February look nothing like photos from July.
 
@@ -32,11 +32,11 @@ What changes is everything around the rain:
 
 ## Why this matters for property
 
-**Occupancy drops in rainy season.** Any yield projection built on high-season occupancy across twelve months is describing a year that does not exist. This is exactly why [the calculator asks for full-year occupancy](/calculator/) rather than your best month.
+**Occupancy drops in rainy season.** Any yield projection built on high-season occupancy across twelve months is describing a year that doesn't exist. This is exactly why [the calculator asks for full-year occupancy](/calculator/) rather than your best month.
 
 **Construction slows.** Building through rainy season is harder and often more expensive.
 
-**Drainage is a real question on any plot.** Ask what the land does in February. If the seller does not know, that is informative.
+**Drainage is a real question on any plot.** Ask what the land does in February. If the seller doesn't know, that's informative.
 
 **Mould and maintenance are ongoing costs.** A villa in Bali needs more upkeep than the equivalent building in a dry climate, and refurbishment cycles are shorter.
 
@@ -44,7 +44,7 @@ What changes is everything around the rain:
 
 **Visit in February before you commit to anything.**
 
-A single wet-season visit tells you more about whether you want to live here than five dry-season trips. It is also the only way to see how your prospective street, plot or villa actually behaves.
+A single wet-season visit tells you more about whether you want to live here than five dry-season trips. It's also the only way to see how your prospective street, plot or villa actually behaves.
 
 Plenty of people love Bali in rainy season. Plenty of people discover they were in love with a specific version of it that only exists half the year.
 
@@ -54,7 +54,7 @@ Better to find out before you have bought.
 
 Roughly November to March, with the heaviest rainfall usually between December and February. The typical pattern is a heavy downpour lasting an hour or two, often in the afternoon, then it clears.
 
-It does not rain all day, most days. Some weeks are genuinely wet, humidity sits high throughout, and mornings are frequently fine even in January.
+It doesn't rain all day, most days. Some weeks are really wet, humidity sits high throughout, and mornings are frequently fine even in January.
 
 | Month | Character |
 | --- | --- |
@@ -65,11 +65,11 @@ It does not rain all day, most days. Some weeks are genuinely wet, humidity sits
 
 ## Why it matters for property
 
-**It is the only honest way to inspect a plot.** A road that floods in February looks perfect in July. Drainage, standing water, which lanes become impassable, whether a river rises: none of it is visible in dry season.
+**It's the only honest way to inspect a plot.** A road that floods in February looks perfect in July. Drainage, standing water, which lanes become impassable, whether a river rises: none of it is visible in dry season.
 
 Anyone buying land or a villa without seeing the area in wet season is inspecting half the property.
 
-**It sets the real occupancy.** Rental demand drops in the wet months. Any yield projection applying peak-season occupancy across twelve months is describing a year that does not exist, and the shoulder is where the arithmetic is decided.
+**It sets the real occupancy.** Rental demand drops in the wet months. Any yield projection applying peak-season occupancy across twelve months is describing a year that doesn't exist, and the shoulder is where the arithmetic is decided.
 
 **It drives maintenance.** Wet season is when leaks appear, mould develops, timber swells and anything imperfectly sealed lets water in. The maintenance budget is set by these months, not the dry ones.
 
@@ -91,10 +91,10 @@ Check whether your insurance covers motorbike accidents at all, and whether it r
 Roughly November to March, with the heaviest rainfall usually between December and February.
 
 ### Does it rain all day in Bali during rainy season?
-Rarely. The typical pattern is a heavy downpour for a couple of hours, often in the afternoon, then it clears. Plenty of days are fine, though some weeks are genuinely wet.
+Rarely. The typical pattern is a heavy downpour for a couple of hours, often in the afternoon, then it clears. Plenty of days are fine, though some weeks are really wet.
 
 ### Is it worth visiting Bali in rainy season?
-Yes, if you want fewer tourists, cheaper flights and less traffic. It is also the only honest way to see how an area, street or plot actually behaves before you commit to it.
+Yes, if you want fewer tourists, cheaper flights and less traffic. It's also the only honest way to see how an area, street or plot actually behaves before you commit to it.
 
 ### How does rainy season affect rental income?
-Occupancy drops. Any yield projection built on high-season occupancy across all twelve months is describing a year that does not exist.
+Occupancy drops. Any yield projection built on high-season occupancy across all twelve months is describing a year that doesn't exist.

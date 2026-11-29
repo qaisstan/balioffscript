@@ -22,7 +22,7 @@ There are three ways across the Lombok Strait, and each suits a different trip.
 
 **Why choose it:** speed, reliability and no seasickness. Lombok's airport is in the south, 30 minutes from Kuta Lombok, which makes flying by far the best option if the south coast is your destination.
 
-**The catch:** getting to and through DPS eats the time saving if you are staying in Canggu or Ubud.
+**The catch:** getting to and through DPS eats the time saving if you're staying in Canggu or Ubud.
 
 ## Fast boat
 
@@ -34,7 +34,7 @@ There are three ways across the Lombok Strait, and each suits a different trip.
 
 **Why choose it:** it is the only sensible way to reach the Gili Islands, and it delivers you to the northwest coast directly.
 
-**The catch:** the open water between Bali and Lombok is genuinely exposed. Crossings get rough, particularly in the afternoon and in wet season, and cancellations happen. Operator standards vary, and there have been incidents on these routes.
+**The catch:** the open water between Bali and Lombok is really exposed. Crossings get rough, particularly in the afternoon and in wet season, and cancellations happen. Operator standards vary, and there have been incidents on these routes.
 
 **Practical rules:** take the earliest crossing, use an established operator with its own boats, put valuables in a dry bag because luggage gets wet, and never book the return crossing for the day of an international flight.
 
@@ -46,7 +46,7 @@ There are three ways across the Lombok Strait, and each suits a different trip.
 
 **Route:** **Padang Bai** in Bali to **Lembar** in southwest Lombok, running around the clock.
 
-**Why choose it:** it carries vehicles, it is cheap, and it runs when fast boats cancel. It is the route for anyone moving a car or motorbike, and the slow, characterful option.
+**Why choose it:** it carries vehicles, it's cheap, and it runs when fast boats cancel. It's the route for anyone moving a car or motorbike, and the slow, characterful option.
 
 **The catch:** slow, basic, and Lembar is a long way from anywhere you want to be. Budget two hours onward to Kuta Lombok or an hour and a half to Senggigi.
 
@@ -63,11 +63,11 @@ There are three ways across the Lombok Strait, and each suits a different trip.
 
 ## The connection nobody plans for
 
-If you are going to the Gilis and then on to Lombok, the local boats from Bangsal take 10 to 30 minutes and cost a fraction of the tourist fast boats. Doing the whole journey on tourist boats is the expensive way round.
+If you're going to the Gilis and then on to Lombok, the local boats from Bangsal take 10 to 30 minutes and cost a fraction of the tourist fast boats. Doing the whole journey on tourist boats is the expensive way round.
 
 ## Buffer days
 
-Fast boats cancel in bad weather, and the Gilis and Nusa Islands also close harbours for local ceremonies. **Always return to Bali the day before an international flight**, not the morning of. This is the single most common way a trip out here goes wrong, and it is entirely avoidable.
+Fast boats cancel in bad weather, and the Gilis and Nusa Islands also close harbours for local ceremonies. **Always return to Bali the day before an international flight**, not the morning of. This is the single most common way a trip out here goes wrong, and it's entirely avoidable.
 
 ## Getting between the islands once you are there
 
@@ -79,11 +79,11 @@ From **Lombok to Sumbawa**, the ferry from Labuhan Lombok to Poto Tano runs cons
 
 Fast boats charge for surfboards and sometimes for large bags, and everything is stacked where it can get wet. Boards travel better on the public ferry or by plane.
 
-Animals cannot travel on tourist fast boats. Moving a pet between the islands means the public ferry and paperwork, which is a separate exercise entirely.
+Animals can't travel on tourist fast boats. Moving a pet between the islands means the public ferry and paperwork, which is a separate exercise entirely.
 
 ## Booking
 
-Book fast boats a day or two ahead in high season and on the morning departures, which fill first. Buy from the operator or through your accommodation rather than a street agent, so that you know which boat you are actually on, and keep the ticket: it is checked at the harbour along with the Bali tourist levy QR code.
+Book fast boats a day or two ahead in high season and on the morning departures, which fill first. Buy from the operator or through your accommodation, not a street agent, so that you know which boat you are actually on, and keep the ticket: it's checked at the harbour along with the Bali tourist levy QR code.
 
 ## Common questions
 
@@ -91,10 +91,10 @@ Book fast boats a day or two ahead in high season and on the morning departures,
 1.5 to 2.5 hours to the Gilis and 2 to 4 hours to Lombok's west coast by fast boat, or 4 to 5 hours on the public ferry to Lembar.
 
 ### Is it better to fly or take a boat to Lombok?
-Fly if you are heading to the south coast or Rinjani. Take a fast boat for the Gilis and the northwest.
+Fly if you're heading to the south coast or Rinjani. Take a fast boat for the Gilis and the northwest.
 
 ### Is the fast boat to Lombok safe?
-Standards vary by operator. Use an established company, travel in the morning, and do not cross in bad weather.
+Standards vary by operator. Use an established company, travel in the morning, and don't cross in bad weather.
 
 ### How much is the ferry from Bali to Lombok?
 The public ferry from Padang Bai to Lembar is very cheap, typically under 100,000 rupiah for a foot passenger, and carries vehicles.

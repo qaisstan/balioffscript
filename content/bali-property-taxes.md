@@ -28,7 +28,7 @@ None of the above. **Hak Sewa attracts no BPHTB and no transfer PPh.**
 
 This is a genuine structural advantage that rarely gets weighed properly. On a IDR 5 billion acquisition, the leasehold route saves around IDR 250 million in acquisition tax alone. Against a depreciating term, that changes the comparison, particularly on a shorter hold.
 
-The landowner still owes income tax on the rent they receive, and it is worth confirming they are declaring it, because an owner with an undeclared income history is an owner with a future problem.
+The landowner still owes income tax on the rent they receive, and it's worth confirming they are declaring it, because an owner with an undeclared income history is an owner with a future problem.
 
 ## Annually
 
@@ -54,7 +54,7 @@ Budget roughly 7 percent of the purchase price for total transaction costs, cove
 
 ## Transfer duty on purchase
 
-The buyer's duty is calculated on the transaction value or the assessed value, whichever the authorities apply, so a price stated below the assessed value does not reduce the tax. There is a threshold below which the duty does not apply, and it is set regionally.
+The buyer's duty is calculated on the transaction value or the assessed value, whichever the authorities apply, so a price stated below the assessed value doesn't reduce the tax. There's a threshold below which the duty doesn't apply, and it's set regionally.
 
 ## Annual land and building tax
 
@@ -68,7 +68,7 @@ The seller normally bears a final transfer tax on the sale value. Who actually p
 
 ## Leasehold is treated differently
 
-Lease payments do not attract the same transfer duty as a titled transfer. The treatment differs and it affects the total cost of the transaction meaningfully. Confirm the position with your notary before the payment schedule is fixed, not after money has moved.
+Lease payments don't attract the same transfer duty as a titled transfer. The treatment differs and it affects the total cost of the transaction meaningfully. Confirm the position with your notary before the payment schedule is fixed, not after money has moved.
 
 ## Under-declaring is not a strategy
 
@@ -80,7 +80,7 @@ Stating a price below the real one to reduce duty is common enough that it will 
 The buyer's transfer duty on a titled transfer is around 5 percent, alongside notary and PPAT fees. Budget roughly 7 percent of the purchase price in total transaction costs.
 
 ### Is there annual property tax in Indonesia?
-Yes, an annual land and building tax based on assessed value. It is modest relative to European or American property taxes but it should be paid and evidenced.
+Yes, an annual land and building tax based on assessed value. It's modest relative to European or American property taxes but it should be paid and evidenced.
 
 ### What tax do you pay when selling property in Bali?
 The seller normally bears a final transfer tax on the sale value. Who actually pays what is negotiable in practice, so it should be explicit in the deed.

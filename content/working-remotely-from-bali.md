@@ -14,16 +14,16 @@ Two separate questions get mixed together here. Can you physically work from Bal
 
 ## The infrastructure is fine now
 
-**Fibre connections of 50 to 100 Mbps are standard** in the main expat areas. That is a genuine change from a few years ago, when the answer to this question was much less encouraging.
+**Fibre connections of 50 to 100 Mbps are standard** in the main expat areas. That's a genuine change from a few years ago, when the answer to this question was much less encouraging.
 
-For calls, screen sharing and normal remote work, it is not a limitation.
+For calls, screen sharing and normal remote work, it isn't a limitation.
 
 What still catches people:
 
-- **Power cuts happen.** Usually short. A laptop with battery is fine, a desktop is not.
-- **Villa internet varies wildly.** The villa's connection is not the area's connection. Test it before you sign anything longer than a month.
-- **Get a local SIM immediately** with a decent data package. It is cheap and it is your backup when the villa connection drops mid-call.
-- **Time zones.** Excellent for Asia and Australia. Workable for Europe with early starts. Genuinely hard for the US.
+- **Power cuts happen.** Usually short. A laptop with battery is fine, a desktop isn't.
+- **Villa internet varies wildly.** The villa's connection isn't the area's connection. Test it before you sign anything longer than a month.
+- **Get a local SIM immediately** with a decent data package. It's cheap and it's your backup when the villa connection drops mid-call.
+- **Time zones.** Excellent for Asia and Australia. Workable for Europe with early starts. Really hard for the US.
 
 ## The legal position
 
@@ -31,7 +31,7 @@ This is where it matters, and it changed this year.
 
 In **April 2026** Indonesian immigration launched a dedicated Bali patrol task force. In its first three weeks it **detained 62 foreign nationals** for illegal work, overstays and document violations. Officers patrol Canggu, Ubud, Seminyak, Kerobokan and Uluwatu, and they check public social media and LinkedIn.
 
-Working on a tourist visa is not a grey area and is being enforced. [The detail is here](/visas/bali-visa-crackdown-2026/).
+Working on a tourist visa isn't a grey area and is being enforced. [The detail is here](/visas/bali-visa-crackdown-2026/).
 
 ## The permit that covers it
 
@@ -45,9 +45,9 @@ It runs a year and renews while both conditions hold. [Full requirements here](/
 
 ## The thing nobody plans for
 
-**Tax residence follows physical presence, not your visa.** Cross 183 days in a year and you are an Indonesian tax resident, even though every dollar you earn is foreign and paid abroad.
+**Tax residence follows physical presence, not your visa.** Cross 183 days in a year and you're an Indonesian tax resident, even though every dollar you earn is foreign and paid abroad.
 
-This is the most commonly misunderstood point among remote workers here, and it is worth a conversation with a tax adviser before you cross that line rather than after.
+This is the most commonly misunderstood point among remote workers here, and it's worth a conversation with a tax adviser before you cross that line, not after.
 
 ## Where to actually work
 
@@ -55,9 +55,9 @@ Canggu has the highest concentration of cafés and coworking, and the highest co
 
 ## The honest summary
 
-The connectivity question is basically solved. The legal question is not, and it got significantly more serious in April.
+The connectivity question is basically solved. The legal question isn't, and it got significantly more serious in April.
 
-If you are here for months rather than weeks, get the right permit. It costs less than a deportation and a multi-year ban.
+If you're here for months rather than weeks, get the right permit. It costs less than a deportation and a multi-year ban.
 
 ## The infrastructure, honestly
 
@@ -69,7 +69,7 @@ If you are here for months rather than weeks, get the right permit. It costs les
 | Coworking | Extensive in Canggu, good in Ubud and Sanur |
 | Cafes | Abundant, though wifi quality varies widely |
 
-For calls, screen sharing and normal knowledge work, this is sufficient. For anything requiring guaranteed uptime, run a mobile data backup and do not rely on a single connection.
+For calls, screen sharing and normal knowledge work, this is sufficient. For anything requiring guaranteed uptime, run a mobile data backup and don't rely on a single connection.
 
 ## Time zones are the real constraint
 
@@ -90,7 +90,7 @@ Working remotely on a visitor visa is a violation and is being actively enforced
 
 The E33G is the lawful route for people employed by or contracted to a company established outside Indonesia. It requires a documented foreign employment relationship, a minimum annual income commonly cited at USD 60,000, and no income from Indonesian entities.
 
-Officers monitor public social media and LinkedIn profiles. Stating publicly that you are based in Bali while working, on a visitor visa, is evidence.
+Officers monitor public social media and LinkedIn profiles. Stating publicly that you're based in Bali while working, on a visitor visa, is evidence.
 
 ## Where to base yourself
 
@@ -102,7 +102,7 @@ Officers monitor public social media and LinkedIn profiles. Stating publicly tha
 
 ## Tax
 
-Presence beyond 183 days in a twelve-month period generally makes you an Indonesian tax resident, regardless of where your employer sits or where you are paid. The permit and the tax position are separate systems.
+Presence beyond 183 days in a twelve-month period generally makes you an Indonesian tax resident, regardless of where your employer sits or where you're paid. The permit and the tax position are separate systems.
 
 ## Common questions
 

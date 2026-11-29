@@ -10,19 +10,19 @@ applies: Buyers looking beyond Bali
 verified: 2026-09-21
 ---
 
-These are the two Indonesian frontier markets that get mentioned most often, and they are genuinely different propositions from each other.
+These are the two Indonesian frontier markets that get mentioned most often, and they're really different propositions from each other.
 
 ## Labuan Bajo
 
 A town on the western tip of Flores, and the gateway to **Komodo National Park**.
 
-**What it has.** A designated priority tourism destination with sustained government investment. An upgraded airport. A harbour serving liveaboard and day-trip boats to Komodo, Padar and the surrounding dive sites. Genuinely world-class diving and some of the most photographed landscape in Indonesia.
+**What it has.** A designated priority tourism destination with sustained government investment. An upgraded airport. A harbour serving liveaboard and day-trip boats to Komodo, Padar and the surrounding dive sites. Really world-class diving and some of the most photographed landscape in Indonesia.
 
-**What drives demand.** Almost entirely the national park. People come to see Komodo dragons, dive, and sail. That is a strong and specific draw, and it is also a single point of dependency.
+**What drives demand.** Almost entirely the national park. People come to see Komodo dragons, dive, and sail. That's a strong and specific draw, and it's also a single point of dependency.
 
 **The regulatory risk is concentrated.** Komodo National Park has been subject to significant regulatory intervention, including proposed and implemented changes to access, pricing and visitor management. Any material restriction on park access affects Labuan Bajo's entire economy, and by extension your property.
 
-**Product.** Mostly hospitality — small hotels, dive operations, boats — rather than villa rentals. The market is commercial more than residential.
+**Product.** Mostly hospitality (small hotels, dive operations, boats) rather than villa rentals. The market is commercial more than residential.
 
 **Land** is cheap by Bali standards and rising, with development concentrated along the coast and the hills above the harbour.
 
@@ -32,9 +32,9 @@ A large, dry, sparsely populated island south of Flores, with a distinct culture
 
 **What it has.** Exceptional landscape. A handful of very high-end resorts, of which Nihi Sumba is the best known and has done more for the island's profile than anything else. Extraordinary surf on the southwest coast.
 
-**What it does not have.** Tourism infrastructure at any scale, an established foreign buyer market, reliable services, or meaningful rental demand outside the luxury resort segment.
+**What it doesn't have.** Tourism infrastructure at any scale, an established foreign buyer market, reliable services, or meaningful rental demand outside the luxury resort segment.
 
-**The economics.** Sumba works as an ultra-high-end destination or as a very long-horizon land position. The middle — a normal villa rental business — does not currently exist in a form that supports an investment.
+**The economics.** Sumba works as an ultra-high-end destination or as a very long-horizon land position. The middle, a normal villa rental business, doesn't currently exist in a form that supports an investment.
 
 **Water** is a serious constraint on much of the island, which is markedly drier than Bali or Flores.
 
@@ -56,7 +56,7 @@ Both are land bets with a long horizon and real execution risk. Neither produces
 
 Labuan Bajo has the clearer demand driver and the greater concentration of regulatory risk. Sumba has the greater scarcity and the thinner everything else.
 
-If you are buying either, buy with capital you do not need working, buy land rather than a building, do the title work with unusual care, and assume ten years rather than three.
+If you're buying either, buy with capital you don't need working, buy land, not a building, do the title work with unusual care, and assume ten years rather than three.
 
 Anyone presenting either as a yield investment comparable to Bali is either mistaken or selling.
 
@@ -79,7 +79,7 @@ Realistic build costs including the premium for bringing materials and skilled t
 ## Common questions
 
 ### Is Sumba a good property investment?
-As a very long-horizon land position with capital you do not need working, possibly. There is no meaningful villa rental market outside the luxury resort segment.
+As a very long-horizon land position with capital you don't need working, possibly. There's no meaningful villa rental market outside the luxury resort segment.
 
 ### Is Labuan Bajo worth investing in?
 It has a genuine demand driver in Komodo National Park and sustained government investment, with the risk that park access regulation has been subject to significant intervention.

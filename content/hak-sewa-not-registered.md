@@ -14,7 +14,7 @@ This is the single most important technical fact about Bali property for foreign
 
 ## The fact
 
-**Hak Sewa is not registered at the land office.** It does not appear on the land certificate. There is no government record that you hold an interest in that parcel.
+**Hak Sewa isn't registered at the land office.** It doesn't appear on the land certificate. There's no government record that you hold an interest in that parcel.
 
 Compare that to Hak Milik, HGB and Hak Pakai, all of which are registered rights recorded at BPN and shown on a certificate.
 
@@ -22,13 +22,13 @@ Your lease exists as a notarial deed. That document, and the notary's record of 
 
 ## What follows from it
 
-**No bank will lend against it.** A lender needs registered collateral it can enforce against. There is none, which is the main reason Bali is a cash market and why most buyers fund from abroad.
+**No bank will lend against it.** A lender needs registered collateral it can enforce against. There's none, which is the main reason Bali is a cash market and why most buyers fund from abroad.
 
-**A title search will not show you.** Anyone inspecting the certificate — a prospective buyer of the land, a creditor, a court — sees the landowner and no trace of your interest. You are invisible to the register.
+**A title search won't show you.** Anyone inspecting the certificate (a prospective buyer of the land, a creditor, a court) sees the landowner and no trace of your interest. You're invisible to the register.
 
-**A subsequent purchaser of the land is not automatically bound.** If the landowner sells the land, whether the new owner has to honour your lease depends on whether the deed binds successors and whether you can enforce it. This is drafting, not registration.
+**A subsequent purchaser of the land isn't automatically bound.** If the landowner sells the land, whether the new owner has to honour your lease depends on whether the deed binds successors and whether you can enforce it. This is drafting, not registration.
 
-**You cannot rely on the register to protect you.** In a registered system, registration itself is your protection. Here it is the contract, which means the contract has to do all the work.
+**You can't rely on the register to protect you.** In a registered system, registration itself is your protection. Here it is the contract, which means the contract has to do all the work.
 
 ## How this changes your verification
 
@@ -38,19 +38,19 @@ In a registered system you check the register and the register is the answer. He
 
 **The counterparty.** That the person signing is the registered owner or holds a valid, current power of attorney, and that a married landowner's spouse consents.
 
-**The deed itself**, in detail, because it is your only protection. Term, extension mechanism, assignment, sublease, right to build, succession, remedies.
+**The deed itself**, in detail, because it's your only protection. Term, extension mechanism, assignment, sublease, right to build, succession, remedies.
 
 And then a fourth, informal one: **ask locally**. The banjar will know about disputes, competing claims and history that no document search will surface.
 
 ## What has to be in the deed because it cannot be in a register
 
-**Binding on heirs and successors**, so that a change of landowner does not end your position.
+**Binding on heirs and successors**, so that a change of landowner doesn't end your position.
 
-**A guaranteed extension** — jaminan, not prioritas — with a stated term and a fixed price or published formula.
+**A guaranteed extension** (jaminan, not prioritas) with a stated term and a fixed price or published formula.
 
 **A right to assign and sublease**, without which you have no exit and no income.
 
-**An express right to build**, with an obligation on the landowner to sign permit applications within a defined time, and a power of attorney so you are not dependent on their cooperation.
+**An express right to build**, with an obligation on the landowner to sign permit applications within a defined time, and a power of attorney so you aren't dependent on their cooperation.
 
 **Ownership of improvements** during the term, and what happens to them at expiry.
 
@@ -58,19 +58,19 @@ And then a fourth, informal one: **ask locally**. The banjar will know about dis
 
 **Named remedies.** Specific performance and a defined compensation figure if the landowner obstructs, sells or refuses.
 
-Every one of those exists because there is no register doing the job for you.
+Every one of those exists because there's no register doing the job for you.
 
 ## Where to keep the document
 
 The original deed, with the notary. A certified copy, with you, somewhere reachable from another country. A sworn translation alongside it.
 
-If you cannot produce the deed years later, you have a problem that is genuinely difficult to solve, because there is no register to fall back on. Buyers underestimate this and then discover it when they try to sell.
+If you can't produce the deed years later, you have a problem that is really difficult to solve, because there's no register to fall back on. Buyers underestimate this and then discover it when they try to sell.
 
 ## Is this a reason not to buy leasehold?
 
-No. Most foreign-held property in Bali is leasehold and most of it is fine. It is the fastest and cheapest lawful route into the market and it is used by serious buyers constantly.
+No. Most foreign-held property in Bali is leasehold and most of it is fine. It's the fastest and cheapest lawful route into the market and it's used by serious buyers constantly.
 
-It is a reason to treat the drafting as the product rather than a formality, to engage your own notary rather than the agent's, and to spend a few thousand dollars having the deed reviewed properly. In a system with no register protecting you, that review is the protection.
+It's a reason to treat the drafting as the product, not a formality, to engage your own notary, not the agent's, and to spend a few thousand dollars having the deed reviewed properly. In a system with no register protecting you, that review is the protection.
 
 ## Common questions
 
@@ -78,10 +78,10 @@ It is a reason to treat the drafting as the product rather than a formality, to 
 No. Hak Sewa is a contractual right, not a registered land right, so it appears on no certificate and in no BPN record.
 
 ### Can I mortgage a Bali leasehold?
-No. There is no registered interest for a lender to take security over, which is why Bali is largely a cash market.
+No. There's no registered interest for a lender to take security over, which is why Bali is largely a cash market.
 
 ### What happens if the landowner sells the land?
-Whether the new owner must honour your lease depends on whether the deed binds successors and whether you can enforce it. Registration will not help you, because there is none.
+Whether the new owner must honour your lease depends on whether the deed binds successors and whether you can enforce it. Registration won't help you, because there's none.
 
 ### How do I prove I hold a Bali leasehold?
 Through the notarial deed and the notary's record of it. Keep a certified copy and a sworn translation somewhere reachable from another country.

@@ -14,17 +14,17 @@ Most of what goes wrong for people moving to Bali is a gap between an expectatio
 
 ## What holidays do not show you
 
-**Traffic**, because on holiday you are not commuting. Journeys a map says take twenty minutes take an hour at peak, and it is worsening.
+**Traffic**, because on holiday you aren't commuting. Journeys a map says take twenty minutes take an hour at peak, and it's worsening.
 
-**The wet season**, if you visited in July. December to March is genuinely different — heavy rain, humidity, mould, flooded streets, waste on the beaches, and fewer people around.
+**The wet season**, if you visited in July. December to March is really different: heavy rain, humidity, mould, flooded streets, waste on the beaches, and fewer people around.
 
 **Administration.** Visas, permits, reporting, tax, bank accounts, driving licences, utilities. Everything takes longer than you expect and is rarely completed in one visit.
 
 **The cost of doing things properly.** Legal residency, tax compliance, insurance, healthcare cover, proper staff arrangements. Living here lawfully costs meaningfully more than living here casually, and the difference is what people underestimate.
 
-**Healthcare.** Good private facilities exist in the south. Serious cases are evacuated to Singapore or Australia, and **medical evacuation insurance is not optional**. Check what your policy actually covers and what it excludes, particularly motorcycle accidents.
+**Healthcare.** Good private facilities exist in the south. Serious cases are evacuated to Singapore or Australia, and **medical evacuation insurance isn't optional**. Check what your policy actually covers and what it excludes, particularly motorcycle accidents.
 
-**The transience.** The foreign community turns over constantly. People you become close to leave. That is a real and frequently unanticipated part of the experience.
+**The transience.** The foreign community turns over constantly. People you become close to leave. That's a real and frequently unanticipated part of the experience.
 
 ## What is genuinely good
 
@@ -32,25 +32,25 @@ Cost of living is lower than Australia, Western Europe or North America, materia
 
 The climate, the landscape, the ocean.
 
-A large, genuinely entrepreneurial and creative foreign community, particularly around Canggu and Ubud, which is unusual and is a real asset if that is your world.
+A large, really entrepreneurial and creative foreign community, particularly around Canggu and Ubud, which is unusual and is a real asset if that's your world.
 
-Domestic help, childcare and services are affordable in a way they are not at home, which changes daily life substantially for families.
+Domestic help, childcare and services are affordable in a way they aren't at home, which changes daily life substantially for families.
 
 Indonesian culture and Balinese community life, which is extraordinary and which you will engage with more meaningfully if you learn some of the language.
 
 ## The things people get wrong
 
-**Working on a tourist visa.** Running a business, managing staff, or providing services to Indonesian clients is work, regardless of who pays you. Enforcement has tightened and the exposure is continuous. Use the permit that matches what you actually do — E33G for remote work, a work KITAS for employment, investor for a shareholding.
+**Working on a tourist visa.** Running a business, managing staff, or providing services to Indonesian clients is work, regardless of who pays you. Enforcement has tightened and the exposure is continuous. Use the permit that matches what you actually do: E33G for remote work, a work KITAS for employment, investor for a shareholding.
 
 **Buying too fast.** Arriving, falling in love with an area on a second visit, and buying within weeks. The buyers who do badly here are overwhelmingly the ones who bought early, in the area they holidayed in, from the first agent they met.
 
-**Rent for six to twelve months first.** Live in two or three areas. Find out which one you like at 7am on a Tuesday in February rather than at sunset in August.
+**Rent for six to twelve months first.** Live in two or three areas. Find out which one you like at 7am on a Tuesday in February, not at sunset in August.
 
-**Ignoring the tax position.** Spending 183 days here makes you an Indonesian tax resident, which interacts with your home country's worldwide income rules. Work it out deliberately rather than discovering it.
+**Ignoring the tax position.** Spending 183 days here makes you an Indonesian tax resident, which interacts with your home country's worldwide income rules. Work it out deliberately instead of discovering it.
 
-**Assuming things work like home.** No conveyancer acting solely for you, no title insurance, no transaction register, no professional indemnity regime, and no freehold available to you. Most of your protection at home comes from institutions that do not exist here.
+**Assuming things work like home.** No conveyancer acting solely for you, no title insurance, no transaction register, no professional indemnity regime, and no freehold available to you. Most of your protection at home comes from institutions that don't exist here.
 
-**Not engaging with the community.** The banjar, the customary village organisation, matters. Participating in community obligations is not optional politeness; it is how things get resolved when something goes wrong.
+**Not engaging with the community.** The banjar, the customary village organisation, matters. Participating in community obligations isn't optional politeness; it's how things get resolved when something goes wrong.
 
 ## A realistic sequence
 
@@ -58,7 +58,7 @@ Indonesian culture and Balinese community life, which is extraordinary and which
 
 **Rent for six to twelve months**, in more than one area.
 
-**Sort residency** on the basis of what you will actually do.
+**Sort residency** on the basis of what you'll actually do.
 
 **Get the tax position right** in both countries, before you commit capital.
 
@@ -68,11 +68,11 @@ People who follow that sequence do well. People who compress it are the ones who
 
 ## The honest summary
 
-Bali works very well for people who arrive with realistic expectations, sort their legal position properly, and treat it as somewhere to live rather than an extended holiday.
+Bali works very well for people who arrive with realistic expectations, sort their legal position properly, and treat it as somewhere to live, not an extended holiday.
 
 It works badly for people who expect a permanent version of a two-week trip.
 
-The place is not the variable. The preparation is.
+The place isn't the variable. The preparation is.
 
 ## Common questions
 

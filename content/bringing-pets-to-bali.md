@@ -10,23 +10,23 @@ applies: Anyone relocating with a dog or cat
 verified: 2026-09-21
 ---
 
-Bringing a pet to Bali is the single most restricted part of moving here, and it is the thing people discover too late.
+Bringing a pet to Bali is the single most restricted part of moving here, and it's the thing people discover too late.
 
 ## The rabies position
 
 **Bali has an ongoing rabies problem.** A significant outbreak from 2008 onward led to mass vaccination campaigns, culling programmes and movement restrictions that are still in place in various forms.
 
-The direct consequence is that **Bali has been subject to restrictions on the direct import of dogs and cats** that do not apply to the rest of Indonesia in the same way.
+The direct consequence is that **Bali has been subject to restrictions on the direct import of dogs and cats** that don't apply to the rest of Indonesia in the same way.
 
-This is the central fact and it is not well advertised. People plan an international move around a pet and find out at the end.
+This is the central fact and it isn't well advertised. People plan an international move around a pet and find out at the end.
 
 ## What this means practically
 
-Routes into Bali for a dog or cat have historically been **indirect** — importing into another part of Indonesia, typically Jakarta, completing the requirements there, and then moving the animal domestically. Domestic movement into Bali has its own requirements and has itself been restricted at times.
+Routes into Bali for a dog or cat have historically been **indirect**: importing into another part of Indonesia, typically Jakarta, completing the requirements there, and then moving the animal domestically. Domestic movement into Bali has its own requirements and has itself been restricted at times.
 
 Requirements, permitted routes and whether any direct route is available **change**, and they have changed repeatedly.
 
-**Verify the current position directly with Indonesian quarantine authorities** before you book anything — not with a shipping agent's website, not with a forum post, and not with this page. Get the current rules, in writing, for the specific animal and the specific route.
+**Verify the current position directly with Indonesian quarantine authorities** before you book anything, not with a shipping agent's website, not with a forum post, and not with this page. Get the current rules, in writing, for the specific animal and the specific route.
 
 ## What is generally involved
 
@@ -50,9 +50,9 @@ The titre test and its waiting period mean the whole process commonly takes **se
 
 ## Cost
 
-Substantial. Testing, permits, certification, an agent, airline transport in an approved crate and quarantine add up to a figure that surprises people — commonly in the thousands of dollars for an international move, more for a large dog.
+Substantial. Testing, permits, certification, an agent, airline transport in an approved crate and quarantine add up to a figure that surprises people, commonly in the thousands of dollars for an international move, more for a large dog.
 
-Use an experienced **pet relocation agent**. This is one area where doing it yourself is genuinely inadvisable; the paperwork is unforgiving and a missed step means the animal is refused at the border.
+Use an experienced **pet relocation agent**. This is one area where doing it yourself is really inadvisable; the paperwork is unforgiving and a missed step means the animal is refused at the border.
 
 ## Taking a pet out again
 
@@ -68,13 +68,13 @@ Think about the round trip, not just the arrival.
 
 Bali has a substantial population of street dogs and cats and several established rescue organisations doing serious work.
 
-Adopting locally avoids the import process entirely, and the organisations handle vaccination and health checks. It also means you are not creating the return problem for yourself unless you later decide to take the animal with you — at which point the same export restrictions apply.
+Adopting locally avoids the import process entirely, and the organisations handle vaccination and health checks. It also means you aren't creating the return problem for yourself unless you later decide to take the animal with you, at which point the same export restrictions apply.
 
 ## For a property owner
 
-If you are letting the villa, decide your **pet policy** deliberately. Allowing pets widens the long-stay tenant market meaningfully, particularly with families and residents, and narrows nothing on the nightly side except your own maintenance tolerance.
+If you're letting the villa, decide your **pet policy** deliberately. Allowing pets widens the long-stay tenant market meaningfully, particularly with families and residents, and narrows nothing on the nightly side except your own maintenance tolerance.
 
-If you have your own animals and are letting the property when you are away, the practical arrangements — where they go, who cares for them — need to be real rather than assumed.
+If you have your own animals and are letting the property when you're away, the practical arrangements (where they go, who cares for them) need to be real rather than assumed.
 
 And note that Bali's street dog population means a villa with an unsecured perimeter can have visitors. Fencing matters if you have a small animal.
 
@@ -90,7 +90,7 @@ An ongoing rabies problem since a 2008 outbreak led to movement restrictions tha
 Commonly several months, because the rabies antibody titre test carries a mandatory waiting period before travel is permitted.
 
 ### Can I take my pet back home from Bali?
-It is often harder than bringing one in, because most countries impose strict requirements on animals from rabies-affected areas. Australia and New Zealand are particularly demanding.
+It's often harder than bringing one in, because most countries impose strict requirements on animals from rabies-affected areas. Australia and New Zealand are particularly demanding.
 
 ### Should I adopt a pet in Bali instead?
 It avoids the import process entirely and several established rescue organisations handle vaccination and health checks. The export restrictions still apply if you later leave with the animal.

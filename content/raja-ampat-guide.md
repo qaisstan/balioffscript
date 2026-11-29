@@ -22,7 +22,7 @@ Liveaboards depart from Sorong directly, which skips the last two steps.
 
 ## The permit
 
-Raja Ampat requires a **marine park entry permit**, valid for the calendar year, bought on arrival or in advance. It costs several hundred thousand rupiah for foreign visitors and the money funds the marine protected areas. Carry the tag; it is checked.
+Raja Ampat requires a **marine park entry permit**, valid for the calendar year, bought on arrival or in advance. It costs several hundred thousand rupiah for foreign visitors and the money funds the marine protected areas. Carry the tag; it's checked.
 
 ## What you see
 
@@ -50,11 +50,11 @@ A ten-day trip including flights from Bali, permits, transfers and diving rarely
 
 **October to April** is generally considered the best window, with calmer seas and good visibility. **Mantas** are most reliable from roughly December to March at Manta Sandy.
 
-**July and August** bring stronger winds in parts of the archipelago, though diving continues. There is no season with no rain: this is equatorial rainforest.
+**July and August** bring stronger winds in parts of the archipelago, though diving continues. There's no season with no rain: this is equatorial rainforest.
 
 ## Practical notes
 
-**Cash.** There are ATMs in Sorong and Waisai and they cannot be relied on. Bring all the cash you need for homestays, permits and boat fuel.
+**Cash.** There are ATMs in Sorong and Waisai and they can't be relied on. Bring all the cash you need for homestays, permits and boat fuel.
 
 **Malaria** is present in Papua. Take medical advice before travelling.
 
@@ -66,7 +66,7 @@ A ten-day trip including flights from Bali, permits, transfers and diving rarely
 
 ## Is it worth it
 
-If you dive seriously, it is the best reef diving most people will ever do, and it justifies the journey. If you snorkel and want to see healthy coral rather than tick a bucket list, a homestay week is achievable and unforgettable.
+If you dive seriously, it's the best reef diving most people will ever do, and it justifies the journey. If you snorkel and want to see healthy coral rather than tick a bucket list, a homestay week is achievable and unforgettable.
 
 If you want a beach holiday with good food and comfort, this is the wrong destination by a wide margin.
 
@@ -85,4 +85,4 @@ Roughly October to April, with mantas most reliable from December to March.
 Yes, a marine park entry permit valid for the calendar year, bought on arrival or in advance, and checked on site.
 
 ### Can you snorkel in Raja Ampat without diving?
-Yes, and it is exceptionally good. Many reefs begin in shallow water and several homestays have excellent house reefs.
+Yes, and it's exceptionally good. Many reefs begin in shallow water and several homestays have excellent house reefs.

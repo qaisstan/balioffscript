@@ -10,7 +10,7 @@ applies: Anyone with ten days
 verified: 2026-09-25
 ---
 
-Ten days is the sweet spot. Three bases, two moves, and enough time that a rainy afternoon does not cost you a sight.
+Ten days is the sweet spot. Three bases, two moves, and enough time that a rainy afternoon doesn't cost you a sight.
 
 ## The classic ten
 
@@ -20,7 +20,7 @@ Ten days is the sweet spot. Three bases, two moves, and enough time that a rainy
 
 **Nights 7 to 10: the south.** Canggu, Seminyak or Uluwatu. Surf, beach, the Bukit, kecak at sunset, one last long dinner.
 
-Two moves, both short, and three genuinely different experiences.
+Two moves, both short, and three really different experiences.
 
 ## The ten for people who like the outdoors
 
@@ -95,7 +95,7 @@ Accommodation for all three bases, the airport transfer, the boat to the islands
 ## Common questions
 
 ### Is 10 days enough for Bali?
-It is the best length for a first trip: three regions, two moves, and time to rest.
+It's the best length for a first trip: three regions, two moves, and time to rest.
 
 ### Should I include Nusa Penida in a 10 day Bali trip?
 Yes, either as two or three nights or as a long day trip from Sanur. The scenery is the most dramatic in the region.

@@ -22,7 +22,7 @@ Bali's road speeds mean a day trip from the southern beaches is a real commitmen
 
 **The highlands: Bedugul, Munduk, Jatiluwih.** Ulun Danu Beratan, the twin lakes, a waterfall, Jatiluwih on the way home. Ten hours and worth it once.
 
-**Uluwatu and the Bukit beaches**, if you are based in Canggu or Seminyak. Melasti, Padang Padang, Uluwatu temple and kecak at sunset, dinner in Jimbaran.
+**Uluwatu and the Bukit beaches**, if you're based in Canggu or Seminyak. Melasti, Padang Padang, Uluwatu temple and kecak at sunset, dinner in Jimbaran.
 
 **Mount Batur sunrise**, leaving at 2am and back by noon. The standard version is a guided trek; the lazy version is a sunrise viewpoint at Kintamani by car.
 
@@ -50,7 +50,7 @@ Roughly 600,000 to 900,000 rupiah for eight to ten hours including the car and f
 
 **Two or three stops, not six.** Bali day tours that promise eight sights are selling car time.
 
-**Loop, do not scatter.** North and east in one day is fourteen hours.
+**Loop, don't scatter.** North and east in one day is fourteen hours.
 
 **Check what is open and what it costs**, and take cash in small notes for entries, parking and collections.
 
@@ -86,7 +86,7 @@ Around 75 to 100 minutes each way, depending on the time of day.
 Ubud and the temples for first-timers, Nusa Penida for scenery, the Bedugul and Munduk highlands for something different.
 
 ### Do I need a driver for day trips in Bali?
-It is the most practical option for anything over an hour away, and cheaper than repeated app rides.
+It's the most practical option for anything over an hour away, and cheaper than repeated app rides.
 
 ### What time should you leave for a Bali day trip?
 7am. Traffic, crowds at the sights and midday heat all get worse after that.

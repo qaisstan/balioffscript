@@ -10,7 +10,7 @@ applies: Remote workers and contractors
 verified: 2026-08-16
 ---
 
-Yes, legally, on a defined route. The problem is that most people work here on a tourist status, which is not a grey area.
+Yes, legally, on a defined route. The problem is that most people work here on a tourist status, which isn't a grey area.
 
 ## The right permit
 
@@ -27,29 +27,29 @@ It runs one year and renews while the arrangement and the income continue.
 
 ## What it does not cover
 
-It is not a general freelancer permit. If you cannot document both the foreign employment relationship and the income level, you likely do not qualify, whatever an agent tells you.
+It isn't a general freelancer permit. If you can't document both the foreign employment relationship and the income level, you likely don't qualify, whatever an agent tells you.
 
-It also does not permit any Indonesian-sourced income. Take on a local client and you are outside the terms.
+It also doesn't permit any Indonesian-sourced income. Take on a local client and you're outside the terms.
 
 ## The mistake almost everyone makes
 
-Working on a visitor status. A visa on arrival gives 30 days plus one extension. It permits tourism and meetings. It does not permit work, and the fact that your employer is abroad does not change that.
+Working on a visitor status. A visa on arrival gives 30 days plus one extension. It permits tourism and meetings. It doesn't permit work, and the fact that your employer is abroad doesn't change that.
 
-This is enforced. It is not a technicality.
+This is enforced. It isn't a technicality.
 
 ## The part nobody plans for
 
 **Tax residence follows presence, not your visa.** Past 183 days in a year you are an Indonesian tax resident, even though every dollar you earn is foreign.
 
-This is the single most misunderstood point among remote workers here, and it is worth a conversation with a tax adviser before you cross that line rather than after.
+This is the single most misunderstood point among remote workers here, and it's worth a conversation with a tax adviser before you cross that line, not after.
 
 ## If you are considering property
 
-Buying does not give you the right to stay, and the E33G is not framed as a route to permanent residence. If long-term security is the goal, [look at the routes that do lead there](/visas/kitap-itap-indonesia/) before you commit capital.
+Buying doesn't give you the right to stay, and the E33G isn't framed as a route to permanent residence. If long-term security is the goal, [look at the routes that do lead there](/visas/kitap-itap-indonesia/) before you commit capital.
 
 ## The permit that made it lawful
 
-Before the E33G existed, effectively everyone working remotely from Bali was doing it on a visitor visa, which did not permit it. Enforcement was light, so the gap between the rule and the practice was widely ignored.
+Before the E33G existed, effectively everyone working remotely from Bali was doing it on a visitor visa, which didn't permit it. Enforcement was light, so the gap between the rule and the practice was widely ignored.
 
 That gap closed on 15 April 2026, when the Dharma Dewata task force became operational. Roughly 100 officers deployed across Canggu, Ubud, Seminyak, Kerobokan and Uluwatu detained 62 foreign nationals in the first three weeks.
 
@@ -69,7 +69,7 @@ Officers also monitor public social media and LinkedIn. A profile stating you ar
 
 ## The consequences
 
-Deportation and a multi-year ban on re-entering Indonesia. For someone who has built a life, a business or a property position here, that is not a fine, it is the end of the plan.
+Deportation and a multi-year ban on re-entering Indonesia. For someone who has built a life, a business or a property position here, that isn't a fine, it's the end of the plan.
 
 ## The realistic budget
 
@@ -89,7 +89,7 @@ Fibre at 50 to 100 Mbps is standard across all three, which is more than suffici
 
 ## Tax is not the same question
 
-Presence beyond 183 days in a twelve-month period generally makes you an Indonesian tax resident, whatever your permit says and wherever your salary lands. The E33G settles what you may do. It does not settle what you owe.
+Presence beyond 183 days in a twelve-month period generally makes you an Indonesian tax resident, whatever your permit says and wherever your salary lands. The E33G settles what you may do. It doesn't settle what you owe.
 
 ## Common questions
 

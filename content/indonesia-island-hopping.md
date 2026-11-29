@@ -10,7 +10,7 @@ applies: Anyone planning a multi-island trip
 verified: 2026-09-25
 ---
 
-Indonesia is 5,000 kilometres wide, which is the distance from London to Kabul. Island hopping here means choosing a corridor rather than a list.
+Indonesia is 5,000 kilometres wide, which is the distance from London to Kabul. Island hopping here means choosing a corridor, not a list.
 
 ## The four sensible corridors
 
@@ -96,7 +96,7 @@ Bali to Flores through Lombok, Sumbawa and Komodo, for three weeks or more. Bali
 Generally yes, especially booked a few weeks ahead. Prices spike around national holidays.
 
 ### Is Pelni worth taking?
-For travellers with time, it is a cheap and memorable way to cross the archipelago. It is slow and basic.
+For travellers with time, it's a cheap and memorable way to cross the archipelago. It's slow and basic.
 
 ### How long do you need to island hop in Indonesia?
 Two weeks for one corridor, three or more to do it without rushing. The country is too large for a fast tour.

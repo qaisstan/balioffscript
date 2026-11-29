@@ -10,15 +10,15 @@ applies: Anyone bringing a drone
 verified: 2026-09-25
 ---
 
-Bali is one of the most photographed places on earth and a large part of that is shot from the air. The rules are real, they are enforced unevenly, and the social rules matter as much as the legal ones.
+Bali is one of the most photographed places on earth and a large part of that is shot from the air. The rules are real, they're enforced unevenly, and the social rules matter as much as the legal ones.
 
 ## The legal position
 
 Indonesian civil aviation rules govern drones, and the headline points that affect visitors are:
 
-- **Airspace around airports is prohibited.** Ngurah Rai sits in the middle of the southern strip, and its controlled airspace covers a large area around Kuta, Jimbaran, Tuban and the bay. Do not fly there.
+- **Airspace around airports is prohibited.** Ngurah Rai sits in the middle of the southern strip, and its controlled airspace covers a large area around Kuta, Jimbaran, Tuban and the bay. Don't fly there.
 - **Altitude limits apply**, generally 120 metres above ground, and drones must stay in visual line of sight.
-- **Heavier drones and commercial operation require registration and permissions.** Rules have been tightened repeatedly, including registration of operators and aircraft. If you are flying commercially, check the current requirement rather than the blog post you read last year.
+- **Heavier drones and commercial operation require registration and permissions.** Rules have been tightened repeatedly, including registration of operators and aircraft. If you're flying commercially, check the current requirement, not the blog post you read last year.
 - **Flying over crowds, restricted government and military areas, and controlled airspace is prohibited.**
 
 Customs may ask about a drone on arrival. Declare it and carry documentation; travellers have had them held.
@@ -65,7 +65,7 @@ Travel insurance rarely covers drone loss, and almost never covers third-party d
 ## Common questions
 
 ### Do you need a licence to fly a drone in Bali?
-Recreational flying of a small drone within the rules generally does not require a pilot licence, but registration requirements apply to operators and heavier aircraft, and commercial work needs permissions. Check the current civil aviation rules before you travel.
+Recreational flying of a small drone within the rules generally doesn't require a pilot licence, but registration requirements apply to operators and heavier aircraft, and commercial work needs permissions. Check the current civil aviation rules before you travel.
 
 ### Can you fly a drone over temples in Bali?
 No. Temples, ceremonies and sacred sites are off limits, socially and often explicitly.

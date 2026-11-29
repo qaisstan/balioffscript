@@ -15,13 +15,13 @@ Immigration works the other way round, and so does a life that lasts.
 
 ## The first question is not "how long"
 
-It is **what will you actually do here?**
+It's **what will you actually do here?**
 
 Work for a foreign employer, invest in a business, join family, study, retire on savings, or simply visit. That answer determines your permit, your sponsor requirement and your legal basis. Length of stay falls out of it.
 
-Choosing a visa by desired duration is how people end up on a status that does not permit what they are actually doing, which is an enforcement risk, not a technicality.
+Choosing a visa by desired duration is how people end up on a status that doesn't permit what they're actually doing, which is an enforcement risk, not a technicality.
 
-| What you will do | Route |
+| What you'll do | Route |
 | --- | --- |
 | Remote work, foreign employer | [E33G](/visas/e33g-remote-worker-kitas/), income-tested |
 | Live on savings, no work | [Second Home](/visas/second-home-visa-indonesia/), deposit-based |
@@ -31,15 +31,15 @@ Choosing a visa by desired duration is how people end up on a status that does n
 
 ## Three things people get wrong
 
-**Buying property does not give you the right to stay.** They are unrelated systems. A villa creates no immigration status of any kind, and this is the single most common misunderstanding among foreign buyers.
+**Buying property doesn't give you the right to stay.** They are unrelated systems. A villa creates no immigration status of any kind, and this is the single most common misunderstanding among foreign buyers.
 
-**Tax follows presence, not your passport or permit.** Cross 183 days and you are an Indonesian tax resident, [with obligations that attach regardless of visa category](/tax/npwp-tax-residency/).
+**Tax follows presence, not your passport or permit.** Cross 183 days and you're an Indonesian tax resident, [with obligations that attach regardless of visa category](/tax/npwp-tax-residency/).
 
-**A tourist visa is not a soft landing.** Using visitor status to work or run a business is not a grey area, and it is enforced.
+**A tourist visa isn't a soft landing.** Using visitor status to work or run a business isn't a grey area, and it's enforced.
 
 ## The sequence that works
 
-1. Decide what you will genuinely be doing
+1. Decide what you'll really be doing
 2. Identify the permit that matches, and confirm you meet its published criteria
 3. Understand the tax position before you cross 183 days
 4. Come for a long stay, ideally including a rainy season, before committing capital
@@ -47,11 +47,11 @@ Choosing a visa by desired duration is how people end up on a status that does n
 
 ## The order that causes problems
 
-Buy a villa → arrive → discover the permit does not cover the plan → discover the villa cannot legally be rented → discover you are a tax resident.
+Buy a villa → arrive → discover the permit doesn't cover the plan → discover the villa can't legally be rented → discover you are a tax resident.
 
 Each of those is recoverable alone. Together they are the reason people leave.
 
-> The question is not whether Bali is worth moving to. It is whether the version of Bali you are imagining is one the rules actually permit.
+> The question isn't whether Bali is worth moving to. It's whether the version of Bali you are imagining is one the rules actually permit.
 
 ## Who it works for
 
@@ -88,11 +88,11 @@ Add setup costs, insurance with evacuation cover, and a genuine buffer. People a
 
 Since April 2026, working remotely on a visitor visa is being actively enforced, with roughly 100 officers deployed across the main expat areas and 62 detentions in the first three weeks of operations. Deportation carries a multi-year re-entry ban.
 
-If your plan involves earning while you are here, resolve the permit before you move, not after.
+If your plan involves earning while you're here, resolve the permit before you move, not after.
 
 ## Try it properly first
 
-Come for three months, in wet season, and live the way you would actually live rather than the way you would holiday. Cook, commute, deal with something administrative, get through a week of rain.
+Come for three months, in wet season, and live the way you would actually live, not the way you would holiday. Cook, commute, deal with something administrative, get through a week of rain.
 
 Most people who do that either commit properly or save themselves an expensive mistake. Both outcomes are good ones.
 

@@ -16,11 +16,11 @@ Listing on more platforms increases exposure and introduces one technical proble
 
 **Airbnb** is the largest source of villa bookings in Bali, particularly for the Australian, European and nomad segments, and particularly for longer stays.
 
-**Booking.com** brings a different guest — often shorter stays, more Asian regional traffic, and travellers who book accommodation the way they book hotels.
+**Booking.com** brings a different guest, often shorter stays, more Asian regional traffic, and travellers who book accommodation the way they book hotels.
 
 **Agoda** has genuine strength in Asian regional markets and is underused by foreign villa owners.
 
-**Specialist Bali villa sites** and local agencies reach an audience that goes looking specifically for a villa rather than browsing a global platform.
+**Specialist Bali villa sites** and local agencies reach an audience that goes looking specifically for a villa instead of browsing a global platform.
 
 **Direct**, which is where repeat guests should end up.
 
@@ -30,13 +30,13 @@ Each reaches a different person. A villa on one platform is visible to a fractio
 
 Fifteen to twenty percent between commission and fees on the major platforms, with structures differing between them and changing periodically.
 
-That is the price of acquisition, and for new guests it is generally worth paying. The mistake is paying it repeatedly for the same guest.
+That's the price of acquisition, and for new guests it is generally worth paying. The mistake is paying it repeatedly for the same guest.
 
 ## The double booking problem
 
-This is the technical issue and it is not optional.
+This is the technical issue and it isn't optional.
 
-If you list on three platforms with three separate calendars, a booking on one does not block the others. In February that is a minor inconvenience. **In August it means two groups arriving at the same villa on the same day**, and one of them has flown from Perth.
+If you list on three platforms with three separate calendars, a booking on one doesn't block the others. In February that is a minor inconvenience. **In August it means two groups arriving at the same villa on the same day**, and one of them has flown from Perth.
 
 The consequences are a cancellation, a refund, a very bad review, and on some platforms a penalty affecting your ranking.
 
@@ -44,19 +44,19 @@ The consequences are a cancellation, a refund, a very bad review, and on some pl
 
 **iCal synchronisation** is the free option. Platforms publish and subscribe to calendar feeds, and they block each other's dates.
 
-It works and it is not instantaneous. Feeds update periodically rather than in real time, which leaves a window where two bookings can land. On a low-volume property that window rarely bites. In peak season on a busy villa, it does.
+It works and it isn't instantaneous. Feeds update periodically, not in real time, which leaves a window where two bookings can land. On a low-volume property that window rarely bites. In peak season on a busy villa, it does.
 
 **A channel manager** is the proper answer. Software sitting between you and every platform, holding one master calendar and pushing availability and rates out in real time.
 
 It costs a modest monthly fee, it eliminates the sync window, and it lets you change rates once rather than three times. As soon as you are on more than two platforms or running anything approaching full occupancy, it pays for itself on the first prevented double booking.
 
-Most professional villa managers run one. If yours does not, ask why.
+Most professional villa managers run one. If yours doesn't, ask why.
 
 ## Rate parity
 
 Platforms have views about being undercut, and some have parity expectations in their terms.
 
-The practical position: **keep platform rates broadly consistent** and reserve your better pricing for direct bookings with returning guests, which is a relationship rather than a public rate.
+The practical position: **keep platform rates broadly consistent** and reserve your better pricing for direct bookings with returning guests, which is a relationship, not a public rate.
 
 Trying to arbitrage between platforms with public price differences tends to produce ranking penalties rather than bookings.
 
@@ -70,7 +70,7 @@ The same property performs differently on different platforms because the audien
 
 **Agoda** is price-forward in its presentation.
 
-Write for each rather than pasting the same text three times. The photographs should be identical and excellent; the copy should not be.
+Write for each instead of pasting the same text three times. The photographs should be identical and excellent; the copy shouldn't be.
 
 ## What to actually do
 
@@ -90,7 +90,7 @@ Write for each rather than pasting the same text three times. The photographs sh
 
 Platform ranking rewards booking volume and review count. Pulling bookings off a platform reduces both, which reduces visibility to new guests.
 
-**Acquire on platforms, retain direct.** First stay through Airbnb, second stay direct. That keeps the ranking healthy while capturing the margin where it is genuinely available.
+**Acquire on platforms, retain direct.** First stay through Airbnb, second stay direct. That keeps the ranking healthy while capturing the margin where it's really available.
 
 ## Common questions
 
@@ -107,4 +107,4 @@ As soon as you list on more than two platforms or approach full occupancy in pea
 Keep platform rates broadly consistent, since some have parity expectations, and reserve better pricing for direct bookings with returning guests.
 
 ### Will taking bookings direct hurt my Airbnb ranking?
-Pulling volume off a platform reduces bookings and reviews, which reduces visibility. Acquire on platforms and retain direct — first stay through the platform, second stay direct.
+Pulling volume off a platform reduces bookings and reviews, which reduces visibility. Acquire on platforms and retain direct: first stay through the platform, second stay direct.

@@ -10,17 +10,17 @@ applies: Anyone relocating to Indonesia with family
 verified: 2026-09-21
 ---
 
-When one person in a family obtains a work, investor or retirement permit, the rest of the family is covered through a dependant arrangement rather than through permits of their own.
+When one person in a family obtains a work, investor or retirement permit, the rest of the family is covered through a dependant arrangement, not through permits of their own.
 
 ## What it covers
 
-A **spouse** and **children** of a KITAS or KITAP holder, sponsored by that person rather than by an employer or an institution.
+A **spouse** and **children** of a KITAS or KITAP holder, sponsored by that person, not by an employer or an institution.
 
-It permits **residence**. It does not permit work, and it does not create an independent position.
+It permits **residence**. It doesn't permit work, and it doesn't create an independent position.
 
 ## The dependency, which is the defining feature
 
-The permit is derived. If the principal's permit ends — employment finishes, a company closes, a renewal is missed, a sponsor withdraws — **the dependants' permits end with it.**
+The permit is derived. If the principal's permit ends (employment finishes, a company closes, a renewal is missed, a sponsor withdraws) **the dependants' permits end with it.**
 
 That has two practical consequences.
 
@@ -32,19 +32,19 @@ That has two practical consequences.
 
 **The principal's permit and sponsor documents.**
 
-**Proof of relationship** — a marriage certificate for a spouse, birth certificates for children. Foreign documents need **legalisation** by apostille, since Indonesia is a party to the Hague Convention, and **sworn translation**.
+**Proof of relationship**: a marriage certificate for a spouse, birth certificates for children. Foreign documents need **legalisation** by apostille, since Indonesia is a party to the Hague Convention, and **sworn translation**.
 
 **Address documentation**, and post-arrival reporting including an **SKTT** for each family member.
 
 **Personal documents** for each dependant.
 
-Allow time. Legalising and translating foreign civil documents is slower than people expect and it is the step that delays most family applications.
+Allow time. Legalising and translating foreign civil documents is slower than people expect and it's the step that delays most family applications.
 
 ## Work and study
 
-**A dependant spouse cannot work** on the dependant permit. Employment requires the employer to obtain RPTKA approval and a work permit in the spouse's own name — which is a separate application and not automatic.
+**A dependant spouse can't work** on the dependant permit. Employment requires the employer to obtain RPTKA approval and a work permit in the spouse's own name, which is a separate application and not automatic.
 
-This catches couples where one partner has a job offer and the other assumes they can pick something up. Plan for it: either the second partner obtains their own permit on its own basis, or accepts that they will not be working in Indonesia.
+This catches couples where one partner has a job offer and the other assumes they can pick something up. Plan for it: either the second partner obtains their own permit on its own basis, or accepts that they won't be working in Indonesia.
 
 **Children can attend school.** International and local schools enrol children on dependant permits routinely.
 
@@ -60,15 +60,15 @@ Register the child's status properly, and record the deadline somewhere that sur
 
 ## Ageing out
 
-A dependant permit for a child is available while they are a child. There is an age at which it ceases to apply, and at that point the young person needs their own basis — study, employment, or leaving.
+A dependant permit for a child is available while they're a child. There's an age at which it ceases to apply, and at that point the young person needs their own basis: study, employment, or leaving.
 
-That is not a surprise if you plan for it and it is a genuine problem if you do not. It arrives at the same time as university decisions, which is a busy moment to discover an immigration deadline.
+That isn't a surprise if you plan for it and it's a genuine problem if you don't. It arrives at the same time as university decisions, which is a busy moment to discover an immigration deadline.
 
 ## Toward KITAP
 
 Dependants of a KITAP holder may in time have their own route to permanent status. Requirements differ by category and have changed, so verify the current position for the specific circumstances.
 
-**Continuity matters** here as everywhere — a gap caused by a late renewal can reset a qualifying clock for the whole family.
+**Continuity matters** here as everywhere: a gap caused by a late renewal can reset a qualifying clock for the whole family.
 
 ## Practical advice
 

@@ -15,13 +15,13 @@ It answers: **how full does this need to be before it stops losing money?**
 
 ## Why it matters more than yield
 
-Yield tells you what happens if everything goes to plan. Break-even tells you how much room you have when it does not.
+Yield tells you what happens if everything goes to plan. Break-even tells you how much room you have when it doesn't.
 
 A villa that breaks even at 40% has a wide margin. One that breaks even at 70% is a coin toss against Bali's low season every single year.
 
 ## How it is calculated
 
-Your fixed costs, staff, utilities, upkeep, do not fall when the villa is empty. Staffing in particular continues whether guests arrive or not.
+Your fixed costs, staff, utilities, upkeep, don't fall when the villa is empty. Staffing in particular continues whether guests arrive or not.
 
 Your variable costs, platform commission, the 10% regional tax, management fees, refurbishment reserve, scale with revenue.
 
@@ -33,15 +33,15 @@ The [calculator](/calculator/) computes it for your actual figures.
 
 ## The number that moves it most
 
-Staffing. It is the largest fixed cost and the least flexible. A villa with a full team breaks even far higher than one with part-time cover, and that decision is made before you ever take a booking.
+Staffing. It's the largest fixed cost and the least flexible. A villa with a full team breaks even far higher than one with part-time cover, and that decision is made before you ever take a booking.
 
 ## Add the lease and it changes again
 
 Break-even above covers **cash** costs. On a leasehold there is a further annual amount being consumed, the premium divided by years remaining.
 
-Include that and true break-even climbs sharply. On a short lease it can exceed 100% occupancy, meaning the property cannot cover its full economic cost at any occupancy level.
+Include that and true break-even climbs sharply. On a short lease it can exceed 100% occupancy, meaning the property can't cover its full economic cost at any occupancy level.
 
-That is not a rare edge case. It is what a 20-year lease at a 30-year price produces.
+That isn't a rare edge case. It's what a 20-year lease at a 30-year price produces.
 
 ## What to do with the number
 
@@ -49,7 +49,7 @@ That is not a rare edge case. It is what a 20-year lease at a 30-year price prod
 - **Test it against a bad year**, a quiet season, a competitor opening nearby, a platform algorithm change
 - **Ask what happens at 45%**, because at some point there will be a 45% year
 
-> If a deal only works above 70% occupancy, it is not an investment. It is a bet on never having a bad season.
+> If a deal only works above 70% occupancy, it isn't an investment. It's a bet on never having a bad season.
 
 ## The calculation
 
@@ -65,7 +65,7 @@ Break-even occupancy is the number of nights per year the villa must sell before
 
 Run honestly, most standard three-bedroom Bali villas break even at an occupancy well above what the sales projection assumed they would achieve in total.
 
-That is the whole issue. A projection showing a healthy return at 70 percent occupancy, on a villa that breaks even at 55 percent, is describing a business with fifteen points of margin between profit and loss, in a market where a bad season moves occupancy by more than that.
+That's the whole issue. A projection showing a healthy return at 70 percent occupancy, on a villa that breaks even at 55 percent, is describing a business with fifteen points of margin between profit and loss, in a market where a bad season moves occupancy by more than that.
 
 ## Margin of safety is the real metric
 
@@ -83,7 +83,7 @@ Staff counts that made sense for a larger property. A management agreement with 
 
 ## Use it as a filter
 
-Before you look at yield on any villa, ask what occupancy it needs to cover its costs. If the seller cannot answer, they have not modelled the property as a business, and the yield figure they are quoting is decoration.
+Before you look at yield on any villa, ask what occupancy it needs to cover its costs. If the seller can't answer, they haven't modelled the property as a business, and the yield figure they are quoting is decoration.
 
 ## Common questions
 
@@ -97,4 +97,4 @@ Divide total annual fixed and variable operating costs by the net revenue a sing
 It varies enormously by area, segment and how differentiated the property is. Averages hide the fact that the top quartile of listings takes a disproportionate share of the bookings.
 
 ### Why does break-even occupancy matter more than yield?
-Because it tells you how much room for error you have. A villa breaking even at 40 percent survives a bad year. One breaking even at 70 percent does not.
+Because it tells you how much room for error you have. A villa breaking even at 40 percent survives a bad year. One breaking even at 70 percent doesn't.

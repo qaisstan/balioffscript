@@ -16,31 +16,31 @@ Balinese temples are working religious sites, not monuments. People are praying 
 
 **A sarong, tied at the waist, covering the legs to the ankle**, plus a sash tied around the waist. Both are lent or rented at the entrance of any temple that receives visitors, usually included in the entry fee or a small extra.
 
-**Cover your shoulders.** Vest tops and beachwear are not acceptable, and at the more serious temples you will be turned away.
+**Cover your shoulders.** Vest tops and beachwear aren't acceptable, and at the more serious temples you will be turned away.
 
 Men and women follow the same standard. Wearing your own sarong is fine and slightly better received than the loan version.
 
 ## The rules that matter most
 
-**Do not enter the inner courtyard** unless you are there to pray and are invited to. Visitors are usually welcome in the outer areas only, and the boundary is marked.
+**Don't enter the inner courtyard** unless you're there to pray and are invited to. Visitors are usually welcome in the outer areas only, and the boundary is marked.
 
-**Never stand or sit higher than a priest or a praying worshipper.** If you are photographing a ceremony, be lower than the people in it, and stay behind them.
+**Never stand or sit higher than a priest or a praying worshipper.** If you're photographing a ceremony, be lower than the people in it, and stay behind them.
 
-**Do not walk in front of someone praying.** Go behind.
+**Don't walk in front of someone praying.** Go behind.
 
-**Women who are menstruating are asked not to enter temples.** This is a genuine rule of ritual purity, it is posted at entrances, and it is observed by locals. Nobody checks; it is on your honour.
+**Women who are menstruating are asked not to enter temples.** This is a genuine rule of ritual purity, it's posted at entrances, and it's observed by locals. Nobody checks; it's on your honour.
 
-**Do not climb on shrines or statues** for a photograph. This is the offence that periodically makes international news and gets people removed from the country, and Bali's tolerance for it has run out.
+**Don't climb on shrines or statues** for a photograph. This is the offence that periodically makes international news and gets people removed from the country, and Bali's tolerance for it has run out.
 
-**Do not step on offerings.** The small palm-leaf trays of flowers and rice, canang sari, are laid on the ground everywhere. Step around them. If you accidentally kick one, it is not a catastrophe; be respectful about it.
+**Don't step on offerings.** The small palm-leaf trays of flowers and rice, canang sari, are laid on the ground everywhere. Step around them. If you accidentally kick one, it isn't a catastrophe; be respectful about it.
 
-**Do not touch anyone's head**, including children, and pass and receive with the right hand.
+**Don't touch anyone's head**, including children, and pass and receive with the right hand.
 
 **Be quiet during ceremony.** Drone noise over a ceremony is the modern version of shouting in a church.
 
 ## Photography
 
-Generally allowed in outer areas. Flash during prayer, standing above worshippers, and drones over ceremonies are not. If you want a portrait of someone in ceremonial dress, ask. People usually say yes.
+Generally allowed in outer areas. Flash during prayer, standing above worshippers, and drones over ceremonies aren't. If you want a portrait of someone in ceremonial dress, ask. People usually say yes.
 
 ## Which temples are worth it
 
@@ -58,7 +58,7 @@ Generally allowed in outer areas. Flash during prayer, standing above worshipper
 
 ## Ceremonies and processions
 
-You will meet them on the road. Stop, pull over, wait, do not push through, and do not photograph from inside a car window in a way that puts a lens in someone's face. A procession is why you are late; it is not an inconvenience.
+You'll meet them on the road. Stop, pull over, wait, don't push through, and don't photograph from inside a car window in a way that puts a lens in someone's face. A procession is why you're late; it isn't an inconvenience.
 
 Temple anniversaries, odalan, happen constantly, and being at a village temple during one is the best thing that can happen to a visitor. Ask whether you may watch, wear a sarong, and sit at the back.
 
@@ -68,7 +68,7 @@ Temple anniversaries, odalan, happen constantly, and being at a village temple d
 A sarong to the ankles and a sash, with shoulders covered. Both are usually provided at the entrance.
 
 ### Can women visit Balinese temples during their period?
-Balinese custom asks that they do not enter. It is posted at entrances and respected on trust.
+Balinese custom asks that they don't enter. It's posted at entrances and respected on trust.
 
 ### Do you have to pay to enter temples in Bali?
 Most charge 30,000 to 100,000 rupiah per person, usually including sarong hire. Cash at the gate.

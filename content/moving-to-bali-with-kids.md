@@ -10,7 +10,7 @@ applies: Families relocating
 verified: 2026-08-16
 ---
 
-Almost every article about living in Bali is written by and for single people in their twenties. If you have children, most of that advice does not apply to you.
+Almost every article about living in Bali is written by and for single people in their twenties. If you have children, most of that advice doesn't apply to you.
 
 ## The budget is a different bracket entirely
 
@@ -39,7 +39,7 @@ Doing this in reverse ties a large amount of capital to the wrong side of the is
 
 **Hospital proximity.** Serious care is in Denpasar. Being ninety minutes away is a different proposition at 3am with a child than it is on a spreadsheet. [Healthcare and insurance detail here](/living/healthcare-in-bali/).
 
-**Insurance with evacuation cover, per person.** Check the child limits specifically, they are sometimes lower.
+**Insurance with evacuation cover, per person.** Check the child limits specifically, they're sometimes lower.
 
 **Space and safety at home.** Pools without fencing are standard here and are the obvious hazard with small children.
 
@@ -59,9 +59,9 @@ Doing this in reverse ties a large amount of capital to the wrong side of the is
 
 ## The honest part
 
-Bali is a genuinely good place to raise children. Outdoor life, small class sizes, an international peer group, and a childhood that looks nothing like the one you had.
+Bali is a really good place to raise children. Outdoor life, small class sizes, an international peer group, and a childhood that looks nothing like the one you had.
 
-It is also administratively heavier than home, medically thinner, and considerably more expensive than the number you have in your head.
+It's also administratively heavier than home, medically thinner, and considerably more expensive than the number you have in your head.
 
 Families who plan for the real number stay. Families who plan for the blog-post number leave in year two.
 
@@ -88,7 +88,7 @@ Families who reverse this end up living an hour from the school they eventually 
 
 Routine paediatric care is good and inexpensive. The gap is complex and critical care.
 
-Check your policy for evacuation cover of at least USD 100,000 to 250,000, named explicitly, and confirm the limits that apply to children specifically, which are sometimes lower than the adult figures. Direct billing with local hospitals matters too, so you are not funding a paediatric emergency on a credit card.
+Check your policy for evacuation cover of at least USD 100,000 to 250,000, named explicitly, and confirm the limits that apply to children specifically, which are sometimes lower than the adult figures. Direct billing with local hospitals matters too, so you aren't funding a paediatric emergency on a credit card.
 
 BIMC and Siloam handle everyday cases well. Bali International Hospital opened in Sanur in 2024 for the complex cases that previously required flying abroad.
 
@@ -102,11 +102,11 @@ BIMC and Siloam handle everyday cases well. Bali International Hospital opened i
 
 ## The advantages are real
 
-Outdoor life year round, small class sizes, an international peer group, and children who grow up comfortable across cultures. Domestic help is affordable in a way it is not at home, which changes what family life feels like day to day.
+Outdoor life year round, small class sizes, an international peer group, and children who grow up comfortable across cultures. Domestic help is affordable in a way it isn't at home, which changes what family life feels like day to day.
 
 ## The costs are real too
 
-Transience. Your children's friends leave, repeatedly, and so do their teachers. Medical thinness for anything serious. Administrative overhead in a system that changes. And your family's presence rests on renewable permits rather than a permanent right to be here.
+Transience. Your children's friends leave, repeatedly, and so do their teachers. Medical thinness for anything serious. Administrative overhead in a system that changes. And your family's presence rests on renewable permits, not a permanent right to be here.
 
 ## Common questions
 
@@ -114,7 +114,7 @@ Transience. Your children's friends leave, repeatedly, and so do their teachers.
 Plan for USD 4,000 to 6,500 a month with children in international school, against USD 1,800 to 2,500 for a comfortable single expat. School fees account for most of the difference.
 
 ### Is Bali good for families with children?
-For many families, yes. Outdoor life, small class sizes and an international peer group are genuine advantages. It is administratively heavier and medically thinner than home.
+For many families, yes. Outdoor life, small class sizes and an international peer group are genuine advantages. It's administratively heavier and medically thinner than home.
 
 ### Where do families live in Bali?
 Sanur is the most family-oriented area, close to Denpasar hospitals and calmer water. Ubud suits families drawn to the creative schools. The Canggu and Pererenan corridor has the schools serving recently arrived families.

@@ -10,7 +10,7 @@ applies: Buyers comparing Bali with the Philippines
 verified: 2026-11-15
 ---
 
-Siargao gets called "the next Bali", Palawan sells the postcard beaches and Cebu sells condos. The Philippines is cheaper and English-speaking. Here is how it compares with Bali for someone who wants to buy.
+Siargao gets called "the next Bali", Palawan sells the postcard beaches and Cebu sells condos. The Philippines is cheaper and English-speaking. Here's how it compares with Bali for someone who wants to buy.
 
 ## What a foreigner can own in the Philippines
 
@@ -27,7 +27,7 @@ No ownership. A **lease**, usually 25 to 30 years with a written extension, **Ha
 
 **Bali** has a mature villa market: developers, managers, booking platforms and a constant flow of visitors from Australia, Europe and Asia. A well-run villa nets roughly **7 to 14%**.
 
-**The Philippines** is earlier. Siargao and Palawan have strong tourist growth but thin infrastructure, limited flights and patchy power and water. Cebu and Manila are condo markets with long-term tenants and lower yields. The upside can be bigger; so is the risk of buying into a place that does not grow as fast as promised.
+**The Philippines** is earlier. Siargao and Palawan have strong tourist growth but thin infrastructure, limited flights and patchy power and water. Cebu and Manila are condo markets with long-term tenants and lower yields. The upside can be bigger; so is the risk of buying into a place that doesn't grow as fast as promised.
 
 ## Getting there
 
@@ -39,7 +39,7 @@ Both countries punish nominee arrangements, where a local holds land for you on 
 
 ## Which I would choose
 
-- **You want a cheap entry and you are early on a growth story:** Siargao or Palawan, with a lawyer, a long lease and money you can afford to tie up.
+- **You want a cheap entry and you're early on a growth story:** Siargao or Palawan, with a lawyer, a long lease and money you can afford to tie up.
 - **You want a condo you own:** Cebu or Manila, within the 40% cap.
 - **You want a villa that rents now, in a proven market:** Bali.
 
@@ -49,10 +49,10 @@ Both countries punish nominee arrangements, where a local holds land for you on 
 No. Foreigners can own condominium units within the 40% foreign cap per building, and lease land.
 
 ### What is the 99-year lease in the Philippines?
-Republic Act 12252, signed in September 2025, lets foreign investors lease private land for up to 99 years. It is aimed at investment projects; individual home leases follow shorter terms.
+Republic Act 12252, signed in September 2025, lets foreign investors lease private land for up to 99 years. It's aimed at investment projects; individual home leases follow shorter terms.
 
 ### Is Siargao the next Bali?
-It has the surf and the vibe, but far fewer flights, rooms and services. It could grow a lot; it is not Bali yet.
+It has the surf and the vibe, but far fewer flights, rooms and services. It could grow a lot; it isn't Bali yet.
 
 ### Is the Philippines cheaper than Bali?
 Usually yes, for land and condos. Bali costs more but has deeper rental demand and more ways to exit.

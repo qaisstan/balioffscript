@@ -24,7 +24,7 @@ The established international schools sit at roughly **USD 15,000 to 28,000 per 
 
 ## The number nobody quotes you
 
-Headline tuition is not what you pay. Once everything is added:
+Headline tuition isn't what you pay. Once everything is added:
 
 | | Annual |
 | --- | --- |
@@ -35,7 +35,7 @@ Headline tuition is not what you pay. Once everything is added:
 
 **All-in, budget USD 8,000 to 28,000 per child per year**, depending on school and grade.
 
-For two children at an established school, that is a serious annual commitment before you have paid rent, and it is why family budgets here land in a completely different bracket to single or couple budgets.
+For two children at an established school, that's a serious annual commitment before you have paid rent, and it's why family budgets here land in a completely different bracket to single or couple budgets.
 
 ## Where the schools are
 
@@ -48,16 +48,16 @@ That geography matters more than people realise. **Pick the school first, then f
 ## What to check beyond the fee
 
 - **Curriculum and where it leads.** IB, Cambridge and Australian systems are all present, and transferring between them mid-stream is disruptive.
-- **Waiting lists.** Popular year groups fill. Places are not guaranteed because you can pay.
-- **Fee escalation.** Ask what fees did over the last three years, not just what they are now.
+- **Waiting lists.** Popular year groups fill. Places aren't guaranteed because you can pay.
+- **Fee escalation.** Ask what fees did over the last three years, not just what they're now.
 - **What happens if you leave mid-year.** Refund policies vary considerably.
 - **Whether the school sponsors your visa.** Some do, and it changes your immigration options.
 
 ## Before you buy anything
 
-If you are relocating with children, the school decision comes before the property decision. Every time.
+If you're relocating with children, the school decision comes before the property decision. Every time.
 
-Rent near the school for a year first. If it works, buy nearby. If it does not, you have not tied a large amount of capital to the wrong side of the island.
+Rent near the school for a year first. If it works, buy nearby. If it doesn't, you haven't tied a large amount of capital to the wrong side of the island.
 
 ## The fee landscape
 
@@ -92,19 +92,19 @@ Sanur and Denpasar have options too, including more established and more convent
 
 This is the most consequential piece of practical advice for any family moving here.
 
-Bali traffic turns a twelve-kilometre school run into an hour each way, twice a day. That is four hours of a parent's day, every weekday, permanently. It decides where you should live far more than any preference about beaches or surf.
+Bali traffic turns a twelve-kilometre school run into an hour each way, twice a day. That's four hours of a parent's day, every weekday, permanently. It decides where you should live far more than any preference about beaches or surf.
 
 Get the school place first. Then rent within a short, tested drive of it. Then, much later, consider buying.
 
 ## Curricula and continuity
 
-Schools here run IB, Cambridge, Australian and other curricula, and the mix matters if you may move again. A child midway through one system does not transfer cleanly into another.
+Schools here run IB, Cambridge, Australian and other curricula, and the mix matters if you may move again. A child midway through one system doesn't transfer cleanly into another.
 
-Ask about accreditation, teacher turnover and how many students complete the full programme rather than leaving after two years. High churn is common in Bali and it affects both teaching continuity and your child's friendships.
+Ask about accreditation, teacher turnover and how many students complete the full programme instead of leaving after two years. High churn is common in Bali and it affects both teaching continuity and your child's friendships.
 
 ## Waiting lists
 
-The established schools have them, particularly at entry year groups. Apply well before you plan to arrive, because a family that has moved and cannot get a school place is in a genuinely difficult position.
+The established schools have them, particularly at entry year groups. Apply well before you plan to arrive, because a family that has moved and can't get a school place is in a really difficult position.
 
 ## Common questions
 

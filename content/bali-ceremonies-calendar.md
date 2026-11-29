@@ -20,7 +20,7 @@ The visible sign is **penjor**: tall bamboo poles arched over the road outside e
 
 **Kuningan** comes ten days later and closes the period, when the spirits return. Ceremonies happen in the morning.
 
-For a visitor: expect family gatherings, temples busy with people in white and gold, shops and businesses closed or on reduced hours for a day or two, and heavy traffic as families travel to their home villages. It is a wonderful time to be here and a poor time to try to get anything administrative done.
+For a visitor: expect family gatherings, temples busy with people in white and gold, shops and businesses closed or on reduced hours for a day or two, and heavy traffic as families travel to their home villages. It's a wonderful time to be here and a poor time to try to get anything administrative done.
 
 ## Nyepi and Ngrupuk
 
@@ -32,7 +32,7 @@ The Saka new year, usually in March. The island shuts completely for 24 hours, p
 
 **Pagerwesi** follows four days later, a day of spiritual fortification.
 
-**Tumpek** days recur through the pawukon cycle, each dedicated to a category of creation: **Tumpek Landep** for metal objects, which is why you will see cars and motorbikes decorated with palm-leaf offerings; **Tumpek Kandang** for animals; **Tumpek Uduh** for plants and trees.
+**Tumpek** days recur through the pawukon cycle, each dedicated to a category of creation: **Tumpek Landep** for metal objects, which is why you'll see cars and motorbikes decorated with palm-leaf offerings; **Tumpek Kandang** for animals; **Tumpek Uduh** for plants and trees.
 
 Seeing every scooter in a village wearing a small woven offering is the sort of thing that tells you where you are.
 
@@ -40,15 +40,15 @@ Seeing every scooter in a village wearing a small woven offering is the sort of 
 
 Every temple on the island celebrates its own anniversary every 210 days, and there are tens of thousands of temples. On any given day somewhere near you, a village temple is in full ceremony with gamelan, offerings and everybody in white.
 
-This is the most accessible ceremony for a visitor, and the most rewarding. Ask permission, wear a sarong and sash, sit at the back, and do not stand above people praying.
+This is the most accessible ceremony for a visitor, and the most rewarding. Ask permission, wear a sarong and sash, sit at the back, and don't stand above people praying.
 
 ## Melasti
 
-Three or four days before Nyepi, villages carry temple effigies to the sea for purification. Long processions in white move down to the beaches with gamelan and parasols. It is one of the great photographic events of the year and it is free, public and everywhere along the coast.
+Three or four days before Nyepi, villages carry temple effigies to the sea for purification. Long processions in white move down to the beaches with gamelan and parasols. It's one of the great photographic events of the year and it's free, public and everywhere along the coast.
 
 ## Cremation ceremonies
 
-**Ngaben**, the cremation ceremony, is a celebration rather than a mourning, sometimes on a grand scale with towers carried by dozens of men. Royal cremations in Ubud draw enormous crowds. Visitors are generally welcome to watch respectfully from a distance, in appropriate dress, without pushing to the front.
+**Ngaben**, the cremation ceremony, is a celebration, not a mourning, sometimes on a grand scale with towers carried by dozens of men. Royal cremations in Ubud draw enormous crowds. Visitors are generally welcome to watch respectfully from a distance, in appropriate dress, without pushing to the front.
 
 ## Non-religious dates worth knowing
 
@@ -60,10 +60,10 @@ Three or four days before Nyepi, villages carry temple effigies to the sea for p
 
 ## Practical notes for visitors
 
-- **Roads close without notice** for processions. Wait. Do not push through.
-- **Wear a sarong and sash** if you are anywhere near a ceremony, and cover your shoulders.
-- **Drones over ceremonies are offensive.** Do not.
-- **Government offices, banks and notaries close** around the major days, which matters if you are here on business.
+- **Roads close without notice** for processions. Wait. Don't push through.
+- **Wear a sarong and sash** if you're anywhere near a ceremony, and cover your shoulders.
+- **Drones over ceremonies are offensive.** Don't.
+- **Government offices, banks and notaries close** around the major days, which matters if you're here on business.
 - **Ask your driver or your host** what is happening this week. They will know, and they will often take you.
 
 ## Common questions
@@ -72,7 +72,7 @@ Three or four days before Nyepi, villages carry temple effigies to the sea for p
 Every 210 days on the pawukon calendar, so it moves and occurs roughly twice a year. Check the current Balinese calendar for exact dates.
 
 ### Can tourists watch Balinese ceremonies?
-Usually yes, respectfully and in a sarong and sash, staying behind and below those praying. Ask first when it is a family ceremony.
+Usually yes, respectfully and in a sarong and sash, staying behind and below those praying. Ask first when it's a family ceremony.
 
 ### What are the bamboo poles on Bali streets?
 Penjor, erected for Galungan. They represent prosperity and the mountain, and they stay up for the festival period.

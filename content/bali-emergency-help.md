@@ -28,17 +28,17 @@ Individual services also have their own numbers, and response times outside the 
 
 **Clinics** in every tourist area handle dehydration, infections, stitches and the usual scooter grazes, usually 24 hours in the main areas.
 
-For anything serious, expect to need evacuation to Singapore, Australia or home. That is what the medical evacuation clause in your insurance exists for.
+For anything serious, expect to need evacuation to Singapore, Australia or home. That's what the medical evacuation clause in your insurance exists for.
 
 ## After a scooter accident
 
 1. **Get off the road** and check for injuries.
-2. **Photograph everything**: the scene, both vehicles, any damage, and the other party's details if there is one.
+2. **Photograph everything**: the scene, both vehicles, any damage, and the other party's details if there's one.
 3. **Call your insurer** before treatment where you can.
 4. **Go to a clinic**, even for scrapes. Road rash in this climate infects readily.
 5. **Keep every receipt and get an itemised invoice.**
 
-If someone else is involved, the customary resolution here is a negotiated payment at the scene rather than a formal claims process. Stay calm, do not admit liability, and if the situation is at all serious, involve the police and your insurer rather than agreeing a figure on the roadside.
+If someone else is involved, the customary resolution here is a negotiated payment at the scene, not a formal claims process. Stay calm, don't admit liability, and if the situation is at all serious, involve the police and your insurer instead of agreeing a figure on the roadside.
 
 ## Lost or stolen passport
 
@@ -57,13 +57,13 @@ Emergency cash transfers work through the usual international money transfer age
 
 ## In the sea
 
-**If you are caught in a rip current:** do not swim against it. Float, signal, then swim parallel to the shore until you are out of the channel. See [rip currents and beach safety](/travel/bali-beach-safety/).
+**If you're caught in a rip current:** don't swim against it. Float, signal, then swim parallel to the shore until you're out of the channel. See [rip currents and beach safety](/travel/bali-beach-safety/).
 
-**If someone else is in trouble:** alert a lifeguard or surfers rather than swimming out yourself. Most drownings involving would-be rescuers involve people who went in unprepared.
+**If someone else is in trouble:** alert a lifeguard or surfers instead of swimming out yourself. Most drownings involving would-be rescuers involve people who went in unprepared.
 
 ## Natural events
 
-**Earthquakes** are common and usually minor. If you are on the coast and feel a strong one, move inland and uphill without waiting for an official warning.
+**Earthquakes** are common and usually minor. If you're on the coast and feel a strong one, move inland and uphill without waiting for an official warning.
 
 **Volcanic activity** at Agung, Batur and, on Lombok, Rinjani, is monitored continuously, and exclusion zones are published and enforced. Airport closures for ash have happened before and will again, which is a cancellation-insurance question.
 

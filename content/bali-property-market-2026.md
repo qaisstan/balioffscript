@@ -21,11 +21,11 @@ The short version: land in well-zoned coastal locations is holding and rising. T
 
 Prices in the developed corridors have continued to rise, and the reasons are structural rather than sentiment.
 
-Supply of land that a foreign buyer wants — coastal or with a view, correctly zoned, serviced, near amenity — is genuinely fixed. The **fifteen metre height limit** prevents vertical expansion. **KDB** coverage caps limit what can be built on a plot. Extensive green and agricultural zoning removes large areas from the buildable set.
+Supply of land that a foreign buyer wants (coastal or with a view, correctly zoned, serviced, near amenity) is really fixed. The **fifteen metre height limit** prevents vertical expansion. **KDB** coverage caps limit what can be built on a plot. Extensive green and agricultural zoning removes large areas from the buildable set.
 
-The development wave has responded geographically rather than by intensifying: Seminyak filled, then Canggu, then Pererenan, now Cemagi, Seseh, Kedungu and into Tabanan. That pattern has held for two decades and shows no sign of stopping.
+The development wave has responded geographically, not by intensifying: Seminyak filled, then Canggu, then Pererenan, now Cemagi, Seseh, Kedungu and into Tabanan. That pattern has held for two decades and shows no sign of stopping.
 
-So the scarcity story is real. The complication is that most foreigners hold leaseholds, and **a leasehold does not capture land appreciation**. You hold a shrinking number of years. Land appreciation is the landowner's return, and marketing that uses land scarcity to justify the price of a lease is describing someone else's asset.
+So the scarcity story is real. The complication is that most foreigners hold leaseholds, and **a leasehold doesn't capture land appreciation**. You hold a shrinking number of years. Land appreciation is the landowner's return, and marketing that uses land scarcity to justify the price of a lease is describing someone else's asset.
 
 ## The villa rental business
 
@@ -33,9 +33,9 @@ This is where the actual pressure sits.
 
 Canggu has absorbed a very large volume of new villa stock over four years. A mediocre villa no longer fills itself on location alone, and the gap between well-run and averagely-run properties in the same street has widened substantially.
 
-What that means practically: management, pricing discipline, photography and review scores now determine outcomes to a degree they did not five years ago. The area still performs. The average property in it performs less well than the area's reputation implies.
+What that means practically: management, pricing discipline, photography and review scores now determine outcomes to a degree they didn't five years ago. The area still performs. The average property in it performs less well than the area's reputation implies.
 
-Projections built on area-level comparables rather than what the specific street actually achieves are the most common error being made right now.
+Projections built on area-level comparables, not what the specific street actually achieves are the most common error being made right now.
 
 ## Regulation, which moved materially
 
@@ -51,9 +51,9 @@ The direction across all four is one way. Anyone planning on the basis that enfo
 
 ## Demand
 
-Tourism volumes have been strong, and Bali's guest mix remains broad — Australian families and groups, European long-stayers, Asian regional short-breaks, digital nomads and surf travellers.
+Tourism volumes have been strong, and Bali's guest mix remains broad: Australian families and groups, European long-stayers, Asian regional short-breaks, digital nomads and surf travellers.
 
-The nomad population is a genuine structural feature now, not a phase, and it is what keeps Canggu and Pererenan occupancy stable through the months that would otherwise be quiet.
+The nomad population is a genuine structural feature now, not a phase, and it's what keeps Canggu and Pererenan occupancy stable through the months that would otherwise be quiet.
 
 The dependency worth watching is **flight capacity**. Bali's demand is a function of seats, and seat capacity is outside any owner's control.
 
@@ -61,17 +61,17 @@ The dependency worth watching is **flight capacity**. Bali's demand is a functio
 
 **Term beats postcode under about USD 300,000.** Ten extra years of lease in Pererenan will out-earn a higher rate on a fifteen-year remainder in Berawa. That has become more true as land prices in the prime corridors have risen.
 
-**Buy the operation, not the area.** The area's reputation is priced in. The gap between good and bad management is not.
+**Buy the operation, not the area.** The area's reputation is priced in. The gap between good and bad management isn't.
 
-**Verify the licensing position specifically**, given the July 2026 change. Do not accept "it can be arranged".
+**Verify the licensing position specifically**, given the July 2026 change. Don't accept "it can be arranged".
 
 **Model a slow exit.** Above USD 750,000 the buyer pool is a dozen people and sales commonly take twelve to twenty-four months while a leasehold term runs down.
 
 ## What I would not conclude
 
-That the market is in trouble. It is not. Land is scarce, demand is strong and the fundamentals hold.
+That the market is in trouble. It isn't. Land is scarce, demand is strong and the fundamentals hold.
 
-What has changed is that the easy version — buy anything in Canggu, let it, collect — has stopped working, and the market now rewards people who do the arithmetic and run the property properly.
+What has changed is that the easy version (buy anything in Canggu, let it, collect) has stopped working, and the market now rewards people who do the arithmetic and run the property properly.
 
 ## Common questions
 
@@ -85,7 +85,7 @@ Canggu has absorbed a large volume of new stock, and the gap between well-run an
 Bali closed new foreign-owned villa and homestay registration to PMA companies on 22 July 2026, Perda Bali 4/2026 prohibits facilitating nominee arrangements, and Coretax tightened tax administration.
 
 ### Does land scarcity help a leasehold buyer?
-Not directly. A leasehold is a shrinking number of years, not the land, so appreciation accrues to the landowner rather than to you.
+Not directly. A leasehold is a shrinking number of years, not the land, so appreciation accrues to the landowner, not to you.
 
 ### What is the biggest risk in the Bali market right now?
-Underwriting to area-level comparables rather than what the specific street achieves, and assuming the licensing position can be arranged after purchase.
+Underwriting to area-level comparables, not what the specific street achieves, and assuming the licensing position can be arranged after purchase.

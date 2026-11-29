@@ -18,15 +18,15 @@ The Bukit's clifftop positions are among the most expensive land in Bali. Pecatu
 
 **Ungasan** sits to the east, above Melasti and Karma beaches, with the same interior character and a run of large resorts along the southern cliffs.
 
-Both are five to fifteen minutes from the famous breaks and beaches, and both are essentially car-dependent. There is no walkable strip here in the Canggu sense, though small clusters of cafes and warungs have grown up along the main roads.
+Both are five to fifteen minutes from the famous breaks and beaches, and both are essentially car-dependent. There's no walkable strip here in the Canggu sense, though small clusters of cafes and warungs have grown up along the main roads.
 
 ## The market
 
-Land is substantially cheaper than clifftop Uluwatu or Bingin, and there is considerably more of it. The Bukit's interior is the largest supply of genuinely developable land remaining in south Bali.
+Land is much cheaper than clifftop Uluwatu or Bingin, and there's considerably more of it. The Bukit's interior is the largest supply of really developable land remaining in south Bali.
 
-Plot sizes are generous by south Bali standards. That matters for what you can build: a large plot with a KDB coverage limit still leaves room for a proper pool, garden and privacy, which on a tight Canggu plot it does not.
+Plot sizes are generous by south Bali standards. That matters for what you can build: a large plot with a KDB coverage limit still leaves room for a proper pool, garden and privacy, which on a tight Canggu plot it doesn't.
 
-Lease terms are longer at a given budget than anywhere in the Canggu corridor. Building here is a genuine option rather than a theoretical one.
+Lease terms are longer at a given budget than anywhere in the Canggu corridor. Building here is a genuine option, not a theoretical one.
 
 ## Rental performance
 
@@ -36,9 +36,9 @@ Surf travellers drive a large share of it, and their season follows swell rather
 
 The family market at Ungasan and Pecatu has grown substantially, drawn by larger villas, quieter surroundings and proximity to the southern beaches.
 
-What you do not get is the nomad long-stay demand that fills Canggu's quiet months, because there is no walkable working infrastructure. Occupancy here is more seasonal than Canggu's as a result.
+What you don't get is the nomad long-stay demand that fills Canggu's quiet months, because there's no walkable working infrastructure. Occupancy here is more seasonal than Canggu's as a result.
 
-A view, where you have one, is the largest single rate multiplier available in Bali. Interior plots with a genuine ocean outlook from elevation command a significant premium over those without, and they are worth seeking out.
+A view, where you have one, is the largest single rate multiplier available in Bali. Interior plots with a genuine ocean outlook from elevation command a significant premium over those without, and they're worth seeking out.
 
 ## The water problem
 
@@ -72,7 +72,7 @@ Anyone unwilling to do the water diligence properly.
 
 **Zoning for the exact parcel**, including whether commercial accommodation is permitted.
 
-**View protection.** An outlook over land somebody else owns and has not yet built on is not protected. Establish what is between you and the water, and who owns it.
+**View protection.** An outlook over land somebody else owns and hasn't yet built on isn't protected. Establish what is between you and the water, and who owns it.
 
 ## Common questions
 
@@ -89,4 +89,4 @@ The peninsula is limestone with deep groundwater, boreholes are expensive and un
 Ungasan sits above the southern beaches with more resort presence; Pecatu is more central to the famous breaks and the golf development. Both trade on the same interior-Bukit value argument.
 
 ### Does a view matter that much on the Bukit?
-It is the largest single rate multiplier in Bali. Elevated plots with a genuine ocean outlook command a significant premium, and view protection should be verified rather than assumed.
+It's the largest single rate multiplier in Bali. Elevated plots with a genuine ocean outlook command a significant premium, and view protection should be verified rather than assumed.

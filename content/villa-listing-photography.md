@@ -14,39 +14,39 @@ In a corridor of near-identical villas, photography and the first reviews decide
 
 ## Why it matters more here than elsewhere
 
-A guest searching for a three-bedroom villa with a pool in Canggu sees hundreds of results. They are scrolling a grid of thumbnails.
+A guest searching for a three-bedroom villa with a pool in Canggu sees hundreds of results. They're scrolling a grid of thumbnails.
 
-The decision to click is made on **one image**, in about a second, against fifty alternatives that are objectively similar. Everything else — the description, the amenities, the price — only matters after that click has happened.
+The decision to click is made on **one image**, in about a second, against fifty alternatives that are objectively similar. Everything else (the description, the amenities, the price) only matters after that click has happened.
 
-So the cover image is not part of the marketing. It is the marketing.
+So the cover image isn't part of the marketing. It's the marketing.
 
 ## What a professional shoot costs and returns
 
-A proper villa shoot in Bali — photographer, half a day, drone, edited delivery — costs a few hundred dollars to low four figures depending on scope.
+A proper villa shoot in Bali (photographer, half a day, drone, edited delivery) costs a few hundred dollars to low four figures depending on scope.
 
-The return is not marginal. The difference between a phone-photographed villa and a professionally shot one, on the same property, is routinely twenty to thirty percent in bookings, and it lets you hold a higher rate.
+The return isn't marginal. The difference between a phone-photographed villa and a professionally shot one, on the same property, is routinely twenty to thirty percent in bookings, and it lets you hold a higher rate.
 
-Against an annual gross of USD 60,000, that is thousands of dollars a year for a one-off cost that most owners have never incurred.
+Against an annual gross of USD 60,000, that's thousands of dollars a year for a one-off cost that most owners have never incurred.
 
-It is also the thing agents will not fund on an open listing, which is a separate argument for exclusivity when selling.
+It's also the thing agents won't fund on an open listing, which is a separate argument for exclusivity when selling.
 
 ## What actually makes the images work
 
-**Time of day.** Early morning and the hour before sunset. Midday sun produces hard shadows, blown-out pool water and a flat, unappealing image. A shoot scheduled for a photographer's convenience rather than the light is a wasted shoot.
+**Time of day.** Early morning and the hour before sunset. Midday sun produces hard shadows, blown-out pool water and a flat, unappealing image. A shoot scheduled for a photographer's convenience, not the light is a wasted shoot.
 
 **The pool first.** In Bali the pool is the product. The cover image should almost always be the pool with the villa behind it, shot low and wide.
 
-**Green.** Gardens, planting, rice fields if you have them. Bali sells as lush, and a shot with no green in it does not read as Bali.
+**Green.** Gardens, planting, rice fields if you have them. Bali sells as lush, and a shot with no green in it doesn't read as Bali.
 
 **Styled, not staged.** Fresh towels, a made bed, fruit on the table, cushions straight. Not a hotel catalogue, not a lifestyle shoot with models.
 
 **Space.** Wide angles, uncluttered rooms. A cluttered room photographs smaller than it is.
 
-**Evening shots.** Lit pool, warm interior lighting, dusk sky. These perform disproportionately well and most listings do not have one.
+**Evening shots.** Lit pool, warm interior lighting, dusk sky. These perform disproportionately well and most listings don't have one.
 
-**Drone**, for context — how close the beach is, what the surroundings look like, the scale of the plot.
+**Drone**, for context: how close the beach is, what the surroundings look like, the scale of the plot.
 
-**People, sparingly.** One or two lifestyle frames help a guest imagine being there. A gallery full of models does not.
+**People, sparingly.** One or two lifestyle frames help a guest imagine being there. A gallery full of models doesn't.
 
 ## The sequence in the listing
 
@@ -74,7 +74,7 @@ Photography gets the click. Reviews close the booking, and they compound.
 
 **Respond to every review**, including the bad ones, calmly and specifically. Prospective guests read the responses.
 
-**Maintenance drives reviews.** Scores slide quietly as things stop working — a weak shower, a noisy aircon unit, a pool that is not quite right. By the time it appears in the rating it has been true for months.
+**Maintenance drives reviews.** Scores slide quietly as things stop working: a weak shower, a noisy aircon unit, a pool that isn't quite right. By the time it appears in the rating it has been true for months.
 
 ## Refresh it
 

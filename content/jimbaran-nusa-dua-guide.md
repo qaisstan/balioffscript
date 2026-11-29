@@ -10,17 +10,17 @@ applies: Anyone choosing between them
 verified: 2026-09-25
 ---
 
-Both sit on the calm eastern side of the southern peninsula, both have swimmable water, and both are close to the airport. That is where the similarity ends.
+Both sit on the calm eastern side of the southern peninsula, both have swimmable water, and both are close to the airport. That's where the similarity ends.
 
 ## Jimbaran
 
 A long curved bay with a working fish market at one end, a strip of seafood warungs along the sand, resorts at the northern end and a lot of ordinary Balinese life behind the beachfront.
 
-**The seafood dinner** is the thing: tables on the sand at sunset, fish chosen from ice and grilled over coconut husks, feet in the water. It is touristic, it is enormously popular, and it is genuinely good if you pick a busy place and agree the price per kilo before they cook.
+**The seafood dinner** is the thing: tables on the sand at sunset, fish chosen from ice and grilled over coconut husks, feet in the water. It's touristic, it's enormously popular, and it's really good if you pick a busy place and agree the price per kilo before they cook.
 
 **The beach** is wide, flat and calm, with gentle water suitable for swimming and small children. The northern end near the resorts is cleaner; the southern end near the fish market is a working shore.
 
-**The area** has no real centre. You will use a scooter or a driver.
+**The area** has no real centre. You'll use a scooter or a driver.
 
 **Stay here if** you want calm water, a short transfer and a mix of local life and resorts. **Avoid if** you want to walk to a nightlife scene.
 
@@ -36,7 +36,7 @@ A planned enclave built in the 1970s, gated, landscaped, with a security checkpo
 
 **Wet-season surf.** The reef breaks off Nusa Dua and nearby Serangan work best from November to March, when the west coast is blown out. For surfers visiting in wet season this is the right side of the island.
 
-**Stay here if** you want a resort holiday with no logistics, reliable calm water and short transfers. **Avoid if** you want to feel like you are in Bali rather than in a well-run enclave.
+**Stay here if** you want a resort holiday with no logistics, reliable calm water and short transfers. **Avoid if** you want to feel like you are in Bali, not in a well-run enclave.
 
 ## The comparison
 
@@ -65,16 +65,16 @@ Sunset is the popular slot and tables on the sand fill from about 5.30pm in high
 
 ## The water blow and the headland
 
-At the southern end of Nusa Dua, the limestone headland at the water blow funnels swell into a spout that fires spray over the cliff. It takes twenty minutes, it is free or nearly, and on a big swell day it is genuinely impressive.
+At the southern end of Nusa Dua, the limestone headland at the water blow funnels swell into a spout that fires spray over the cliff. It takes twenty minutes, it's free or nearly, and on a big swell day it is really impressive.
 
 ## Who should choose neither
 
-If your trip is built around Canggu, Seminyak and the west-coast scene, both of these areas are on the wrong side of the island's traffic and you will spend an hour in a car each way. They make sense as a base for calm water and short transfers, or as the last two nights before an early flight.
+If your trip is built around Canggu, Seminyak and the west-coast scene, both of these areas are on the wrong side of the island's traffic and you'll spend an hour in a car each way. They make sense as a base for calm water and short transfers, or as the last two nights before an early flight.
 
 ## Common questions
 
 ### Is Jimbaran beach good for swimming?
-Yes. It is a calm, sheltered bay, much gentler than the west-coast beaches.
+Yes. It's a calm, sheltered bay, much gentler than the west-coast beaches.
 
 ### Is the Jimbaran seafood dinner worth it?
 Yes, once, at a busy place, with the price per kilo agreed in advance.

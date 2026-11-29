@@ -16,25 +16,25 @@ A hundred and thirty thousand dollars is a common starting budget for Bali, and 
 
 A finished, licensed, income-producing three-bedroom villa with a pool on a long lease in Canggu, Seminyak or clifftop Uluwatu. That property costs two to three times this.
 
-Anyone showing you one at this price is misdescribing the title, the remaining term, the permits, or all three. That is the most useful thing to know before you start looking.
+Anyone showing you one at this price is misdescribing the title, the remaining term, the permits, or all three. That's the most useful thing to know before you start looking.
 
 ## What it does buy
 
-**Land in a mid-tier corridor.** Roughly two to four are — 200 to 400 square metres — in Tabanan, Kedungu, Seseh or the interior Bukit. Enough to build a two or three bedroom villa on later. This is a two-stage commitment: the land is about a third of the finished project, so you need another USD 250,000 or so behind it.
+**Land in a mid-tier corridor.** Roughly two to four are, 200 to 400 square metres, in Tabanan, Kedungu, Seseh or the interior Bukit. Enough to build a two or three bedroom villa on later. This is a two-stage commitment: the land is about a third of the finished project, so you need another USD 250,000 or so behind it.
 
 **A long lease on a small villa outside the prime strip.** A one or two bedroom with a pool, twenty to twenty-five years remaining, in Kerobokan, Umalas, Ungasan, Tabanan or the quieter parts of Pererenan. This is the option that produces income from day one.
 
-**A short lease on a better property closer in.** A two or three bedroom in Pererenan or the Bukit with ten to fourteen years left. Looks like better value and usually is not, for reasons below.
+**A short lease on a better property closer in.** A two or three bedroom in Pererenan or the Bukit with ten to fourteen years left. Looks like better value and usually isn't, for reasons below.
 
 **An off-plan studio or one bedroom** in a complex with a rental programme. This is where most of the losses at this budget happen.
 
 ## The trade that decides it
 
-At USD 130,000 you are choosing between **term** and **location**, and the arithmetic is not close.
+At USD 130,000 you are choosing between **term** and **location**, and the arithmetic isn't close.
 
 A two-bedroom in Ungasan with twenty-four years left, netting USD 14,000 a year, returns USD 336,000 across the term. You have recovered your capital in nine years and the remaining fifteen are profit.
 
-The same money in Pererenan buys the same house with twelve years left. Netting USD 17,000 a year — more, because the location is better — it returns USD 204,000. You recover your capital in under eight years, which sounds good, and then you have four years left and nothing to sell, because a lease with four years remaining has no buyer.
+The same money in Pererenan buys the same house with twelve years left. Netting USD 17,000 a year (more, because the location is better) it returns USD 204,000. You recover your capital in under eight years, which sounds good, and then you have four years left and nothing to sell, because a lease with four years remaining has no buyer.
 
 The better location earns more per year and far less in total. This is the single calculation that matters at this budget and almost nobody runs it before viewing.
 
@@ -50,7 +50,7 @@ If you do consider off-plan at this level: confirm the PBG is **issued**, not ap
 
 ## Budget beyond the price
 
-Transaction costs of around USD 8,000 to USD 12,000 on a leasehold, covering notary fees, due diligence, sworn translation and legal review. Do not cut the due diligence to save two thousand dollars on a hundred and thirty thousand dollar purchase.
+Transaction costs of around USD 8,000 to USD 12,000 on a leasehold, covering notary fees, due diligence, sworn translation and legal review. Don't cut the due diligence to save two thousand dollars on a hundred and thirty thousand dollar purchase.
 
 Furnishing, at USD 15,000 to USD 30,000 for a small villa to a standard that rents.
 
@@ -64,7 +64,7 @@ Buy the longest term available on a small, well-located, well-presented property
 
 Or buy land in a corridor with a credible story and wait, if you can fund the build later.
 
-What I would not do is stretch to a short lease in a prime area because the address feels better. The address does not extend the term, and at this budget the term is the whole investment.
+What I wouldn't do is stretch to a short lease in a prime area because the address feels better. The address doesn't extend the term, and at this budget the term is the whole investment.
 
 ## Common questions
 

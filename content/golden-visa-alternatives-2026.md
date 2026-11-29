@@ -38,7 +38,7 @@ Three reasons, consistently.
 
 **EU pressure.** Residency in one member state carries Schengen mobility, which made national programmes an EU-wide issue.
 
-None of those pressures have reduced. Assume further tightening rather than reopening.
+None of those pressures have reduced. Assume further tightening instead of reopening.
 
 ## What remains
 
@@ -58,21 +58,21 @@ None of those pressures have reduced. Assume further tightening rather than reop
 
 ## Where Indonesia actually sits
 
-Indonesia's programmes exist and they are used. They are also less mature than the UAE's or Thailand's, with practice around eligibility, processing and renewal still developing.
+Indonesia's programmes exist and they're used. They're also less mature than the UAE's or Thailand's, with practice around eligibility, processing and renewal still developing.
 
-The important distinction: Indonesia's routes are generally based on **funds, investment or qualifications**, not straightforwardly on buying a property. Buying a villa does not by itself produce residency in the way a Dubai property purchase can.
+The important distinction: Indonesia's routes are generally based on **funds, investment or qualifications**, not straightforwardly on buying a property. Buying a villa doesn't by itself produce residency in the way a Dubai property purchase can.
 
-That matters because a good deal of Bali marketing implies a property purchase brings residency with it. Check the actual requirement for the actual programme rather than the implication.
+That matters because a good deal of Bali marketing implies a property purchase brings residency with it. Check the actual requirement for the actual programme, not the implication.
 
 ## The thing worth saying plainly
 
 **Residency and property should be separate decisions.**
 
-A property bought primarily to obtain residency is usually a bad property, because the selection criteria were the threshold and the paperwork rather than the location, the term and the income.
+A property bought primarily to obtain residency is usually a bad property, because the selection criteria were the threshold and the paperwork, not the location, the term and the income.
 
 And programmes change. Portugal, Spain and Ireland all closed routes that buyers had built plans around. A property bought to satisfy a programme that subsequently changes leaves you holding the property and not the benefit.
 
-Buy property because the property is good. Obtain residency through whichever route fits your circumstances. Where the two happen to align, that is a bonus rather than a strategy.
+Buy property because the property is good. Obtain residency through whichever route fits your circumstances. Where the two happen to align, that's a bonus, not a strategy.
 
 ## If residency is the actual objective
 
@@ -91,10 +91,10 @@ Greece at higher thresholds, Hungary reintroduced, Malta and Cyprus in modified 
 Pressure over housing affordability, security and money laundering concerns, and EU-level criticism of programmes granting Schengen mobility.
 
 ### Does buying property in Bali give me residency?
-Not by itself. Indonesia's second home and golden visa routes are generally based on funds, investment or qualifications rather than on a property purchase.
+Not by itself. Indonesia's second home and golden visa routes are generally based on funds, investment or qualifications, not on a property purchase.
 
 ### Is the UAE a good golden visa alternative?
 It offers long-term residence linked to property investment at defined thresholds and has absorbed much of the demand that previously went to Portugal.
 
 ### Should I buy property to get residency?
-Generally no. A property selected to satisfy a programme threshold is usually a poor property, and programmes change — several closed after buyers had built plans around them.
+Generally no. A property selected to satisfy a programme threshold is usually a poor property, and programmes change: several closed after buyers had built plans around them.

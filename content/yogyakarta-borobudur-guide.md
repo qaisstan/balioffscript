@@ -18,7 +18,7 @@ The largest Buddhist monument in the world, built in the ninth century, a steppe
 
 **Access has changed.** Visitor numbers to the upper terraces are now limited and require a separate timed ticket with a guide and provided sandals, as part of conservation measures. The lower levels and grounds are accessible on a standard ticket.
 
-**Sunrise.** The classic sunrise viewing is run through specific arrangements, and there is also the option of watching the sun come up over the monument from Punthuk Setumbu hill nearby, which is cheaper and gives you the silhouette.
+**Sunrise.** The classic sunrise viewing is run through specific arrangements, and there's also the option of watching the sun come up over the monument from Punthuk Setumbu hill nearby, which is cheaper and gives you the silhouette.
 
 **Book ahead**, particularly for upper-terrace access in peak periods, and check current rules before you travel: they have changed several times.
 
@@ -26,7 +26,7 @@ The largest Buddhist monument in the world, built in the ninth century, a steppe
 
 A ninth-century Hindu complex 17 kilometres from the city, with towering candi dedicated to Shiva, Vishnu and Brahma. Thinner and sharper than Borobudur, and at sunset with the light on the stone it is the more beautiful of the two.
 
-The **Ramayana ballet** is performed in an open-air theatre with the temples behind it during the dry season, and is genuinely worth the evening.
+The **Ramayana ballet** is performed in an open-air theatre with the temples behind it during the dry season, and is really worth the evening.
 
 ## The city itself
 
@@ -52,7 +52,7 @@ Yogyakarta pairs naturally with **Mount Bromo and Ijen** in east Java, making a 
 
 ## Practical notes
 
-**It is hotter and more humid than Bali** and much busier.
+**It's hotter and more humid than Bali** and much busier.
 
 **Dress** more conservatively than in Bali; Java is predominantly Muslim and Yogyakarta is a traditional city.
 
@@ -66,7 +66,7 @@ Yogyakarta pairs naturally with **Mount Bromo and Ijen** in east Java, making a 
 
 **Day one.** Arrive, kraton and Taman Sari in the morning, Kotagede silver workshops in the afternoon, Malioboro street food in the evening.
 
-**Day two.** Borobudur early, either for sunrise from Punthuk Setumbu or on the first tickets of the day, back to the city for lunch, then Prambanan at late afternoon light and the Ramayana ballet if it is running.
+**Day two.** Borobudur early, either for sunrise from Punthuk Setumbu or on the first tickets of the day, back to the city for lunch, then Prambanan at late afternoon light and the Ramayana ballet if it's running.
 
 **Day three.** Merapi jeep tour at dawn on the volcano's lower slopes, or a batik workshop, then a train to Bromo or a flight home.
 
@@ -78,7 +78,7 @@ Trains and the airport rail link work well, and Grab and Gojek operate throughou
 
 ## What it costs
 
-Foreign-visitor tickets at Borobudur and Prambanan are substantially higher than domestic ones, and the upper-terrace access at Borobudur is a separate, limited ticket. A combined Borobudur and Prambanan ticket is usually available and saves a little.
+Foreign-visitor tickets at Borobudur and Prambanan are much higher than domestic ones, and the upper-terrace access at Borobudur is a separate, limited ticket. A combined Borobudur and Prambanan ticket is usually available and saves a little.
 
 Accommodation runs from 15 USD guesthouses to serious heritage hotels at 150 and up. Food is very cheap and very good.
 
@@ -97,4 +97,4 @@ Borobudur is larger and more famous. Prambanan is sharper and, at sunset, arguab
 Three nights for the city, Borobudur, Prambanan and a Merapi tour.
 
 ### Is Yogyakarta worth visiting from Bali?
-Yes. It is the best cultural trip in Indonesia and a complete change from the island.
+Yes. It's the best cultural trip in Indonesia and a complete change from the island.

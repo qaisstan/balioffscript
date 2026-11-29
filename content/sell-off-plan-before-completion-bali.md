@@ -14,11 +14,11 @@ People sell off-plan contracts for good reasons: plans change, money is needed e
 
 ## What you are actually selling
 
-Before handover you do not hold a finished villa. You hold a **contract with the developer**: the right to receive the villa and the lease, once built. Selling means **transferring that contract** to a new buyer, usually called an assignment.
+Before handover you don't hold a finished villa. You hold a **contract with the developer**: the right to receive the villa and the lease, once built. Selling means **transferring that contract** to a new buyer, usually called an assignment.
 
 ## The developer's consent
 
-Most Bali off-plan contracts say you **cannot transfer before completion without the developer's written approval**. Some add a transfer fee. Read that clause first, then ask the developer in writing. Do not list the villa until you have a clear answer.
+Most Bali off-plan contracts say you **can't transfer before completion without the developer's written approval**. Some add a transfer fee. Read that clause first, then ask the developer in writing. Don't list the villa until you have a clear answer.
 
 ## What decides the price
 

@@ -10,7 +10,7 @@ applies: Anyone booking a trip
 verified: 2026-09-25
 ---
 
-Travel insurance for Bali is not complicated, and three specific clauses account for most declined claims from this island.
+Travel insurance for Bali isn't complicated, and three specific clauses account for most declined claims from this island.
 
 ## 1. The motorcycle clause
 
@@ -20,15 +20,15 @@ This is the big one. Scooter accidents are the most common serious injury to vis
 - You were **wearing a helmet**.
 - You were **not over the alcohol limit**.
 
-Fail any of those and a policy will typically decline the claim. The cost of that is not theoretical: hospital treatment plus a medical evacuation home after a serious accident runs into tens of thousands of dollars.
+Fail any of those and a policy will typically decline the claim. The cost of that isn't theoretical: hospital treatment plus a medical evacuation home after a serious accident runs into tens of thousands of dollars.
 
-If you intend to ride, get the permit at home before you travel, and check the policy wording explicitly rather than assuming.
+If you intend to ride, get the permit at home before you travel, and check the policy wording explicitly instead of assuming.
 
 ## 2. Medical evacuation
 
-Bali has good private clinics in the south — BIMC, Siloam and others — and for serious cases, treatment often means evacuation to Singapore, Australia or home.
+Bali has good private clinics in the south (BIMC, Siloam and others) and for serious cases, treatment often means evacuation to Singapore, Australia or home.
 
-Check the policy has **medical evacuation and repatriation cover with a meaningful limit**, not a token one. This is the single largest potential cost of a trip here and it is rarely the number people compare when buying.
+Check the policy has **medical evacuation and repatriation cover with a meaningful limit**, not a token one. This is the single largest potential cost of a trip here and it's rarely the number people compare when buying.
 
 ## 3. Activities
 
@@ -47,7 +47,7 @@ If your trip involves diving, Rinjani or a liveaboard, check these specifically.
 
 **Cancellation and curtailment**, which matters here because volcanic activity has closed Bali's airport before and will again.
 
-**Baggage and personal items**, with a per-item limit that actually covers a laptop or a camera if that is what you are bringing.
+**Baggage and personal items**, with a per-item limit that actually covers a laptop or a camera if that's what you're bringing.
 
 **Personal liability**, which is rarely thought about and matters if you injure someone on a scooter.
 
@@ -61,17 +61,17 @@ If your trip involves diving, Rinjani or a liveaboard, check these specifically.
 
 **Photograph the policy and the emergency number** and keep them offline on your phone.
 
-**Check the excess.** A low premium with a high excess is not cheap when the claim is a 600-dollar clinic visit.
+**Check the excess.** A low premium with a high excess isn't cheap when the claim is a 600-dollar clinic visit.
 
 ## What this page is not
 
-I am not an insurance adviser and policies vary enormously between countries and providers. This is the list of things worth reading in the wording before you buy, not a recommendation of any product.
+I'm not an insurance adviser and policies vary enormously between countries and providers. This is the list of things worth reading in the wording before you buy, not a recommendation of any product.
 
 ## Buying before you go, and extending
 
-Buy the policy before you leave home. Most insurers will not cover a trip already under way, and the ones that do charge more and impose waiting periods.
+Buy the policy before you leave home. Most insurers won't cover a trip already under way, and the ones that do charge more and impose waiting periods.
 
-If you extend your stay, extend the policy before it lapses rather than buying a new one, because a new policy usually excludes anything that started under the old one.
+If you extend your stay, extend the policy before it lapses instead of buying a new one, because a new policy usually excludes anything that started under the old one.
 
 Long-stay travellers, remote workers and anyone here for months should look at expatriate or international health cover rather than travel insurance, which is designed for short trips and often caps out at 90 days per journey. For residents, the local options are a separate question covered in [health insurance in Bali](/living/health-insurance-bali/).
 
@@ -82,7 +82,7 @@ Photograph your policy and emergency number and keep them offline. And keep an i
 ## Common questions
 
 ### Does travel insurance cover scooter accidents in Bali?
-Only if you held a valid licence for that engine size, wore a helmet and were not over the alcohol limit. Otherwise most policies decline.
+Only if you held a valid licence for that engine size, wore a helmet and weren't over the alcohol limit. Otherwise most policies decline.
 
 ### Do I need an international driving permit for insurance in Bali?
 For riding a motorcycle, effectively yes. Most insurers require a licence valid for the vehicle, which for visitors means an IDP with the motorcycle category.

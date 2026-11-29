@@ -24,19 +24,19 @@ For a well-presented villa with a private pool, in base season, before peak and 
 | Four | USD 250 to 350 |
 | Five | USD 300 to 450 |
 
-Peak season — July, August, and roughly 20 December to 5 January — runs forty to seventy percent above base. Low season, late January and February, runs fifteen to twenty-five percent below.
+Peak season (July, August, and roughly 20 December to 5 January) runs forty to seventy percent above base. Low season, late January and February, runs fifteen to twenty-five percent below.
 
 A genuine ocean view adds more than any other single factor, commonly thirty to fifty percent and considerably more on the Bukit clifftop.
 
 ## What actually moves the rate
 
-**Walkability.** A villa a guest can leave on foot to reach breakfast, the beach and dinner commands a large premium and fills more consistently. In Bali this is genuinely scarce and it is the most reliable driver of rate in the market.
+**Walkability.** A villa a guest can leave on foot to reach breakfast, the beach and dinner commands a large premium and fills more consistently. In Bali this is really scarce and it's the most reliable driver of rate in the market.
 
 **View.** Ocean, and in Ubud rice field or valley. The largest single multiplier available.
 
 **Pool size and outdoor space.** Not bedroom count. A three-bedroom with a generous pool and garden out-earns a four-bedroom with a cramped one, and costs less to build.
 
-**Photography.** The difference between good and poor photography on the same villa is larger than the difference between two adjacent areas. It is also the cheapest thing on this list to fix.
+**Photography.** The difference between good and poor photography on the same villa is larger than the difference between two adjacent areas. It's also the cheapest thing on this list to fix.
 
 **Management.** Pricing discipline, response times and review scores. A well-managed villa commonly grosses fifteen to twenty-five percent more than the same villa managed badly.
 
@@ -72,7 +72,7 @@ Projections quoting eighty-five percent plus are either describing an exceptiona
 
 ## The months that decide your year
 
-Most owners focus on peak. Peak takes care of itself — a decent villa fills in August at almost any price.
+Most owners focus on peak. Peak takes care of itself: a decent villa fills in August at almost any price.
 
 The annual number is decided in **February, March, November and early December**. These are the months where the difference between a well-priced, well-marketed property and an averagely-run one is fifty percentage points of occupancy.
 
@@ -82,7 +82,7 @@ Long stays, monthly rates and the nomad market are how those months get filled, 
 
 Not from listings. Listed rates are asking prices, and a villa listing at USD 250 may be averaging USD 165 after discounts, long stays and empty nights.
 
-Watch four or five comparable villas' availability calendars over six to eight weeks and note which dates fill and at what price. It is tedious and it is the only reliable source available to you.
+Watch four or five comparable villas' availability calendars over six to eight weeks and note which dates fill and at what price. It's tedious and it's the only reliable source available to you.
 
 ## Common questions
 

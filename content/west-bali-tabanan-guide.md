@@ -26,7 +26,7 @@ Inland, the UNESCO-listed **Jatiluwih rice terraces** and, above them, **Pura Lu
 
 ## Medewi
 
-An hour and a half from Canggu, a long left-hand point break in a quiet Muslim fishing village. It is one of the longest rides in Bali, forgiving by local standards, and the village has a handful of simple guesthouses and warungs.
+An hour and a half from Canggu, a long left-hand point break in a quiet Muslim fishing village. It's one of the longest rides in Bali, forgiving by local standards, and the village has a handful of simple guesthouses and warungs.
 
 Wet season and shoulder months work here. The break is stony underfoot; reef boots help.
 
@@ -52,17 +52,17 @@ At the western tip, the ferry port for Java. Crossings run around the clock and 
 
 **Staying:** small guesthouses and a handful of good boutique properties at Balian, Medewi, Soka and Pemuteran. Very little at the top end apart from a couple of resorts near the park.
 
-**Eating:** warungs. Do not expect a restaurant scene.
+**Eating:** warungs. Don't expect a restaurant scene.
 
 **Roads:** the main west-coast road carries the Java truck traffic and is busy and slow in places. The inland roads through Pupuan are spectacular and empty.
 
 ## Who it suits
 
-Surfers who want a break without a crowd, drivers doing the island loop, divers heading for Menjangan, and anyone whose reaction to Canggu was to keep going. It is not a first-trip destination, and it is the part of Bali that most resembles the island twenty years ago.
+Surfers who want a break without a crowd, drivers doing the island loop, divers heading for Menjangan, and anyone whose reaction to Canggu was to keep going. It isn't a first-trip destination, and it's the part of Bali that most resembles the island twenty years ago.
 
 ## The drive itself
 
-The inland road through **Pupuan** is one of the best drives in Bali: hairpins through clove and coffee plantations, rice terraces on both sides, and a road that climbs to 800 metres before dropping to the north coast. It is the scenic alternative to the coastal truck route and adds about 45 minutes.
+The inland road through **Pupuan** is one of the best drives in Bali: hairpins through clove and coffee plantations, rice terraces on both sides, and a road that climbs to 800 metres before dropping to the north coast. It's the scenic alternative to the coastal truck route and adds about 45 minutes.
 
 The coastal road west is functional rather than beautiful, carrying the Java freight traffic, and it passes through a string of ordinary Balinese towns that see almost no tourism.
 
@@ -70,11 +70,11 @@ The coastal road west is functional rather than beautiful, carrying the Java fre
 
 This is the frontier for development in Bali. Kedungu and Nyanyi have already turned, Tabanan's coast is being bought, and the road infrastructure is improving. For a visitor, that means two things: the empty beaches are emptier now than they will be in five years, and the accommodation at the good end is still thin.
 
-If you are looking at the area as an investment rather than a holiday, the relevant pages are [Tabanan and the west coast](/areas/tabanan-west-coast-property/) and [Kedungu and Nyanyi](/areas/kedungu-nyanyi-property/).
+If you're looking at the area as an investment, not a holiday, the relevant pages are [Tabanan and the west coast](/areas/tabanan-west-coast-property/) and [Kedungu and Nyanyi](/areas/kedungu-nyanyi-property/).
 
 ## A two-night west Bali trip
 
-Night one at Balian or Medewi for the surf and the quiet. Night two at Pemuteran for Menjangan snorkelling. Drive back through Pupuan and Jatiluwih. That is a better two days than most people have in a week in the south.
+Night one at Balian or Medewi for the surf and the quiet. Night two at Pemuteran for Menjangan snorkelling. Drive back through Pupuan and Jatiluwih. That's a better two days than most people have in a week in the south.
 
 ## Common questions
 
@@ -85,7 +85,7 @@ Empty black-sand beaches, the Medewi and Balian surf breaks, Jatiluwih and Batuk
 Roughly two hours along the west coast road.
 
 ### Is Medewi good for beginner surfers?
-It is a long, slow left that suits improving surfers. The bottom is stony, so reef boots help.
+It's a long, slow left that suits improving surfers. The bottom is stony, so reef boots help.
 
 ### What is in West Bali National Park?
 Dry monsoon forest, savannah, mangroves, birdwatching including the Bali starling, and the Menjangan marine area.

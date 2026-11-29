@@ -43,7 +43,7 @@ Plus around 7 percent in transaction costs on the land. See [land prices by area
 
 ## Does it get you a visa?
 
-Only at the top of the range, and rarely in practice. The Second Home Visa can be based on qualifying property of around **USD 1,000,000**, but almost everyone uses the deposit route of around **USD 130,000** instead. Buying a villa is not an investor visa basis. See [does buying property give you a visa](/visas/does-buying-property-bali-give-visa/).
+Only at the top of the range, and rarely in practice. The Second Home Visa can be based on qualifying property of around **USD 1,000,000**, but almost everyone uses the deposit route of around **USD 130,000** instead. Buying a villa isn't an investor visa basis. See [does buying property give you a visa](/visas/does-buying-property-bali-give-visa/).
 
 ## What it can earn
 
@@ -68,7 +68,7 @@ A new three-bedroom villa with pool on land in Pererenan, the Bukit or similar s
 A prime existing villa or a new four-bedroom build on a clifftop or in the most established areas, with a long remaining term. At this level, the structure and the exit matter more than the finish.
 
 ### Does buying a $1 million villa give you residency in Indonesia?
-The Second Home Visa can be based on qualifying property of around USD 1,000,000, but the deposit route of around USD 130,000 is far more common. Buying a villa is not a basis for an investor visa. Check current requirements before you rely on either.
+The Second Home Visa can be based on qualifying property of around USD 1,000,000, but the deposit route of around USD 130,000 is far more common. Buying a villa isn't a basis for an investor visa. Check current requirements before you rely on either.
 
 ### How long does it take to sell an expensive villa in Bali?
-Above USD 750,000, twelve to twenty-four months is normal. On a leasehold the remaining term keeps shrinking while it is on the market, which is why the exit should be planned before you buy.
+Above USD 750,000, twelve to twenty-four months is normal. On a leasehold the remaining term keeps shrinking while it's on the market, which is why the exit should be planned before you buy.

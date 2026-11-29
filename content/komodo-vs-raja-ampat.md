@@ -10,7 +10,7 @@ applies: Divers planning a trip from Bali
 verified: 2026-09-25
 ---
 
-Indonesia has two world-class dive destinations that people travel specifically for, and they are 2,000 kilometres apart.
+Indonesia has two world-class dive destinations that people travel specifically for, and they're 2,000 kilometres apart.
 
 ## Getting there
 
@@ -20,7 +20,7 @@ Indonesia has two world-class dive destinations that people travel specifically 
 
 ## The diving
 
-**Komodo.** Strong currents, big fish, healthy hard coral, manta cleaning stations, and dramatic topography at sites like Batu Bolong, Castle Rock, Crystal Rock and Shotgun. Cooler water in the south, warmer in the north. It is exciting, fast diving that rewards experience.
+**Komodo.** Strong currents, big fish, healthy hard coral, manta cleaning stations, and dramatic topography at sites like Batu Bolong, Castle Rock, Crystal Rock and Shotgun. Cooler water in the south, warmer in the north. It's exciting, fast diving that rewards experience.
 
 **Raja Ampat.** The highest recorded marine biodiversity of anywhere on earth: more coral and fish species than any comparable area. Mantas at Manta Sandy and Magic Mountain, wobbegongs, walking sharks, pygmy seahorses, and reef systems in exceptional condition. Currents are present and generally more manageable than Komodo's, with some notable exceptions.
 
@@ -40,7 +40,7 @@ Both charge marine park fees on top, and Raja Ampat's permit is an annual card b
 
 **Raja Ampat.** Roughly October to April, with mantas most reliable December to March. Some parts are divable year-round.
 
-**They are opposite seasons**, which is useful: whichever half of the year you are travelling in, one of them is in season.
+**They're opposite seasons**, which is useful: whichever half of the year you are travelling in, one of them is in season.
 
 ## Non-diving value
 
@@ -56,7 +56,7 @@ Both charge marine park fees on top, and Raja Ampat's permit is an annual card b
 
 ## Which to choose
 
-**Choose Komodo if** you have a week, a moderate budget, you want dragons and landscape alongside the diving, or you are diving with a mixed group.
+**Choose Komodo if** you have a week, a moderate budget, you want dragons and landscape alongside the diving, or you're diving with a mixed group.
 
 **Choose Raja Ampat if** you have ten days or more, diving is the entire point of the trip, and you want to see reefs in the best condition remaining anywhere.
 
@@ -66,7 +66,7 @@ Both charge marine park fees on top, and Raja Ampat's permit is an annual card b
 
 **Alor and the Banda Sea**, reached by liveaboard, sit between the two in cost and above both in remoteness. Alor has extraordinary muck and reef diving with almost no other boats, and the Banda Sea crossings in season are among the best big-animal diving in Indonesia, including hammerheads and sea snakes at Gunung Api.
 
-These are liveaboard-only destinations for experienced divers, and they are what people do on their third or fourth Indonesian dive trip.
+These are liveaboard-only destinations for experienced divers, and they're what people do on their third or fourth Indonesian dive trip.
 
 ## Planning either trip from Bali
 
@@ -74,7 +74,7 @@ Build in a night in Bali on each side. Both destinations involve connections tha
 
 Leave at least 18 to 24 hours between your last dive and any flight, including the domestic legs, which is easy to forget when the itinerary has three flights in it.
 
-Dive insurance that covers chamber treatment and evacuation from remote Indonesia is not optional for either of these.
+Dive insurance that covers chamber treatment and evacuation from remote Indonesia isn't optional for either of these.
 
 ## Common questions
 
@@ -91,4 +91,4 @@ April to October, with July to September the peak. Seas are roughest in January 
 For the famous sites, yes. Currents are strong and several are advanced. There are easier sites for newer divers.
 
 ### Can you do both Komodo and Raja Ampat in one trip?
-Only with three weeks or more. They are 2,000 kilometres apart and have opposite peak seasons.
+Only with three weeks or more. They're 2,000 kilometres apart and have opposite peak seasons.

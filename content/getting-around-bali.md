@@ -10,7 +10,7 @@ applies: Everyone visiting Bali
 verified: 2026-09-25
 ---
 
-There is no metro, no useful train, and one motorway that goes to Nusa Dua. Everything else is roads. Here is how people actually move.
+There's no metro, no useful train, and one motorway that goes to Nusa Dua. Everything else is roads. Here's how people actually move.
 
 ## Scooter
 
@@ -20,11 +20,11 @@ A scooter turns Canggu from a 25-minute crawl into a 7-minute ride, and that dif
 
 Three things matter before you rent one.
 
-**Licence.** To ride legally you need a motorcycle licence valid for the machine, which for most visitors means an international driving permit with the motorcycle category obtained at home before travel. Police check, and a licence you do not hold is also the line most travel insurance policies use to refuse a claim.
+**Licence.** To ride legally you need a motorcycle licence valid for the machine, which for most visitors means an international driving permit with the motorcycle category obtained at home before travel. Police check, and a licence you don't hold is also the line most travel insurance policies use to refuse a claim.
 
 **Helmet.** Non-negotiable, legally and practically. Wear the one they give you and do up the strap.
 
-**Your own ability.** Bali's roads are busy, wet half the year, sandy at the edges, and full of drivers doing unexpected things. If you have never ridden, Bali is a bad place to learn. Scooter injuries are the single most common way a trip here ends badly, and the tourist term for the resulting wound is a "Bali tattoo" because it is so routine.
+**Your own ability.** Bali's roads are busy, wet half the year, sandy at the edges, and full of drivers doing unexpected things. If you have never ridden, Bali is a bad place to learn. Scooter injuries are the single most common way a trip here ends badly, and the tourist term for the resulting wound is a "Bali tattoo" because it's so routine.
 
 More detail on the rental process, deposits and what to check on the bike: [renting a scooter in Bali](/travel/renting-a-scooter-bali/).
 
@@ -32,7 +32,7 @@ More detail on the rental process, deposits and what to check on the bike: [rent
 
 **Best for:** day trips, groups, rain, anything over 45 minutes, anyone who wants to look at the view.
 
-The standard arrangement is a car and driver for a day, typically eight to ten hours, at roughly 600,000 to 900,000 rupiah plus fuel, more for a larger vehicle or a long route. Your driver waits while you are at the waterfall, knows where to park, and will tell you honestly which temple is worth the detour.
+The standard arrangement is a car and driver for a day, typically eight to ten hours, at roughly 600,000 to 900,000 rupiah plus fuel, more for a larger vehicle or a long route. Your driver waits while you're at the waterfall, knows where to park, and will tell you honestly which temple is worth the detour.
 
 This is the best value in Bali tourism and almost nobody books it for enough of their trip. See [how hiring a driver works](/travel/private-driver-bali/).
 
@@ -42,7 +42,7 @@ This is the best value in Bali tourism and almost nobody books it for enough of 
 
 Grab and Gojek both run cars and motorbike taxis. Fares are metered by the app, cheap, and cashless if you top up the wallet.
 
-The complication is territorial. In several areas — parts of Ubud, Uluwatu, some beach car parks and around some markets — local transport cooperatives object to app drivers picking up, and drivers will ask you to walk to a corner or will decline the job. This is not a scam; it is a long-running local dispute. Walk the fifty metres, or use a local driver in those areas.
+The complication is territorial. In several areas (parts of Ubud, Uluwatu, some beach car parks and around some markets) local transport cooperatives object to app drivers picking up, and drivers will ask you to walk to a corner or will decline the job. This isn't a scam; it's a long-running local dispute. Walk the fifty metres, or use a local driver in those areas.
 
 ## Taxis
 
@@ -50,7 +50,7 @@ Bluebird is the metered operator with a reliable reputation and its own app. Out
 
 ## What about the public bus?
 
-Trans Metro Dewata runs cheap fixed routes around the south and to Ubud. It is slow, limited and not built for luggage, but it exists and it costs almost nothing.
+Trans Metro Dewata runs cheap fixed routes around the south and to Ubud. It's slow, limited and not built for luggage, but it exists and it costs almost nothing.
 
 ## The honest matrix
 
@@ -70,7 +70,7 @@ Check what your travel insurance says about motorcycles. Most policies require a
 ## Common questions
 
 ### Do you need an international driving permit in Bali?
-To ride or drive legally, yes, with the correct category. It is also what most insurers require before they will pay a claim.
+To ride or drive legally, yes, with the correct category. It's also what most insurers require before they will pay a claim.
 
 ### Is Grab cheaper than a taxi in Bali?
 Usually, and the price is fixed before you accept. Some areas restrict app pickups because of local cooperative agreements.
@@ -79,7 +79,7 @@ Usually, and the price is fixed before you accept. Some areas restrict app picku
 Roughly 600,000 to 900,000 rupiah for eight to ten hours, plus fuel and the driver's entry fees where applicable. Split between four people it is cheap.
 
 ### Is it safe to ride a scooter in Bali?
-It is the most common way visitors get hurt here. Experienced riders with a licence, a helmet and no alcohol manage fine. First-timers learning on Canggu's roads do not.
+It's the most common way visitors get hurt here. Experienced riders with a licence, a helmet and no alcohol manage fine. First-timers learning on Canggu's roads don't.
 
 ### Can you walk around in Bali?
-Within a village or a beach strip, yes. Between areas, no. Footpaths are intermittent and the roads are not built for pedestrians.
+Within a village or a beach strip, yes. Between areas, no. Footpaths are intermittent and the roads aren't built for pedestrians.

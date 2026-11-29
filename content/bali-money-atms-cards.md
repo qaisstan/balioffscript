@@ -14,7 +14,7 @@ The currency is the Indonesian rupiah. The notes have a lot of zeros, which make
 
 ## Reading the notes
 
-The common notes are 100,000, 50,000, 20,000, 10,000, 5,000, 2,000 and 1,000. The 100,000 is red, the 50,000 blue, the 20,000 green. The two that catch people out are **the 10,000 and the 100,000**, which are not similar in colour but are similar in the dark, and the 1,000 versus 100,000, which differ by two zeros.
+The common notes are 100,000, 50,000, 20,000, 10,000, 5,000, 2,000 and 1,000. The 100,000 is red, the 50,000 blue, the 20,000 green. The two that catch people out are **the 10,000 and the 100,000**, which aren't similar in colour but are similar in the dark, and the 1,000 versus 100,000, which differ by two zeros.
 
 A quick conversion habit: knock three zeros off and you have thousands of rupiah. At 2026 rates, roughly 16,000 rupiah to a US dollar and 17,000 to a euro, so 100,000 rupiah is about 6 dollars.
 
@@ -38,9 +38,9 @@ Some places add a card surcharge of 2 to 3 per cent. They should tell you. Ask i
 
 ## Changing cash
 
-Money changers give better rates than the airport and than most banks. Use an authorised one with a physical shop, a proper counter and a posted rate. Count your money in front of the teller and do not leave until you have.
+Money changers give better rates than the airport and than most banks. Use an authorised one with a physical shop, a proper counter and a posted rate. Count your money in front of the teller and don't leave until you have.
 
-The classic short-change routine involves a very good advertised rate, a fast count, and notes slipped back under the counter during the recount. If the rate on offer is far better than everyone else's, that is the reason.
+The classic short-change routine involves a very good advertised rate, a fast count, and notes slipped back under the counter during the recount. If the rate on offer is far better than everyone else's, that's the reason.
 
 ## E-wallets
 
@@ -48,22 +48,22 @@ GoPay, OVO and DANA are everywhere and QRIS, the national QR standard, is accept
 
 ## How much cash to carry
 
-Keep 500,000 to 1,000,000 rupiah on you for a normal day: parking, warungs, entries, drivers, tips. Leave the rest in the villa safe. Do not walk around with your entire trip's cash, and do not keep your only card in the same place as it.
+Keep 500,000 to 1,000,000 rupiah on you for a normal day: parking, warungs, entries, drivers, tips. Leave the rest in the villa safe. Don't walk around with your entire trip's cash, and don't keep your only card in the same place as it.
 
 ## A practical routine for a two-week trip
 
-Withdraw once every three or four days from a bank-branch machine, in the largest amount the machine allows, and keep the bulk of it in the villa safe. Carry a day's cash in your pocket and a second card somewhere separate from the first. Tell your bank you are travelling so the first withdrawal does not trigger a block, which is the most common money problem visitors actually have here.
+Withdraw once every three or four days from a bank-branch machine, in the largest amount the machine allows, and keep the bulk of it in the villa safe. Carry a day's cash in your pocket and a second card somewhere separate from the first. Tell your bank you are travelling so the first withdrawal doesn't trigger a block, which is the most common money problem visitors actually have here.
 
 Keep small notes. A 100,000 note is awkward at a warung, at a temple gate and with a parking attendant, and breaking one at a minimart is the standard fix.
 
 ## Taking money home
 
-Rupiah is difficult to change well outside Indonesia, so spend it or change it back before you fly rather than carrying a brick of notes home. Large amounts of cash crossing the border are subject to declaration rules, which matter far more to people moving money for property than to holidaymakers, but the rule exists either way.
+Rupiah is difficult to change well outside Indonesia, so spend it or change it back before you fly instead of carrying a brick of notes home. Large amounts of cash crossing the border are subject to declaration rules, which matter far more to people moving money for property than to holidaymakers, but the rule exists either way.
 
 ## Common questions
 
 ### What currency is used in Bali?
-The Indonesian rupiah, IDR. US dollars are not accepted for day-to-day spending.
+The Indonesian rupiah, IDR. US dollars aren't accepted for day-to-day spending.
 
 ### Should I bring cash to Bali or use ATMs?
 ATMs are easy and everywhere. Bring a small reserve of home currency for emergencies and change it at an authorised money changer if needed.

@@ -16,7 +16,7 @@ Kuta is where Bali tourism began, and it has spent the last decade being overtak
 
 A dense grid of hotels, surf shops, bars, tattoo studios, minimarts and tourist retail, running from the airport up the coast into Legian and then into Seminyak. The beach is long, wide and sandy, with lifeguards and a gentle break.
 
-It is loud, worn in places, and full of people having a very specific kind of holiday. It is also the cheapest place in southern Bali to sleep and eat, and the easiest place to learn to surf.
+It's loud, worn in places, and full of people having a very specific kind of holiday. It's also the cheapest place in southern Bali to sleep and eat, and the easiest place to learn to surf.
 
 ## The two reasons to stay here
 
@@ -38,13 +38,13 @@ In wet season the beach receives marine debris on the currents, which is cleaned
 
 ## Nightlife
 
-Concentrated on Jalan Legian: bars, clubs and late venues. It is cheap, loud and has an unfortunate reputation attached to alcohol.
+Concentrated on Jalan Legian: bars, clubs and late venues. It's cheap, loud and has an unfortunate reputation attached to alcohol.
 
 One serious practical note: stick to sealed bottles and established licensed venues, and avoid free-pour spirits and very cheap cocktails at unlicensed places. Methanol contamination in counterfeit spirits has caused deaths in Indonesia. Beer is beer; the risk sits with spirits at the bottom end of the price range.
 
 ## What else is there
 
-**Waterbom Bali**, a genuinely excellent water park in the middle of Kuta and the best family attraction in the south.
+**Waterbom Bali**, a really excellent water park in the middle of Kuta and the best family attraction in the south.
 
 **Beachwalk and Discovery malls**, air-conditioned shopping when it rains.
 
@@ -54,19 +54,19 @@ One serious practical note: stick to sealed bottles and established licensed ven
 
 ## What Kuta is not
 
-It is not the Bali in the photographs: no rice terraces, no cliffs, no turquoise water. It is a busy, cheap, commercial beach town that happens to be where the island's tourism industry started.
+It isn't the Bali in the photographs: no rice terraces, no cliffs, no turquoise water. It's a busy, cheap, commercial beach town that happens to be where the island's tourism industry started.
 
-The hawking on the beach is persistent, the traffic is dense, and the streets are not clean by Seminyak standards. For a week of learning to surf on a budget, none of that matters much.
+The hawking on the beach is persistent, the traffic is dense, and the streets aren't clean by Seminyak standards. For a week of learning to surf on a budget, none of that matters much.
 
 ## Getting around from Kuta
 
 Everything in Kuta and Legian is walkable, which is rare in Bali. Seminyak is a 15-minute drive or a long walk up the beach. The airport is five minutes away, which is why Kuta and Tuban work well for a first night or a last night.
 
-Scooter hire is cheap and everywhere. The traffic through the Kuta one-way system is dense and slow, and it is one of the worst places on the island to learn to ride.
+Scooter hire is cheap and everywhere. The traffic through the Kuta one-way system is dense and slow, and it's one of the worst places on the island to learn to ride.
 
 ## Tuban, the quiet version
 
-Between Kuta and the airport, Tuban has the large beachfront hotels, a calmer stretch of sand, and a five-minute transfer. For a family that wants cheap flights, a pool and no ambition to explore, it is the practical choice, and it is quieter than Kuta at night.
+Between Kuta and the airport, Tuban has the large beachfront hotels, a calmer stretch of sand, and a five-minute transfer. For a family that wants cheap flights, a pool and no ambition to explore, it's the practical choice, and it's quieter than Kuta at night.
 
 ## Where Kuta still wins
 
@@ -78,10 +78,10 @@ Price, for equivalent comfort, by a wide margin. Surf lessons, by depth of suppl
 For budget travel and learning to surf, yes. For everything else, Seminyak, Canggu or Sanur are better bases.
 
 ### Is Kuta beach good for beginners?
-It is the best beginner beach in Bali: sand bottom, long break, dozens of schools, and lifeguards.
+It's the best beginner beach in Bali: sand bottom, long break, dozens of schools, and lifeguards.
 
 ### Is Kuta safe at night?
-It is busy and generally safe. The real risks are traffic, alcohol, and counterfeit spirits at the cheapest venues. Stick to sealed bottles.
+It's busy and generally safe. The real risks are traffic, alcohol, and counterfeit spirits at the cheapest venues. Stick to sealed bottles.
 
 ### Kuta or Legian?
 Legian is a little quieter with more mid-range hotels. Kuta is cheaper and louder.

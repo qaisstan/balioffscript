@@ -12,13 +12,13 @@ verified: 2026-08-13
 
 The pitch is always the same. You get freehold, real freehold, Hak Milik, by registering the land in the name of an Indonesian. To protect you, a notary prepares a package: a loan agreement showing they owe you the purchase price, a power of attorney letting you sell or transfer, a statement letter acknowledging the land is really yours, and often a long lease back to you.
 
-It looks thorough. It is void.
+It looks thorough. It's void.
 
 ## Why the paperwork does not work
 
 Article 26(2) of the Basic Agrarian Law voids any transaction that transfers freehold to a foreigner **directly or indirectly**. The whole nominee package is the textbook example of indirectly. Indonesian civil law adds a second problem: a contract requires a lawful cause, and a contract whose purpose is to defeat a statutory prohibition has none.
 
-So the loan agreement, the power of attorney and the statement letter are not protection. They are evidence, written, notarised, dated evidence, that both parties knew what they were doing.
+So the loan agreement, the power of attorney and the statement letter aren't protection. They're evidence, written, notarised, dated evidence, that both parties knew what they were doing.
 
 ## What that means in practice
 
@@ -29,7 +29,7 @@ The person on the certificate is the owner. Fully. They can:
 - Refuse to act on your power of attorney
 - Die, and pass it to heirs who have no idea you exist
 
-And when you go to court, you are asking a judge to enforce an arrangement you entered into to circumvent Indonesian law. Courts have voided these arrangements and returned nothing to the foreign party.
+And when you go to court, you're asking a judge to enforce an arrangement you entered into to circumvent Indonesian law. Courts have voided these arrangements and returned nothing to the foreign party.
 
 ## What changed in 2026
 
@@ -39,11 +39,11 @@ The old defence, "it's technically void but nobody enforces it", has stopped bei
 
 ## If you already have one
 
-Do not panic and do not do nothing. The unwind is real work: you need the registered owner's cooperation to transfer the land into a legal structure, usually a PT PMA holding HGB, or a properly drafted long lease. It costs money and it triggers transfer taxes. It is still cheaper than the alternative.
+Don't panic and don't do nothing. The unwind is real work: you need the registered owner's cooperation to transfer the land into a legal structure, usually a PT PMA holding HGB, or a properly drafted long lease. It costs money and it triggers transfer taxes. It's still cheaper than the alternative.
 
 Get an Indonesian lawyer, your own, to look at what you actually hold before you approach the nominee.
 
-> The uncomfortable version: your exposure is highest while the nominee relationship is good. That is exactly when people decide not to deal with it.
+> The uncomfortable version: your exposure is highest while the nominee relationship is good. That's exactly when people decide not to deal with it.
 
 ## What a nominee arrangement actually is
 
@@ -53,9 +53,9 @@ None of those documents transfer title. Title is what the land office records, a
 
 ## Why the paperwork does not work
 
-The side agreements exist to achieve an outcome the law prohibits. An agreement whose purpose is to circumvent a statutory restriction is not a clever workaround; it is the evidence of the circumvention.
+The side agreements exist to achieve an outcome the law prohibits. An agreement whose purpose is to circumvent a statutory restriction isn't a clever workaround; it's the evidence of the circumvention.
 
-That is why these documents have not reliably protected buyers when tested. The stronger and more explicit the paperwork is about your beneficial ownership, the more clearly it establishes that the arrangement is exactly what it is prohibited from being.
+That's why these documents haven't reliably protected buyers when tested. The stronger and more explicit the paperwork is about your beneficial ownership, the more clearly it establishes that the arrangement is exactly what it's prohibited from being.
 
 ## How it fails in practice
 
@@ -68,17 +68,17 @@ That is why these documents have not reliably protected buyers when tested. The 
 | The nominee simply refuses | Your remedy is a claim on an unenforceable agreement |
 | Authorities act | Since Perda Bali 4/2026, the arrangement itself is actionable |
 
-Most failures are not dramatic betrayals. They are ordinary life events happening to a person whose name is on your asset.
+Most failures aren't dramatic betrayals. They're ordinary life events happening to a person whose name is on your asset.
 
 ## Why it is still being sold
 
-Because it is easy, it is fast, and it lets an agent close a sale on land the buyer cannot lawfully hold. The reassurance offered is almost always about prevalence: everyone does it, thousands of villas are held this way, it has never been a problem here.
+Because it's easy, it's fast, and it lets an agent close a sale on land the buyer can't lawfully hold. The reassurance offered is almost always about prevalence: everyone does it, thousands of villas are held this way, it has never been a problem here.
 
-Prevalence is not legality, and it has been a problem repeatedly. Perda Bali 4/2026 made facilitating these arrangements an offence in itself, which tells you what the regulatory direction is.
+Prevalence isn't legality, and it has been a problem repeatedly. Perda Bali 4/2026 made facilitating these arrangements an offence in itself, which tells you what the regulatory direction is.
 
 ## The alternatives are real
 
-Hak Pakai if you hold residency. A properly drafted long leasehold with defined extension terms. HGB through a PT PMA where the business case supports the company. These are the structures serious buyers use, and they are available to you.
+Hak Pakai if you hold residency. A properly drafted long leasehold with defined extension terms. HGB through a PT PMA where the business case supports the company. These are the structures serious buyers use, and they're available to you.
 
 ## Common questions
 
@@ -86,10 +86,10 @@ Hak Pakai if you hold residency. A properly drafted long leasehold with defined 
 No. Land held through an Indonesian nominee for a foreigner is prohibited, and the supporting side agreements are unenforceable because they exist to circumvent the law.
 
 ### What happens if a nominee arrangement is challenged?
-The registered owner is the legal owner. Your loan agreements, powers of attorney and option contracts do not transfer title, and courts have not treated them as if they do.
+The registered owner is the legal owner. Your loan agreements, powers of attorney and option contracts don't transfer title, and courts haven't treated them as if they do.
 
 ### Are nominee agreements still being sold in Bali?
-Yes, often with reassurance about how common they are. Prevalence is not legality, and since Perda Bali 4/2026 facilitating a nominee arrangement is itself prohibited.
+Yes, often with reassurance about how common they are. Prevalence isn't legality, and since Perda Bali 4/2026 facilitating a nominee arrangement is itself prohibited.
 
 ### What should you do instead of a nominee?
 Use a structure that is lawful in your own name or your own company: Hak Pakai where you qualify, a properly drafted leasehold, or HGB through a PT PMA where the business supports it.

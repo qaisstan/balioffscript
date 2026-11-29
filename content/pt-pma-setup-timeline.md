@@ -26,7 +26,7 @@ To a **trading NIB with a genuine domicile secured**, before any construction st
 | PBG → construction → SLF | 10–16 weeks | 6+ months |
 | Investor or work KITAS | 3–5 weeks | 8+ weeks |
 
-Read the right-hand column carefully. These are not rare edge cases. They are the ordinary outcome when one input is wrong at the start.
+Read the right-hand column carefully. These aren't rare edge cases. They're the ordinary outcome when one input is wrong at the start.
 
 ## The capital position
 
@@ -35,9 +35,9 @@ Two separate numbers, routinely confused:
 - **Paid-up capital floor: IDR 2.5 billion.** This must actually be in the company's bank account.
 - **Investment value: above IDR 10 billion**, per active business classification, per location.
 
-The gap between them is commonly bridged with a shareholder loan, subject to a **4:1 debt-to-equity cap**. Paid-up capital also carries a **12-month retention requirement**. It is not money you inject to satisfy a checkbox and withdraw the following month.
+The gap between them is commonly bridged with a shareholder loan, subject to a **4:1 debt-to-equity cap**. Paid-up capital also carries a **12-month retention requirement**. It isn't money you inject to satisfy a checkbox and withdraw the following month.
 
-> If your capital self-declaration does not reconcile with the actual bank transfer and the figures in the articles of association, the file stops. This is the single most common reason an incorporation runs to eight weeks instead of four.
+> If your capital self-declaration doesn't reconcile with the actual bank transfer and the figures in the articles of association, the file stops. This is the single most common reason an incorporation runs to eight weeks instead of four.
 
 ## The Bali gate
 
@@ -49,12 +49,12 @@ Discovering this at week six is expensive. Establish it at week zero.
 
 ## What actually stalls files
 
-- Capital figures that do not reconcile across the declaration, the bank, and the deed
+- Capital figures that don't reconcile across the declaration, the bank, and the deed
 - A **virtual office** proposed as domicile where the licensing authority expects a real address
 - A site outside a digitised RDTR zone, so spatial validation has no fast path
 - A site inside a sacred-zone, coastal setback or protected-agricultural overlay
 - A closed-list classification proposed for a new Bali company
-- Any arrangement where a local partner holds shares but the foreigner decides. This is a nominee, and it is void
+- Any arrangement where a local partner holds shares but the foreigner decides. This is a nominee, and it's void
 
 ## The order that saves money
 
@@ -79,7 +79,7 @@ Most expensive failures come from doing step 3 first because it feels like progr
 | 7. Bank account | Corporate account opened, capital deposited |
 | 8. Location and building permits | Where the project requires them |
 
-Each step depends on the one before it. There is no useful way to run them in parallel, which is why optimistic timelines rarely survive contact with the process.
+Each step depends on the one before it. There's no useful way to run them in parallel, which is why optimistic timelines rarely survive contact with the process.
 
 ## Realistic duration
 
@@ -93,7 +93,7 @@ The most common and most expensive delay is discovering, partway through, that t
 
 Bali closed 18 low-risk classifications to new PT PMA registration on 22 July 2026, including villa, homestay, real estate and management consultancy. Check the specific code, for the specific project location, before anything else happens.
 
-Registering the company in Jakarta does not solve it. Land can be held by a PT PMA registered anywhere in Indonesia, but business licensing follows the project location.
+Registering the company in Jakarta doesn't solve it. Land can be held by a PT PMA registered anywhere in Indonesia, but business licensing follows the project location.
 
 ## Do you need to be here?
 

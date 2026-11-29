@@ -10,45 +10,45 @@ applies: Anyone offered a profit-share or land-contribution deal
 verified: 2026-09-21
 ---
 
-A landowner has land and no capital. You have capital and cannot own land. The joint venture is the obvious answer and it is offered constantly in Bali.
+A landowner has land and no capital. You have capital and can't own land. The joint venture is the obvious answer and it's offered constantly in Bali.
 
-It can work. It fails badly when it is structured on trust rather than documents, and it is also the shape that nominee arrangements most often hide inside.
+It can work. It fails badly when it's structured on trust rather than documents, and it's also the shape that nominee arrangements most often hide inside.
 
 ## The usual structure
 
 The landowner contributes the **use of the land** for a defined period. You contribute the **capital** to build and operate. You split the revenue or profit on an agreed basis, for an agreed term, after which the land and usually the building revert to the landowner.
 
-In substance it is a **long lease with the rent paid as a share of income** rather than as a premium up front.
+In substance it is a **long lease with the rent paid as a share of income**, not as a premium up front.
 
 That framing is useful, because it tells you what the document needs to be: a properly drafted lease with a revenue-sharing mechanism, not a handshake about being partners.
 
 ## What makes it attractive
 
-**Lower capital at entry.** You are not paying a large lease premium, so more of your money goes into the build.
+**Lower capital at entry.** You aren't paying a large lease premium, so more of your money goes into the build.
 
 **Aligned interest.** The landowner earns more if the property performs, which gives them a reason to cooperate on permits and not to obstruct.
 
-**Access to land that is not for sale.** Some families will not lease at any price and will enter a share arrangement, particularly where the land has been held for generations.
+**Access to land that isn't for sale.** Some families won't lease at any price and will enter a share arrangement, particularly where the land has been held for generations.
 
 ## What makes it dangerous
 
-**You are building on land in which you hold no registered interest.** Hak Sewa is not registered anywhere, so your position rests entirely on the deed.
+**You're building on land in which you hold no registered interest.** Hak Sewa isn't registered anywhere, so your position rests entirely on the deed.
 
 **The building follows the land** at the end unless the contract says otherwise. You funded it; at expiry it is theirs.
 
 **Revenue share means disclosure.** They see your numbers, you rely on agreed accounting, and disagreements about what counts as a cost are the most common source of friction.
 
-**The landowner can change.** Death, sale, inheritance. If the deed does not bind heirs and successors, you may find yourself in an arrangement with someone who never agreed to it.
+**The landowner can change.** Death, sale, inheritance. If the deed doesn't bind heirs and successors, you may find yourself in an arrangement with someone who never agreed to it.
 
-**It can be a nominee arrangement in disguise.** If the substance is that you control land you could not lawfully hold, with the profit share as the mechanism, it is void under Indonesian law and prohibited to facilitate under Perda Bali 4/2026. The test is substance, not the label on the document.
+**It can be a nominee arrangement in disguise.** If the substance is that you control land you couldn't lawfully hold, with the profit share as the mechanism, it's void under Indonesian law and prohibited to facilitate under Perda Bali 4/2026. The test is substance, not the label on the document.
 
 ## What the agreement must contain
 
-**A defined term**, with a guaranteed extension — *jaminan*, not *prioritas* — at a price or formula fixed now.
+**A defined term**, with a guaranteed extension (*jaminan*, not *prioritas*) at a price or formula fixed now.
 
-**An express right to build**, at the scale intended, with an obligation on the landowner to sign every permit application within a defined time, and a power of attorney so you are not dependent on their signature at each step.
+**An express right to build**, at the scale intended, with an obligation on the landowner to sign every permit application within a defined time, and a power of attorney so you aren't dependent on their signature at each step.
 
-**Ownership of improvements** during the term, and what happens at expiry — reversion, compensation on a stated basis, or a right to remove.
+**Ownership of improvements** during the term, and what happens at expiry: reversion, compensation on a stated basis, or a right to remove.
 
 **The revenue share defined precisely.** Gross or net. If net, exactly which costs are deductible, with a schedule. "Profit" without a definition is an argument waiting.
 
@@ -82,7 +82,7 @@ That framing is useful, because it tells you what the document needs to be: a pr
 
 A well-documented land-contribution joint venture with a cooperative family can be an excellent arrangement, and several good Bali properties were built this way.
 
-A verbally agreed profit share with no defined costs, no extension guarantee, no assignment right and no remedy is not an investment. It is a donation with an optimistic timeline.
+A verbally agreed profit share with no defined costs, no extension guarantee, no assignment right and no remedy isn't an investment. It's a donation with an optimistic timeline.
 
 The difference is entirely in the paperwork, and the paperwork costs a few thousand dollars.
 
@@ -92,7 +92,7 @@ The difference is entirely in the paperwork, and the paperwork costs a few thous
 The landowner contributes the use of the land, you contribute capital to build and operate, and you split the return for an agreed term. In substance it is a lease with rent paid as a share of income.
 
 ### Is a profit-share deal with a landowner legal in Bali?
-It can be, if properly documented as a lease with a revenue share. If the substance is that you control land you could not lawfully hold, it is void and prohibited to facilitate under Perda Bali 4/2026.
+It can be, if properly documented as a lease with a revenue share. If the substance is that you control land you couldn't lawfully hold, it's void and prohibited to facilitate under Perda Bali 4/2026.
 
 ### Who owns the building in a land joint venture?
 The landowner at expiry, unless the contract provides otherwise. Negotiate ownership during the term and a compensation basis at the end.
@@ -101,4 +101,4 @@ The landowner at expiry, unless the contract provides otherwise. Negotiate owner
 Whether the share is of gross or net, exactly which costs are deductible with a schedule, who keeps the books, reporting frequency and inspection rights, and ideally a minimum payment floor.
 
 ### What is the biggest risk in a Bali joint venture?
-Building on land where you hold no registered interest, under a document that does not bind the landowner's heirs and successors or provide a remedy if they fail to perform.
+Building on land where you hold no registered interest, under a document that doesn't bind the landowner's heirs and successors or provide a remedy if they fail to perform.

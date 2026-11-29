@@ -10,27 +10,27 @@ applies: US citizens and green card holders buying in Indonesia
 verified: 2026-09-21
 ---
 
-Americans face a tax position on foreign property that no other nationality does, and the reporting rather than the tax is what causes the problems.
+Americans face a tax position on foreign property that no other nationality does, and the reporting, not the tax is what causes the problems.
 
 ## Citizenship-based taxation
 
 **The United States taxes its citizens and permanent residents on worldwide income, wherever they live.**
 
-This is close to unique. A British, Australian or German citizen who genuinely relocates ceases to be taxed at home on worldwide income. A US citizen does not, no matter how long they live in Bali or how completely they leave.
+This is close to unique. A British, Australian or German citizen who really relocates ceases to be taxed at home on worldwide income. A US citizen doesn't, no matter how long they live in Bali or how completely they leave.
 
-Moving to Indonesia does not change your US filing obligation. It adds an Indonesian one.
+Moving to Indonesia doesn't change your US filing obligation. It adds an Indonesian one.
 
 ## The income position
 
-**Indonesia taxes Bali rental income first.** A final tax of ten percent for an Indonesian tax resident individual, twenty percent for a non-resident, on gross rental income — plus the regional accommodation tax on short-term letting.
+**Indonesia taxes Bali rental income first.** A final tax of ten percent for an Indonesian tax resident individual, twenty percent for a non-resident, on gross rental income, plus the regional accommodation tax on short-term letting.
 
-**The US taxes the same income**, computed under US rules — net rental income after allowable expenses, with US depreciation rules applying to the property.
+**The US taxes the same income**, computed under US rules: net rental income after allowable expenses, with US depreciation rules applying to the property.
 
 **Foreign tax credit** relieves double taxation, limited to the US tax attributable to that foreign income, with carryback and carryforward available for excess credits.
 
 Note the mismatch: Indonesia's final tax is on **gross**, the US taxes **net**. In a year with heavy expenses or depreciation, US taxable income may be low while Indonesian tax on gross was substantial.
 
-**The foreign earned income exclusion does not apply** to rental income. It applies to earned income from personal services, not to passive property income, and this is a common and expensive misunderstanding.
+**The foreign earned income exclusion doesn't apply** to rental income. It applies to earned income from personal services, not to passive property income, and this is a common and expensive misunderstanding.
 
 ## The reporting, which is the real issue
 
@@ -40,7 +40,7 @@ This is where Americans get into trouble, and the penalties are severe relative 
 
 **FATCA / Form 8938.** Reporting of specified foreign financial assets above thresholds that vary with filing status and residence.
 
-**Form 5471**, if you hold an interest in a foreign corporation — which a **PT PMA is**. This is a demanding form with serious penalties for non-filing, and it catches Americans who set up an Indonesian company on local advice with no US input.
+**Form 5471**, if you hold an interest in a foreign corporation, which a **PT PMA is**. This is a demanding form with serious penalties for non-filing, and it catches Americans who set up an Indonesian company on local advice with no US input.
 
 **GILTI and Subpart F**, which can attribute a foreign corporation's income to you whether or not it is distributed.
 
@@ -60,15 +60,15 @@ This is set up in Indonesia constantly by advisers with no visibility of the US 
 
 US capital gains tax applies to the disposal, computed under US rules, with credit for the Indonesian final tax of 2.5 percent of transfer value.
 
-**Depreciation recapture** applies to rental property, which surprises people — depreciation claimed during ownership is recaptured on sale at a higher rate.
+**Depreciation recapture** applies to rental property, which surprises people: depreciation claimed during ownership is recaptured on sale at a higher rate.
 
 Indonesia taxes the **sale value even on a loss**, while the US taxes the **gain**, so a loss-making sale can produce Indonesian tax with no US liability to credit it against.
 
 ## Renouncing
 
-Some Americans abroad consider it. It carries an **exit tax** on unrealised gains for covered expatriates, and it is irrevocable.
+Some Americans abroad consider it. It carries an **exit tax** on unrealised gains for covered expatriates, and it's irrevocable.
 
-It is a large decision with consequences far beyond tax, and it is not a property planning tool.
+It's a large decision with consequences far beyond tax, and it isn't a property planning tool.
 
 ## What to do
 
@@ -80,7 +80,7 @@ It is a large decision with consequences far beyond tax, and it is not a propert
 
 **Keep records in both currencies** with exchange rates and evidence of Indonesian tax paid.
 
-**Do not assume moving solves it.** It does not, and that is the whole point.
+**Don't assume moving solves it.** It doesn't, and that's the whole point.
 
 ## Common questions
 
@@ -94,7 +94,7 @@ No. It applies to earned income from personal services, not to passive rental in
 If your aggregate foreign financial accounts exceed the FBAR threshold at any point in the year, yes, and penalties for non-filing are substantial even where no tax was due.
 
 ### What happens if an American sets up a PT PMA?
-It is a controlled foreign corporation with Form 5471 filing obligations and potential income attribution under GILTI and Subpart F. Get US advice before forming any Indonesian entity.
+It's a controlled foreign corporation with Form 5471 filing obligations and potential income attribution under GILTI and Subpart F. Get US advice before forming any Indonesian entity.
 
 ### Does moving to Bali end my US tax obligations?
-No. Citizenship-based taxation means the US filing obligation continues wherever you live, and relocating adds an Indonesian obligation rather than replacing the American one.
+No. Citizenship-based taxation means the US filing obligation continues wherever you live, and relocating adds an Indonesian obligation instead of replacing the American one.

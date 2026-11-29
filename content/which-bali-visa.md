@@ -10,7 +10,7 @@ applies: All foreign nationals
 verified: 2026-08-13
 ---
 
-Indonesia moved to alphanumeric index codes, so most of the advice online still uses names that no longer appear on any document. Here is the current map.
+Indonesia moved to alphanumeric index codes, so most of the advice online still uses names that no longer appear on any document. Here's the current map.
 
 ## Visit visas: you cannot work or hold Hak Pakai
 
@@ -35,7 +35,7 @@ Indonesia moved to alphanumeric index codes, so most of the advice online still 
 
 ## The bit that matters for property
 
-**Hak Pakai requires a KITAS or KITAP.** Second Home Visa holders qualify. Visit visas, including a 60-day C1, do not. If your plan is to hold a certificate in your own name, your visa is the first step, not an afterthought.
+**Hak Pakai requires a KITAS or KITAP.** Second Home Visa holders qualify. Visit visas, including a 60-day C1, don't. If your plan is to hold a certificate in your own name, your visa is the first step, not an afterthought.
 
 Leasehold has no visa requirement at all.
 
@@ -43,13 +43,13 @@ Leasehold has no visa requirement at all.
 
 IDR 1,000,000 per person per day, from day one, no grace period, charged for children as well. Sixty days or more means deportation and a blacklist. Under UU 63/2024 entry bans can run to 10 years and be extended to 20.
 
-In the first seven months of 2025, Bali recorded 2,669 deportations. Immigration is not the sleepy department it was five years ago.
+In the first seven months of 2025, Bali recorded 2,669 deportations. Immigration isn't the sleepy department it was five years ago.
 
 > Leaving permanently, changing sponsor, or switching permit type requires an **EPO**, Exit Permit Only. Departing without one creates an overstay record you will meet again at the border.
 
 ## Start from the activity, not the duration
 
-Every mistake in this area comes from choosing a visa by how long it lasts rather than by what it permits. Indonesian permits are defined by activity, and the enforcement since April 2026 has been on activity.
+Every mistake in this area comes from choosing a visa by how long it lasts, not by what it permits. Indonesian permits are defined by activity, and the enforcement since April 2026 has been on activity.
 
 | What you intend to do | The route |
 | --- | --- |
@@ -74,11 +74,11 @@ Officers also monitor public social media and LinkedIn. A profile stating you ar
 
 Property purchase and residency are separate questions, but they intersect at one point: Hak Pakai, the only route by which a foreigner holds a registered land right in their own name, requires valid residency.
 
-If personal ownership matters to you, the visa decision comes first. Leasehold and PT PMA structures do not carry that requirement.
+If personal ownership matters to you, the visa decision comes first. Leasehold and PT PMA structures don't carry that requirement.
 
 ## Practical advice
 
-Choose the permit that matches what you will actually do, apply for it before you arrive at the activity, and keep the evidence supporting it. The cost of the correct visa is trivial against deportation and a multi-year re-entry ban.
+Choose the permit that matches what you'll actually do, apply for it before you arrive at the activity, and keep the evidence supporting it. The cost of the correct visa is trivial against deportation and a multi-year re-entry ban.
 
 ## Common questions
 
@@ -86,7 +86,7 @@ Choose the permit that matches what you will actually do, apply for it before yo
 It depends entirely on what you intend to do here. Tourism, remote work for a foreign employer, investing in an Indonesian company, retiring, and joining a spouse are five different permits with five different conditions.
 
 ### Can you live in Bali on a tourist visa?
-You can stay, within the permitted duration and extensions. You cannot work, and enforcement of that distinction has tightened sharply since April 2026.
+You can stay, within the permitted duration and extensions. You can't work, and enforcement of that distinction has tightened sharply since April 2026.
 
 ### What is the longest visa for Bali?
 KITAP offers the longest residence for those who qualify, with KITAS variants and the Golden Visa covering multi-year stays under different conditions.
