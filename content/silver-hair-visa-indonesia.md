@@ -1,30 +1,30 @@
 ---
 question: What is the Indonesian silver hair visa?
 title: Indonesia Silver Hair Visa: Retirement Residency Explained
-summary: A longer-stay route for older applicants meeting financial conditions, positioned between the retirement KITAS and the golden visa.
+summary: Indonesia's five-year retiree visa (E33E): age 55 or over, a USD 50,000 deposit and USD 3,000 a month of income. What it gives, and what it doesn't.
 category: visas
 order: 32
 risk: medium
-regulation: Immigration rules change frequently; age, funds and duration requirements vary. Verify against the current official source.
+regulation: E33E and E33F, Ditjen Imigrasi (imigrasi.go.id, checked 29 Nov 2026). Immigration rules change often; verify against the official source.
 applies: Retirees considering long-term residency in Indonesia
-verified: 2026-09-21
+verified: 2026-11-29
 ---
 
 Indonesia has more than one route for older applicants wanting to live here, and the naming doesn't make the distinctions obvious.
 
 ## What it is
 
-The **silver hair** designation refers to a longer-stay residency route aimed at older foreign nationals with means, sitting alongside the established **retirement KITAS** and the **golden visa** framework.
+The **silver hair** visa is the retiree tier of the Second Home family, index **E33E**: five years of residence for applicants aged 55 or over. Next to it sits **E33F**, a one-year retiree visa.
 
-The principle across all of them is the same: an applicant above a minimum age, meeting financial conditions, obtains residency without needing an employer sponsor, a spouse or a business.
+The principle is simple: you meet the age and the money test, and you get residency without an employer sponsor, a spouse or a business.
 
-**Requirements, durations and the relationship between these routes have changed and continue to change.** Verify the current position against the official source instead of relying on any general description, including this one.
+**These figures are from imigrasi.go.id, checked 29 November 2026.** They have changed before, so check the official source again before you apply.
 
-## What these routes generally require
+## What E33E requires
 
-**A minimum age**, which is the defining feature.
+**Age 55 or over.**
 
-**Financial evidence**: a pension, income at a defined level, or funds held in an Indonesian account or deposit, depending on the route.
+**Money**: a **USD 50,000** deposit and **USD 3,000 a month** of income.
 
 **Accommodation** in Indonesia, evidenced.
 
@@ -56,7 +56,7 @@ At renewal you will typically need to show the income or funds still meet the th
 
 Two things catch people:
 
-**Currency movement.** A fixed foreign pension can fall below a rupiah-denominated threshold without anything changing at your end. Watch the exchange rate as well as the payment.
+**Currency movement.** A pension paid in another currency can fall below the USD 3,000 a month threshold without anything changing at your end. Watch the exchange rate as well as the payment.
 
 **Address changes** not reflected in the SKTT and permit record, which surface as a rejection, not a query.
 
@@ -81,7 +81,7 @@ This is the area where a general assumption is most likely to be wrong and where
 ## Common questions
 
 ### What is the silver hair visa in Indonesia?
-A longer-stay residency designation aimed at older foreign nationals meeting financial conditions, sitting alongside the retirement KITAS and the golden visa framework.
+The five-year retiree visa, E33E: age 55 or over, a USD 50,000 deposit and USD 3,000 a month of income. E33F is the one-year retiree visa.
 
 ### Can I work on a retirement-based Indonesian visa?
 No. These are residence routes. Receiving rental income from a property isn't work; operating the property is, and that requires different authorisation.
@@ -90,7 +90,7 @@ No. These are residence routes. Receiving rental income from a property isn't wo
 It gives you residency, which makes Hak Pakai available: a registered right of use in your own name, subject to minimum value requirements. Leasehold is available on any visa.
 
 ### What makes retirement visa renewals fail?
-Income evidence falling below a rupiah-denominated threshold through currency movement, accommodation changes, and address records that don't match across documents.
+Income falling below the USD 3,000 a month threshold through currency movement, accommodation changes, and address records that don't match across documents.
 
 ### Is my pension taxed in Indonesia?
 It depends on the treaty with your home country, and government pensions are frequently treated differently from private ones. Take specific advice instead of assuming.

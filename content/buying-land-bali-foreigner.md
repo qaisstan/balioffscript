@@ -20,11 +20,11 @@ Decide what you'll do with it. Live in it, rent it nightly, or hold it. That sin
 
 ## The structure
 
-A foreigner can't own land in Indonesia. Not through a company, not through a spouse. Three lawful routes exist:
+A foreigner can't own freehold land in Indonesia, and a spouse or a nominee can't hold it for you. But your PT PMA can hold registered HGB title. Three lawful routes exist:
 
 - **Leasehold.** A contract for a fixed period, commonly 25 to 30 years. Simplest and cheapest to set up.
 - **Hak Pakai.** A registered right in your own name. Requires residency and the property must be residential.
-- **HGB through a PT PMA.** A registered right held by an Indonesian company you own. The commercial route.
+- **HGB through a PT PMA.** A registered right held by an Indonesian company you own. The commercial route, though in Bali [a new PT PMA can't register 18 business codes since May 2026](/company/pt-pma-kbli-closure-bali/).
 
 [The differences matter more than the price does.](/ownership/hgb-vs-leasehold-bali/)
 
@@ -100,7 +100,7 @@ If you're told a deposit must be paid today or the plot goes, that's a sales tec
 ## Common questions
 
 ### Can a foreigner buy land in Bali?
-Not as freehold in a personal name. Land is held through a leasehold, Hak Pakai where you qualify, or HGB through an Indonesian company such as a PT PMA.
+No freehold, but your PT PMA can hold registered HGB title. You can also hold a leasehold, or Hak Pakai where you qualify.
 
 ### How do you buy land in Bali safely?
 Verify the certificate at the land office, check zoning against what you intend to build, confirm access rights and boundaries on the ground, and use your own independent notary, not the seller's.

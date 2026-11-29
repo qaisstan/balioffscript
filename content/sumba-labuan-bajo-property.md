@@ -5,7 +5,7 @@ summary: Spectacular, genuinely early, and separated from Bali by a decade of in
 category: compare
 order: 17
 risk: high
-regulation: East Nusa Tenggara spatial planning; Komodo National Park regulation affects Labuan Bajo. Verify the specific parcel directly.
+regulation: East Nusa Tenggara spatial planning; Komodo National Park regulation affects Labuan Bajo (cap of 1,000 visitors a day from 1 Apr 2026). Verify the specific parcel directly.
 applies: Buyers looking beyond Bali
 verified: 2026-09-21
 ---
@@ -20,7 +20,7 @@ A town on the western tip of Flores, and the gateway to **Komodo National Park**
 
 **What drives demand.** Almost entirely the national park. People come to see Komodo dragons, dive, and sail. That's a strong and specific draw, and it's also a single point of dependency.
 
-**The regulatory risk is concentrated.** Komodo National Park has been subject to significant regulatory intervention, including proposed and implemented changes to access, pricing and visitor management. Any material restriction on park access affects Labuan Bajo's entire economy, and by extension your property.
+**The regulatory risk is concentrated.** Komodo National Park has been subject to significant regulatory intervention, including proposed and implemented changes to access, pricing and visitor management. From 1 April 2026 the park is capped at 1,000 visitors a day. It had 432,217 visits in 2025, about 1,180 a day on average, so the cap sits below the 2025 average. Any material restriction on park access affects Labuan Bajo's entire economy, and by extension your property.
 
 **Product.** Mostly hospitality (small hotels, dive operations, boats) rather than villa rentals. The market is commercial more than residential.
 
@@ -40,7 +40,7 @@ A large, dry, sparsely populated island south of Flores, with a distinct culture
 
 ## What both share
 
-**The same ownership rules.** East Nusa Tenggara is in Indonesia. No freehold for foreigners, leasehold or Hak Pakai or HGB, exactly as in Bali.
+**The same ownership rules.** East Nusa Tenggara is in Indonesia. No freehold for foreigners, leasehold or Hak Pakai or HGB, exactly as in Bali. Bali's 2026 block on 18 codes for new foreign companies doesn't apply here, but villa and homestay are kept for Indonesian small businesses here too, as everywhere in Indonesia.
 
 **Different administration.** Provincial and regency spatial planning is entirely separate from Bali's. Permit processes are less familiar to most practitioners and take longer.
 

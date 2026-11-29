@@ -5,9 +5,9 @@ summary: The paid-up requirement dropped 75% in October 2025. The investment pla
 category: company
 order: 01
 risk: high
-regulation: BKPM Reg 5/2025 (effective 2 Oct 2025); Perpres 10/2021
+regulation: BKPM Reg 5/2025 (effective 2 Oct 2025); Perpres 10/2021 as amended by 49/2021
 applies: Anyone forming a foreign-owned company in Indonesia
-verified: 2026-08-13
+verified: 2026-11-29
 ---
 
 Two numbers get confused constantly, and the confusion costs people either a wasted setup or a rejected licence.
@@ -20,7 +20,7 @@ This is money that must actually sit in the company's bank account. It's declare
 
 ## Investment plan: still over IDR 10 billion
 
-The **total investment value** must still exceed **IDR 10 billion per five-digit KBLI code, per location**, excluding land and buildings.
+The **total investment value** must still exceed **IDR 10 billion per five-digit KBLI code, per location**. For most activities land and buildings don't count toward it. For property and accommodation, they do.
 
 This is a plan, not a deposit. But it's what the licensing system assesses, and it's the number most people miss when they read a headline about capital being reduced.
 
@@ -28,13 +28,13 @@ Some sectors are assessed differently: food and beverage on the two-digit KBLI p
 
 ## What this changed in practice
 
-Before October 2025, a foreigner needed IDR 10 billion, roughly USD 600,000, sitting in cash to start. That put a legal structure out of reach for most people buying a single villa, which is a large part of why nominee arrangements were so common.
+Before October 2025, a foreigner needed IDR 10 billion, about USD 550,000, sitting in cash to start. That put a legal structure out of reach for most people buying a single villa, which is a large part of why nominee arrangements were so common.
 
-At IDR 2.5 billion, roughly USD 150,000, the legal route is now realistic for a much wider range of buyers. Combined with the criminalisation of nominees in Bali in February 2026, the calculation has flipped.
+At IDR 2.5 billion, about USD 137,000 at 18,250 rupiah to the dollar, the legal route costs far less to start. Nominee deals were always void, and since February 2026 Bali also bans arranging them (Perda Bali 4/2026, with administrative sanctions). But since May 2026 a new PT PMA in Bali can't register real estate or small hotels, so check what the company could actually do before the lower number tempts you.
 
 ## KBLI
 
-Your KBLI code determines what the company may legally do, whether foreigners may own 100% of it under the Positive Investment List, and what licences apply. For villa rental the relevant code is **55193**. Pondok Wisata (55130) is restricted to Indonesian citizens and isn't available to you.
+Your KBLI code determines what the company may legally do, whether foreigners may own 100% of it under the Positive Investment List, and what licences apply. For villa rental the code is **55193**, and for homestay (pondok wisata) **55130**. Both have been reserved for Indonesian micro and small businesses since 2021 (Perpres 10/2021 as amended by 49/2021), so a PT PMA can't register either, anywhere in Indonesia.
 
 Choosing a KBLI because it's easy to register, then operating outside it, is a common and bad idea. The licence you eventually need will be checked against the code.
 
@@ -62,7 +62,7 @@ Operating in two regencies can be treated as two project locations. A structure 
 
 ## What counts toward the investment
 
-The rules define what may be included in the investment value, and land, buildings and working capital are treated differently. Don't assume the purchase price of the land simply satisfies the requirement.
+For most activities, land and buildings are left out of the investment value. For property and accommodation they count, so a property company's land and buildings go toward the IDR 10 billion. Don't assume the same for any other code.
 
 Confirm the treatment before relying on it in your funding plan, because getting this wrong means finding additional capital at the point the company is being registered.
 
@@ -79,14 +79,14 @@ Confirm the treatment before relying on it in your funding plan, because getting
 
 For a single villa, the capital requirement and continuing compliance burden are substantial relative to the asset. For a genuine development or a multi-property operation, they're proportionate.
 
-The July 2026 closures matter here too. A PT PMA can hold land under HGB and can develop, but it can no longer register the villa or homestay classifications as a new foreign-owned company. Confirm that the activity you are capitalising the company to perform is one it can actually register.
+Bali's 2026 block matters here too. Since May 2026 a new PT PMA in Bali can't register 18 codes, real estate (68111) and hotels under 6,000 m² of building among them. Villa and homestay were never open to it: they have been reserved for Indonesian small businesses since 2021. Confirm that the activity you are capitalising the company to perform is one it can actually register.
 
 Verify the current thresholds before budgeting. They have been revised and they will be again.
 
 ## Common questions
 
 ### How much capital does a PT PMA need?
-The investment threshold is substantial and is assessed per business classification and per project location, not once per company. Confirm the current figure before budgeting.
+IDR 2.5 billion paid up (about USD 137,000), since 2 October 2025, and an investment plan over IDR 10 billion per business classification and per project location, not once per company. Confirm the current figure before budgeting.
 
 ### Does the capital have to be paid up?
 There's a distinction between the investment plan and the paid-up capital that must actually be deposited. Both matter, and the second is the one that affects your cash.
@@ -95,4 +95,4 @@ There's a distinction between the investment plan and the paid-up capital that m
 The threshold is generally assessed per classification and location, which is why adding business activities to a company isn't free.
 
 ### Can the capital include the land and building?
-The investment value calculation and what counts toward it is defined by the rules, and land and buildings are treated differently from working capital. Confirm the treatment before relying on it.
+For property and accommodation, yes: land and buildings count toward the IDR 10 billion investment plan. For most other activities they don't. Confirm the treatment for your code before relying on it.

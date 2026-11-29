@@ -59,7 +59,7 @@ Transfer and sublease rights must also be explicit. If the lease doesn't say you
 
 ## What neither structure fixes
 
-Neither answers whether you can legally run a rental business on the plot. That depends on zoning, the business classification and the permits, and since July 2026, [the classifications a new PT PMA can register in Bali have narrowed sharply](/company/pt-pma-kbli-closure-bali/).
+Neither answers whether you can legally run a rental business on the plot. That depends on zoning, the business classification and the permits, and since May 2026, [the classifications a new PT PMA can register in Bali have narrowed sharply](/company/pt-pma-kbli-closure-bali/).
 
 Choosing the structure before checking the use is the wrong order.
 
@@ -89,7 +89,7 @@ If the property is a business, not a home, if you intend to build and hold for a
 
 The overhead is real and continuous: capital requirements, annual investment reporting, tax filings, financial statements, corporate secretarial work. These accrue whether or not the business earns anything, and a dormant PT PMA is a liability, not a placeholder.
 
-The July 2026 KBLI closures also matter here. A PT PMA can still hold land under HGB and can still develop. What it can no longer register is the villa and homestay classifications, which changes how the operating side must be structured.
+Bali's 2026 block also matters here. Since May 2026 a new PT PMA in Bali can't register real estate (68111) or hotels under 6,000 m² of building, and villa and homestay have been closed to foreign companies since 2021. An existing PT PMA keeps its codes. A new one has to check that its business is still open before the HGB means anything.
 
 ## When leasehold is the right answer
 

@@ -5,20 +5,26 @@ summary: A long-stay route for investors who commit at defined levels. It buys t
 category: visas
 order: 06
 risk: medium
-regulation: E28 and E33 families, Ditjen Imigrasi
+regulation: Golden Visa (E28B, E28C, corporate investor), Ditjen Imigrasi; imigrasi.go.id, checked 29 Nov 2026
 applies: Large-scale investors and government-invited applicants
-verified: 2026-08-14
+verified: 2026-11-29
 ---
 
-"Golden Visa" is a marketing label, not a legal category. It refers to the **five and ten year tiers inside the existing E28 (investor) and E33 (Second Home) families**, longer validity in exchange for a materially higher financial commitment.
+**Golden Visa** is the official name for Indonesia's **five and ten year investor permits**: longer validity in exchange for a much higher financial commitment.
 
 The most important thing to understand: it's still an **ITAS**. A long one, but temporary and renewable, not permanent residence. If permanence is the goal, [ITAP is a different question](/visas/kitap-itap-indonesia/).
 
-## The two families it sits in
+## The tiers
 
-**Investor tiers (E28).** Some official listings show E28B, E28C and E28D doubling as Golden Visa investor tiers with higher thresholds and 5–10 year validity. This is an area where published sources are **not fully consistent**, so confirm the current tier structure at the point of filing instead of relying on any summary.
+| Index | Who it is for | 5 years | 10 years |
+| --- | --- | --- | --- |
+| `E28B` | Investor setting up a company in Indonesia | USD 2.5 million | USD 5 million |
+| `E28C` | Investor without a company | USD 350,000 | USD 700,000 |
+| Corporate investor | Directors and commissioners of the investing company | USD 25 million | USD 50 million |
 
-**Second Home tiers (E33).** E33 and E33A–E33D cover the standard financial-commitment tier plus government-invited experts, specialised-skills collaborations, and internationally recognised figures.
+Source: imigrasi.go.id, checked 29 November 2026. The figures have changed before, so check again at the point of filing.
+
+The [Second Home visa](/visas/second-home-visa-indonesia/) (E33) is a separate route: USD 130,000 in a state bank, or an apartment of USD 1 million or more, for five or ten years.
 
 ## What the ordinary investor route requires
 
@@ -66,7 +72,7 @@ The appeal is simplicity and duration, not any right the cheaper permits don't a
 | Corporate investor | Company-level investment, with permits for directors and commissioners |
 | Global talent and former citizens | Separate qualifying criteria |
 
-Thresholds vary by category and by validity period, with the longer permits requiring larger commitments. The figures have been revised since launch, so confirm the current tiers before planning.
+The investor thresholds are in the table above: the ten year permit needs twice the five year commitment.
 
 ## What it does not do
 
@@ -92,7 +98,7 @@ For someone spending part of the year here, the calculation frequently favours t
 It's a long-stay residence route for individuals and corporate investors who commit at defined investment levels, offering multi-year permits without the usual sponsorship requirements.
 
 ### How much do you need for the Indonesia Golden Visa?
-Thresholds vary by category and by whether you establish a company or invest in government securities. The figures are substantial and have been revised, so confirm the current tiers.
+Without a company (E28C), USD 350,000 for five years or USD 700,000 for ten. Setting up a company (E28B), USD 2.5 million or USD 5 million. For a corporate investor's directors and commissioners, USD 25 million or USD 50 million.
 
 ### Is the Golden Visa worth it?
 It buys time and simplicity, not any property right a cheaper permit wouldn't also unlock. For buyers whose main need is residency to support Hak Pakai, a KITAS is usually the cheaper answer.

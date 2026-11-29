@@ -20,19 +20,22 @@ That distinction isn't geographic trivia. It determines which rules apply.
 | | Bali | Lombok (NTB) |
 | --- | --- | --- |
 | National land law: UUPA 5/1960, PP 18/2021 | Applies | **Applies identically** |
-| Bali's 18 closed business classifications (22 July 2026) | Applies | **Doesn't apply** |
+| Bali's block on 18 codes for new PT PMAs (since May 2026) | Applies | **Doesn't apply** |
+| Villa and homestay kept for Indonesian small businesses (Perpres 10/2021 as amended by 49/2021) | Applies | **Applies identically** |
 | Perda Bali 4/2026 on nominee arrangements | Applies | **Doesn't apply** |
 | Spatial planning and RDTR | Bali regencies | NTB regencies, different rules |
 
-So the villa and homestay classifications [closed to new foreign-owned companies in Bali](/company/pt-pma-kbli-closure-bali/) are a **Bali provincial measure**. A project in Lombok is assessed under NTB rules.
+So the [18 codes blocked for new foreign-owned companies in Bali](/company/pt-pma-kbli-closure-bali/) are a **Bali provincial measure**. A project in Lombok is assessed under NTB rules.
 
-For an investor whose Bali structure stopped working in July 2026, that's a material difference, and it's the actual reason to look at Lombok, not the price.
+Villa and homestay are a different matter. They have been reserved for Indonesian micro and small businesses nationally since 2021, so a foreign company can't register them in Lombok either.
+
+For an investor whose Bali structure stopped working in 2026, that's a material difference. A PT PMA that holds the land and leases it to a local operator needs the real estate code (68111), which a new Bali company can no longer register. In Lombok that route still works. That's the actual reason to look at Lombok, not the price.
 
 ## What does not change
 
 **Foreigners still can't own freehold anywhere in Indonesia.** UUPA 5/1960 is national law. The same three routes apply: leasehold, Hak Pakai with residency, or HGB through a PT PMA.
 
-**Nominee arrangements are still void nationally.** Perda Bali 4/2026 added criminal exposure and facilitator liability in Bali specifically, but the underlying arrangement has been void under Article 26(2) since 1960, everywhere. Lombok isn't a workaround.
+**Nominee arrangements are still void nationally.** Perda Bali 4/2026 added a ban on arranging them in Bali specifically, with administrative sanctions, but the underlying arrangement has been void under Article 26(2) since 1960, everywhere. Lombok isn't a workaround.
 
 **Every land right except Hak Milik still expires.**
 
@@ -68,7 +71,7 @@ Run the numbers through the [calculator](/calculator/) using **Lombok occupancy*
 
 Lombok sits directly east of Bali, similar in size, with a fraction of the tourism. Kuta Lombok and the south coast around Selong Belanak and Mawun hold most of the foreign interest, driven by surf and by the Mandalika development zone.
 
-The legal position is identical to Bali because it's national law, not regional. What differs is market depth.
+The land law is identical to Bali because it's national law, not regional. What differs is market depth.
 
 | Factor | Lombok | Bali |
 | --- | --- | --- |
@@ -98,7 +101,7 @@ Buyers with a long horizon, capital they don't need working, and a genuine toler
 ## Common questions
 
 ### Can foreigners buy property in Lombok?
-Yes, under the same national framework as Bali. Hak Pakai, leasehold and PT PMA structures all apply; the difference is market depth, not law.
+Yes, under the same national land law as Bali. Hak Pakai, leasehold and PT PMA structures all apply, and Bali's 2026 block on 18 codes for new foreign companies doesn't.
 
 ### Is Lombok cheaper than Bali?
 Considerably, for both land and construction. The discount reflects lower tourism volume, less infrastructure and a much smaller resale market.

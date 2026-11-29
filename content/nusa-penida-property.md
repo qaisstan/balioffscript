@@ -4,7 +4,7 @@ summary: Bali's rules apply in full, permits take longest of any regency, and in
 category: areas
 order: 09
 risk: critical
-regulation: Perda Klungkung RDTR; Perda Bali 4/2026; PP 16/2021
+regulation: Perda Klungkung RDTR; Perda Bali 4/2026; PP 16/2021; UU 1/2014 Art. 26A (foreign investment on small islands)
 applies: Buyers considering Nusa Penida, Lembongan and Ceningan
 verified: 2026-08-14
 ---
@@ -17,8 +17,8 @@ Before the price, one fact does most of the work.
 
 Nusa Penida sits in **Klungkung regency, Bali province**. Everything that applies on the mainland applies here in full:
 
-- [The 18 business classifications closed to new foreign-owned companies](/company/pt-pma-kbli-closure-bali/) in July 2026
-- Perda Bali 4/2026 on nominee arrangements, including facilitator liability
+- [The 18 business classifications blocked for new foreign-owned companies](/company/pt-pma-kbli-closure-bali/) since May 2026
+- Perda Bali 4/2026, which bans arranging nominee deals (administrative sanctions)
 - Bali provincial spatial policy
 
 Unlike [Lombok](/areas/lombok-property-foreigners/), this isn't a different regulatory environment. It's the same one, administered by a smaller office.
@@ -36,6 +36,8 @@ The reasons are structural rather than temporary: a smaller technical team, long
 
 Coastal and cliff-edge sites, which is most of what gets marketed here, are precisely the ones that attract that additional review.
 
+> One more step for foreign money: under UU 1/2014 Art. 26A, foreign investment on small islands may need permits from the marine affairs and fisheries ministry. Ask your notary whether your plot needs one before you pay anything.
+
 ## The constraint that decides projects
 
 Infrastructure, and it isn't a permitting question.
@@ -51,6 +53,7 @@ Infrastructure, and it isn't a permitting question.
 - Coastal and cliff setbacks confirmed in writing, before you value the view
 - Water source, in writing, tested against dry-season reality
 - PBG and SLF for anything standing
+- Whether foreign investment on the plot needs a marine ministry permit (UU 1/2014 Art. 26A)
 - Realistic construction cost including sea freight
 
 ## The honest read

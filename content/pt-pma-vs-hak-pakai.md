@@ -5,7 +5,7 @@ summary: One is a personal right that needs residency. The other is a company th
 category: company
 order: 14
 risk: critical
-regulation: Hak Pakai value thresholds and residency requirement; PT PMA capital rules and KBLI classification; Bali villa/homestay registration closed 22 July 2026.
+regulation: Hak Pakai value thresholds and residency requirement; PT PMA capital rules and KBLI classification; villa and homestay reserved for Indonesian small businesses since 2021 (Perpres 10/2021 as amended by 49/2021); Bali's block on 18 codes for new PT PMAs since May 2026.
 applies: Buyers above roughly USD 250,000 choosing a structure
 verified: 2026-09-21
 ---
@@ -44,7 +44,7 @@ It's the strongest position available to a foreign individual in Indonesia, and 
 
 The property is really a business: a villa complex, a commercial operation, something with staff and revenue. You don't have and don't want residency. You're buying several properties and want them in one structure. You want a vehicle that can hold, trade, employ and contract.
 
-The critical caveat: **Bali closed new foreign-owned villa and homestay registration on 22 July 2026.** If the plan was a PT PMA to run short-let villas, the classification you need has to be confirmed as available before the structure means anything. A company holding a property it can't lawfully operate is the worst of both worlds: full compliance cost, no commercial benefit.
+The critical caveat: **a PT PMA can't register villa or homestay anywhere in Indonesia.** Both have been reserved for Indonesian micro and small businesses since 2021, and since May 2026 Bali also blocks new PT PMAs from real estate (68111) and hotels under 6,000 m² of building. If the plan was a new PT PMA to run short-let villas in Bali, it doesn't work. A company holding a property it can't lawfully operate is the worst of both worlds: full compliance cost, no commercial benefit.
 
 ## The cost difference is not the deciding factor
 
@@ -71,7 +71,7 @@ For a home you will live in and hold residency for, yes. It's a registered right
 Yes. Hak Pakai is only available to foreigners holding a KITAS or KITAP, and there's a minimum property value that varies by region and property type.
 
 ### Can a PT PMA run a villa rental business in Bali?
-Only if the KBLI classification is open. Bali closed new foreign-owned villa and homestay registration on 22 July 2026, so confirm current availability before building a plan around it.
+Not under the villa or homestay codes, which have been reserved for Indonesian small businesses since 2021. Since May 2026 a new PT PMA in Bali also can't register real estate or hotels under 6,000 m² of building, so confirm what is open before building a plan around it.
 
 ### What does a PT PMA cost to run each year?
 Accounting, monthly and annual tax filings, audits above the threshold and corporate secretarial work. Material at USD 300,000 of property value, much less material at USD 1 million.

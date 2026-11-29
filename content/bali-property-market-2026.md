@@ -5,7 +5,7 @@ summary: Land in well-zoned coastal locations is holding. The standardised villa
 category: rental
 order: 12
 risk: high
-regulation: Market observation, September 2026. Regulatory positions: BPS 7/2025 (KBLI 2025); Bali PMA villa/homestay closure 22 July 2026; Perda Bali 4/2026.
+regulation: Market observation, September 2026. Regulatory positions: BPS 7/2025 (KBLI 2025); Bali's block on 18 codes for new PT PMAs (in OSS since May 2026); Perpres 10/2021 as amended by 49/2021; Perda Bali 4/2026.
 applies: Anyone deciding whether to buy now
 verified: 2026-09-21
 youtube: B1Ktxh5dGYw
@@ -39,9 +39,11 @@ Projections built on area-level comparables, not what the specific street actual
 
 ## Regulation, which moved materially
 
-**Bali closed new foreign-owned villa and homestay registration to PMA companies with effect from 22 July 2026.** This is the single most consequential change for foreign investors in this market, and it invalidated a lot of plans overnight. Anyone structuring a PT PMA to operate short-let accommodation has to confirm the classification is currently available before the structure means anything.
+**Since the third week of May 2026, Bali has blocked new foreign-owned companies (PT PMA) from 18 business codes**, real estate (68111) and star and melati hotels under 6,000 m² of building among them. It was announced on 23 and 24 July. This is the single most consequential change for foreign investors in this market: a new PT PMA can no longer hold a villa and lease it to a local operator. Existing companies aren't cancelled.
 
-**Perda Bali 4/2026** prohibits facilitating nominee arrangements, adding regulatory exposure to a structure that was already void in law.
+Villa and homestay themselves were never open to foreign companies. They have been reserved for Indonesian micro and small businesses nationally since 2021. Anyone structuring a PT PMA to operate short-let accommodation has to confirm the code is open before the structure means anything.
+
+**Perda Bali 4/2026** bans arranging or facilitating nominee arrangements, with administrative sanctions, on top of a structure that was already void in law.
 
 **KBLI 2025 (BPS 7/2025)** reclassified business activities, which matters for what any company may lawfully do.
 
@@ -63,7 +65,7 @@ The dependency worth watching is **flight capacity**. Bali's demand is a functio
 
 **Buy the operation, not the area.** The area's reputation is priced in. The gap between good and bad management isn't.
 
-**Verify the licensing position specifically**, given the July 2026 change. Don't accept "it can be arranged".
+**Verify the licensing position specifically**, given the 2026 change. Don't accept "it can be arranged".
 
 **Model a slow exit.** Above USD 750,000 the buyer pool is a dozen people and sales commonly take twelve to twenty-four months while a leasehold term runs down.
 
@@ -82,7 +84,7 @@ Land in well-zoned coastal locations is holding and rising. The pressure is on t
 Canggu has absorbed a large volume of new stock, and the gap between well-run and averagely-run properties has widened substantially. Land scarcity and villa oversupply are both true simultaneously.
 
 ### What regulation changed in Bali in 2026?
-Bali closed new foreign-owned villa and homestay registration to PMA companies on 22 July 2026, Perda Bali 4/2026 prohibits facilitating nominee arrangements, and Coretax tightened tax administration.
+Since May 2026 Bali blocks new foreign-owned companies from 18 business codes, real estate and hotels under 6,000 m² of building among them (announced on 23 and 24 July). Perda Bali 4/2026 bans arranging nominee deals, and Coretax tightened tax administration.
 
 ### Does land scarcity help a leasehold buyer?
 Not directly. A leasehold is a shrinking number of years, not the land, so appreciation accrues to the landowner, not to you.
