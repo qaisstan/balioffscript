@@ -8,6 +8,11 @@ risk: medium
 regulation: Residency-by-investment programmes change or close frequently. Verify against the current official source before acting.
 applies: Anyone who was planning a European golden visa
 verified: 2026-09-21
+youtube: Zh6gIKWETqE
+youtube_title: Your Money Is No Longer Welcome. Where Do You Buy Now?
+youtube_date: 2026-11-30T09:50:27+08:00
+youtube_duration: PT7M31S
+youtube_chapters: 0:00 The doors are closing|1:08 Spain, Portugal, Dubai, Thailand|2:49 Bali, next to each one|3:40 Is Bali perfect?|4:26 Can you own something here?|5:07 Buy, build or find|6:11 Send me a message|6:27 Where I'd put my money
 ---
 
 Residency-by-investment through property has been closing across Europe, which is why attention has shifted east.
