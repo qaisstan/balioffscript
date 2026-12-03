@@ -166,12 +166,20 @@
   .price .big small { font-size: .42em; font-weight: 400; letter-spacing: 0; color: var(--slate); white-space: nowrap; }
   .price p { margin: 0; color: var(--slate); }
 
-  /* gallery */
-  .gallery { padding-top: 0; }
-  .gallery .g { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(10px, 1.6vw, 20px); }
-  .gallery figure { margin: 0; border-radius: 6px; overflow: hidden; position: relative; background: var(--paper-2); }
-  .gallery figure.still { aspect-ratio: 16 / 10; }
-  .gallery img, .gallery video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  /* photos */
+  .shots { padding: clamp(26px, 5vw, 64px) 0 0; }
+  .track { --pad: max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter))); position: relative; display: flex; gap: clamp(8px, 1.4vw, 16px); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 var(--pad); padding: 0 var(--pad); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .track::-webkit-scrollbar { display: none; }
+  .shot { flex: 0 0 min(86%, 760px); aspect-ratio: 4 / 3; margin: 0; position: relative; border-radius: 6px; overflow: hidden; background: var(--paper-2); scroll-snap-align: center; }
+  .shot img, .shot video, .shot > svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .shot polygon { vector-effect: non-scaling-stroke; }
+  .shot .tag { position: absolute; transform: translate(-50%, -50%); font: 600 12.5px/1 var(--body); letter-spacing: .02em; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.75), 0 0 10px rgba(0,0,0,.6); white-space: nowrap; pointer-events: none; }
+  .shots .ctl { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; min-height: 40px; font: 500 13px/1 var(--body); color: var(--mute); font-variant-numeric: tabular-nums; }
+  .shots .arrows { display: none; gap: 8px; }
+  .shots button { width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 1px solid var(--rule-2); background: none; color: var(--ink); cursor: pointer; display: grid; place-items: center; transition: background .2s, border-color .2s, color .2s; }
+  .shots button:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .shots button svg { width: 16px; height: 16px; }
+  @media (hover: hover) and (pointer: fine) { .shots .arrows { display: flex; } }
 
   /* cta */
   .cta { background: var(--ink); color: #fff; text-align: center; }
@@ -179,6 +187,7 @@
   .cta p { color: rgba(255,255,255,.74); margin: 0 auto 34px; max-width: 30em; font-size: clamp(17px, 1.6vw, 20px); }
   .cta .who { margin-top: 40px; margin-bottom: 0; font-size: 12.5px; color: rgba(255,255,255,.55); }
   .cta .who a { color: rgba(255,255,255,.8); text-decoration: none; }
+  .cta .face { display: block; width: 76px; height: 76px; margin: 0 auto 22px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px rgba(255,255,255,.3); }
   footer { background: var(--ink); color: rgba(255,255,255,.5); border-top: 1px solid rgba(255,255,255,.12); padding: 24px 0 28px; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 30px; color: inherit; }
 
@@ -209,8 +218,8 @@
   .js .map .pin .drop { transform: translateY(-46px); transition: transform .7s cubic-bezier(.3,1.45,.5,1) 1.5s; }
   .js .map .pin text { transition-delay: 2s; }
   .js .map.in .pt, .js .map.in text, .js .map.in .pin { opacity: 1; } .js .map.in .pin .drop { transform: none; }
-  .js .gallery figure.still img { transform: scale(1.001); transition: transform 7s ease-out; }
-  .js .gallery figure.still.in img { transform: scale(1.07); }
+  .js .shot .o { opacity: 0; transition: opacity .9s ease .5s; }
+  .js .shot.in .o { opacity: 1; }
 
   @media (max-width: 860px) {
     body { font-size: 16px; }
@@ -223,14 +232,13 @@
     .fact:nth-child(-n+2) { border-top: 0; }
     .fact:nth-child(odd) { padding-right: 14px; }
     .fact:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--rule); }
-    .split, .around .head, .terms, .gallery .g { grid-template-columns: 1fr; }
+    .split, .around .head, .terms { grid-template-columns: 1fr; }
     .split .right { order: -1; }
     .plot text { font-size: 23px; } .plot text.a { font-size: 40px; }
     .times { grid-template-columns: 1fr 1fr; }
     .price .box { grid-template-columns: 1fr; }
     .price .btn, .under .btn { width: 100%; }
     .under .acts { flex-direction: column; align-items: stretch; width: 100%; } .under .acts .link { align-self: center; order: 2; }
-    .gallery figure.clip { aspect-ratio: 16 / 9; }
     .cta .btn { width: 100%; max-width: 420px; }
     footer { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
     .js .reveal { transform: translateY(16px); transition-duration: .7s; }
@@ -257,8 +265,8 @@
     .btn, .sticky, .nav { transition: none; }
     .js .reveal, .js .hero-text > *, .js .bar, .js .credit { opacity: 1; transform: none; animation: none; transition: none; }
     .js .plot .line { stroke-dashoffset: 0; transition: none; }
-    .js .plot .fill, .js .plot text, .js .map .pt, .js .map text, .js .map .pin { opacity: 1; transition: none; }
-    .js .plot .z, .js .map .z, .js .map .pin .drop, .js .gallery figure.still img, .js .drift { transform: none; transition: none; animation: none; }
+    .js .plot .fill, .js .plot text, .js .map .pt, .js .map text, .js .map .pin, .js .shot .o { opacity: 1; transition: none; }
+    .js .plot .z, .js .map .z, .js .map .pin .drop, .js .drift { transform: none; transition: none; animation: none; }
     .cue::after, .map .ring { animation: none; }
   }
 </style>
@@ -306,6 +314,31 @@
     <div class="fact reveal" style="--d:80ms"><div class="n"><span data-count="28.5">28.5</span> <small>years</small></div><div class="t">Leasehold, to June 2055</div></div>
     <div class="fact reveal" style="--d:160ms"><div class="n">+ <span data-count="25">25</span> <small>years</small></div><div class="t">Guaranteed option to extend, written into the lease</div></div>
     <div class="fact reveal" style="--d:240ms"><div class="n">Residential</div><div class="t">Yellow zone, with road access</div></div>
+  </div>
+</section>
+
+<section class="shots" id="photos" aria-label="Photos of the land">
+  <div class="track" id="track">
+    <figure class="shot" data-in><picture><source type="image/avif" srcset="media/g-ocean-720.avif 720w, media/g-ocean-1080.avif 1080w, media/g-ocean-1520.avif 1520w" sizes="(max-width: 860px) 55vw, 760px"><img src="media/g-ocean-720.webp" srcset="media/g-ocean-720.webp 720w, media/g-ocean-1080.webp 1080w" sizes="(max-width: 860px) 55vw, 760px" width="1080" height="810" alt="The plot outlined from the air, with the green valley and the ocean behind it" loading="lazy" decoding="async"></picture>
+      <svg viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" class="o"><polygon points="607.7,958.3 943.2,991.7 989.0,1112.5 879.0,1117.8 879.0,1093.8 615.2,1095.0" fill="rgba(255,255,255,.14)" stroke="rgba(0,0,0,.4)" stroke-width="5" stroke-linejoin="round"/><polygon points="607.7,958.3 943.2,991.7 989.0,1112.5 879.0,1117.8 879.0,1093.8 615.2,1095.0" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span class="tag o" style="left:50.5%;top:76%">The plot</span>
+    </figure>
+    <figure class="shot" data-in><picture><source type="image/avif" srcset="media/g-road-720.avif 720w, media/g-road-1080.avif 1080w, media/g-road-1520.avif 1520w" sizes="(max-width: 860px) 55vw, 760px"><img src="media/g-road-720.webp" srcset="media/g-road-720.webp 720w, media/g-road-1080.webp 1080w" sizes="(max-width: 860px) 55vw, 760px" width="1080" height="810" alt="The plot outlined from above, with the road leading to it" loading="lazy" decoding="async"></picture>
+      <svg viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" class="o"><polygon points="606.7,537.8 994.5,525.0 1000.0,604.5 977.8,604.5 1027.8,780.5 571.2,772.2" fill="rgba(255,255,255,.14)" stroke="rgba(0,0,0,.4)" stroke-width="5" stroke-linejoin="round"/><polygon points="606.7,537.8 994.5,525.0 1000.0,604.5 977.8,604.5 1027.8,780.5 571.2,772.2" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span class="tag o" style="left:50%;top:54.5%">The plot</span>
+      <span class="tag o" style="left:36%;top:20%;transform:translate(-100%,-50%)">Road access</span>
+    </figure>
+    <figure class="shot"><picture><source type="image/avif" srcset="media/g-top-720.avif 720w, media/g-top-1080.avif 1080w, media/g-top-1520.avif 1520w" sizes="(max-width: 860px) 55vw, 760px"><img src="media/g-top-720.webp" srcset="media/g-top-720.webp 720w, media/g-top-1080.webp 1080w" sizes="(max-width: 860px) 55vw, 760px" width="1080" height="810" alt="The land seen from straight above" loading="lazy" decoding="async"></picture></figure>
+    <figure class="shot"><picture><source type="image/avif" srcset="media/g-valley-720.avif 720w, media/g-valley-1080.avif 1080w, media/g-valley-1520.avif 1520w" sizes="(max-width: 860px) 55vw, 760px"><img src="media/g-valley-720.webp" srcset="media/g-valley-720.webp 720w, media/g-valley-1080.webp 1080w" sizes="(max-width: 860px) 55vw, 760px" width="1080" height="810" alt="The view over the green valley to the ocean" loading="lazy" decoding="async"></picture></figure>
+    <figure class="shot"><picture><source type="image/avif" srcset="media/g-around-720.avif 720w, media/g-around-1080.avif 1080w, media/g-around-1520.avif 1520w" sizes="(max-width: 860px) 55vw, 760px"><img src="media/g-around-720.webp" srcset="media/g-around-720.webp 720w, media/g-around-1080.webp 1080w" sizes="(max-width: 860px) 55vw, 760px" width="1080" height="810" alt="The neighbourhood around the plot" loading="lazy" decoding="async"></picture></figure>
+    <figure class="shot clip">
+      <img src="media/valley-720.webp" srcset="media/valley-720.webp 720w, media/valley-1280.webp 1280w" sizes="(max-width: 860px) 86vw, 760px" width="1280" height="720" alt="The neighbourhood seen from the valley side" loading="lazy" decoding="async">
+      <video muted loop playsinline preload="none" aria-hidden="true" data-play data-src="media/valley.mp4" data-src-m="media/valley-m.mp4"></video>
+    </figure>
+  </div>
+  <div class="wrap ctl">
+    <span id="count" aria-live="polite">1 / 6</span>
+    <span class="arrows"><button type="button" id="prev" aria-label="Previous photo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button><button type="button" id="next" aria-label="Next photo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></span>
   </div>
 </section>
 
@@ -382,7 +415,7 @@
     </div>
     <div class="under">
       <div class="acts">
-        <a class="btn dark" data-wa="location" href="https://wa.me/447441340188?text=Hi%20Kai%2C%20I%27d%20like%20to%20see%20the%20770%20m%C2%B2%20in%20Pecatu.%20When%20can%20we%20go%3F"><svg><use href="#wa"/></svg>Visit the plot with Kai</a>
+        <a class="btn dark" data-wa="location" href="https://wa.me/447441340188?text=Hi%20Kai%2C%20I%27d%20like%20to%20know%20more%20about%20the%20770%20m%C2%B2%20in%20Pecatu."><svg><use href="#wa"/></svg>Get more info on WhatsApp</a>
       </div>
     </div>
   </div>
@@ -406,28 +439,19 @@
     <div class="box reveal">
       <div>
         <p class="eyebrow">Price</p>
-        <p class="big">Rp 15 million <small>per are, per year</small></p>
-        <p>Rp 3.29 billion for the 28.5 years, about USD 180,000.</p>
+        <p class="big">About USD 180,000</p>
+        <p>Rp 3.29 billion for the 28.5 years. Rp 15 million per are, per year.</p>
       </div>
       <a class="btn dark" data-wa="price" href="https://wa.me/447441340188?text=Hi%20Kai%2C%20is%20the%20770%20m%C2%B2%20in%20Pecatu%20still%20available%3F"><svg><use href="#wa"/></svg>Ask if it's still available</a>
     </div>
   </div>
 </section>
 
-<section class="gallery" id="gallery">
-  <div class="wrap g">
-    <figure class="still" data-in><img src="media/ocean-800.webp" srcset="media/ocean-800.webp 800w, media/ocean-1400.webp 1400w" sizes="(max-width: 860px) 100vw, 660px" width="1400" height="788" alt="Drone view from above the plot over the green valley to the ocean" loading="lazy" decoding="async"></figure>
-    <figure class="clip">
-      <img src="media/valley-720.webp" srcset="media/valley-720.webp 720w, media/valley-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 480px" width="1280" height="720" alt="The neighbourhood seen from the valley side" loading="lazy" decoding="async">
-      <video muted loop playsinline preload="none" aria-hidden="true" data-play data-src="media/valley.mp4" data-src-m="media/valley-m.mp4"></video>
-    </figure>
-  </div>
-</section>
-
 <section class="cta" id="contact">
   <div class="wrap">
-    <h2 class="reveal">See it in person.</h2>
-    <a class="btn light" data-wa="viewing" href="https://wa.me/447441340188?text=Hi%20Kai%2C%20I%27d%20like%20to%20see%20the%20770%20m%C2%B2%20in%20Pecatu.%20When%20can%20we%20go%3F"><svg><use href="#wa"/></svg>Book a viewing on WhatsApp</a>
+    <img class="face" src="media/kai.webp" width="76" height="76" alt="Kai" loading="lazy" decoding="async">
+    <h2 class="reveal">Questions? Ask Kai.</h2>
+    <a class="btn light" data-wa="contact" href="https://wa.me/447441340188?text=Hi%20Kai%2C%20I%27d%20like%20to%20know%20more%20about%20the%20770%20m%C2%B2%20in%20Pecatu."><svg><use href="#wa"/></svg>Message Kai on WhatsApp</a>
     <p class="who">Kai | Property Advisor · <a href="mailto:kai@balioffscript.com">kai@balioffscript.com</a></p>
   </div>
 </section>
@@ -523,6 +547,27 @@
     }, { threshold: 0.15, rootMargin: "0px 0px -5% 0px" });
     marked.forEach(function (el) { seen.observe(el); });
   } else { marked.forEach(function (el) { el.classList.add("in"); }); }
+
+  // photos: swipe on a phone, arrows with a mouse
+  var track = d.getElementById("track");
+  if (track) {
+    var shots = all("#track .shot"), count = d.getElementById("count"), cur = 0, swiped = false, wait = false;
+    var mid = function (el) { return el.offsetLeft + el.offsetWidth / 2; };
+    track.addEventListener("scroll", function () {
+      if (wait) return; wait = true;
+      requestAnimationFrame(function () {
+        wait = false;
+        var c = track.scrollLeft + track.clientWidth / 2, best = 0;
+        shots.forEach(function (el, i) { if (Math.abs(mid(el) - c) < Math.abs(mid(shots[best]) - c)) best = i; });
+        if (best === cur) return;
+        cur = best; count.textContent = (cur + 1) + " / " + shots.length;
+        if (!swiped) { swiped = true; gtag("event", "gallery_swipe", { page: "pecatu-land" }); }
+      });
+    }, { passive: true });
+    var step = function (n) { var el = shots[Math.max(0, Math.min(shots.length - 1, cur + n))]; track.scrollTo({ left: mid(el) - track.clientWidth / 2, behavior: calm ? "auto" : "smooth" }); };
+    d.getElementById("prev").addEventListener("click", function () { step(-1); });
+    d.getElementById("next").addEventListener("click", function () { step(1); });
+  }
 
   // desktop only: the hero picture moves a little slower than the page
   if (mouse && !calm) {
