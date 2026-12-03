@@ -147,6 +147,7 @@
   .map .ring.b { animation-delay: 1.4s; }
   @keyframes ring { from { transform: scale(1); opacity: .9; } to { transform: scale(3.4); opacity: 0; } }
   .map .lab-m { display: none; }
+  .mapmark { position: absolute; right: 8px; bottom: 6px; font: 400 9px/1 var(--body); color: rgba(255,255,255,.42); text-decoration: none; }
   .under { display: flex; justify-content: flex-end; align-items: center; gap: 18px 30px; flex-wrap: wrap; margin-top: 16px; }
   .under .small { max-width: 36em; margin: 0; }
   .under .acts { display: flex; align-items: center; gap: 18px 26px; flex-wrap: wrap; }
@@ -174,7 +175,7 @@
 
   /* cta */
   .cta { background: var(--ink); color: #fff; text-align: center; }
-  .cta h2 { font-size: clamp(36px, 6vw, 76px); margin-bottom: 16px; }
+  .cta h2 { font-size: clamp(36px, 6vw, 76px); margin-bottom: 34px; }
   .cta p { color: rgba(255,255,255,.74); margin: 0 auto 34px; max-width: 30em; font-size: clamp(17px, 1.6vw, 20px); }
   .cta .who { margin-top: 40px; margin-bottom: 0; font-size: 12.5px; color: rgba(255,255,255,.55); }
   .cta .who a { color: rgba(255,255,255,.8); text-decoration: none; }
@@ -377,6 +378,7 @@
           <g class="pin" style="--x:558.8px;--y:332.4px"><circle class="ring" r="9"/><circle class="ring b" r="9"/><g class="drop"><path d="M0,0 C-4,-10 -13,-17 -13,-27 A13,13 0 1 1 13,-27 C13,-17 4,-10 0,0 Z"/><circle class="core" cy="-27" r="5.2"/></g><text y="-49" text-anchor="middle">The plot</text></g>
         </svg>
       </div>
+      <a class="mapmark" href="https://s2maps.eu" target="_blank" rel="noopener" title="Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)">Sentinel-2 cloudless by EOX</a>
     </div>
     <div class="under">
       <div class="acts">
@@ -396,7 +398,6 @@
       <div class="term reveal"><span class="i">03</span><div><h3>Yours to sell</h3><p>You can resell or transfer the lease without the landowner's approval.</p></div></div>
       <div class="term reveal" style="--d:100ms"><span class="i">04</span><div><h3>Protected</h3><p>The landowner cannot sell or mortgage the land during the lease.</p></div></div>
     </div>
-    <p class="small cap" style="margin-top:22px">Notarial lease deed, June 2025.</p>
   </div>
 </section>
 
@@ -426,7 +427,6 @@
 <section class="cta" id="contact">
   <div class="wrap">
     <h2 class="reveal">See it in person.</h2>
-    <p>Kai walks the plot with you and brings the papers.</p>
     <a class="btn light" data-wa="viewing" href="https://wa.me/447441340188?text=Hi%20Kai%2C%20I%27d%20like%20to%20see%20the%20770%20m%C2%B2%20in%20Pecatu.%20When%20can%20we%20go%3F"><svg><use href="#wa"/></svg>Book a viewing on WhatsApp</a>
     <p class="who">Kai | Property Advisor · <a href="mailto:kai@balioffscript.com">kai@balioffscript.com</a></p>
   </div>
@@ -435,8 +435,6 @@
 <footer>
   <div class="wrap small">
     <span>Bali Off Script · balioffscript.com</span>
-    <span>Offered on behalf of the leaseholders. All details are confirmed with the notary before signing.</span>
-    <span>Satellite picture: Sentinel-2 cloudless by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016).</span>
   </div>
 </footer>
 
