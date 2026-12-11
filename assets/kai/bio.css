@@ -1,0 +1,88 @@
+/* The link-in-bio look (Kai, 7 Dec 2026 for K3's /kai/; 9 Dec 2026 also /opportunities/, the K1 and K2 bio link).
+   Both pages load this file, so they stay the same look. Fonts are two variables: change them here, and the
+   Google Fonts link in both pages (assets/kai/index.html and opportunities_page() in build.py). */
+:root{--bg:#0f1113;--card:#181b1f;--line:rgba(255,255,255,.08);--ink:#f5f3ee;--mute:#9aa0a6;--sun:#ffd60a;--sun-ink:#14120a;
+  --f-body:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--f-title:Fraunces,Georgia,serif;--w-title:600}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 var(--f-body);min-height:100vh;
+  background-image:radial-gradient(120% 60% at 50% -10%,rgba(255,214,10,.13),transparent 60%),radial-gradient(80% 50% at 100% 30%,rgba(64,120,140,.10),transparent 70%)}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:440px;margin:0 auto;padding:40px 18px calc(36px + env(safe-area-inset-bottom))}
+.rise{opacity:0;transform:translateY(10px);animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rise{animation:none;opacity:1;transform:none}}
+
+.me{text-align:center}
+.ph{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;padding:3px;background:conic-gradient(from 200deg,var(--sun),#fff3b0,var(--sun))}
+.ph img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 22%;display:block;border:3px solid var(--bg)}
+.nm{font-weight:700;font-size:22px;letter-spacing:-.01em}
+.nm span{font-weight:500;color:#d9d6cf}
+.ln{color:var(--mute);margin-top:6px;font-size:14.5px;text-wrap:balance}
+
+.go{display:flex;align-items:center;gap:14px;margin-top:28px;padding:18px 18px 18px 20px;border-radius:18px;background:var(--sun);color:var(--sun-ink);
+  box-shadow:0 12px 30px -10px rgba(255,214,10,.45);transition:transform .15s}
+.go:active,.row:active,.feat:active,.bk:active{transform:scale(.98)}
+.go b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.go span{display:block;font-size:13.5px;font-weight:500;opacity:.75;margin-top:2px}
+.go i{margin-left:auto;flex:none;width:42px;height:42px;border-radius:50%;background:var(--sun-ink);display:grid;place-items:center}
+.go i svg{width:22px;height:22px}
+.go-note{text-align:center;color:var(--mute);font-size:13px;margin-top:10px;text-wrap:balance}
+/* /opportunities/ only (Kai, 9 Dec 2026). .has-fix .ph img: a thinner dark line inside the yellow ring (the photo
+   there is already cropped, kai-round.jpg). .abt: the About text. .fix: the WhatsApp button follows the screen
+   once the big one has scrolled away. */
+.has-fix .ph{padding:2px}
+.has-fix .ph img{border-width:1px;object-position:50% 50%}
+.abt{padding:18px 18px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.abt p{font-size:14.5px;line-height:1.55;color:#d3d5d8}
+.abt p+p{margin-top:10px}
+.abt a{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:600;color:var(--sun)}
+.fix{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9;width:min(404px,calc(100% - 28px));
+  display:flex;align-items:center;gap:12px;padding:11px 11px 11px 20px;border-radius:999px;background:var(--sun);color:var(--sun-ink);
+  box-shadow:0 12px 30px -6px rgba(0,0,0,.75);transform:translate(-50%,160%);transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+.fix.on{transform:translate(-50%,0)}
+.fix b{font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+.fix i{margin-left:auto;flex:none;width:36px;height:36px;border-radius:50%;background:var(--sun-ink);display:grid;place-items:center}
+.fix i svg{width:19px;height:19px}
+.has-fix .wrap{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+
+h2{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:34px 2px 12px;display:flex;align-items:center;gap:8px}
+h2:after{content:"";flex:1;height:1px;background:var(--line)}
+.sub{color:var(--mute);font-size:13.5px;margin:-4px 2px 14px}
+
+.cov{position:relative;display:block;aspect-ratio:5/7;border-radius:3px 9px 9px 3px;overflow:hidden;background:#222 center/cover no-repeat;
+  box-shadow:0 14px 26px -8px rgba(0,0,0,.7),0 2px 5px rgba(0,0,0,.4)}
+.cov:before{content:"";position:absolute;inset:0 auto 0 0;width:11px;z-index:2;
+  background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(255,255,255,.18) 45%,rgba(0,0,0,.2) 70%,transparent)}
+.cov:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.5) 0%,rgba(10,10,10,0) 26%,rgba(10,10,10,.55) 62%,rgba(10,10,10,.92) 100%)}
+.cov .k{position:absolute;z-index:3;top:9px;left:15px;right:8px;font-size:8.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.cov .t{position:absolute;z-index:3;left:15px;right:9px;bottom:22px;font-family:var(--f-title);font-weight:var(--w-title);font-size:14px;line-height:1.12;color:#fff;text-wrap:balance}
+.cov .by{position:absolute;z-index:3;left:15px;bottom:9px;font-size:8.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sun)}
+
+.feat{display:flex;gap:16px;align-items:center;padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:transform .15s}
+.feat+.feat{margin-top:12px}
+.feat .cov{width:104px;flex:none}
+.feat .cov .t{font-size:13px}
+.feat p{font-size:13.5px;color:var(--mute);margin-top:6px}
+.feat strong{display:block;font-family:var(--f-title);font-weight:var(--w-title);font-size:18px;line-height:1.15}
+.feat em{display:inline-block;margin-top:10px;font-style:normal;font-size:12.5px;font-weight:600;color:var(--sun)}
+
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 12px;margin-top:16px}
+.bk{display:block;transition:transform .15s}
+
+.row{display:flex;align-items:center;gap:14px;padding:15px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-top:10px;transition:transform .15s}
+.row b{display:block;font-size:15px;font-weight:600}
+.row span{display:block;font-size:13px;color:var(--mute);margin-top:1px}
+.row .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:15px}
+.row .ar{margin-left:auto;color:var(--mute);flex:none}
+.yt{display:block;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .15s}
+.yt:active,.mail:active{transform:scale(.98)}
+.yt-img{position:relative;display:block;aspect-ratio:16/9}
+.yt-img img{width:100%;height:100%;object-fit:cover;display:block}
+.yt-play{position:absolute;left:50%;top:50%;width:56px;height:40px;margin:-20px 0 0 -28px;border-radius:12px;background:#ff0033;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.yt b{display:block;padding:13px 16px 15px;font-size:14.5px;font-weight:600;line-height:1.35}
+.mail{display:block;text-align:center;margin-top:30px;padding:16px;border-radius:16px;border:1px dashed rgba(255,255,255,.16);transition:transform .15s}
+.mail span{display:block;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.mail b{display:block;margin-top:4px;font-size:15.5px;font-weight:600;color:var(--ink)}
+
+.ft{text-align:center;margin-top:26px;font-size:12px;color:#5f656c}

@@ -1,0 +1,10 @@
+.DS_Store
+.indexnow-key
+data/
+data-kw.log
+__pycache__/
+tools/short_guides_out/
+
+# working notes and scripts, local only
+apps-script/
+SEO-PLAN.md

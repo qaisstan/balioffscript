@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kai | Property news for people buying abroad</title>
+<meta name="description" content="Where I'd buy right now, free property guides and my videos.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f1113">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Kai | Property news for people buying abroad">
+<meta property="og:description" content="Where I'd buy right now, free property guides and my videos.">
+<meta property="og:image" content="https://balioffscript.com/kai-hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Kai, 7 Dec 2026: K3's link in bio. Every button sends its own GA4 event (bio_click, button = its data-b). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9LMCFLT4XX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9LMCFLT4XX');</script>
+<style>
+:root{--bg:#0f1113;--card:#181b1f;--line:rgba(255,255,255,.08);--ink:#f5f3ee;--mute:#9aa0a6;--sun:#ffd60a;--sun-ink:#14120a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;
+  background-image:radial-gradient(120% 60% at 50% -10%,rgba(255,214,10,.13),transparent 60%),radial-gradient(80% 50% at 100% 30%,rgba(64,120,140,.10),transparent 70%)}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:440px;margin:0 auto;padding:40px 18px calc(36px + env(safe-area-inset-bottom))}
+.rise{opacity:0;transform:translateY(10px);animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rise{animation:none;opacity:1;transform:none}}
+
+.me{text-align:center}
+.ph{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;padding:3px;background:conic-gradient(from 200deg,var(--sun),#fff3b0,var(--sun))}
+.ph img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 22%;display:block;border:3px solid var(--bg)}
+.nm{font-weight:700;font-size:22px;letter-spacing:-.01em}
+.ln{color:var(--mute);margin-top:6px;font-size:14.5px;text-wrap:balance}
+
+.go{display:flex;align-items:center;gap:14px;margin-top:28px;padding:18px 18px 18px 20px;border-radius:18px;background:var(--sun);color:var(--sun-ink);
+  box-shadow:0 12px 30px -10px rgba(255,214,10,.45);transition:transform .15s}
+.go:active,.row:active,.feat:active,.bk:active{transform:scale(.98)}
+.go b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em}
+.go span{display:block;font-size:13.5px;font-weight:500;opacity:.75;margin-top:2px}
+.go i{margin-left:auto;flex:none;width:42px;height:42px;border-radius:50%;background:var(--sun-ink);display:grid;place-items:center}
+.go i svg{width:22px;height:22px}
+
+h2{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:34px 2px 12px;display:flex;align-items:center;gap:8px}
+h2:after{content:"";flex:1;height:1px;background:var(--line)}
+
+.cov{position:relative;display:block;aspect-ratio:5/7;border-radius:3px 9px 9px 3px;overflow:hidden;background:#222 center/cover no-repeat;
+  box-shadow:0 14px 26px -8px rgba(0,0,0,.7),0 2px 5px rgba(0,0,0,.4)}
+.cov:before{content:"";position:absolute;inset:0 auto 0 0;width:11px;z-index:2;
+  background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(255,255,255,.18) 45%,rgba(0,0,0,.2) 70%,transparent)}
+.cov:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.5) 0%,rgba(10,10,10,0) 26%,rgba(10,10,10,.55) 62%,rgba(10,10,10,.92) 100%)}
+.cov .k{position:absolute;z-index:3;top:9px;left:15px;right:8px;font-size:8.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.cov .t{position:absolute;z-index:3;left:15px;right:9px;bottom:22px;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:14px;line-height:1.12;color:#fff;text-wrap:balance}
+.cov .by{position:absolute;z-index:3;left:15px;bottom:9px;font-size:8.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--sun)}
+
+.feat{display:flex;gap:16px;align-items:center;padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:transform .15s}
+.feat .cov{width:104px;flex:none}
+.feat .cov .t{font-size:13px}
+.feat p{font-size:13.5px;color:var(--mute);margin-top:6px}
+.feat strong{display:block;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:18px;line-height:1.15}
+.feat em{display:inline-block;margin-top:10px;font-style:normal;font-size:12.5px;font-weight:600;color:var(--sun)}
+
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 12px;margin-top:16px}
+.bk{display:block;transition:transform .15s}
+
+.row{display:flex;align-items:center;gap:14px;padding:15px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);margin-top:10px;transition:transform .15s}
+.row b{display:block;font-size:15px;font-weight:600}
+.row span{display:block;font-size:13px;color:var(--mute);margin-top:1px}
+.row .ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:15px}
+.row .ar{margin-left:auto;color:var(--mute);flex:none}
+.yt{display:block;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:transform .15s}
+.yt:active,.mail:active{transform:scale(.98)}
+.yt-img{position:relative;display:block;aspect-ratio:16/9}
+.yt-img img{width:100%;height:100%;object-fit:cover;display:block}
+.yt-play{position:absolute;left:50%;top:50%;width:56px;height:40px;margin:-20px 0 0 -28px;border-radius:12px;background:#ff0033;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.yt b{display:block;padding:13px 16px 15px;font-size:14.5px;font-weight:600;line-height:1.35}
+.mail{display:block;text-align:center;margin-top:30px;padding:16px;border-radius:16px;border:1px dashed rgba(255,255,255,.16);transition:transform .15s}
+.mail span{display:block;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.mail b{display:block;margin-top:4px;font-size:15.5px;font-weight:600;color:var(--ink)}
+
+.ft{text-align:center;margin-top:26px;font-size:12px;color:#5f656c}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="me rise">
+  <div class="ph"><img src="/kai-hero.jpg" alt="Kai" width="90" height="90"></div>
+  <h1 class="nm">Kai</h1>
+  <p class="ln">Property news for people buying abroad. Based in Bali.</p>
+</section>
+
+<a class="go rise" style="animation-delay:.08s" data-b="whatsapp" target="_blank" rel="noopener"
+   href="https://wa.me/447441340188?text=Hi%20Kai%2C%20I%20saw%20your%20property%20news%20on%20Instagram.%20Where%20would%20you%20buy%20right%20now%3F">
+  <div><b>Where I'd buy right now</b><span>Ask me on WhatsApp</span></div>
+  <i><svg viewBox="0 0 24 24" fill="none" stroke="#ffd60a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></i>
+</a>
+
+<h2 class="rise" style="animation-delay:.14s">Free guides</h2>
+
+<a class="feat rise" style="animation-delay:.18s" data-b="guide_compare" href="/guides/bali-vs-dubai-thailand/">
+  <span class="cov" style="background-image:url(covers/compare.jpg)"><span class="k">Free PDF</span><span class="t">Bali vs Dubai vs Thailand vs Vietnam</span><span class="by">Kai</span></span>
+  <div><strong>Bali vs Dubai vs Thailand vs Vietnam</strong><p>What you own, what $300,000 buys, the yield and the tax. Four markets, one table.</p><em>Get the free PDF &rarr;</em></div>
+</a>
+
+<div class="shelf">
+  <a class="bk rise" style="animation-delay:.22s" data-b="guide_kit" href="/buyers-kit/"><span class="cov" style="background-image:url(covers/kit.jpg)"><span class="k">Free PDF</span><span class="t">The Bali Buyer's Kit</span><span class="by">Kai</span></span></a>
+  <a class="bk rise" style="animation-delay:.25s" data-b="guide_areas" href="/guides/where-to-buy/"><span class="cov" style="background-image:url(covers/areas.jpg)"><span class="k">Free PDF</span><span class="t">Where to Buy in Bali</span><span class="by">Kai</span></span></a>
+  <a class="bk rise" style="animation-delay:.28s" data-b="guide_ownership" href="/guides/ownership/"><span class="cov" style="background-image:url(covers/own.jpg)"><span class="k">Free PDF</span><span class="t">Owning Property as a Foreigner</span><span class="by">Kai</span></span></a>
+  <a class="bk rise" style="animation-delay:.31s" data-b="guide_rental" href="/guides/rental-income/"><span class="cov" style="background-image:url(covers/rental.jpg)"><span class="k">Free PDF</span><span class="t">The Rental Income Guide</span><span class="by">Kai</span></span></a>
+  <a class="bk rise" style="animation-delay:.34s" data-b="guide_moving" href="/guides/moving-to-bali/"><span class="cov" style="background-image:url(covers/moving.jpg)"><span class="k">Free PDF</span><span class="t">Moving to Bali</span><span class="by">Kai</span></span></a>
+  <a class="bk rise" style="animation-delay:.37s" data-b="guide_build" href="/guides/villa-build/"><span class="cov" style="background-image:url(covers/build.jpg)"><span class="k">Free PDF</span><span class="t">The Villa Build Guide</span><span class="by">Kai</span></span></a>
+</div>
+
+<h2 class="rise" style="animation-delay:.49s">Watch</h2>
+<a class="yt rise" style="animation-delay:.52s" data-b="youtube" href="https://youtu.be/Zh6gIKWETqE" target="_blank" rel="noopener">
+  <span class="yt-img"><img src="yt.jpg" alt="" width="800" height="450" loading="lazy"><span class="yt-play"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="#fff" d="M8 5.5v13l11-6.5z"/></svg></span></span>
+  <b>Your money is no longer welcome. Where do you buy now?</b>
+</a>
+
+
+<!-- Kai, 7 Dec 2026: partners without brand names here ("just Partners", no "Ad"); each opens our own page that teaches it. -->
+<h2 class="rise" style="animation-delay:.4s">Partners</h2>
+<a class="row rise" style="animation-delay:.43s" data-b="partner_money" href="money-abroad/">
+  <span class="ic" style="background:rgba(255,214,10,.14);color:var(--sun)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13l-4-4M17 17H4l4 4"/></svg></span>
+  <div><b>Moving money abroad</b><span>Send, hold and lock in exchange rates</span></div><span class="ar">&rsaquo;</span>
+</a>
+<a class="row rise" style="animation-delay:.46s" data-b="partner_health" href="health-insurance/">
+  <span class="ic" style="background:rgba(120,200,170,.14);color:#8fd9bd"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-9-9.2C1.6 8.3 3.8 5 7.1 5c2 0 3.3 1 4.9 2.8C13.6 6 14.9 5 16.9 5c3.3 0 5.5 3.3 4.1 6.8C19 16.6 12 21 12 21z"/></svg></span>
+  <div><b>Health insurance abroad</b><span>Cover where you live, not only on trips</span></div><span class="ar">&rsaquo;</span>
+</a>
+
+<a class="mail rise" style="animation-delay:.55s" data-b="email" href="mailto:kai@balioffscript.com?subject=Collaboration">
+  <span>Collaborations</span><b>kai@balioffscript.com</b>
+</a>
+<p class="ft">Bali Off Script</p>
+</main>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-b]');if(a&&window.gtag)gtag('event','bio_click',{button:a.getAttribute('data-b')});});
+</script>
+</body>
+</html>
