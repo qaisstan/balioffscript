@@ -177,6 +177,6 @@ If you are looking at a specific property, send it to me before you sign anythin
 The most useful thing I can tell someone is often "not this one". A deal that cannot survive being checked properly is not a deal worth doing, whoever is selling it.
 
 Kai
-Strategic Investment Adviser, Bali Off Script
+Strategic Investment Advisor, Bali Off Script
 
 > General information, not legal, tax or financial advice. Indonesian regulations change often and are applied differently between regencies. Verify everything with your own licensed Indonesian notary (PPAT), lawyer and tax consultant before you act on it.

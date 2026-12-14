@@ -5,7 +5,7 @@ summary: The Dutch system taxes an assumed return on your assets rather than wha
 category: compare
 order: 04
 risk: high
-regulation: Dutch Box 3 regime is in transition following Supreme Court rulings; a revised system is being legislated. Verify current rules with a Dutch adviser.
+regulation: Dutch Box 3 regime is in transition following Supreme Court rulings; a revised system is being legislated. Verify current rules with a Dutch advisor.
 applies: Dutch residents holding property or savings abroad
 verified: 2026-09-21
 ---

@@ -48,7 +48,7 @@ The cost base, when acquisition and disposal are treated as happening, and how a
 
 Holding through a **PT PMA** brings in Australia's controlled foreign company rules, which can attribute the company's income to you whether or not it's ever distributed.
 
-This is specialist ground. Structures are often set up in Indonesia by advisers who can't see the Australian consequences at all. Get Australian advice **before** you form one. Afterwards is the expensive order.
+This is specialist ground. Structures are often set up in Indonesia by advisors who can't see the Australian consequences at all. Get Australian advice **before** you form one. Afterwards is the expensive order.
 
 ## Residency, which decides everything
 

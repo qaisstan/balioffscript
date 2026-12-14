@@ -34,7 +34,7 @@ On top of that, [villa and homestay licences were never open to foreign-owned co
 
 Serving alcohol at an event is a licensed activity of its own, tiered by beverage category and tied to specific premises.
 
-Before you market the villa for events, confirm the position for your property and your entity specifically, with a local adviser. "Other villas do it" isn't a licence.
+Before you market the villa for events, confirm the position for your property and your entity specifically, with a local advisor. "Other villas do it" isn't a licence.
 
 ## The neighbours, which matter more
 

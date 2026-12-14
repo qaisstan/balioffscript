@@ -16,7 +16,7 @@ Your first Bali property teaches you more than any amount of research. Whether a
 
 Quite a lot. You know the market now: street-level comparables, what a realistic rate looks like, what management costs, which areas suit which guests. That knowledge is the most valuable thing the first purchase gave you.
 
-You have the people, too. A notary you trust, a manager who delivers, a contractor, a tax adviser. Building those from nothing is a large part of what makes a first purchase slow and risky.
+You have the people, too. A notary you trust, a manager who delivers, a contractor, a tax advisor. Building those from nothing is a large part of what makes a first purchase slow and risky.
 
 You know your own numbers: actual operating costs, actual occupancy, the actual seasonality of your kind of guest. Not a projection.
 

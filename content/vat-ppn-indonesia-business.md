@@ -5,7 +5,7 @@ summary: Above a turnover threshold a business must register, charge and remit V
 category: tax
 order: 17
 risk: high
-regulation: PPN registration thresholds and rates change. Confirm the current position with a local tax adviser.
+regulation: PPN registration thresholds and rates change. Confirm the current position with a local tax advisor.
 applies: Anyone running a PT PMA or a business above the turnover threshold
 verified: 2026-09-21
 ---
@@ -18,7 +18,7 @@ Once a business's annual turnover passes a defined threshold, it has to register
 
 Below the threshold, registering is generally optional. Above it you have no choice, and registering late leaves you exposed on supplies you've already made.
 
-Both the threshold and the rate change from time to time. Get the current figures from a local adviser. A number you remember from last year isn't good enough.
+Both the threshold and the rate change from time to time. Get the current figures from a local advisor. A number you remember from last year isn't good enough.
 
 ## What changes when you register
 

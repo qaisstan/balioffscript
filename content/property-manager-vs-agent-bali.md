@@ -1,7 +1,7 @@
 ---
 question: Villa rental agency, property manager or sales agent: who does what in Bali?
 title: Villa Rental Agency vs Property Manager vs Sales Agent in Bali
-summary: An agent sells and is paid on the transaction. A manager operates and is paid on revenue. Neither is your adviser unless you engaged them as one.
+summary: An agent sells and is paid on the transaction. A manager operates and is paid on revenue. Neither is your advisor unless you engaged them as one.
 category: rental
 order: 50
 risk: medium
@@ -66,7 +66,7 @@ By default, nobody in a Bali property deal works for you.
 
 The agent works for the seller. The developer works for themselves. The manager works for revenue across a portfolio, and the consultant works to a scope.
 
-The people working for you are the ones you engaged and pay directly: your notary, your surveyor, your architect, your tax adviser, and a buyer's agent if the fee structure is clean.
+The people working for you are the ones you engaged and pay directly: your notary, your surveyor, your architect, your tax advisor, and a buyer's agent if the fee structure is clean.
 
 I don't say that to sound cynical. It's just how the market is built, and it's perfectly workable once you can see it. The buyers who come off badly here are the ones who assumed somebody was looking after them.
 
@@ -85,4 +85,4 @@ An agent earns a commission on a completed sale. A manager earns a percentage of
 Yes, if their fee really comes from you alone. Ask how they're paid, because taking anything from the seller's side changes what they are.
 
 ### Who actually works for me in a Bali transaction?
-Only the people you engaged and pay directly: your notary, surveyor, architect and tax adviser. Everyone else has a different payer and a different incentive.
+Only the people you engaged and pay directly: your notary, surveyor, architect and tax advisor. Everyone else has a different payer and a different incentive.

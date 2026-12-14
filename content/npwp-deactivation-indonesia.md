@@ -5,7 +5,7 @@ summary: Leaving Indonesia does not close your tax number. An NPWP with nobody f
 category: tax
 order: 20
 risk: medium
-regulation: Deactivation requires the tax position to be current. Confirm the process with a local tax adviser.
+regulation: Deactivation requires the tax position to be current. Confirm the process with a local tax advisor.
 applies: Anyone leaving Indonesia or ending Indonesian income
 verified: 2026-09-21
 ---
@@ -26,7 +26,7 @@ The first is non-effective status. If you really don't meet the criteria for act
 
 The second is deletion, which removes the registration entirely. It applies only in defined circumstances and the bar is higher.
 
-Which one fits depends on your situation, and the process and exact terms are for an adviser working with the current rules.
+Which one fits depends on your situation, and the process and exact terms are for an advisor working with the current rules.
 
 Either way you're making an application, and it comes with conditions. The main one is that **your tax position has to be current.** Any outstanding returns and unpaid amounts get resolved first.
 

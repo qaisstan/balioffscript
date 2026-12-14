@@ -68,7 +68,7 @@ Work out where you're actually resident, on purpose, before you buy and again be
 
 If you're claiming a treaty rate in Indonesia, get the residence certificate in the required form and at the required time.
 
-Take advice in both countries. The money is in how the two systems interact, and an adviser who only sees one side will miss it.
+Take advice in both countries. The money is in how the two systems interact, and an advisor who only sees one side will miss it.
 
 And don't expect a treaty to make the tax go away. It decides who taxes what and stops the same income being charged twice. You still pay, broadly at the higher of the two rates.
 

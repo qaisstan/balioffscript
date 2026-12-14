@@ -47,7 +47,7 @@ Land costs a lot less, and the tourism base is far smaller. Those two facts are 
 
 ## The risks that are larger, not smaller
 
-Rental demand is thinner, with lower occupancy and a shorter season than Canggu. Exit liquidity is weaker, because a smaller pool of buyers takes longer to sell to. The professional infrastructure is less developed, with fewer notaries, agents and advisers who've handled foreign transactions. And spatial planning varies in how mature it is. Where the RDTR isn't digitised, [spatial validation takes far longer](/company/pt-pma-setup-timeline/).
+Rental demand is thinner, with lower occupancy and a shorter season than Canggu. Exit liquidity is weaker, because a smaller pool of buyers takes longer to sell to. The professional infrastructure is less developed, with fewer notaries, agents and advisors who've handled foreign transactions. And spatial planning varies in how mature it is. Where the RDTR isn't digitised, [spatial validation takes far longer](/company/pt-pma-setup-timeline/).
 
 Then there's the seismic exposure. The 2018 earthquakes were significant, and they belong in any assessment of construction and insurance.
 

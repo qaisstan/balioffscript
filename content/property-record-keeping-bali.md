@@ -16,7 +16,7 @@ Lose your paperwork in a country with a proper register and it's a nuisance. In 
 
 A leasehold doesn't appear on any certificate or in any land office record. Your position rests on the notarial deed and on the notary's own record of it.
 
-Years from now a buyer will ask for the file. So will your heirs, your tax adviser, and anyone trying to settle a dispute.
+Years from now a buyer will ask for the file. So will your heirs, your tax advisor, and anyone trying to settle a dispute.
 
 A seller who can hand over a complete file sells faster and for a better price. Pulling one together years after the fact is really difficult.
 

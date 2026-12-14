@@ -38,7 +38,7 @@ If someone offers you freehold for foreigners, what they're actually describing 
 
 ## The UK tax side, in plain words
 
-This is general information. It isn't tax advice, and you should speak to a UK adviser who deals with overseas property.
+This is general information. It isn't tax advice, and you should speak to a UK advisor who deals with overseas property.
 
 UK residents are taxed on overseas income and gains, so rent from a Bali villa goes on your Self Assessment return. Indonesian tax you've paid on that income can usually be credited against the UK bill under the UK-Indonesia double taxation agreement. See [the UK-Indonesia tax treaty](/tax/uk-indonesia-tax-treaty/).
 

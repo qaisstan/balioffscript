@@ -59,7 +59,7 @@ Anything marketed as a way for a foreigner to hold freehold turns out to be one 
 
 ## What Perda Bali 4/2026 changed
 
-Bali's regional regulation did more than ban nominee arrangements. It made **facilitating** one prohibited in its own right, which reaches the agents, consultants and advisers who set them up. Regional authorities can now issue warnings, suspend operations and close premises themselves. Those are administrative sanctions, not criminal ones.
+Bali's regional regulation did more than ban nominee arrangements. It made **facilitating** one prohibited in its own right, which reaches the agents, consultants and advisors who set them up. Regional authorities can now issue warnings, suspend operations and close premises themselves. Those are administrative sanctions, not criminal ones.
 
 So the people who used to recommend nominee structures without a second thought now carry their own exposure. Keep that in mind when you weigh the advice you're given.
 

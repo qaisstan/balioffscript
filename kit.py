@@ -48,7 +48,7 @@ UI = {
     land_desc="Free PDF: the documents, 20 questions, 12 lease clauses, 15 red flags and a net yield worksheet to check a Bali villa or land deal before you sign.",
     land_h="Check a Bali property the way I do, before you sign.",
     land_p="Most Bali deals do not go wrong on price. They go wrong because one link in the chain was never checked: the certificate, the owner, the zoning, the licence. This kit is the order I check them in, written down.",
-    by="By Kai, Strategic Investment Adviser"),
+    by="By Kai, Strategic Investment Advisor"),
  "fr": dict(
     kicker="PDF gratuit", title="Le guide de l'acheteur à Bali",
     pitch="La checklist, les 20 questions, les 12 clauses du bail et les 15 signaux d'alerte que je vérifie avant toute signature. Et la grille qui montre ce qu'une villa rapporte vraiment, en net.",
@@ -88,7 +88,7 @@ UI = {
     land_desc="Kostenloses PDF: Dokumente, 20 Fragen, 12 Pachtklauseln, 15 Warnsignale und eine Netto-Rendite-Rechnung für den Kauf einer Villa auf Bali.",
     land_h="Prüfen Sie eine Bali-Immobilie so wie ich, bevor Sie unterschreiben.",
     land_p="Die meisten Bali-Käufe scheitern nicht am Preis. Sie scheitern, weil ein Glied der Kette nie geprüft wurde: das Zertifikat, der Eigentümer, die Zonierung, die Lizenz. Dieser Leitfaden ist die Reihenfolge, in der ich prüfe.",
-    by="Von Kai, Strategic Investment Adviser"),
+    by="Von Kai, Strategic Investment Advisor"),
  "nl": dict(
     kicker="Gratis pdf", title="De Bali-kopersgids",
     pitch="De checklist, de 20 vragen, de 12 leaseclausules en de 15 rode vlaggen die ik doorloop voordat iemand tekent. Plus de rekensom die laat zien wat een villa netto echt oplevert.",
@@ -108,7 +108,7 @@ UI = {
     land_desc="Gratis pdf: documenten, 20 vragen, 12 leaseclausules, 15 rode vlaggen en een netto-rendementsberekening om een villa op Bali te kopen zonder verrassingen.",
     land_h="Controleer een woning op Bali zoals ik dat doe, voordat je tekent.",
     land_p="De meeste aankopen op Bali gaan niet mis op de prijs. Ze gaan mis omdat één schakel in de keten nooit is gecontroleerd: het certificaat, de eigenaar, de bestemming, de vergunning. Deze gids is de volgorde waarin ik ze controleer.",
-    by="Door Kai, Strategic Investment Adviser"),
+    by="Door Kai, Strategic Investment Advisor"),
  "sv": dict(
     kicker="Gratis pdf", title="Köparguiden för Bali",
     pitch="Checklistan, de 20 frågorna, de 12 klausulerna i leasingavtalet och de 15 varningssignalerna jag går igenom innan någon skriver på. Plus kalkylen som visar vad en villa ger på riktigt, netto.",
@@ -128,7 +128,7 @@ UI = {
     land_desc="Gratis pdf: dokumenten, 20 frågor, 12 klausuler, 15 varningssignaler och en kalkyl för nettoavkastning innan du köper villa eller mark på Bali.",
     land_h="Granska en fastighet på Bali som jag gör, innan du skriver på.",
     land_p="De flesta köp på Bali går inte fel på priset. De går fel för att en länk i kedjan aldrig kontrollerades: lagfarten, ägaren, detaljplanen, tillståndet. Den här guiden är ordningen jag kontrollerar dem i.",
-    by="Av Kai, Strategic Investment Adviser"),
+    by="Av Kai, Strategic Investment Advisor"),
  "no": dict(
     kicker="Gratis pdf", title="Kjøperguiden for Bali",
     pitch="Sjekklisten, de 20 spørsmålene, de 12 klausulene i leieavtalen og de 15 faresignalene jeg går gjennom før noen signerer. Pluss regnestykket som viser hva en villa faktisk gir, netto.",
@@ -148,7 +148,7 @@ UI = {
     land_desc="Gratis pdf: dokumentene, 20 spørsmål, 12 klausuler, 15 faresignaler og et regnestykke for nettoavkastning før du kjøper villa eller tomt på Bali.",
     land_h="Sjekk en eiendom på Bali slik jeg gjør, før du signerer.",
     land_p="De fleste kjøp på Bali går ikke galt på prisen. De går galt fordi ett ledd i kjeden aldri ble sjekket: hjemmelen, eieren, reguleringen, lisensen. Denne guiden er rekkefølgen jeg sjekker dem i.",
-    by="Av Kai, Strategic Investment Adviser"),
+    by="Av Kai, Strategic Investment Advisor"),
 }
 
 # Pre-written message behind the WhatsApp link inside the PDF itself.

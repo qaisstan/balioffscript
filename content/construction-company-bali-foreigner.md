@@ -5,7 +5,7 @@ summary: Yes, as a PT PMA in construction, but only with a construction business
 category: company
 order: 21
 risk: high
-regulation: Construction licensing (SBU, qualification levels) and foreign ownership rules for construction changed in 2025. Verify with a licensed adviser before you set up.
+regulation: Construction licensing (SBU, qualification levels) and foreign ownership rules for construction changed in 2025. Verify with a licensed advisor before you set up.
 applies: Builders, architects and investors who want to build for others in Bali
 verified: 2026-11-15
 ---

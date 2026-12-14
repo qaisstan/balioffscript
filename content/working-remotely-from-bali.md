@@ -65,7 +65,7 @@ If you're staying for months and not weeks, get it. It costs less than a deporta
 
 Your tax residence follows where your body is. Your visa has nothing to do with it. Spend more than 183 days in Indonesia in a twelve-month period and you generally become an Indonesian tax resident, even if every dollar you earn is foreign and paid abroad, and wherever your employer sits.
 
-The permit and the tax position are two separate systems. Of everything here, this is the point remote workers misunderstand most often. Talk to a tax adviser before you cross that line.
+The permit and the tax position are two separate systems. Of everything here, this is the point remote workers misunderstand most often. Talk to a tax advisor before you cross that line.
 
 ## Where to base yourself
 

@@ -54,7 +54,7 @@ And look at the excess. A low premium with a high excess stops being cheap when 
 
 ## What this page is not
 
-I'm not an insurance adviser, and policies vary enormously between countries and providers. Read this as a list of things to look for in the wording before you buy. I'm not recommending any product.
+I'm not an insurance advisor, and policies vary enormously between countries and providers. Read this as a list of things to look for in the wording before you buy. I'm not recommending any product.
 
 ## Buying before you go, and extending
 

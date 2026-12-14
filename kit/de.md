@@ -171,6 +171,6 @@ Wenn Sie eine konkrete Immobilie im Blick haben, schicken Sie sie mir vor der Un
 Das Nützlichste, was ich jemandem sagen kann, ist oft „nicht diese“. Ein Geschäft, das eine echte Prüfung nicht übersteht, ist es nicht wert, gemacht zu werden, egal wer verkauft.
 
 Kai
-Strategic Investment Adviser, Bali Off Script
+Strategic Investment Advisor, Bali Off Script
 
 > Allgemeine Information, keine Rechts-, Steuer- oder Finanzberatung. Indonesische Vorschriften ändern sich oft und werden je nach Regierungsbezirk unterschiedlich angewendet. Prüfen Sie alles mit Ihrem eigenen Notar (PPAT), Anwalt und Steuerberater, bevor Sie handeln.

@@ -34,14 +34,14 @@ Anything sold to you as freehold for foreigners is a nominee arrangement. Those 
 
 ## The US tax side, in plain words
 
-General information only, not tax advice. Before you buy, sit down with a US tax adviser who handles foreign property.
+General information only, not tax advice. Before you buy, sit down with a US tax advisor who handles foreign property.
 
 The starting point is that the US taxes citizens on worldwide income. Rental income from a Bali villa goes on your US return whether or not the money ever comes home. Indonesian tax you've paid can usually be credited against US tax on the same income, so you aren't simply taxed twice, and Indonesia and the US have a tax treaty.
 
 The reporting is where people get caught:
 
 - **FBAR.** If your foreign accounts together go above USD 10,000 at any point in the year, you file one. An Indonesian bank account used for the villa counts.
-- **Company forms.** Holding a PT PMA brings extra US reporting for foreign companies. This is where most Americans need an adviser most.
+- **Company forms.** Holding a PT PMA brings extra US reporting for foreign companies. This is where most Americans need an advisor most.
 - **Selling.** A gain on selling the lease may be taxable in the US as well as in Indonesia, again usually with a credit for the Indonesian tax.
 
 For the Indonesian side, see [rental income tax](/tax/rental-income-tax-bali/) and [the tax when you sell](/tax/capital-gains-tax-indonesia-property/).

@@ -5,7 +5,7 @@ summary: Platform income is Indonesian-source income regardless of which country
 category: tax
 order: 09
 risk: critical
-regulation: PPh Pasal 4(2) and Pasal 26 on rental income; regional accommodation tax under UU 1/2022; Coretax administration. Confirm with a tax adviser.
+regulation: PPh Pasal 4(2) and Pasal 26 on rental income; regional accommodation tax under UU 1/2022; Coretax administration. Confirm with a tax advisor.
 applies: Anyone letting a property nightly
 verified: 2026-09-21
 ---

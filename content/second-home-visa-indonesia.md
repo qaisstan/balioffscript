@@ -68,7 +68,7 @@ The visa stage is commonly reported at around 5 to 14 business days once the doc
 
 Stay long enough and you become an Indonesian tax resident, whatever your visa category. Residence for tax follows where you physically are. The permit in your passport doesn't decide it. A large Indonesian bank deposit also comes with its own reporting implications.
 
-Talk to a tax adviser before the money moves.
+Talk to a tax advisor before the money moves.
 
 ## The basis
 

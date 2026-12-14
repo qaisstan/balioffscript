@@ -64,7 +64,7 @@ For anything local, neighbourly or about a boundary, try the banjar first.
 
 Before you spend money, work out whether a win is enforceable. Ask it straight out: if I win, what do I collect, and from whom?
 
-And think seriously about settling. In a system this slow, a poor settlement now often beats a good judgment in four years, and experienced advisers will tell you so.
+And think seriously about settling. In a system this slow, a poor settlement now often beats a good judgment in four years, and experienced advisors will tell you so.
 
 ## Common questions
 

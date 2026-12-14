@@ -5,7 +5,7 @@ summary: The regency-level tax on accommodation that Airbnb does not collect for
 category: tax
 order: 14
 risk: high
-regulation: UU 1/2022 on regional taxes; PB1/PHR administered at regency level. Confirm current rates and process with a local tax adviser.
+regulation: UU 1/2022 on regional taxes; PB1/PHR administered at regency level. Confirm current rates and process with a local tax advisor.
 applies: Anyone letting a property nightly in Bali
 verified: 2026-09-21
 ---
@@ -38,7 +38,7 @@ The tax is charged on the accommodation service provided to the guest. In a hote
 
 With a villa, the operator registers with the regency, gets the NPWPD, then reports and remits on a regular cycle.
 
-Rates and thresholds are set by each regency, and they change. Check the current position for your property's regency with a local adviser.
+Rates and thresholds are set by each regency, and they change. Check the current position for your property's regency with a local advisor.
 
 ## Who it applies to
 
@@ -58,13 +58,13 @@ An owner with none of that and no NPWPD doesn't have four separate problems. It'
 
 Forget compliance for a moment. This is the commercial argument.
 
-A villa with an unresolved tax and licensing position is **unsaleable to any buyer doing proper due diligence**. The buyer's notary and tax adviser will look, and whatever they find turns into a discount or a dead deal.
+A villa with an unresolved tax and licensing position is **unsaleable to any buyer doing proper due diligence**. The buyer's notary and tax advisor will look, and whatever they find turns into a discount or a dead deal.
 
 While you're operating, you can't see the gap between a compliant property and a non-compliant one. It appears all at once when you want your capital back, which is when it costs the most.
 
 ## What to do
 
-1. Find out the position for your regency, from a local adviser who specifically handles foreign-owned accommodation.
+1. Find out the position for your regency, from a local advisor who specifically handles foreign-owned accommodation.
 2. Register and get the NPWPD if you're operating.
 3. Charge it, the way hotels do. It's a tax on the guest's accommodation, so build it into your rate instead of absorbing it.
 4. Report and remit on the required cycle.

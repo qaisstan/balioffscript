@@ -5,7 +5,7 @@ summary: Bank transfer, documented, traceable. Never cash, and never through som
 category: tax
 order: 04
 risk: critical
-regulation: Indonesian banking and reporting rules. Confirm with your own bank and adviser.
+regulation: Indonesian banking and reporting rules. Confirm with your own bank and advisor.
 applies: Anyone transferring funds for a purchase
 verified: 2026-08-16
 ---

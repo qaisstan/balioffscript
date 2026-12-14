@@ -5,7 +5,7 @@ summary: Everyone knows the first one: buy a villa, put it on Airbnb, hope. It i
 category: rental
 order: 20
 risk: high
-regulation: Market and tax figures, September 2026. Rental income tax rates depend on residency. Verify with a tax adviser.
+regulation: Market and tax figures, September 2026. Rental income tax rates depend on residency. Verify with a tax advisor.
 applies: Anyone planning a purchase here
 verified: 2026-09-21
 ---

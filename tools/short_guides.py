@@ -110,7 +110,7 @@ FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pl
 def cover(title, sub, photo):
     return (f'<section class="pg cv"><img src="{photo}" alt=""><div class="sh"></div><div class="in">'
             f'<span class="tag">Free guide</span><h1>{title}</h1><p>{e(sub)}</p>'
-            f'<div class="by">By Kai, Bali property adviser · balioffscript.com</div></div></section>')
+            f'<div class="by">By Kai, Bali property advisor · balioffscript.com</div></div></section>')
 
 
 def page(body, cls="", photo=None):

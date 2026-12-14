@@ -125,7 +125,7 @@ def doc_page(B, key, pages):
 <p class="kd-brand">Bali Off Script</p>
 <h1 class="kd-title">{g["title"]}</h1>
 <p class="kd-sub">{g["sub"]}</p>
-<p class="kd-by">By Kai, Strategic Investment Adviser<br>balioffscript.com</p>
+<p class="kd-by">By Kai, Strategic Investment Advisor<br>balioffscript.com</p>
 </section>
 <main class="kd-body prose">
 <div class="gd-how"><p><b>How to use this guide.</b> Every question buyers ask me about this topic, each with the short answer. The link under each one opens the full answer with the sources. Rules change: check the date on the page, and verify anything before you sign with your own notary, lawyer and tax consultant.</p></div>

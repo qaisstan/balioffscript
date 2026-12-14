@@ -41,7 +41,7 @@ It's enforced, too. This is not a technicality.
 
 Tax residence follows where you physically are. Your visa doesn't decide it. Stay past 183 days in any twelve months and you're an Indonesian tax resident, even if every dollar you earn comes from abroad.
 
-Among remote workers here, nothing is more misunderstood. Talk to a tax adviser before you cross that line. Afterwards is too late.
+Among remote workers here, nothing is more misunderstood. Talk to a tax advisor before you cross that line. Afterwards is too late.
 
 ## If you are considering property
 

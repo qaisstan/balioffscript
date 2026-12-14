@@ -5,7 +5,7 @@ summary: Employers withhold income tax from salaries monthly, on top of BPJS con
 category: tax
 order: 18
 risk: high
-regulation: PPh 21 rates, brackets and calculation method change. Confirm the current position with a local payroll adviser.
+regulation: PPh 21 rates, brackets and calculation method change. Confirm the current position with a local payroll advisor.
 applies: Anyone employing staff through a PT PMA or directly
 verified: 2026-09-21
 ---
@@ -35,7 +35,7 @@ Paying under the UMK can't be agreed away, even with the employee's consent, and
 
 Progressive rates apply to taxable income once a non-taxable allowance is deducted. That allowance depends on marital status and dependants.
 
-The calculation method has been revised. Tax is now withheld monthly through the year, with an annual reconciliation at the end. Rates, brackets, allowances and the method itself all change, which is why I'd hand this to a payroll adviser. A spreadsheet you built three years ago won't keep up.
+The calculation method has been revised. Tax is now withheld monthly through the year, with an annual reconciliation at the end. Rates, brackets, allowances and the method itself all change, which is why I'd hand this to a payroll advisor. A spreadsheet you built three years ago won't keep up.
 
 **The employee needs an NPWP.** Without one they're withheld at a higher rate, so proper registration helps everybody.
 

@@ -81,7 +81,7 @@ GA4_ID = "G-9LMCFLT4XX"
 GSC_VERIFY = ""
 
 AUTHOR = "Kai"
-AUTHOR_ROLE = "Strategic Investment Adviser"
+AUTHOR_ROLE = "Strategic Investment Advisor"
 # Drop the file in assets/ under this name. If it isn't there, the portrait is
 # simply skipped rather than rendering a broken image on all 27 pages.
 AUTHOR_PHOTO = "kai.jpg"
@@ -1496,7 +1496,7 @@ CHECK_ITEMS = [
 
 ABOUT_FAQ = [
     ("Who is Kai from Bali Off Script?",
-     "Kai is a strategic investment adviser based in Bali. He helps foreign buyers and investors check "
+     "Kai is a strategic investment advisor based in Bali. He helps foreign buyers and investors check "
      "villas, land and off-plan projects before they sign: the land certificate, the owner, the zoning, "
      "the lease, the rental licence and the real return after costs."),
     ("Is Bali Off Script a real estate agency?",
@@ -1524,7 +1524,7 @@ def about_page():
     """The entity page. Search engines and answer engines both need one place
     that states plainly who publishes this and what they do, otherwise a
     'who is X' question has nothing to resolve against."""
-    desc = ("Kai is an investment adviser in Bali. He checks villas, land and off-plan deals for foreign "
+    desc = ("Kai is an investment advisor in Bali. He checks villas, land and off-plan deals for foreign "
             "buyers before they sign: title, zoning, lease, permits and return.")
     n_pages = len(ALL_PAGES)
     faq_entities = [{"@type": "Question", "name": q,
@@ -1564,7 +1564,7 @@ def about_page():
         for q, a in ABOUT_FAQ)
     langs = "".join(f'<li><a href="{BASE}{href}" hreflang="{code}">{name}</a></li>'
                     for code, name, href in live_langs() if code != "en")
-    return f"""{head(f"{AUTHOR}, Strategic Investment Adviser for Bali Property", desc, "/about/")}
+    return f"""{head(f"{AUTHOR}, Strategic Investment Advisor for Bali Property", desc, "/about/")}
 <script type="application/ld+json">{schema}</script>
 {nav()}
 <main class="wrap article">
@@ -1619,7 +1619,7 @@ def about_page():
 <p>Often the most useful thing I can say is &ldquo;not this one&rdquo;. If a deal can't survive a proper check, it isn't worth doing, whoever is selling it.</p>
 
 <h2>What this is not</h2>
-<p>This isn't legal, tax or financial advice, and reading it doesn't make me your adviser. I'm not a notary, a lawyer or a tax consultant. Indonesian rules change often, and every regency and office applies them a little differently. Before you sign anything or send any money, check it with your own licensed notary or PPAT, your own lawyer and your own registered tax consultant. Not the seller's. The <a href="{BASE}/disclaimer/">full disclaimer is here</a>.</p>
+<p>This isn't legal, tax or financial advice, and reading it doesn't make me your advisor. I'm not a notary, a lawyer or a tax consultant. Indonesian rules change often, and every regency and office applies them a little differently. Before you sign anything or send any money, check it with your own licensed notary or PPAT, your own lawyer and your own registered tax consultant. Not the seller's. The <a href="{BASE}/disclaimer/">full disclaimer is here</a>.</p>
 <p>I work in Bali property. That's how I know what goes wrong, and it also means I'm not neutral. So check what I tell you with your own notary, lawyer and tax consultant, the same way you would with anyone else here.</p>
 </div>
 
@@ -2208,7 +2208,7 @@ def opportunities_page():
     areas = feat("areas", "areas", "Where to Buy in Bali", "Where to Buy in Bali",
                  "Land prices, who rents there and the catch in every area worth buying in.",
                  "guide_areas", G.GUIDES["areas"]["path"], .2)
-    title = "Kai | Bali property adviser"
+    title = "Kai | Bali property advisor"
     desc = ("Message Kai on WhatsApp, or get his free Bali guides: the Buyer's Kit, visas, ownership, "
             "rental income, areas and building.")
     path = "/opportunities/"
@@ -2237,7 +2237,7 @@ def opportunities_page():
 
 <section class="me rise">
   <div class="ph"><img src="{BASE}/kai/kai-round.jpg" alt="Kai" width="90" height="90"></div>
-  <h1 class="nm">Kai <span>&middot; Property adviser in Bali</span></h1>
+  <h1 class="nm">Kai <span>&middot; Property advisor in Bali</span></h1>
   <p class="ln">I help you buy and build without losing money.</p>
 </section>
 
@@ -2828,7 +2828,7 @@ def write_llms(pages, lang_urls):
 
 
 DISCLAIMER = """
-Bali Off Script publishes general information about Indonesian property, immigration and tax rules. It is not legal advice, tax advice, or financial advice, and reading it does not create an adviser relationship.
+Bali Off Script publishes general information about Indonesian property, immigration and tax rules. It is not legal advice, tax advice, or financial advice, and reading it does not create an advisor relationship.
 
 Indonesian regulations change frequently and are applied inconsistently between regencies and between individual government offices. A rule that held last quarter in Badung may be administered differently this quarter in Tabanan. Figures on this site, minimum property values, capital thresholds, tax rates, visa income requirements, are the ones in force when the page was written, and they move.
 

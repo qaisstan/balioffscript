@@ -5,7 +5,7 @@ summary: Indonesia does not tax the gain. It taxes the sale value, which is a ve
 category: tax
 order: 08
 risk: high
-regulation: PP 34/2016 on income tax from transfer of land and buildings; PPh final 2.5 percent. Confirm with a local tax adviser.
+regulation: PP 34/2016 on income tax from transfer of land and buildings; PPh final 2.5 percent. Confirm with a local tax advisor.
 applies: Anyone planning to sell
 verified: 2026-09-21
 ---
@@ -40,7 +40,7 @@ Assigning a leasehold isn't a transfer of a registered right, so the transfer ta
 
 Income tax on the consideration you receive does. How that's treated depends on your Indonesian tax residence, whether the assignment is characterised as rental-type income, and how the lease and the assignment are structured.
 
-It's really more complicated than a titled transfer. This is one of the few areas where I'd insist on a tax adviser before terms are agreed, because the characterisation drives the rate and the drafting shapes the characterisation.
+It's really more complicated than a titled transfer. This is one of the few areas where I'd insist on a tax advisor before terms are agreed, because the characterisation drives the rate and the drafting shapes the characterisation.
 
 ## What your home country does
 

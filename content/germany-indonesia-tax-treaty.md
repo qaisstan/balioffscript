@@ -58,7 +58,7 @@ If you hold German company interests and plan to move to Indonesia, take advice 
 
 Hold Bali property through a company, Indonesian or otherwise, and German rules on foreign entities come into play, along with attribution of income depending on the structure.
 
-This is specialist territory. It's frequently set up in Indonesia by advisers who have no view of the German consequences at all. **Get German advice before forming any structure**, because unwinding one is far harder than arranging it correctly the first time.
+This is specialist territory. It's frequently set up in Indonesia by advisors who have no view of the German consequences at all. **Get German advice before forming any structure**, because unwinding one is far harder than arranging it correctly the first time.
 
 ## What it does not change
 

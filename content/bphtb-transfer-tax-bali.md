@@ -5,7 +5,7 @@ summary: The buyer's acquisition duty on a titled transfer, around 5 percent, ca
 category: tax
 order: 06
 risk: high
-regulation: UU 1/2022 on regional taxes; BPHTB administered by the regency. Rates and thresholds change. Confirm with a local tax adviser.
+regulation: UU 1/2022 on regional taxes; BPHTB administered by the regency. Rates and thresholds change. Confirm with a local tax advisor.
 applies: Every buyer of a titled property
 verified: 2026-09-21
 ---

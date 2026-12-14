@@ -94,5 +94,5 @@ The embed renders above the contact block. Pages without a reel just skip it.
 ## Before you go live
 
 Search and replace the Instagram handle in `build.py` if it changes, and read
-`/disclaimer/`. You are publishing legal and tax information as an adviser —
+`/disclaimer/`. You are publishing legal and tax information as an advisor —
 the verified date on each page is what makes that defensible. Keep it current.

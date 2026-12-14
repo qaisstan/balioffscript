@@ -173,6 +173,6 @@ Har du en konkret bostad i sikte, skicka den till mig innan du skriver under: l�
 Det mest användbara jag kan säga till någon är ofta „inte den här". En affär som inte klarar en riktig granskning är inte värd att göra, vem som än säljer.
 
 Kai
-Strategic Investment Adviser, Bali Off Script
+Strategic Investment Advisor, Bali Off Script
 
 > Allmän information, inte juridisk, skattemässig eller finansiell rådgivning. Indonesiska regler ändras ofta och tillämpas olika mellan distrikten. Kontrollera allt med din egen notarie (PPAT), jurist och skatterådgivare innan du agerar.

@@ -52,7 +52,7 @@ Foreign real estate held directly generally isn't a reportable financial asset i
 
 When an American forms a PT PMA to hold Bali property, they're creating a **controlled foreign corporation**. That brings US filing obligations, possible income attribution and a compliance load that often outweighs whatever the structure was meant to achieve.
 
-Advisers in Indonesia set these up all the time without seeing the US side, and a US preparer finds out later.
+Advisors in Indonesia set these up all the time without seeing the US side, and a US preparer finds out later.
 
 **Get US advice before you form any Indonesian entity.** For a lot of American buyers, holding a leasehold personally is far simpler than using a company, and that simplicity is worth real money.
 

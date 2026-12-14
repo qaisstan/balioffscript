@@ -70,7 +70,7 @@ That structure is fine. What matters is whether those extensions are guaranteed 
 
 Verify the certificate at the land office. Confirm the landowner on the certificate is the person signing, and that a married landowner's spouse consents. Read the extension clause and establish which kind it is. Confirm the lease binds heirs and successors and permits assignment. Check zoning permits your intended use. Get a sworn translation and read the Indonesian version's numbers yourself.
 
-Engage your own notary. The seller's notary is the seller's adviser, and that distinction has cost buyers here more than anything else on this list.
+Engage your own notary. The seller's notary is the seller's advisor, and that distinction has cost buyers here more than anything else on this list.
 
 ## Common questions
 

@@ -174,6 +174,6 @@ Har du en konkret eiendom i sikte, send den til meg før du signerer: beliggenhe
 Det mest nyttige jeg kan si til noen, er ofte „ikke denne". En handel som ikke tåler en ordentlig kontroll, er ikke verdt å gjøre, uansett hvem som selger.
 
 Kai
-Strategic Investment Adviser, Bali Off Script
+Strategic Investment Advisor, Bali Off Script
 
 > Generell informasjon, ikke juridisk, skattemessig eller finansiell rådgivning. Indonesiske regler endres ofte og praktiseres ulikt mellom distriktene. Sjekk alt med din egen notar (PPAT), advokat og skatterådgiver før du handler.
