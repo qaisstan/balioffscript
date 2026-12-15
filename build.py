@@ -2302,16 +2302,19 @@ def lombok_page():
     """The link in bio of K4 @lombokoffscript (Kai, 15 Dec 2026: "same like opportunities that we have for K1 and
     K2", another URL at the end, made the same way, the guides in the same style, the UK WhatsApp number).
     It is /opportunities/ through _bio_page() with Lombok as the place. There is no Lombok guide yet, so the
-    books are the guides whose rules are national (the kit, ownership, building, visas) under their real names;
-    the Bali-only ones (areas, rental income, moving, the country comparison) are left out. The About leaves out
+    books are the guides whose rules are national (the kit, ownership, building, visas); the Bali-only ones
+    (areas, rental income, moving, the country comparison) are left out.
+    Kai, same day, on the first version ("Why does it say Bali Buyer's Kit? Why don't you change it to Lombok?"):
+    nothing on this page says Bali. The kit and the visa guide are shown without the island in their name. They
+    are not called Lombok guides until Lombok editions exist: the pages and PDFs behind them are the Bali ones.
+    The About leaves out
     "I know the developers, the notaries and the builders on this island": Kai said that about Bali.
     Unlisted like /partnership/ (noindex, not in the sitemap): it is a second copy of the link page."""
     books = _bio_shelf([("own", "own", "Owning Property as a Foreigner", "guide_ownership"),
                         ("build", "build", "The Villa Build Guide", "guide_build"),
-                        ("visa", "visa", "The Bali Visa Guide", "guide_visa")])
-    kit = _bio_feat("kit", "The Bali Buyer's Kit", "The Bali Buyer's Kit",
-                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before "
-                    "anyone signs. Written for Bali, and the same ownership rules apply in Lombok.",
+                        ("visa", "visa", "The Visa Guide", "guide_visa")])
+    kit = _bio_feat("kit", "The Buyer's Kit", "The Buyer's Kit",
+                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before anyone signs.",
                     "guide_kit", K.LANDING["en"], .2)
     about = ("  <p>I&rsquo;m Kai. Swedish, living in Indonesia.</p>\n"
              "  <p>I help foreigners buy, build and sell property in Bali and Lombok, and I go through deals "
