@@ -808,18 +808,18 @@ def meta_desc(summary, body="", target=120, cap=158):
     return d
 
 
-def title_tag(t):
+def title_tag(t, site=SITE_NAME):
     """Google truncates around 60 characters. Append the site name only when
     it still fits. The question itself carries the keywords, the brand does
     not, so the brand is what gets dropped."""
-    if SITE_NAME in t:
+    if site in t:
         return t
-    full = f"{t} | {SITE_NAME}"
+    full = f"{t} | {site}"
     return full if len(full) <= 60 else t
 
 
-NOINDEX_SECTIONS = ("/travel/", "/islands/")
-NOINDEX_PAGES = {"/search/", "/partnership/", "/lombok/"}
+NOINDEX_SECTIONS = ("/travel/", "/islands/", "/lombok/")   # /lombok/: K4's link page and its guides (lombok.py)
+NOINDEX_PAGES = {"/search/", "/partnership/"}
 # Kai, 29 Nov 2026: the pages Google barely showed stay out of its index (pruned.txt says why and how to bring one back).
 PRUNED = {l.strip() for l in open(os.path.join(ROOT, "pruned.txt"), encoding="utf-8")
           if l.strip().startswith("/")} if os.path.exists(os.path.join(ROOT, "pruned.txt")) else set()
@@ -839,13 +839,13 @@ def robots_meta(path):
     return ""
 
 
-def head(title, desc, path, card=None, body_class=""):
+def head(title, desc, path, card=None, body_class="", site=SITE_NAME):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title_tag(title)}</title>
+<title>{title_tag(title, site)}</title>
 <meta name="description" content="{desc}">{robots_meta(path)}
 <link rel="canonical" href="{SITE_URL}{path}">
 <meta property="og:title" content="{title}">
@@ -856,7 +856,7 @@ def head(title, desc, path, card=None, body_class=""):
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="{SITE_NAME}">
+<meta property="og:site_name" content="{site}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -2310,12 +2310,15 @@ def lombok_page():
     The About leaves out
     "I know the developers, the notaries and the builders on this island": Kai said that about Bali.
     Unlisted like /partnership/ (noindex, not in the sitemap): it is a second copy of the link page."""
+    import lombok as LK
     books = _bio_shelf([("own", "own", "Owning Property as a Foreigner", "guide_ownership"),
                         ("build", "build", "The Villa Build Guide", "guide_build"),
                         ("visa", "visa", "The Visa Guide", "guide_visa")])
-    kit = _bio_feat("kit", "The Buyer's Kit", "The Buyer's Kit",
+    name, cov, kit_path = (("The Lombok Buyer's Kit", "lombok-kit", LK.KIT["path"]) if LK.KIT_LINKED
+                           else ("The Buyer's Kit", "kit", K.LANDING["en"]))
+    kit = _bio_feat(cov, name, name,
                     "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before anyone signs.",
-                    "guide_kit", K.LANDING["en"], .2)
+                    "guide_kit", kit_path, .2)
     about = ("  <p>I&rsquo;m Kai. Swedish, living in Indonesia.</p>\n"
              "  <p>I help foreigners buy, build and sell property in Bali and Lombok, and I go through deals "
              "before they sign.</p>\n"
@@ -2759,6 +2762,7 @@ def main():
         write(G.doc_path(gk), G.doc_page(me, gk, pages))
         write(g["path"], G.landing(me, gk, head, nav(), footer(), K.box(me, "en", "landing-" + gk, gk)))
     write("/guides/", G.index_page(me, head, nav(), footer()))
+    __import__("lombok").build(me)               # the Lombok guides: unlisted, like /lombok/
     # Kai's Studio from anywhere (14 Oct 2026): studio.balioffscript.com, behind Cloudflare Access (his email only).
     # /studio and /crm are just short ways in.
     studio = "https://studio.balioffscript.com/"

@@ -182,9 +182,18 @@ PHOTOS = ["1562916829-98da73155eef", "1569271532860-dd35503aaf1f", "1544644181-1
           "1561009226-7a820d647a40", "1646928229117-08e84cde1692", "1555865138-193ba536d7e0"]
 
 
+def edition(lang="en"):
+    """What one kit is made of: the Bali kit in one language. Another place is the same dict with its own words and
+    pictures (lombok.py), and goes through the same box, landing page and PDF page below."""
+    return dict(lang=lang, ui=UI[lang], src=f"{lang}.md", doc_wa=DOC_WA[lang], path=LANDING[lang], pdf=None,
+                brand="Bali Off Script", alt="Bali", cover="cover", photos=PHOTOS, web_cover=WEB_COVER, strip=WEB_STRIP)
+
+
 def img_url(B, name, w=1100, h=600):
     """JPEG on purpose: Chrome re-encodes WebP/AVIF losslessly into the PDF,
-    which turned a 2 MB kit into 25 MB."""
+    which turned a 2 MB kit into 25 MB. A name starting with / is one of our own JPEGs in assets/."""
+    if name.startswith("/"):
+        return B.BASE + name
     pid = COVER if name == "cover" else name
     return f"{PH.CDN}{pid}?w={w}&h={h}&fit=crop&crop=entropy&fm=jpg&q=62"
 
@@ -205,36 +214,46 @@ def cfg(B, lang):
             "wa_msg": u["wa_msg"], "wa_budget": u["wa_budget"], "wa_time": u["wa_time"]}
 
 
-def cover(lang, small=False, title=None, line=None):
+def cover(lang, small=False, title=None, line=None, ed=None):
     """The PDF's cover drawn in HTML, so the box shows what you get."""
-    u = dict(UI[lang], **({"title": title} if title else {}))
+    ed = ed or edition(lang)
+    u = dict(ed["ui"], **({"title": title} if title else {}))
     return (f'<div class="kit-cover{" kit-cover-s" if small else ""}" aria-hidden="true" '
-            f'style="background-image:linear-gradient(180deg,rgba(22,25,29,.05) 0%,rgba(22,25,29,.85) 64%),url({PH.url(WEB_COVER, 400, 560)})">'
-            f'<span class="kc-k">Bali Off Script</span>'
+            f'style="background-image:linear-gradient(180deg,rgba(22,25,29,.05) 0%,rgba(22,25,29,.85) 64%),url({PH.url(ed["web_cover"], 400, 560)})">'
+            f'<span class="kc-k">{ed["brand"]}</span>'
             f'<span class="kc-t">{u["title"]}</span>'
             f'<span class="kc-r"></span>'
             f'<span class="kc-l">{line or " · ".join(["9", "20", "12", "15"])}</span>'
             f'<span class="kc-by">Kai</span></div>')
 
 
-def box(B, lang="en", where="", guide=None):
+def box(B, lang="en", where="", guide=None, ed=None):
     """The opt-in. `where` lands in the sheet so we know which spot converts. With `guide`
-    (guides.py) it offers that topic guide instead of the Buyer's Kit, same form and flow."""
+    (guides.py) it offers that topic guide instead of the Buyer's Kit, same form and flow. With `ed` (an edition
+    with its own "pdf") it offers that place's kit: its title travels with the lead, and the email script picks the
+    PDF by that exact title, so the title needs its line in TOPIC_PDF (apps-script/Code.gs) BEFORE the page is linked.
+    An edition without budgets/times in its words skips those two questions."""
     import guides as G
-    u = G.ui(guide) if guide else UI[lang]
+    u = ed["ui"] if ed else G.ui(guide) if guide else UI[lang]
     c = cfg(B, lang)
     c["where"] = where
+    if ed:
+        c.update(pdf=B.BASE + ed["pdf"], guide=u["title"], wa_msg=u["wa_msg"])
     if guide:
         c["pdf"] = G.pdf_url(B, guide)
         c["guide"] = u["title"]
     pts = "".join(f"<li>{p}</li>" for p in u["points"][:4])
-    bud = "".join(f'<button type="button" class="kit-chip" data-k="budget" data-v="{b}">{b}</button>' for b in u["budgets"])
-    tim = "".join(f'<button type="button" class="kit-chip" data-k="timeline" data-v="{t}">{t}</button>' for t in u["times"])
+    ask = ""
+    if u.get("budgets"):
+        bud = "".join(f'<button type="button" class="kit-chip" data-k="budget" data-v="{b}">{b}</button>' for b in u["budgets"])
+        tim = "".join(f'<button type="button" class="kit-chip" data-k="timeline" data-v="{t}">{t}</button>' for t in u["times"])
+        ask = (f'<p class="kit-qh">{u["q_h"]}</p>\n<p class="kit-ql">{u["q_b"]}</p><div class="kit-chips">{bud}</div>\n'
+               f'<p class="kit-ql">{u["q_t"]}</p><div class="kit-chips">{tim}</div>\n')
     mailed = f'<p class="kit-mailed">{u["mailed"]}</p>' if EMAIL_ON else ""
     first_wa = B.wa_logo("ig")
     return f"""<section class="kit" id="kit" data-cfg='{json.dumps(c).replace("'", "&#39;")}'>
 <div class="kit-in">
-{cover(lang, title=u["title"] if guide else None, line="Free PDF" if guide else None)}
+{cover(lang, title=u["title"] if guide else None, line="Free PDF" if guide or ed else None, ed=ed)}
 <div class="kit-body">
 <p class="kit-k">{u["kicker"]}</p>
 <h2 class="kit-h">{u["title"]}</h2>
@@ -254,10 +273,7 @@ def box(B, lang="en", where="", guide=None):
 {"" if EMAIL_ON else f'<a class="kit-dl" href="{c["pdf"]}" target="_blank" rel="noopener" download>{B.form_logo("ig")}<span>{u["dl"]}</span></a>'}
 {mailed}
 <div class="kit-q">
-<p class="kit-qh">{u["q_h"]}</p>
-<p class="kit-ql">{u["q_b"]}</p><div class="kit-chips">{bud}</div>
-<p class="kit-ql">{u["q_t"]}</p><div class="kit-chips">{tim}</div>
-<a class="kit-wa" href="#" target="_blank" rel="noopener">{first_wa}<span>{u["wa"]}</span></a>
+{ask}<a class="kit-wa" href="#" target="_blank" rel="noopener">{first_wa}<span>{u["wa"]}</span></a>
 </div>
 <p class="kit-id" hidden>{u["id_done"]}</p>
 </div>
@@ -273,39 +289,41 @@ def mini(B, lang="en"):
             f'<span><b>{u["title"]}</b><em>{u["kicker"]} · {u["btn"]}</em></span></a>')
 
 
-def landing(B, lang="en", head_fn=None, nav_html="", footer_html=""):
+def landing(B, lang="en", head_fn=None, nav_html="", footer_html="", ed=None):
     """An indexable page for the kit itself, for 'bali due diligence checklist'
     style searches and for the link in bio."""
-    u = UI[lang]
-    path = LANDING[lang]
+    e = ed or edition(lang)
+    u = e["ui"]
+    path = e["path"]
     pts = "".join(f"<li>{p}</li>" for p in u["points"])
     schema = json.dumps({"@context": "https://schema.org", "@type": "WebPage",
                          "name": u["land_title"], "description": u["land_desc"],
                          "url": B.SITE_URL + path, "inLanguage": lang,
-                         "isPartOf": {"@type": "WebSite", "name": B.SITE_NAME, "url": B.SITE_URL}})
+                         "isPartOf": {"@type": "WebSite", "name": e["brand"], "url": B.SITE_URL}})
     return f"""{head_fn(u["land_title"], u["land_desc"], path)}
 <script type="application/ld+json">{schema}</script>
-{nav_html}
+{e.get("page_css", "")}{nav_html}
 <main class="wrap article kit-land">
 <p class="eyebrow">{u["kicker"]}</p>
 <h1>{u["land_h"]}</h1>
 <p class="standfirst">{u["land_p"]}</p>
-<div class="kit-strip" aria-hidden="true">{"".join(f'<img src="{PH.url(n, 700, 438)}" alt="{PH.OWN[n[2:]]["alt"]}" loading="lazy" width="700" height="438">' for n in WEB_STRIP)}</div>
+<div class="kit-strip" aria-hidden="true">{"".join(f'<img src="{PH.url(n, 700, 438)}" alt="{PH.OWN[n[2:]]["alt"]}" loading="lazy" width="700" height="438">' for n in e["strip"])}</div>
 <div class="prose"><ul>{pts}</ul></div>
-{box(B, lang, "landing")}
+{box(B, lang, e.get("where", "landing"), ed=ed)}
 </main>
 {footer_html}"""
 
 
-def doc_page(B, lang):
+def doc_page(B, lang, ed=None):
     """The kit itself as a printable page. Chrome turns it into the PDF."""
-    meta = B.parse(os.path.join(KIT_SRC, f"{lang}.md"))
-    u = UI[lang]
-    wa = f"https://wa.me/{B.LEAD_WHATSAPP}?text=" + quote(DOC_WA[lang])
+    ed = ed or edition(lang)
+    meta = B.parse(os.path.join(KIT_SRC, ed["src"]))
+    u, photos = ed["ui"], ed["photos"]
+    wa = f"https://wa.me/{B.LEAD_WHATSAPP}?text=" + quote(ed["doc_wa"])
     body = B.md(meta["body"])
     parts = body.split("<h2 ")
     body = parts[0] + "".join(
-        f'<figure class="kd-ph"><img src="{img_url(B, PHOTOS[i % len(PHOTOS)])}" alt="Bali"></figure><h2 ' + part
+        f'<figure class="kd-ph"><img src="{img_url(B, photos[i % len(photos)])}" alt="{ed["alt"]}"></figure><h2 ' + part
         for i, part in enumerate(parts[1:]))
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -313,20 +331,20 @@ def doc_page(B, lang):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>{meta.get("title", u["title"])} | {B.SITE_NAME}</title>
+<title>{meta.get("title", u["title"])} | {ed["brand"]}</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{B.BASE}/style.css">
+<link rel="stylesheet" href="{B.BASE}/style.css">{ed.get("css", "")}
 </head>
 <body class="kitdoc">
-<section class="kd-cover" style="background-image:linear-gradient(180deg,rgba(22,25,29,0) 0%,rgba(22,25,29,.1) 40%,rgba(22,25,29,.88) 78%),url({img_url(B, 'cover', 1000, 1414)})">
-<p class="kd-brand">Bali Off Script</p>
+<section class="kd-cover" style="background-image:linear-gradient(180deg,rgba(22,25,29,0) 0%,rgba(22,25,29,.1) 40%,rgba(22,25,29,.88) 78%),url({img_url(B, ed["cover"], 1000, 1414)})">
+<p class="kd-brand">{ed["brand"]}</p>
 <h1 class="kd-title">{meta.get("title", u["title"])}</h1>
 <p class="kd-sub">{meta.get("subtitle", "")}</p>
 <p class="kd-by">{u["by"]}<br>balioffscript.com</p>
 </section>
 <main class="kd-body prose">
 {body}
-<p class="kd-cta"><a href="{wa}">WhatsApp: +44 7441 340188</a> · <a href="{B.SITE_URL}/">balioffscript.com</a></p>
+<p class="kd-cta"><a href="{wa}">WhatsApp: +44 7441 340188</a> · <a href="{B.SITE_URL}{ed.get("home", "/")}">balioffscript.com{ed.get("home", "/").rstrip("/")}</a></p>
 </main>
 </body>
 </html>"""
