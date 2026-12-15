@@ -819,7 +819,7 @@ def title_tag(t):
 
 
 NOINDEX_SECTIONS = ("/travel/", "/islands/")
-NOINDEX_PAGES = {"/search/", "/partnership/"}
+NOINDEX_PAGES = {"/search/", "/partnership/", "/lombok/"}
 # Kai, 29 Nov 2026: the pages Google barely showed stay out of its index (pruned.txt says why and how to bring one back).
 PRUNED = {l.strip() for l in open(os.path.join(ROOT, "pruned.txt"), encoding="utf-8")
           if l.strip().startswith("/")} if os.path.exists(os.path.join(ROOT, "pruned.txt")) else set()
@@ -2152,66 +2152,41 @@ def search_page():
 {footer()}"""
 
 
-def opportunities_page():
-    """The link in bio of K1 @bali.offscript and K2 @balioffscript (Kai, 9 Dec 2026: the dark and yellow look of
-    K3's /kai/, one button on top that opens WhatsApp straight to Kai, the free guides as books). The look is
-    assets/kai/bio.css, shared with /kai/. Every guide opens its own page, whose form collects name, email and
-    WhatsApp. The article buttons across the site ("Find the right one") also land here, so the WhatsApp message
-    says where the person came from: Instagram, or the website when the visit came from one of our pages.
-    The old 3-question form and the "Get expert advice" box left the page; lead.js still serves the guide forms.
+def _bio_cover(img, short, label="Free PDF"):
+    return (f'<span class="cov" style="background-image:url({BASE}/kai/covers/{img}.jpg)"><span class="k">{label}</span>'
+            f'<span class="t">{short}</span><span class="by">Kai</span></span>')
 
-    Kai, 9 Dec 2026, after the conversion audit ("change these things"): the line under the name is the bio's own
-    sentence (the K1 and K2 bio reads "I help you buy and build without losing money"), Where to Buy comes before
-    the Buyer's Kit (the most opened guide), the button follows the screen while the guides scroll (.fix in
-    bio.css), and the row that sent people to the articles is gone.
-    Kai, same day, on the first screenshots: ONE button for everything he does ("this button should bring us
-    advisory work also"), so it no longer says "Where would I buy" ("crap") and never asks for a budget ("people
-    don't do that"). No proof line with a number ("wtf is 150 people asked me") and no "Tap a book. Leave your
-    email" line. The About part is his own words made short: he does a lot of things, is experienced and well
-    connected, and has made a lot of good deals for people. The photo is assets/kai/kai-round.jpg: the hero photo
-    zoomed out and moved down so his head clears the ring, with a thinner dark line inside the ring."""
-    from urllib.parse import quote
+
+def _bio_feat(img, short, title, text, b, path, delay, label="Free PDF"):
+    return (f'<a class="feat rise" style="animation-delay:{delay}s" data-b="{b}" href="{BASE}{path}">'
+            f'{_bio_cover(img, short, label)}<div><strong>{title}</strong><p>{text}</p>'
+            f'<em>Get the free PDF &rarr;</em></div></a>')
+
+
+def _bio_shelf(shelf):
+    """(guide key, cover, title on the cover, GA4 button name) for each small book."""
     import guides as G
+    return "\n".join(
+        f'<a class="bk rise" style="animation-delay:{.3 + n * .03:.2f}s" data-b="{b}" href="{BASE}{G.GUIDES[k]["path"]}">'
+        f'{_bio_cover(img, short)}</a>' for n, (k, img, short, b) in enumerate(shelf))
+
+
+def _bio_page(path, title, desc, where, brand, feats, books, about):
+    """The link-in-bio page itself: /opportunities/ (K1, K2) and /lombok/ (K4) are the same page with another
+    place. One button on top that opens WhatsApp straight to Kai, the free guides as books, About, and the same
+    button following the screen. The WhatsApp message says where the person came from: Instagram, or the website
+    when the visit came from one of our pages."""
+    from urllib.parse import quote
 
     # Headline, small line, and the end of the WhatsApp message (sendable as it is).
     go_b, go_s = "Message me on WhatsApp", "Buying, building, selling or stuck with a deal? I reply myself."
-    ask = "I have a question about property in Bali."
-    msg_ig = f"Hi Kai, I found Bali Off Script on Instagram. {ask}"
+    ask = f"I have a question about property in {where}."
+    msg_ig = f"Hi Kai, I found {brand} on Instagram. {ask}"
     msg_web = f"Hi Kai, I was reading balioffscript.com. {ask}"
     wa = f"https://wa.me/{LEAD_WHATSAPP}?text="
     wa_icon = ('<svg viewBox="0 0 24 24" fill="none" stroke="#ffd60a" stroke-width="2" stroke-linecap="round" '
                'stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>')
-
-    def cover(key, img, short, label="Free PDF"):
-        return (f'<span class="cov" style="background-image:url({BASE}/kai/covers/{img}.jpg)"><span class="k">{label}</span>'
-                f'<span class="t">{short}</span><span class="by">Kai</span></span>')
-
-    def feat(key, img, short, title, text, b, path, delay, label="Free PDF"):
-        return (f'<a class="feat rise" style="animation-delay:{delay}s" data-b="{b}" href="{BASE}{path}">'
-                f'{cover(key, img, short, label)}<div><strong>{title}</strong><p>{text}</p>'
-                f'<em>Get the free PDF &rarr;</em></div></a>')
-
-    # (guide key, cover, title on the cover, GA4 button name): the same names as /kai/, so the two pages compare.
-    # Kai, 9 Dec 2026: buyers first, every part one small step on; visas are one guide among the others, last.
-    shelf = [("own", "own", "Owning Property as a Foreigner", "guide_ownership"),
-             ("rent", "rental", "The Rental Income Guide", "guide_rental"),
-             ("build", "build", "The Villa Build Guide", "guide_build"),
-             ("compare", "compare", "Bali vs Dubai vs Thailand vs Vietnam", "guide_compare"),
-             ("move", "moving", "Moving to Bali", "guide_moving"),
-             ("visa", "visa", "The Bali Visa Guide", "guide_visa")]
-    books = "\n".join(
-        f'<a class="bk rise" style="animation-delay:{.3 + n * .03:.2f}s" data-b="{b}" href="{BASE}{G.GUIDES[k]["path"]}">'
-        f'{cover(k, img, short)}</a>' for n, (k, img, short, b) in enumerate(shelf))
-    kit = feat("kit", "kit", "The Bali Buyer's Kit", "The Bali Buyer's Kit",
-               "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before anyone signs.",
-               "guide_kit", K.LANDING["en"], .24)
-    areas = feat("areas", "areas", "Where to Buy in Bali", "Where to Buy in Bali",
-                 "Land prices, who rents there and the catch in every area worth buying in.",
-                 "guide_areas", G.GUIDES["areas"]["path"], .2)
-    title = "Kai | Bali property advisor"
-    desc = ("Message Kai on WhatsApp, or get his free Bali guides: the Buyer's Kit, visas, ownership, "
-            "rental income, areas and building.")
-    path = "/opportunities/"
+    page = path.strip("/")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -2237,7 +2212,7 @@ def opportunities_page():
 
 <section class="me rise">
   <div class="ph"><img src="{BASE}/kai/kai-round.jpg" alt="Kai" width="90" height="90"></div>
-  <h1 class="nm">Kai <span>&middot; Property advisor in Bali</span></h1>
+  <h1 class="nm">Kai <span>&middot; Property advisor in {where}</span></h1>
   <p class="ln">I help you buy and build without losing money.</p>
 </section>
 
@@ -2248,37 +2223,106 @@ def opportunities_page():
 </a>
 
 <h2 class="rise" style="animation-delay:.14s">Free guides</h2>
-{areas}
-{kit}
+{feats}
 <div class="shelf">
 {books}
 </div>
 
 <h2 class="rise" style="animation-delay:.5s">About Kai</h2>
 <div class="abt rise" style="animation-delay:.55s">
-  <p>I&rsquo;m Kai. Swedish, living in Bali.</p>
-  <p>I help foreigners buy, build and sell property here, and I go through deals before they sign. I know the developers, the notaries and the builders on this island.</p>
-  <p>I&rsquo;ve done this long enough to know which deals hold up and which don&rsquo;t, and I&rsquo;ve helped a lot of people into good ones. Whatever you&rsquo;re planning, ask me first.</p>
+{about}
   <a data-b="about" href="{BASE}/about/">More about me &rarr;</a>
 </div>
-<p class="ft">Bali Off Script</p>
+<p class="ft">{brand}</p>
 </main>
 <a class="fix" id="fix" data-b="whatsapp_sticky" target="_blank" rel="noopener"
    href="{wa}{quote(msg_ig)}" data-web="{wa}{quote(msg_web)}"><b>{go_b}</b><i>{wa_icon}</i></a>
 <script>
 (function(){{
   var w=document.getElementById("wa"),f=document.getElementById("fix"),r=document.referrer;
-  if(r&&r.indexOf(location.host)>-1&&r.indexOf("/opportunities")<0)
+  if(r&&r.indexOf(location.host)>-1&&r.indexOf("/{page}")<0)
     document.querySelectorAll("a[data-web]").forEach(function(a){{a.href=a.getAttribute("data-web");}});
   if(window.IntersectionObserver)new IntersectionObserver(function(e){{f.classList.toggle("on",!e[0].isIntersecting);}}).observe(w);
   var q=location.search;if(q)document.querySelectorAll(".feat,.bk").forEach(function(a){{a.href+=q;}});
   document.addEventListener("click",function(e){{var a=e.target.closest("a[data-b]");
-    if(a&&window.gtag)gtag("event","bio_click",{{button:a.getAttribute("data-b"),page:"opportunities"}});}});
+    if(a&&window.gtag)gtag("event","bio_click",{{button:a.getAttribute("data-b"),page:"{page}"}});}});
 }})();
 </script>
 </body>
 </html>"""
 
+
+def opportunities_page():
+    """The link in bio of K1 @bali.offscript and K2 @balioffscript (Kai, 9 Dec 2026: the dark and yellow look of
+    K3's /kai/, one button on top that opens WhatsApp straight to Kai, the free guides as books). The look is
+    assets/kai/bio.css, shared with /kai/. Every guide opens its own page, whose form collects name, email and
+    WhatsApp. The article buttons across the site ("Find the right one") also land here, so the WhatsApp message
+    says where the person came from: Instagram, or the website when the visit came from one of our pages.
+    The old 3-question form and the "Get expert advice" box left the page; lead.js still serves the guide forms.
+
+    Kai, 9 Dec 2026, after the conversion audit ("change these things"): the line under the name is the bio's own
+    sentence (the K1 and K2 bio reads "I help you buy and build without losing money"), Where to Buy comes before
+    the Buyer's Kit (the most opened guide), the button follows the screen while the guides scroll (.fix in
+    bio.css), and the row that sent people to the articles is gone.
+    Kai, same day, on the first screenshots: ONE button for everything he does ("this button should bring us
+    advisory work also"), so it no longer says "Where would I buy" ("crap") and never asks for a budget ("people
+    don't do that"). No proof line with a number ("wtf is 150 people asked me") and no "Tap a book. Leave your
+    email" line. The About part is his own words made short: he does a lot of things, is experienced and well
+    connected, and has made a lot of good deals for people. The photo is assets/kai/kai-round.jpg: the hero photo
+    zoomed out and moved down so his head clears the ring, with a thinner dark line inside the ring."""
+    import guides as G
+
+    # The same button names as /kai/, so the two pages compare.
+    # Kai, 9 Dec 2026: buyers first, every part one small step on; visas are one guide among the others, last.
+    books = _bio_shelf([("own", "own", "Owning Property as a Foreigner", "guide_ownership"),
+                        ("rent", "rental", "The Rental Income Guide", "guide_rental"),
+                        ("build", "build", "The Villa Build Guide", "guide_build"),
+                        ("compare", "compare", "Bali vs Dubai vs Thailand vs Vietnam", "guide_compare"),
+                        ("move", "moving", "Moving to Bali", "guide_moving"),
+                        ("visa", "visa", "The Bali Visa Guide", "guide_visa")])
+    kit = _bio_feat("kit", "The Bali Buyer's Kit", "The Bali Buyer's Kit",
+                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before anyone signs.",
+                    "guide_kit", K.LANDING["en"], .24)
+    areas = _bio_feat("areas", "Where to Buy in Bali", "Where to Buy in Bali",
+                      "Land prices, who rents there and the catch in every area worth buying in.",
+                      "guide_areas", G.GUIDES["areas"]["path"], .2)
+    about = ("  <p>I&rsquo;m Kai. Swedish, living in Bali.</p>\n"
+             "  <p>I help foreigners buy, build and sell property here, and I go through deals before they sign. "
+             "I know the developers, the notaries and the builders on this island.</p>\n"
+             "  <p>I&rsquo;ve done this long enough to know which deals hold up and which don&rsquo;t, and I&rsquo;ve "
+             "helped a lot of people into good ones. Whatever you&rsquo;re planning, ask me first.</p>")
+    return _bio_page(
+        path="/opportunities/", title="Kai | Bali property advisor",
+        desc=("Message Kai on WhatsApp, or get his free Bali guides: the Buyer's Kit, visas, ownership, "
+              "rental income, areas and building."),
+        where="Bali", brand="Bali Off Script", feats=f"{areas}\n{kit}", books=books, about=about)
+
+
+def lombok_page():
+    """The link in bio of K4 @lombokoffscript (Kai, 15 Dec 2026: "same like opportunities that we have for K1 and
+    K2", another URL at the end, made the same way, the guides in the same style, the UK WhatsApp number).
+    It is /opportunities/ through _bio_page() with Lombok as the place. There is no Lombok guide yet, so the
+    books are the guides whose rules are national (the kit, ownership, building, visas) under their real names;
+    the Bali-only ones (areas, rental income, moving, the country comparison) are left out. The About leaves out
+    "I know the developers, the notaries and the builders on this island": Kai said that about Bali.
+    Unlisted like /partnership/ (noindex, not in the sitemap): it is a second copy of the link page."""
+    books = _bio_shelf([("own", "own", "Owning Property as a Foreigner", "guide_ownership"),
+                        ("build", "build", "The Villa Build Guide", "guide_build"),
+                        ("visa", "visa", "The Bali Visa Guide", "guide_visa")])
+    kit = _bio_feat("kit", "The Bali Buyer's Kit", "The Bali Buyer's Kit",
+                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before "
+                    "anyone signs. Written for Bali, and the same ownership rules apply in Lombok.",
+                    "guide_kit", K.LANDING["en"], .2)
+    about = ("  <p>I&rsquo;m Kai. Swedish, living in Indonesia.</p>\n"
+             "  <p>I help foreigners buy, build and sell property in Bali and Lombok, and I go through deals "
+             "before they sign.</p>\n"
+             "  <p>I&rsquo;ve done this long enough to know which deals hold up and which don&rsquo;t, and I&rsquo;ve "
+             "helped a lot of people into good ones. Whatever you&rsquo;re planning in Lombok, ask me first.</p>")
+    return _bio_page(
+        path="/lombok/", title="Kai | Lombok property advisor",
+        desc=("Message Kai on WhatsApp about property in Lombok, or get his free guides: the Buyer's Kit, "
+              "ownership, building and visas."),
+        where="Lombok", brand="Lombok Off Script", feats=kit, books=books, about=about)
 
 DEAL_CHECK_ITEMS = [
     ("The land and the owner", "Who really owns it, checked at the land office, and whether anything is registered against it."),
@@ -2694,6 +2738,7 @@ def main():
     write("/all/", all_page(pages))
     write("/search/", search_page())
     write("/opportunities/", opportunities_page())
+    write("/lombok/", lombok_page())             # K4 link page, unlisted: noindex, not in the sitemap
     write("/disclaimer/", simple("disclaimer", "Disclaimer", DISCLAIMER))
     write("/privacy/", simple("privacy", "Privacy policy", PRIVACY))
     write("/checklist/", simple("checklist", "Due diligence checklist", CHECKLIST))
