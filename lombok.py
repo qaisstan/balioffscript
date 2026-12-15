@@ -38,8 +38,8 @@ BRAND = "Lombok Off Script"
 HOME = "/lombok/"
 TAGLINE = "Straight answers on buying and building in Lombok."
 
-# True once the email script's line for the kit is deployed and tested: then /lombok/ shows this kit first.
-KIT_LINKED = False
+# True: the email script's line for the kit is live and tested (15 Dec 2026, 14:33), so /lombok/ shows this kit first.
+KIT_LINKED = True
 
 KIT = dict(
     lang="en", src="lombok-en.md", brand=BRAND, alt="Lombok", where="lombok-kit", home=HOME,

@@ -2301,12 +2301,12 @@ def opportunities_page():
 def lombok_page():
     """The link in bio of K4 @lombokoffscript (Kai, 15 Dec 2026: "same like opportunities that we have for K1 and
     K2", another URL at the end, made the same way, the guides in the same style, the UK WhatsApp number).
-    It is /opportunities/ through _bio_page() with Lombok as the place. There is no Lombok guide yet, so the
-    books are the guides whose rules are national (the kit, ownership, building, visas); the Bali-only ones
-    (areas, rental income, moving, the country comparison) are left out.
+    It is /opportunities/ through _bio_page() with Lombok as the place. The Lombok Buyer's Kit leads (lombok.py,
+    live since 15 Dec 2026); the other books are still the Bali guides whose rules are national (ownership,
+    building, visas). The Bali-only ones (areas, rental income, moving, the country comparison) are left out.
     Kai, same day, on the first version ("Why does it say Bali Buyer's Kit? Why don't you change it to Lombok?"):
-    nothing on this page says Bali. The kit and the visa guide are shown without the island in their name. They
-    are not called Lombok guides until Lombok editions exist: the pages and PDFs behind them are the Bali ones.
+    no guide on this page says Bali. A guide is only called a Lombok guide once its Lombok edition exists: the pages
+    and PDFs behind the other three are the Bali ones, shown without the island in their name.
     The About leaves out
     "I know the developers, the notaries and the builders on this island": Kai said that about Bali.
     Unlisted like /partnership/ (noindex, not in the sitemap): it is a second copy of the link page."""
