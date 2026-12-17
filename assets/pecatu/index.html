@@ -89,11 +89,6 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:27px;line-height
     <p class="sf">Press send in WhatsApp and I'll reply with the details.</p>
     <a class="go" id="wa" href="#"><span><b>Open WhatsApp</b><small>Your message is already written.</small></span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#ffd60a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
   </section>
-
-  <section class="card" id="ty" hidden>
-    <h1>Thank you</h1>
-    <p class="sf">Thanks for your interest in the land.</p>
-  </section>
 </main>
 
 <div class="sh" id="sh" hidden role="dialog" aria-label="Choose your country">
@@ -156,6 +151,7 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:27px;line-height
   }
 
   function show(id) { f.hidden = true; $(id).hidden = false; w.scrollTo(0, 0); }
+  function toWhatsApp() { show("ok"); setTimeout(function () { location.href = WA; }, 350); }   // a moment for the events to leave
   function ga() { try { w.gtag && gtag.apply(null, arguments); } catch (e) {} }
 
   $("wa").href = WA;
@@ -164,7 +160,10 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:27px;line-height
     e.preventDefault();
     var v = n.value, g = v.replace(/\D/g, "");
     if (g.length < 7) { er.hidden = false; n.focus(); return; }
-    if (indo(v)) { show("ty"); ga("event", "pecatu_number", { kind: "local" }); return; }
+    if (indo(v)) {   // Indonesian number: WhatsApp opens the same way, but no Lead for Meta and no row in the sheet
+      ga("event", "pecatu_number", { kind: "local", transport_type: "beacon" });
+      return toWhatsApp();
+    }
     var full = (/^\s*(\+|00)/.test(v) ? v.trim() : "+" + cur.dial + " " + v.trim()).slice(0, 40);
     try { w.fbq && fbq("track", "Lead", { content_name: "pecatu-land" }); } catch (x) {}
     ga("event", "generate_lead", { page: "pecatu", transport_type: "beacon" });
@@ -173,8 +172,7 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:27px;line-height
       fetch(SHEET, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify({ name: "Pecatu land", phone: full, hp: "", ms: Date.now() - t0, ref: d.referrer.slice(0, 200), page: location.href.split("#")[0].slice(0, 200), lang: "en", type: "Pecatu land ad" }) }).catch(function () {});
     } catch (x) {}
-    show("ok");
-    setTimeout(function () { location.href = WA; }, 350);   // a moment for the Lead event to leave
+    toWhatsApp();
   });
 
   // Meta Pixel (dataset "Bali Off Script"): PageView now, Lead only for a number that is not Indonesian.
