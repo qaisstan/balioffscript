@@ -14,7 +14,7 @@ Occupancy decides whether a Bali investment works. It's also the figure most oft
 
 ## Realistic figures
 
-These are the bands I work with:
+These are the bands to plan with:
 
 - Seventy to eighty percent for a one to three bedroom villa that's well run and well placed in a strong area, with competent management and good photography.
 - Sixty to seventy percent for bigger places, four bedrooms and up, because they serve a lumpier and more seasonal kind of demand.

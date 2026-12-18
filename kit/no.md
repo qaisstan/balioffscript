@@ -1,6 +1,6 @@
 ---
 title: Kjøperguiden for Bali
-subtitle: Alt jeg sjekker før noen signerer. Dokumentene, spørsmålene, leieklausulene, varselsignalene og de virkelige tallene.
+subtitle: Alt du bør sjekke før du signerer. Dokumentene, spørsmålene, leieklausulene, varselsignalene og de virkelige tallene.
 ---
 
 ## Slik bruker du guiden
@@ -169,11 +169,9 @@ Det gjør det ikke til en dårlig handel. Det gjør det til en annen handel enn 
 
 ## 9. Hva nå?
 
-Har du en konkret eiendom i sikte, send den til meg før du signerer: beliggenhet, type hjemmel, reguleringen du har fått oppgitt og tillatelsene du har fått se. Jeg sier hvilket ledd i kjeden som brister først, og hva som skal til for å reparere det.
-
-Det mest nyttige jeg kan si til noen, er ofte „ikke denne". En handel som ikke tåler en ordentlig kontroll, er ikke verdt å gjøre, uansett hvem som selger.
+Har du en konkret eiendom i sikte, gå gjennom kjeden med din egen notar (PPAT) og advokat før du signerer: beliggenhet, type hjemmel, reguleringen du har fått oppgitt og tillatelsene du har fått se. Da ser du hvilket ledd som brister først.
 
 Kai
-Strategic Investment Advisor, Bali Off Script
+Bali Off Script
 
 > Generell informasjon, ikke juridisk, skattemessig eller finansiell rådgivning. Indonesiske regler endres ofte og praktiseres ulikt mellom distriktene. Sjekk alt med din egen notar (PPAT), advokat og skatterådgiver før du handler.

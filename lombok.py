@@ -70,7 +70,7 @@ KIT = dict(
             "1622916542207-68bc6f3149e4", "1542007618896-0e56c92d5591", "/lombok-photos/beach.jpg"],
     ui=dict(
         kicker="Free PDF", title="The Lombok Buyer's Kit",
-        pitch="The 20 questions, 12 lease clauses and 15 red flags I go through before anyone signs in Lombok. "
+        pitch="The 20 questions, 12 lease clauses and 15 red flags to go through before you sign in Lombok. "
               "And a worksheet that shows what a villa here really earns.",
         points=["The nine things every Lombok deal has to survive",
                 "The documents to ask for, and what each one proves",
@@ -86,14 +86,14 @@ KIT = dict(
                "If you can't see it, look in spam.",
         wa="Message me on WhatsApp",
         wa_msg="Hi Kai, I'm {name}. I just asked for the Lombok Buyer's Kit. Could you help me?",
-        id_done="Message me on WhatsApp and I'll help you directly.",
+        id_done="",
         land_title="The Lombok Buyer's Kit: free PDF",
         land_desc="Free PDF: the documents, 20 questions, 12 lease clauses and 15 red flags to go through before you "
                   "sign for land or a villa in Lombok, and what a villa there really earns.",
-        land_h="Check a Lombok property the way I do, before you sign.",
+        land_h="Check a Lombok property before you sign.",
         land_p="The view sells the plot. The paperwork decides whether you can build on it, rent it out or sell it "
                "again. This is the order I check it in.",
-        by="By Kai, Property Advisor"),
+        by="By Kai, Lombok Off Script"),
 )
 
 

@@ -52,7 +52,7 @@ The same few things, again and again. Zoning that doesn't allow what you want to
 
 Never use the seller's notary. Hire your own. It's the cheapest protection in the whole transaction, and it's the one people skip most often.
 
-Send me a deal before you sign it and I'll tell you which of the above it fails on.
+Before you sign, take the deal to your own notary and lawyer and check it against each of the above.
 
 ## The sequence that protects you
 

@@ -12,7 +12,7 @@ youtube: B1Ktxh5dGYw
 youtube_title: Hundreds of Bali Villas For Sale. Which One Should You Buy?
 youtube_date: 2026-11-25T14:14:26+08:00
 youtube_duration: PT9M4S
-youtube_chapters: 0:00 Hundreds of villas for sale|0:34 The tourists didn't leave|0:59 Too many of the same villa|1:49 The four sellers|4:21 This isn't a crash|4:53 Two markets|6:06 Where to buy|6:56 Send me the listing|7:12 The villa I'd buy
+youtube_chapters: 0:00 Hundreds of villas for sale|0:34 The tourists didn't leave|0:59 Too many of the same villa|1:49 The four sellers|4:21 This isn't a crash|4:53 Two markets|6:06 Where to buy|6:56 The last word|7:12 The villa I'd buy
 ---
 
 Land in well-zoned coastal spots is holding its value and still rising. The pressure sits on the standardised villa rental business built on top of that land. People confuse the two all the time.

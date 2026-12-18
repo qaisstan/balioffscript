@@ -54,7 +54,7 @@ Buying the land before confirming what it permits. It's the single most expensiv
 
 [Confirm the zoning and the coefficients](/building/kdb-klb-bali/). Get every setback in writing. Then decide.
 
-Send me the parcel details and I'll tell you what I'd check before you buy it.
+Check the parcel against this list before you buy it.
 
 ## The order that keeps you out of trouble
 

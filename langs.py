@@ -40,14 +40,14 @@ UI = {
     by="Par", updated="Mis à jour le", min_read="min de lecture", share="Partager",
     home="Accueil", read_next="À lire ensuite", more_in="Aussi dans", all_h="Tous les guides",
     nav_topics="Thèmes", nav_kit="Guide gratuit", nav_contact="Contact", lang_label="Langue",
-    cta_k="Vous regardez un bien précis ?",
-    cta_b="Dites-moi ce que vous cherchez et je reviens vers vous personnellement. Quatre questions, dix secondes, puis WhatsApp s'ouvre directement.",
-    cta_btn="M'écrire sur WhatsApp",
-    rail_q="Pas sûr de ce que ça change pour le bien que vous regardez ?", rail_btn="Demander à Kai",
+    cta_k="Le guide de l'acheteur, gratuit",
+    cta_b="La checklist, les documents à demander, les clauses du bail et les vrais chiffres. En PDF.",
+    cta_btn="Recevoir le guide gratuit",
+    rail_q="La checklist, les documents à demander, les clauses du bail et les vrais chiffres. En PDF.", rail_btn="Recevoir le guide gratuit",
     who_h="Je suis Kai.",
-    who_p="Je suis conseiller en investissement stratégique à Bali. J'aide les acheteurs étrangers à vérifier une villa, un terrain ou un projet sur plan avant de signer : le titre, le propriétaire, le zonage, le bail, la licence et le vrai rendement.",
+    who_p="Je vis à Bali et j'écris Bali Off Script : des réponses claires sur ce qu'un étranger peut posséder, construire et louer ici, avec la règle derrière chaque réponse.",
     legal="Informations générales, pas un conseil juridique, fiscal ou financier. La réglementation indonésienne change souvent et s'applique différemment selon les régences. Vérifiez tout avec votre propre notaire (PPAT), avocat et conseiller fiscal, en Indonésie et en France.",
-    role="Conseiller en investissement stratégique",
+    role="Bali Off Script",
     f=dict(interest_h="Que cherchez-vous à Bali ?", interest_sub="Quatre questions rapides. Ensuite je regarde ce qui vous correspond vraiment, et je reviens vers vous moi-même sur WhatsApp.", interests=["Un terrain pour construire", "Une villa terminée pour y vivre ou la louer", "Une villa sur plan comme investissement", "M'installer : location, visa, déménagement"], kit_opt="Juste le guide gratuit de l'acheteur (PDF)", more_site="Lire tous les guides", msg_interest="Je cherche : {interest}. ",
            title="Trouver le bon bien à Bali", desc="Dites-moi votre budget et votre calendrier, je reviens vers vous personnellement avec des opportunités à Bali qui vous correspondent vraiment.",
            intro_h="Je vous aide à trouver le bon investissement à Bali.", intro_sub="Quatre questions, dix secondes. Ensuite je regarde ce qui correspond vraiment à votre budget et à votre calendrier, et je reviens vers vous moi-même.",
@@ -75,14 +75,14 @@ UI = {
     by="Von", updated="Aktualisiert am", min_read="Min. Lesezeit", share="Teilen",
     home="Start", read_next="Als Nächstes lesen", more_in="Mehr in", all_h="Alle Ratgeber",
     nav_topics="Themen", nav_kit="Gratis-Leitfaden", nav_contact="Kontakt", lang_label="Sprache",
-    cta_k="Sie haben ein konkretes Objekt im Blick?",
-    cta_b="Sagen Sie mir, was Sie suchen, und ich melde mich persönlich. Vier Fragen, zehn Sekunden, danach öffnet sich direkt WhatsApp.",
-    cta_btn="Per WhatsApp schreiben",
-    rail_q="Unsicher, was das für Ihr Objekt bedeutet?", rail_btn="Kai fragen",
+    cta_k="Der Käuferleitfaden, kostenlos",
+    cta_b="Die Checkliste, die Dokumente, die Sie verlangen sollten, die Klauseln im Pachtvertrag und die echten Zahlen. Als PDF.",
+    cta_btn="Leitfaden kostenlos holen",
+    rail_q="Die Checkliste, die Dokumente, die Sie verlangen sollten, die Klauseln im Pachtvertrag und die echten Zahlen. Als PDF.", rail_btn="Leitfaden kostenlos holen",
     who_h="Ich bin Kai.",
-    who_p="Ich bin Strategic Investment Advisor auf Bali. Ich helfe ausländischen Käufern, eine Villa, ein Grundstück oder ein Off-Plan-Projekt zu prüfen, bevor sie unterschreiben: Zertifikat, Eigentümer, Zonierung, Pachtvertrag, Lizenz und echte Rendite.",
+    who_p="Ich lebe auf Bali und schreibe Bali Off Script: klare Antworten darauf, was Ausländer hier besitzen, bauen und vermieten dürfen, mit der Regel hinter jeder Antwort.",
     legal="Allgemeine Information, keine Rechts-, Steuer- oder Finanzberatung. Indonesische Vorschriften ändern sich oft und werden je nach Regierungsbezirk unterschiedlich angewendet. Prüfen Sie alles mit Ihrem eigenen Notar (PPAT), Anwalt und Steuerberater, in Indonesien und zu Hause.",
-    role="Strategic Investment Advisor",
+    role="Bali Off Script",
     f=dict(interest_h="Was suchen Sie auf Bali?", interest_sub="Vier kurze Fragen. Danach schaue ich, was wirklich passt, und melde mich selbst per WhatsApp.", interests=["Ein Grundstück zum Bauen", "Eine fertige Villa zum Wohnen oder Vermieten", "Eine Off-Plan-Villa als Kapitalanlage", "Auswandern: Miete, Visum, Umzug"], kit_opt="Nur den kostenlosen Käuferleitfaden (PDF)", more_site="Alle Ratgeber lesen", msg_interest="Ich suche: {interest}. ",
            title="Die passende Immobilie auf Bali finden", desc="Nennen Sie mir Budget und Zeitrahmen, ich melde mich persönlich mit Grundstücken, Villen und Projekten auf Bali, die wirklich passen.",
            intro_h="Ich helfe Ihnen, das passende Investment auf Bali zu finden.", intro_sub="Vier Fragen, zehn Sekunden. Danach schaue ich, was wirklich zu Ihrem Budget und Zeitrahmen passt, und melde mich selbst.",
@@ -110,14 +110,14 @@ UI = {
     by="Door", updated="Bijgewerkt op", min_read="min lezen", share="Delen",
     home="Home", read_next="Lees hierna", more_in="Meer in", all_h="Alle gidsen",
     nav_topics="Onderwerpen", nav_kit="Gratis gids", nav_contact="Contact", lang_label="Taal",
-    cta_k="Kijk je naar een specifieke woning?",
-    cta_b="Vertel me wat je zoekt en ik kom persoonlijk bij je terug. Vier vragen, tien seconden, daarna opent WhatsApp direct.",
-    cta_btn="Stuur me een WhatsApp",
-    rail_q="Twijfel je wat dit betekent voor de woning die jij bekijkt?", rail_btn="Vraag het Kai",
+    cta_k="De kopersgids, gratis",
+    cta_b="De checklist, de documenten om op te vragen, de leaseclausules en de echte cijfers. Als pdf.",
+    cta_btn="Download de gratis gids",
+    rail_q="De checklist, de documenten om op te vragen, de leaseclausules en de echte cijfers. Als pdf.", rail_btn="Download de gratis gids",
     who_h="Ik ben Kai.",
-    who_p="Ik ben strategisch investeringsadviseur op Bali. Ik help buitenlandse kopers een villa, een stuk grond of een project op tekening te controleren voordat ze tekenen: het certificaat, de eigenaar, de bestemming, de lease, de vergunning en het echte rendement.",
+    who_p="Ik woon op Bali en schrijf Bali Off Script: heldere antwoorden op wat buitenlanders hier mogen bezitten, bouwen en verhuren, met de regel achter elk antwoord.",
     legal="Algemene informatie, geen juridisch, fiscaal of financieel advies. Indonesische regels veranderen vaak en worden per regentschap anders toegepast. Controleer alles met je eigen notaris (PPAT), advocaat en belastingadviseur, in Indonesië en thuis.",
-    role="Strategisch investeringsadviseur",
+    role="Bali Off Script",
     f=dict(interest_h="Wat zoek je op Bali?", interest_sub="Vier korte vragen. Daarna kijk ik wat echt past, en kom ik zelf bij je terug via WhatsApp.", interests=["Grond om op te bouwen", "Een kant-en-klare villa om te wonen of te verhuren", "Een villa op tekening als belegging", "Wonen: huren, visum, verhuizen"], kit_opt="Alleen de gratis kopersgids (pdf)", more_site="Alle gidsen lezen", msg_interest="Ik zoek: {interest}. ",
            title="De juiste woning op Bali vinden", desc="Vertel me je budget en planning, dan kom ik persoonlijk bij je terug met grond, villa's en projecten op Bali die echt bij je passen.",
            intro_h="Ik help je de juiste investering op Bali te vinden.", intro_sub="Vier vragen, tien seconden. Daarna kijk ik wat echt past bij je budget en planning, en kom ik zelf bij je terug.",
@@ -145,14 +145,14 @@ UI = {
     by="Av", updated="Uppdaterad", min_read="min läsning", share="Dela",
     home="Start", read_next="Läs härnäst", more_in="Mer om", all_h="Alla guider",
     nav_topics="Ämnen", nav_kit="Gratis guide", nav_contact="Kontakt", lang_label="Språk",
-    cta_k="Tittar du på något specifikt?",
-    cta_b="Berätta vad du letar efter så hör jag av mig personligen. Fyra frågor, tio sekunder, sedan öppnas WhatsApp direkt.",
-    cta_btn="Skriv till mig på WhatsApp",
-    rail_q="Osäker på vad det här betyder för det du tittar på?", rail_btn="Fråga Kai",
+    cta_k="Köparguiden, gratis",
+    cta_b="Checklistan, dokumenten du ska be om, klausulerna i leasingavtalet och de verkliga siffrorna. Som pdf.",
+    cta_btn="Hämta den gratis guiden",
+    rail_q="Checklistan, dokumenten du ska be om, klausulerna i leasingavtalet och de verkliga siffrorna. Som pdf.", rail_btn="Hämta den gratis guiden",
     who_h="Jag heter Kai.",
-    who_p="Jag är strategisk investeringsrådgivare på Bali. Jag hjälper utländska köpare att granska en villa, en tomt eller ett projekt på ritning innan de skriver på: lagfarten, ägaren, detaljplanen, leasingavtalet, tillståndet och den verkliga avkastningen.",
+    who_p="Jag bor på Bali och skriver Bali Off Script: raka svar på vad utlänningar får äga, bygga och hyra ut här, med regeln bakom varje svar.",
     legal="Allmän information, inte juridisk, skattemässig eller finansiell rådgivning. Indonesiska regler ändras ofta och tillämpas olika mellan regionerna. Kontrollera allt med din egen notarie (PPAT), advokat och skatterådgivare, i Indonesien och i Sverige.",
-    role="Strategisk investeringsrådgivare",
+    role="Bali Off Script",
     f=dict(interest_h="Vad letar du efter på Bali?", interest_sub="Fyra snabba frågor. Sedan tittar jag på vad som faktiskt passar, och hör av mig själv på WhatsApp.", interests=["Mark att bygga på", "En färdig villa att bo i eller hyra ut", "En villa på ritning som investering", "Flytta hit: hyra, visum, flytt"], kit_opt="Bara den gratis köparguiden (pdf)", more_site="Läs alla guider", msg_interest="Jag letar efter: {interest}. ",
            title="Hitta rätt fastighet på Bali", desc="Berätta din budget och tidsplan så hör jag av mig personligen med mark, villor och projekt på Bali som faktiskt passar dig.",
            intro_h="Jag hjälper dig hitta rätt investering på Bali.", intro_sub="Fyra frågor, tio sekunder. Sedan tittar jag på vad som faktiskt passar din budget och tidsplan, och hör av mig själv.",
@@ -180,14 +180,14 @@ UI = {
     by="Av", updated="Oppdatert", min_read="min lesing", share="Del",
     home="Start", read_next="Les videre", more_in="Mer om", all_h="Alle guider",
     nav_topics="Temaer", nav_kit="Gratis guide", nav_contact="Kontakt", lang_label="Språk",
-    cta_k="Ser du på noe konkret?",
-    cta_b="Fortell meg hva du leter etter, så tar jeg kontakt personlig. Fire spørsmål, ti sekunder, så åpnes WhatsApp direkte.",
-    cta_btn="Skriv til meg på WhatsApp",
-    rail_q="Usikker på hva dette betyr for det du ser på?", rail_btn="Spør Kai",
+    cta_k="Kjøperguiden, gratis",
+    cta_b="Sjekklisten, dokumentene du bør be om, klausulene i leieavtalen og de virkelige tallene. Som pdf.",
+    cta_btn="Hent den gratis guiden",
+    rail_q="Sjekklisten, dokumentene du bør be om, klausulene i leieavtalen og de virkelige tallene. Som pdf.", rail_btn="Hent den gratis guiden",
     who_h="Jeg heter Kai.",
-    who_p="Jeg er strategisk investeringsrådgiver på Bali. Jeg hjelper utenlandske kjøpere med å sjekke en villa, en tomt eller et prosjekt på tegning før de signerer: hjemmelen, eieren, reguleringen, leieavtalen, lisensen og den virkelige avkastningen.",
+    who_p="Jeg bor på Bali og skriver Bali Off Script: rette svar på hva utlendinger kan eie, bygge og leie ut her, med regelen bak hvert svar.",
     legal="Generell informasjon, ikke juridisk, skattemessig eller finansiell rådgivning. Indonesiske regler endres ofte og praktiseres ulikt mellom regionene. Sjekk alt med din egen notar (PPAT), advokat og skatterådgiver, i Indonesia og i Norge.",
-    role="Strategisk investeringsrådgiver",
+    role="Bali Off Script",
     f=dict(interest_h="Hva ser du etter på Bali?", interest_sub="Fire raske spørsmål. Så ser jeg på hva som faktisk passer, og tar kontakt selv på WhatsApp.", interests=["Tomt å bygge på", "En ferdig villa å bo i eller leie ut", "En villa på tegning som investering", "Flytte hit: leie, visum, flytting"], kit_opt="Bare den gratis kjøperguiden (pdf)", more_site="Les alle guidene", msg_interest="Jeg ser etter: {interest}. ",
            title="Finn riktig eiendom på Bali", desc="Fortell meg budsjett og tidsplan, så tar jeg kontakt personlig med tomter, villaer og prosjekter på Bali som faktisk passer deg.",
            intro_h="Jeg hjelper deg å finne riktig investering på Bali.", intro_sub="Fire spørsmål, ti sekunder. Så ser jeg på hva som faktisk passer budsjettet og tidsplanen din, og tar kontakt selv.",
@@ -201,28 +201,13 @@ UI = {
            msg="Hei Kai, jeg heter {name}. Jeg fylte nettopp ut skjemaet på siden din. Budsjett: {budget}. Når: {when}. Snakkes!")),
 }
 
-# Kai, 21 Oct 2026: the free deal check, high on every page, in the reader's own language (see build.deal_box).
+# Kai, 18 Dec 2026: no service offers on the site. The old deal-check slot offers the free kit (see build.deal_box).
 DEAL = {
-    "fr": dict(k="Vérification gratuite.",
-               b="Vous regardez une villa, un terrain ou un projet ? Envoyez-le-moi avant de signer : titre, bail, zonage, vrai rendement.",
-               btn="Vérifier mon bien sur WhatsApp",
-               msg="Bonjour Kai, je lis votre page « {t} ». Pouvez-vous vérifier un bien à Bali pour moi ? Voici ce que je regarde : "),
-    "de": dict(k="Kostenloser Check.",
-               b="Sie haben eine Villa, ein Grundstück oder ein Projekt im Blick? Schicken Sie es mir, bevor Sie unterschreiben: Zertifikat, Pacht, Zonierung, echte Rendite.",
-               btn="Objekt per WhatsApp prüfen lassen",
-               msg="Hallo Kai, ich lese gerade Ihre Seite „{t}“. Können Sie ein Objekt auf Bali für mich prüfen? Das schaue ich mir an: "),
-    "nl": dict(k="Gratis check.",
-               b="Kijk je naar een villa, grond of een project? Stuur het me voordat je tekent: certificaat, lease, bestemming, echt rendement.",
-               btn="Laat je deal checken via WhatsApp",
-               msg="Hoi Kai, ik lees je pagina „{t}”. Kun je een deal op Bali voor me checken? Dit is waar ik naar kijk: "),
-    "sv": dict(k="Gratis koll.",
-               b="Tittar du på en villa, en tomt eller ett projekt? Skicka det till mig innan du skriver på: certifikat, lease, zon, verklig avkastning.",
-               btn="Låt mig kolla affären på WhatsApp",
-               msg="Hej Kai, jag läser din sida ”{t}”. Kan du kolla ett objekt på Bali åt mig? Det här tittar jag på: "),
-    "no": dict(k="Gratis sjekk.",
-               b="Ser du på en villa, en tomt eller et prosjekt? Send det til meg før du signerer: sertifikat, leie, regulering, reell avkastning.",
-               btn="Få avtalen sjekket på WhatsApp",
-               msg="Hei Kai, jeg leser siden din «{t}». Kan du sjekke et objekt på Bali for meg? Dette ser jeg på: "),
+    "fr": dict(k="Le guide de l'acheteur, gratuit.", b="La checklist, les documents à demander, les clauses du bail et les vrais chiffres. En PDF.", btn="Recevoir le guide gratuit", msg=""),
+    "de": dict(k="Der Käuferleitfaden, kostenlos.", b="Die Checkliste, die Dokumente, die Sie verlangen sollten, die Klauseln im Pachtvertrag und die echten Zahlen. Als PDF.", btn="Leitfaden kostenlos holen", msg=""),
+    "nl": dict(k="De kopersgids, gratis.", b="De checklist, de documenten om op te vragen, de leaseclausules en de echte cijfers. Als pdf.", btn="Download de gratis gids", msg=""),
+    "sv": dict(k="Köparguiden, gratis.", b="Checklistan, dokumenten du ska be om, klausulerna i leasingavtalet och de verkliga siffrorna. Som pdf.", btn="Hämta den gratis guiden", msg=""),
+    "no": dict(k="Kjøperguiden, gratis.", b="Sjekklisten, dokumentene du bør be om, klausulene i leieavtalen og de virkelige tallene. Som pdf.", btn="Hent den gratis guiden", msg=""),
 }
 
 ORDER = ["fr", "de", "nl", "sv", "no"]
@@ -286,7 +271,6 @@ def nav(B, lang, pages):
 <nav class="nav"><div class="nav-inner">
 <div class="nav-g"><button class="nav-t" type="button" aria-expanded="false">{u["nav_topics"]}</button><div class="nav-drop"><div class="nd-in">{topics}</div></div></div>
 <a class="nav-search" href="{B.BASE}{K.LANDING[lang]}">{u["nav_kit"]}</a>
-<a class="nav-search" href="{base}{u["contact_slug"]}/">{u["nav_contact"]}</a>
 <div class="nav-g"><button class="nav-t" type="button" aria-expanded="false">{u["lang_label"]}: {lang.upper()}</button><div class="nav-drop"><div class="nd-in">{langs}</div></div></div>
 </div></nav>
 </div>
@@ -304,7 +288,6 @@ def footer(B, lang):
 <div class="foot-links">
 <a href="{B.BASE}/{lang}/">{u["all_h"]}</a>
 <a href="{B.BASE}{K.LANDING[lang]}">{u["nav_kit"]}</a>
-<a href="{B.BASE}/{lang}/{u["contact_slug"]}/">{u["nav_contact"]}</a>
 <a href="{B.BASE}/about/">Kai</a>
 </div>
 </div>
@@ -328,7 +311,7 @@ def cta(B, lang):
 </div>
 </div>
 <div class="cta-acts">
-<a class="btn btn-wa" href="{B.BASE}/{lang}/{u["contact_slug"]}/">{B.wa_logo()}<span>{u["cta_btn"]}</span></a>
+<a class="btn btn-wa" href="{B.BASE}{K.LANDING[lang]}">{B.form_logo()}<span>{u["cta_btn"]}</span></a>
 </div>
 </section>"""
 
@@ -427,7 +410,7 @@ def article(B, lang, m, pages):
 <span>{u["updated"]} <time datetime="{updated}">{updated}</time></span>
 <span>{B.read_time(m["body"])} {u["min_read"]}</span>
 </div>
-{B.deal_box(m["group"], m["question"], path, kicker=DEAL[lang]["k"], line=DEAL[lang]["b"], btn=DEAL[lang]["btn"], msg=DEAL[lang]["msg"].format(t=m["question"])) if lang in DEAL else ""}
+{B.deal_box(m["group"], m["question"], path, kicker=DEAL[lang]["k"], line=DEAL[lang]["b"], btn=DEAL[lang]["btn"], msg="", href=f"{B.BASE}{K.LANDING[lang]}") if lang in DEAL else ""}
 <div class="art-grid">
 <div class="art-main">
 {hero}
@@ -441,7 +424,7 @@ def article(B, lang, m, pages):
 {rail_q}
 {K.mini(B, lang)}
 {share}
-<div class="rail-cta"><p>{u["rail_q"]}</p><a href="{B.BASE}/{lang}/{u["contact_slug"]}/">{B.wa_logo("ig ig-sm")}<span>{u["rail_btn"]}</span></a></div>
+<div class="rail-cta"><p>{u["rail_q"]}</p><a href="{B.BASE}{K.LANDING[lang]}">{B.form_logo("ig ig-sm")}<span>{u["rail_btn"]}</span></a></div>
 </aside>
 </div>
 </main>
@@ -477,7 +460,6 @@ def home(B, lang, pages, alts):
 <p class="hero-note">{u["home_note"]}</p>
 <div class="hero-acts">
 <a class="lnk lnk-solid" href="#kit">{u["nav_kit"]}</a>
-<a class="lnk lnk-wa" href="{B.BASE}/{lang}/{u["contact_slug"]}/">{B.form_logo("ig")}<span>{u["nav_contact"]}</span></a>
 </div>
 </div>
 <div class="hero-fig">
@@ -599,6 +581,5 @@ def build(B):
                 head_fn=lambda t, d, pth, _l=lang: head(B, _l, t, d, pth, alternates(B, kit_paths)),
                 nav_html=nav(B, lang, pages), footer_html=footer(B, lang)))
         urls.append((K.LANDING[lang], today))
-        B.write(f"/{lang}/{u['contact_slug']}/", contact(B, lang, pages, ""))
-        urls.append((f"/{lang}/{u['contact_slug']}/", today))
+        B.write(f"/{lang}/{u['contact_slug']}/", B.redirect_page(K.LANDING[lang]))   # Kai, 18 Dec 2026: no contact form
     return urls

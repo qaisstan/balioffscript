@@ -1,6 +1,6 @@
 ---
 title: Der Bali-Käuferleitfaden
-subtitle: Alles, was ich prüfe, bevor jemand unterschreibt. Die Dokumente, die Fragen, die Pachtklauseln, die Warnsignale und die echten Zahlen.
+subtitle: Alles, was Sie vor der Unterschrift prüfen sollten. Die Dokumente, die Fragen, die Pachtklauseln, die Warnsignale und die echten Zahlen.
 ---
 
 ## So nutzen Sie diesen Leitfaden
@@ -166,11 +166,9 @@ Das macht es nicht zu einem schlechten Geschäft. Es macht es zu einem anderen G
 
 ## 9. Was jetzt?
 
-Wenn Sie eine konkrete Immobilie im Blick haben, schicken Sie sie mir vor der Unterschrift: Lage, Titelart, die genannte Zonierung und die Genehmigungen, die man Ihnen gezeigt hat. Ich sage Ihnen, welches Glied der Kette zuerst bricht und was nötig wäre, um es zu reparieren.
-
-Das Nützlichste, was ich jemandem sagen kann, ist oft „nicht diese“. Ein Geschäft, das eine echte Prüfung nicht übersteht, ist es nicht wert, gemacht zu werden, egal wer verkauft.
+Wenn Sie eine konkrete Immobilie im Blick haben, gehen Sie diese Kette vor der Unterschrift mit Ihrem eigenen Notar (PPAT) und Anwalt durch: Lage, Titelart, die genannte Zonierung und die Genehmigungen, die man Ihnen gezeigt hat. So sehen Sie, welches Glied zuerst bricht.
 
 Kai
-Strategic Investment Advisor, Bali Off Script
+Bali Off Script
 
 > Allgemeine Information, keine Rechts-, Steuer- oder Finanzberatung. Indonesische Vorschriften ändern sich oft und werden je nach Regierungsbezirk unterschiedlich angewendet. Prüfen Sie alles mit Ihrem eigenen Notar (PPAT), Anwalt und Steuerberater, bevor Sie handeln.

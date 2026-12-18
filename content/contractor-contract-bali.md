@@ -30,7 +30,7 @@ Fixed price against a complete specification is the safest structure, and it dep
 
 Cost plus means you pay actual costs plus a margin. It works with a contractor you trust and close supervision, and it leaves you exposed to overruns.
 
-For most foreign clients I'd go fixed price against a properly detailed specification, with a defined variations process.
+For most foreign buyers, fixed price against a properly detailed specification, with a defined variations process.
 
 ## What the contract must contain
 

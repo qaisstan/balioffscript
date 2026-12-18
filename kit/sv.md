@@ -1,6 +1,6 @@
 ---
 title: Köparguiden för Bali
-subtitle: Allt jag kontrollerar innan någon skriver på. Dokumenten, frågorna, arrendeklausulerna, varningssignalerna och de verkliga siffrorna.
+subtitle: Allt att kontrollera innan du skriver på. Dokumenten, frågorna, arrendeklausulerna, varningssignalerna och de verkliga siffrorna.
 ---
 
 ## Så använder du guiden
@@ -168,11 +168,9 @@ Det gör det inte till en dålig affär. Det gör det till en annan affär än p
 
 ## 9. Vad nu?
 
-Har du en konkret bostad i sikte, skicka den till mig innan du skriver under: läge, typ av titel, zoneringen du har fått höra och tillstånden du har fått se. Jag säger vilken länk i kedjan som brister först och vad som skulle krävas för att laga den.
-
-Det mest användbara jag kan säga till någon är ofta „inte den här". En affär som inte klarar en riktig granskning är inte värd att göra, vem som än säljer.
+Har du en konkret bostad i sikte, gå igenom kedjan med din egen notarie (PPAT) och jurist innan du skriver under: läge, typ av titel, zoneringen du har fått höra och tillstånden du har fått se. Då ser du vilken länk som brister först.
 
 Kai
-Strategic Investment Advisor, Bali Off Script
+Bali Off Script
 
 > Allmän information, inte juridisk, skattemässig eller finansiell rådgivning. Indonesiska regler ändras ofta och tillämpas olika mellan distrikten. Kontrollera allt med din egen notarie (PPAT), jurist och skatterådgivare innan du agerar.

@@ -1,6 +1,6 @@
 ---
 title: De Bali-kopersgids
-subtitle: Alles wat ik controleer voordat iemand tekent. De documenten, de vragen, de leaseclausules, de rode vlaggen en de echte cijfers.
+subtitle: Alles wat je controleert voordat je tekent. De documenten, de vragen, de leaseclausules, de rode vlaggen en de echte cijfers.
 ---
 
 ## Zo gebruik je deze gids
@@ -167,11 +167,9 @@ Dat maakt het geen slechte deal. Het maakt het een andere deal dan in de brochur
 
 ## 9. En nu?
 
-Kijk je naar een concrete woning, stuur haar dan naar mij vóór je tekent: ligging, type titel, de genoemde bestemming en de vergunningen die je hebt gezien. Ik vertel je welke schakel als eerste breekt, en wat er nodig is om die te repareren.
-
-Het nuttigste wat ik iemand kan zeggen, is vaak „niet deze". Een deal die een echte controle niet overleeft, is het niet waard om te doen, wie er ook verkoopt.
+Kijk je naar een concrete woning, loop deze keten dan vóór je tekent door met je eigen notaris (PPAT) en advocaat: ligging, type titel, de genoemde bestemming en de vergunningen die je hebt gezien. Zo zie je welke schakel als eerste breekt.
 
 Kai
-Strategisch investeringsadviseur, Bali Off Script
+Bali Off Script
 
 > Algemene informatie, geen juridisch, fiscaal of financieel advies. Indonesische regels veranderen vaak en worden per regentschap anders toegepast. Controleer alles met je eigen notaris (PPAT), advocaat en belastingadviseur voordat je handelt.

@@ -12,7 +12,7 @@ youtube: Zh6gIKWETqE
 youtube_title: Your Money Is No Longer Welcome. Where Do You Buy Now?
 youtube_date: 2026-11-30T09:50:27+08:00
 youtube_duration: PT7M31S
-youtube_chapters: 0:00 The doors are closing|1:08 Spain, Portugal, Dubai, Thailand|2:49 Bali, next to each one|3:40 Is Bali perfect?|4:26 Can you own something here?|5:07 Buy, build or find|6:11 Send me a message|6:27 Where I'd put my money
+youtube_chapters: 0:00 The doors are closing|1:08 Spain, Portugal, Dubai, Thailand|2:49 Bali, next to each one|3:40 Is Bali perfect?|4:26 Can you own something here?|5:07 Buy, build or find|6:11 The last word|6:27 Where I'd put my money
 ---
 
 Across Europe, buying property to get residency has been closing down route by route. That's a big part of why attention has moved east.

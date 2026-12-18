@@ -1,6 +1,6 @@
 ---
 title: The Lombok Buyer's Kit
-subtitle: Everything I check before anyone signs for land or a villa in Lombok. The documents, the questions, the lease clauses, the red flags and the real numbers.
+subtitle: Everything to check before you sign for land or a villa in Lombok. The documents, the questions, the lease clauses, the red flags and the real numbers.
 ---
 
 ## How to use this kit
@@ -186,14 +186,9 @@ Land is priced per are, which is 100 m². These are asking prices that Lombok la
 
 ## 8. What to do next
 
-If you're looking at a property in Lombok, send it to me before you sign anything: the location, the type of title, the zoning you were told and any permits you were shown. I'll tell you which link breaks first and what it would take to fix it.
-
-**Send it on WhatsApp: [+44 7441 340188](https://wa.me/447441340188?text=Hi%20Kai%2C%20I%27d%20like%20you%20to%20check%20a%20Lombok%20deal%20before%20I%20sign.).** I tell you what it takes and what it costs before I start.
-
-Sometimes my answer is "not this one". That's still cheaper than finding out after you've paid.
+If you're looking at a property in Lombok, go through this chain with your own notary (PPAT) and your own lawyer before you sign anything: the location, the type of title, the zoning you were told and any permits you were shown. That shows you which link breaks first.
 
 Kai
-
-Property Advisor, Lombok Off Script
+Lombok Off Script
 
 > Checked in December 2026. Rental averages: AirROI (Prabu) and Airbtics (Lombok South). This is general information, not legal, tax or financial advice. Rules change, and each regency applies them in its own way. Check everything with your own Indonesian notary (PPAT), lawyer and tax consultant before you act on it.

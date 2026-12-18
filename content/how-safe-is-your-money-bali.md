@@ -81,8 +81,6 @@ This market isn't more dangerous than others. It's less forgiving when you skip 
 
 Before you transfer anything, [run through the list](/check/). If something on it can't be answered, that's your answer.
 
-Send me the deal first. Having someone look at it costs you nothing.
-
 ## Common questions
 
 ### How do you protect your money when buying in Bali?

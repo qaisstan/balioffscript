@@ -81,7 +81,7 @@ GA4_ID = "G-9LMCFLT4XX"
 GSC_VERIFY = ""
 
 AUTHOR = "Kai"
-AUTHOR_ROLE = "Strategic Investment Advisor"
+AUTHOR_ROLE = "Bali Off Script"  # Kai, 18 Dec 2026: no job title on the site
 # Drop the file in assets/ under this name. If it isn't there, the portrait is
 # simply skipped rather than rendering a broken image on all 27 pages.
 AUTHOR_PHOTO = "kai.jpg"
@@ -911,8 +911,7 @@ def nav(active=""):
         ("Free Buyer's Kit", "/buyers-kit/", "The checklist, questions, lease clauses and red flags, as a PDF"),
         ("Return calculator", "/calculator/", "What a property really returns after every cost"),
         ("Area map", "/areas/#map", "What governs each area, regency by regency"),
-        ("Check my deal", "/deal-check/", "Send me the deal before you sign"),
-        ("What I&rsquo;d check first", "/check/", "The intake list for a live deal"),
+        ("What to check first", "/check/", "The order a Bali deal holds or breaks"),
         ("Due diligence checklist", "/checklist/", "Print it and take it to viewings"),
         ("About", "/about/", "Who writes this, and why"),
         ("Every answer", "/all/", "The full index, all of it on one page"),
@@ -943,7 +942,7 @@ def footer(extra=""):
 <p class="foot-note"><a href="mailto:{EMAIL}">{EMAIL}</a></p>
 </div>
 <div class="foot-links">
-<a class="ig-link" href="{BASE}/opportunities/">{form_logo("ig ig-sm")}<span>Find the right one</span></a>
+<a class="ig-link" href="{BASE}/buyers-kit/">{form_logo("ig ig-sm")}<span>Free Buyer&rsquo;s Kit</span></a>
 <a href="{BASE}/buyers-kit/">Free Buyer's Kit</a>
 <a href="{BASE}/guides/">Free guides</a>
 <a href="{BASE}/all/">Every answer</a>
@@ -952,7 +951,7 @@ def footer(extra=""):
 <a href="{BASE}/ownership/leasehold-vs-freehold-bali/">Leasehold vs freehold</a>
 <a href="{BASE}/calculator/">ROI calculator</a>
 <a href="{BASE}/about/">About</a>
-<a href="{BASE}/check/">What I'd check first</a>
+<a href="{BASE}/check/">What to check first</a>
 <a href="{BASE}/checklist/">Due diligence checklist</a>
 <a href="{BASE}/disclaimer/">Disclaimer</a>
 <a href="{BASE}/privacy/">Privacy</a>
@@ -1094,24 +1093,20 @@ def lead_wa(context=""):
     return f"https://wa.me/{LEAD_WHATSAPP}?text={quote(msg)}"
 
 
-def cta(kicker="Want me to find you the right one?",
-        body="Tell me what you are looking for and I will come back to you personally. "
-             "Four questions, about ten seconds, then it opens straight into my WhatsApp.",
-        btn="Message me on WhatsApp"):
-    """One route only. It runs through /opportunities/ rather than a raw wa.me
-    link because that qualifies the person, records the lead, and keeps
-    Indonesian numbers out of Kai's WhatsApp, which a direct link cannot do."""
+def cta(kicker=None, body=None, btn=None):
+    """Kai, 18 Dec 2026: no service offers anywhere on the site. Every CTA is the free Buyer's Kit.
+    The arguments are kept so old callers still work, and ignored."""
     return f"""<section class="cta">
 <div class="cta-id">
 {portrait()}
 <div class="cta-said">
-<p class="cta-k">{kicker}</p>
-<p class="cta-b">{body}</p>
+<p class="cta-k">The free Bali Buyer's Kit</p>
+<p class="cta-b">The checklist, the documents to ask for, the lease clauses and the real numbers, as a free PDF.</p>
 <p class="cta-by">{AUTHOR}, {AUTHOR_ROLE}</p>
 </div>
 </div>
 <div class="cta-acts">
-<a class="btn btn-wa" href="{BASE}/opportunities/">{wa_logo()}<span>{btn}</span></a>
+<a class="btn btn-wa" href="{BASE}/buyers-kit/">{form_logo()}<span>Get the free kit</span></a>
 </div>
 </section>"""
 
@@ -1136,34 +1131,18 @@ def bridge(cat):
             f'<a href="#kit">get the free Buyer\'s Kit</a>.</aside>')
 
 
-# Kai, 21 Oct 2026: the free deal check, high on every buyer page. The reader sends the villa, plot or project before
-# signing; that conversation is where Kai's advisory (or a better project) comes in. Straight to WhatsApp, with the page in
-# the message so Kai knows what they were reading, and a GA event so we can see which pages make conversations.
-DEAL_CHECK = {
-    "ownership": "Looking at a lease, a certificate or a nominee setup? Send it to me before you sign.",
-    "company": "Setting up a PT PMA to buy or rent? Send me the plan before you pay anyone.",
-    "tax": "Not sure what a deal will really cost you in tax? Send it to me before you sign.",
-    "visas": "Planning to buy and live here? Send me the property before you sign.",
-    "building": "Planning to build? Send me the plot before you pay. Zoning and access first.",
-    "rental": "Got a villa with promised returns? Send me the numbers. I'll tell you what they leave out.",
-    "areas": "Found a villa or plot in this area? Send me the listing before you sign.",
-    "living": "Thinking about buying here one day? Send me any listing. I'll tell you honestly if it's worth it.",
-    "compare": "Comparing Bali with somewhere else? Send me the Bali deal you're looking at.",
-}
+# Kai, 18 Dec 2026: the old "free deal check" box is gone (no service offers on the site). The same slot now
+# offers the free Buyer's Kit. langs.py passes its own words and its own kit page.
+DEAL_CHECK = {k: "" for k in ("ownership", "company", "tax", "visas", "building", "rental", "areas", "living", "compare")}
 
 
-def deal_box(cat, title, path, kicker=None, line=None, btn="Free deal check on WhatsApp", msg=None):
+def deal_box(cat, title, path, kicker=None, line=None, btn=None, msg=None, href=None):
     if cat not in DEAL_CHECK and line is None:
         return ""
-    from urllib.parse import quote
-    msg = msg or f"Hi Kai, I'm reading your page \"{title}\". Can you check a Bali deal for me? Here's what I'm looking at: "
-    href = f"https://wa.me/{LEAD_WHATSAPP}?text={quote(msg)}"
-    track = ("if(window.gtag)gtag('event','generate_lead',{event_category:'dealcheck',event_label:'" +
-             path.replace("'", "") + "'})")
-    return (f'<aside class="dealbox"><div class="dealbox-t"><b>{kicker or "Free deal check."}</b> '
-            f'{line or DEAL_CHECK[cat]}</div>'
-            f'<a class="dealbox-btn" href="{href}" target="_blank" rel="noopener" onclick="{track}">'
-            f'{wa_logo("ig ig-sm")}<span>{btn}</span></a></aside>')
+    href = href or f"{BASE}/buyers-kit/"
+    return (f'<aside class="dealbox"><div class="dealbox-t"><b>{kicker or "The free Buyer&rsquo;s Kit."}</b> '
+            f'{line or "The checklist, the documents to ask for, the lease clauses and the real numbers."}</div>'
+            f'<a class="dealbox-btn" href="{href}">{form_logo("ig ig-sm")}<span>{btn or "Get the free kit"}</span></a></aside>')
 
 
 def kit_mini(lang="en"):
@@ -1274,10 +1253,10 @@ def rail_questions(faq):
 def rail_cta():
     """The rail follows the reader down the page, so this is the only CTA that
     is on screen the whole way through rather than only at the end."""
-    return (f'<div class="rail-cta"><p>Not sure how this applies to the place '
-            f'you are looking at?</p>'
-            f'<a href="{BASE}/opportunities/">{wa_logo("ig ig-sm")}'
-            f'<span>Ask {AUTHOR}</span></a></div>')
+    return (f'<div class="rail-cta"><p>The free Bali Buyer&rsquo;s Kit: the checklist, '
+            f'the documents and the lease clauses.</p>'
+            f'<a href="{BASE}/buyers-kit/">{form_logo("ig ig-sm")}'
+            f'<span>Get the free kit</span></a></div>')
 
 
 def article(m, siblings):
@@ -1337,8 +1316,7 @@ def article(m, siblings):
                               "cssSelector": [".standfirst", ".prose h2"]},
                 "isAccessibleForFree": True,
                 "wordCount": len(re.sub(r"[^\w\s]", " ", m["body"]).split()),
-                "author": {"@type": "Person", "name": AUTHOR, "jobTitle": AUTHOR_ROLE,
-                           "url": SITE_URL + "/about/", **SAME},
+                "author": {"@type": "Person", "name": AUTHOR,                            "url": SITE_URL + "/about/", **SAME},
                 "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL,
                               "logo": {"@type": "ImageObject",
                                        "url": f"{SITE_URL}/icon-512.png"}},
@@ -1496,24 +1474,18 @@ CHECK_ITEMS = [
 
 ABOUT_FAQ = [
     ("Who is Kai from Bali Off Script?",
-     "Kai is a strategic investment advisor based in Bali. He helps foreign buyers and investors check "
-     "villas, land and off-plan projects before they sign: the land certificate, the owner, the zoning, "
-     "the lease, the rental licence and the real return after costs."),
+     "Kai lives in Bali and writes Bali Off Script, a free guide to what foreigners can own, build and rent out "
+     "in Bali: land certificates, zoning, leases, rental licences and the real return after costs."),
     ("Is Bali Off Script a real estate agency?",
      "No. Bali Off Script is an independent guide to buying, building and living in Bali, written by Kai. "
-     "Kai works in Bali property, so he isn't neutral, and he says so. He'll still tell you "
-     "when a deal isn't worth doing."),
+     "It doesn't sell property."),
     ("Can a foreigner buy a villa in Bali?",
      "Yes, but not as freehold. Foreigners can hold a leasehold, Hak Pakai with residency, or HGB through "
-     "a PT PMA company. Nominee arrangements are void. Kai helps buyers pick the structure that fits what "
-     "they actually want to do with the property."),
-    ("What does a first conversation with Kai cost?",
-     "Nothing. Send the location, the title type, the zoning you were told and any permits you were shown, "
-     "and Kai will tell you what he'd check first."),
+     "a PT PMA company. Nominee arrangements are void."),
     ("Which languages does Bali Off Script cover?",
      "The site has guides in English, French, German, Dutch, Swedish and Norwegian, written for how buyers "
-     "from each country think about Bali. Kai replies on WhatsApp in English or Swedish."),
-    ("Which areas of Bali does Kai cover?",
+     "from each country think about Bali."),
+    ("Which areas of Bali does the site cover?",
      "All of Bali and the islands around it: Canggu, Berawa, Pererenan, Seminyak, Umalas, Uluwatu and the "
      "Bukit, Sanur, Ubud, Tabanan, Nusa Penida, Lombok and the Gilis. Rules and enforcement differ by "
      "regency, so the area changes the answer."),
@@ -1524,8 +1496,8 @@ def about_page():
     """The entity page. Search engines and answer engines both need one place
     that states plainly who publishes this and what they do, otherwise a
     'who is X' question has nothing to resolve against."""
-    desc = ("Kai is an investment advisor in Bali. He checks villas, land and off-plan deals for foreign "
-            "buyers before they sign: title, zoning, lease, permits and return.")
+    desc = ("Kai lives in Bali and writes Bali Off Script: plain answers on what foreigners can own, build "
+            "and rent out in Bali, with the regulation behind each one.")
     n_pages = len(ALL_PAGES)
     faq_entities = [{"@type": "Question", "name": q,
                      "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ABOUT_FAQ]
@@ -1535,10 +1507,9 @@ def about_page():
             {"@type": "AboutPage", "url": f"{SITE_URL}/about/", "name": f"About {AUTHOR}, {SITE_NAME}",
              "description": desc, "inLanguage": "en", "mainEntity": {"@id": f"{SITE_URL}/#kai"}},
             {"@type": "Person", "@id": f"{SITE_URL}/#kai", "name": AUTHOR,
-             "jobTitle": AUTHOR_ROLE, "url": f"{SITE_URL}/about/",
+             "url": f"{SITE_URL}/about/",
              "image": f"{SITE_URL}/{AUTHOR_PHOTO}", **SAME,
              "description": desc,
-             "worksFor": {"@id": f"{SITE_URL}/#org"},
              "homeLocation": {"@type": "Place", "name": "Bali, Indonesia"},
              "knowsLanguage": ["en", "sv"],
              "knowsAbout": ["Bali property investment", "Buying a villa in Bali as a foreigner",
@@ -1547,15 +1518,13 @@ def about_page():
                             "Bali zoning and RDTR", "PBG and SLF permits", "Villa rental licensing",
                             "Bali rental yields", "Off-plan villas in Bali", "Second Home visa",
                             "Investor KITAS", "Canggu", "Uluwatu", "Ubud", "Sanur", "Lombok"]},
-            {"@type": "ProfessionalService", "@id": f"{SITE_URL}/#org", "name": SITE_NAME,
+            {"@type": "Organization", "@id": f"{SITE_URL}/#org", "name": SITE_NAME,
              "url": SITE_URL, "logo": f"{SITE_URL}/icon-512.png", "image": f"{SITE_URL}/icon-512.png",
              "description": TAGLINE, **SAME,
              "founder": {"@id": f"{SITE_URL}/#kai"},
-             "serviceType": "Strategic investment advice for foreign property buyers in Bali",
              "areaServed": [{"@type": "Place", "name": "Bali, Indonesia"},
                             {"@type": "Place", "name": "Lombok, Indonesia"},
-                            {"@type": "Place", "name": "Nusa Penida, Indonesia"}],
-             "availableLanguage": ["English", "French", "German", "Dutch", "Swedish", "Norwegian"]},
+                            {"@type": "Place", "name": "Nusa Penida, Indonesia"}],},
             {"@type": "FAQPage", "mainEntity": faq_entities},
         ],
     })
@@ -1564,24 +1533,24 @@ def about_page():
         for q, a in ABOUT_FAQ)
     langs = "".join(f'<li><a href="{BASE}{href}" hreflang="{code}">{name}</a></li>'
                     for code, name, href in live_langs() if code != "en")
-    return f"""{head(f"{AUTHOR}, Strategic Investment Advisor for Bali Property", desc, "/about/")}
+    return f"""{head(f"About {AUTHOR}, {SITE_NAME}", desc, "/about/")}
 <script type="application/ld+json">{schema}</script>
 {nav()}
 <main class="wrap article">
 <p class="eyebrow">About</p>
-<h1>I'm Kai. I check Bali property deals before foreign buyers sign.</h1>
-<p class="standfirst">Thinking about a villa, a plot of land or an off-plan project here? I'll tell you if it's worth your money and how to hold it legally, before you sign anything.</p>
+<h1>I'm Kai. I write Bali Off Script.</h1>
+<p class="standfirst">Plain answers on what foreigners can own, build and rent out in Bali, with the rule behind each one.</p>
 
 <div class="who who-about">
 {portrait("who-photo")}
 <div>
 <h2 class="who-h">{AUTHOR}</h2>
-<p class="who-b">{AUTHOR_ROLE}, based in Bali. I work with foreign buyers and investors here. What can you actually own? What can you legally build and rent out? What does the deal return once every cost is in? And which setups fall apart the moment someone looks at them closely?</p>
+<p class="who-b">Based in Bali. The site answers the questions foreigners ask before they buy here. What can you actually own? What can you legally build and rent out? What does the deal return once every cost is in? And which setups fall apart the moment someone looks at them closely?</p>
 </div>
 </div>
 
 <div class="prose">
-<h2>What I help with</h2>
+<h2>What the site covers</h2>
 <ul>
 <li><strong>Buying a villa in Bali as a foreigner.</strong> Leasehold, Hak Pakai with residency, or HGB through a PT PMA, and which one fits what you actually want to do with the property</li>
 <li><strong>Land and title due diligence.</strong> The certificate (SHM, SHGB or Hak Pakai), the BPN check, the owner and the heirs, the access road and the boundaries</li>
@@ -1594,8 +1563,8 @@ def about_page():
 </ul>
 <p>Every island plays by its own rules. Spatial plans, permit times and enforcement change from one regency to the next, and copying what worked in Canggu over to Lombok is a common and expensive mistake.</p>
 
-<h2>Who I work with</h2>
-<p>Buyers from Australia, the UK, the US, Singapore and all over Europe. Most of them compare Bali with what they know from home: Spain and Portugal, Mauritius and Dubai, Thailand and Mallorca. That's why parts of this site are written for buyers from specific countries, in their own language:</p>
+<h2>Who reads it</h2>
+<p>Readers from Australia, the UK, the US, Singapore and all over Europe. Most of them compare Bali with what they know from home: Spain and Portugal, Mauritius and Dubai, Thailand and Mallorca. That's why parts of this site are written for buyers from specific countries, in their own language:</p>
 <ul>{langs}</ul>
 
 <h2>Why this site exists</h2>
@@ -1603,7 +1572,7 @@ def about_page():
 <p>So here they are. Foreigners can't own freehold land in Indonesia. Nominee deals, still the most common setup sold on the island, have been void since 1960 and a crime in Bali since February 2026. The rental yields in the ads are gross: no platform commission, no regional tax, no management, no staff and, on a lease, no mention that the asset runs out. None of this is secret. It just doesn't help close a sale.</p>
 <p>Every page names the regulation it relies on and the date I last checked it. The videos that started Bali Off Script reached more than 1.7 million views in one month, mostly from people asking the questions these pages answer.</p>
 
-<h2>How to judge whether I'm any use</h2>
+<h2>How to judge this site</h2>
 <p>Not by testimonials. Anyone can write those. Check whether the reasoning holds up:</p>
 <ul>
 <li>Where there's a regulation, I name it by number, so you can look it up yourself instead of taking my word for it</li>
@@ -1614,13 +1583,8 @@ def about_page():
 </ul>
 <p>The <a href="{BASE}/calculator/">return calculator</a> is the best example. It shows what a property really returns after every cost, including the lease running down, which turns an advertised 12% into something very different. Someone who only wanted to sell you a villa wouldn't build that.</p>
 
-<h2>How I work</h2>
-<p>Send me a deal and I'll tell you which link breaks first: the zoning, the licence, the lease term or the numbers. Here's the <a href="{BASE}/check/">intake list</a>, and the <a href="{BASE}/buyers-kit/">Buyer's Kit</a> is the full checklist I use. The first look is free.</p>
-<p>Often the most useful thing I can say is &ldquo;not this one&rdquo;. If a deal can't survive a proper check, it isn't worth doing, whoever is selling it.</p>
-
 <h2>What this is not</h2>
-<p>This isn't legal, tax or financial advice, and reading it doesn't make me your advisor. I'm not a notary, a lawyer or a tax consultant. Indonesian rules change often, and every regency and office applies them a little differently. Before you sign anything or send any money, check it with your own licensed notary or PPAT, your own lawyer and your own registered tax consultant. Not the seller's. The <a href="{BASE}/disclaimer/">full disclaimer is here</a>.</p>
-<p>I work in Bali property. That's how I know what goes wrong, and it also means I'm not neutral. So check what I tell you with your own notary, lawyer and tax consultant, the same way you would with anyone else here.</p>
+<p>This isn't legal, tax or financial advice. I'm not a notary, a lawyer or a tax consultant. Indonesian rules change often, and every regency and office applies them a little differently. Before you sign anything or send any money, check it with your own licensed notary or PPAT, your own lawyer and your own registered tax consultant. Not the seller's. The <a href="{BASE}/disclaimer/">full disclaimer is here</a>.</p>
 </div>
 
 <section class="faqs"><h2 id="common-questions">Common questions</h2>{faq_rows}</section>
@@ -1635,8 +1599,7 @@ def about_page():
 
 
 def check_page():
-    desc = ("The information I need to tell you whether a Bali property works, and the "
-            "list of things that decide it, in the order they decide it.")
+    desc = ("The things that decide whether a Bali property works, in the order they decide it.")
     blocks = "".join(
         f"""<section class="chk">
 <h2>{title}</h2>
@@ -1644,17 +1607,17 @@ def check_page():
 </section>"""
         for title, items in CHECK_ITEMS
     )
-    return f"""{head("What I'd check first before you buy", desc, "/check/")}
+    return f"""{head("What to check first before you buy", desc, "/check/")}
 {nav()}
 <main class="wrap article">
 <p class="eyebrow">Before you commit</p>
-<h1>What I'd check first</h1>
+<h1>What to check first</h1>
 <p class="standfirst">{desc}</p>
 
 <div class="prose">
 <p>Most Bali deals do not fail on price. They fail because one link in a chain does not match the others, and nobody checked the chain in order.</p>
 <p>The order is: <strong>land → owner → agreement → zoning → permitted use → business classification → PBG → SLF → operating licence</strong>. A break anywhere invalidates everything downstream. A beautiful plot with clean title is worthless for a rental business if the classification is closed, and a perfect licence is worthless if the building has no PBG.</p>
-<p>Below is what I go through. If you send me these, I can tell you where the problem is. If a seller becomes evasive about any single line, you have already learned something.</p>
+<p>Below is the list. If a seller becomes evasive about any single line, you have already learned something.</p>
 </div>
 
 {DIAGRAMS["chain"]()}
@@ -1668,7 +1631,7 @@ def check_page():
 </div>
 
 {kit_box("check")}
-{share_bar("What I'd check first before you buy", "/check/")}
+{share_bar("What to check first before you buy", "/check/")}
 {cta("Want me to look at the numbers with you?",
      "Location, title type, zoning, and any permits you've been shown. I'll tell you which link in the chain breaks, and what it would take to fix it. ",
      "Message me on WhatsApp").replace(f'href="{BASE}/opportunities/"', f'href="{BASE}/deal-check/"')}
@@ -1700,7 +1663,7 @@ def home(pages):
              "potentialAction": {"@type": "SearchAction",
                                  "target": SITE_URL + "/search/?q={search_term_string}",
                                  "query-input": "required name=search_term_string"}},
-            {"@type": "ProfessionalService", "@id": f"{SITE_URL}/#org",
+            {"@type": "Organization", "@id": f"{SITE_URL}/#org",
              "name": SITE_NAME, "url": SITE_URL, "description": TAGLINE,
              "logo": f"{SITE_URL}/icon-512.png", "image": f"{SITE_URL}/icon-512.png",
              **SAME,
@@ -1712,13 +1675,10 @@ def home(pages):
                             "Hak Pakai", "HGB", "Leasehold in Indonesia",
                             "PT PMA", "Indonesian visas", "Villa rental licensing",
                             "Bali zoning and building permits"],
-             "serviceType": "Property advisory for foreign buyers in Bali",
              "priceRange": "$$"},
             {"@type": "Person", "@id": f"{SITE_URL}/#kai",
-             "name": AUTHOR, "jobTitle": AUTHOR_ROLE,
-             "url": SITE_URL + "/about/", **SAME,
+             "name": AUTHOR,              "url": SITE_URL + "/about/", **SAME,
              "image": f"{SITE_URL}/{AUTHOR_PHOTO}",
-             "worksFor": {"@id": f"{SITE_URL}/#org"},
              "knowsAbout": ["Indonesian property law", "Bali real estate",
                             "PT PMA", "Indonesian visas", "Land zoning"]},
         ],
@@ -1734,12 +1694,12 @@ def home(pages):
 <main>
 <section class="hero-split">
 <div class="hero-copy">
-<h1 class="hero-h">Send me the deal<br><span>before you sign it.</span></h1>
+<h1 class="hero-h">Bali property,<br><span>the straight answers.</span></h1>
 <p class="hero-sub">What a certificate actually gives you. What you can legally build and rent on the land. What a deal returns once every real cost is counted.</p>
 <p class="hero-note">Eyes on the ground in Bali. Message me before you sign anything.</p>
 <div class="hero-acts">
 <a class="lnk lnk-solid" href="{BASE}/calculator/">Work out the real return</a>
-<a class="lnk lnk-wa" href="{BASE}/opportunities/">{form_logo("ig")}<span>Find the right one</span></a>
+<a class="lnk lnk-wa" href="{BASE}/buyers-kit/">{form_logo("ig")}<span>Free Buyer&rsquo;s Kit</span></a>
 </div>
 <form class="hero-search" action="{BASE}/search/">
 <input type="search" name="q" placeholder="nominee, E33G, BPHTB, Pererenan…" aria-label="Search">
@@ -1767,8 +1727,7 @@ def home(pages):
 {portrait("who-photo")}
 <div>
 <h2 class="who-h">I'm {AUTHOR}.</h2>
-<p class="who-b">I advise on property in Bali, and I'm on the ground here. This site exists because the honest answers to these questions are not what gets published. The market runs on optimism, and buyers find out afterwards. Everything here carries the regulation it comes from and the date I last checked it.</p>
-<p class="who-b">If you're looking at something specific, send it to me. I'll tell you what I'd check first.</p>
+<p class="who-b">I live in Bali and write Bali Off Script. This site exists because the honest answers to these questions are not what gets published. The market runs on optimism, and buyers find out afterwards. Everything here carries the regulation it comes from and the date I last checked it.</p>
 </div>
 </div>
 </section>
@@ -1874,7 +1833,7 @@ def all_page(pages):
 <p class="standfirst">{len(pages)} answers across eight sections, written from the regulations rather than from the sales pitch.</p>
 <div class="ax-tools">
 <a class="lnk lnk-solid" href="{BASE}/calculator/">Return calculator</a>
-<a class="lnk lnk-wa" href="{BASE}/opportunities/">{form_logo("ig")}<span>Find the right one</span></a>
+<a class="lnk lnk-wa" href="{BASE}/buyers-kit/">{form_logo("ig")}<span>Free Buyer&rsquo;s Kit</span></a>
 <a class="lnk" href="{BASE}/areas/#map">Area map</a>
 </div>
 {blocks}
@@ -2179,7 +2138,7 @@ def _bio_page(path, title, desc, where, brand, feats, books, about):
     from urllib.parse import quote
 
     # Headline, small line, and the end of the WhatsApp message (sendable as it is).
-    go_b, go_s = "Message me on WhatsApp", "Buying, building, selling or stuck with a deal? I reply myself."
+    go_b, go_s = "Message me on WhatsApp", f"Questions about life in {where}? Say hi."
     ask = f"I have a question about property in {where}."
     msg_ig = f"Hi Kai, I found {brand} on Instagram. {ask}"
     msg_web = f"Hi Kai, I was reading balioffscript.com. {ask}"
@@ -2212,8 +2171,8 @@ def _bio_page(path, title, desc, where, brand, feats, books, about):
 
 <section class="me rise">
   <div class="ph"><img src="{BASE}/kai/kai-round.jpg" alt="Kai" width="90" height="90"></div>
-  <h1 class="nm">Kai <span>&middot; Property advisor in {where}</span></h1>
-  <p class="ln">I help you buy and build without losing money.</p>
+  <h1 class="nm">Kai <span>&middot; Living in {where}</span></h1>
+  <p class="ln">Straight answers on owning, building and living in {where}.</p>
 </section>
 
 <a class="go rise" id="wa" style="animation-delay:.08s" data-b="whatsapp" target="_blank" rel="noopener"
@@ -2281,19 +2240,17 @@ def opportunities_page():
                         ("move", "moving", "Moving to Bali", "guide_moving"),
                         ("visa", "visa", "The Bali Visa Guide", "guide_visa")])
     kit = _bio_feat("kit", "The Bali Buyer's Kit", "The Bali Buyer's Kit",
-                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before anyone signs.",
+                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. What to check before you sign.",
                     "guide_kit", K.LANDING["en"], .24)
     areas = _bio_feat("areas", "Where to Buy in Bali", "Where to Buy in Bali",
                       "Land prices, who rents there and the catch in every area worth buying in.",
                       "guide_areas", G.GUIDES["areas"]["path"], .2)
     about = ("  <p>I&rsquo;m Kai. Swedish, living in Bali.</p>\n"
-             "  <p>I help foreigners buy, build and sell property here, and I go through deals before they sign. "
-             "I know the developers, the notaries and the builders on this island.</p>\n"
-             "  <p>I&rsquo;ve done this long enough to know which deals hold up and which don&rsquo;t, and I&rsquo;ve "
-             "helped a lot of people into good ones. Whatever you&rsquo;re planning, ask me first.</p>")
+             "  <p>I write Bali Off Script: plain answers on what foreigners can own, build and rent out here, "
+             "with the rule behind each one. The guides above are free.</p>")
     return _bio_page(
-        path="/opportunities/", title="Kai | Bali property advisor",
-        desc=("Message Kai on WhatsApp, or get his free Bali guides: the Buyer's Kit, visas, ownership, "
+        path="/opportunities/", title="Kai | Bali Off Script",
+        desc=("Kai's free Bali guides: the Buyer's Kit, visas, ownership, "
               "rental income, areas and building."),
         where="Bali", brand="Bali Off Script", feats=f"{areas}\n{kit}", books=books, about=about)
 
@@ -2317,16 +2274,14 @@ def lombok_page():
     name, cov, kit_path = (("The Lombok Buyer's Kit", "lombok-kit", LK.KIT["path"]) if LK.KIT_LINKED
                            else ("The Buyer's Kit", "kit", K.LANDING["en"]))
     kit = _bio_feat(cov, name, name,
-                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. Everything I check before anyone signs.",
+                    "The checklist, 20 questions, 12 lease clauses and 15 red flags. What to check before you sign.",
                     "guide_kit", kit_path, .2)
     about = ("  <p>I&rsquo;m Kai. Swedish, living in Indonesia.</p>\n"
-             "  <p>I help foreigners buy, build and sell property in Bali and Lombok, and I go through deals "
-             "before they sign.</p>\n"
-             "  <p>I&rsquo;ve done this long enough to know which deals hold up and which don&rsquo;t, and I&rsquo;ve "
-             "helped a lot of people into good ones. Whatever you&rsquo;re planning in Lombok, ask me first.</p>")
+             "  <p>I write about Bali and Lombok: plain answers on what foreigners can own, build and rent out, "
+             "with the rule behind each one. The guides above are free.</p>")
     return _bio_page(
-        path="/lombok/", title="Kai | Lombok property advisor",
-        desc=("Message Kai on WhatsApp about property in Lombok, or get his free guides: the Buyer's Kit, "
+        path="/lombok/", title="Kai | Lombok Off Script",
+        desc=("Kai's free Lombok guides: the Buyer's Kit, "
               "ownership, building and visas."),
         where="Lombok", brand="Lombok Off Script", feats=kit, books=books, about=about)
 
@@ -2367,7 +2322,7 @@ def deal_check_page():
     faq = "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in DEAL_CHECK_FAQ)
     schema = json.dumps({"@context": "https://schema.org", "@graph": [
         {"@type": "Service", "name": "Bali Deal Check", "serviceType": "Property due diligence review",
-         "provider": {"@type": "Person", "name": AUTHOR, "jobTitle": AUTHOR_ROLE, "url": SITE_URL + "/about/"},
+         "provider": {"@type": "Person", "name": AUTHOR, "url": SITE_URL + "/about/"},
          "areaServed": {"@type": "Place", "name": "Bali, Indonesia"}, "url": SITE_URL + "/deal-check/", "description": desc},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                                             for q, a in DEAL_CHECK_FAQ]}]}, ensure_ascii=False).replace("</", "<\\/")
@@ -2739,8 +2694,8 @@ def main():
     write("/calculator/", calculator())
     write("/about/", about_page())
     write("/check/", check_page())
-    write("/deal-check/", deal_check_page())
-    write("/partnership/", partnership_page())   # unlisted: noindex, not in the sitemap
+    write("/deal-check/", redirect_page("/buyers-kit/"))   # Kai, 18 Dec 2026: no service pages
+    write("/partnership/", redirect_page("/"))   # Kai, 18 Dec 2026: no service pages
     write("/all/", all_page(pages))
     write("/search/", search_page())
     write("/opportunities/", opportunities_page())
@@ -2786,7 +2741,7 @@ def main():
     open(os.path.join(OUT, "search-index.json"), "w", encoding="utf-8").write(json.dumps(index))
 
     urls = ["/", "/about/", "/all/", "/calculator/", "/check/", "/search/", "/opportunities/",
-            "/checklist/", "/disclaimer/", "/privacy/", "/deal-check/", K.LANDING["en"], "/guides/"] + \
+            "/checklist/", "/disclaimer/", "/privacy/", K.LANDING["en"], "/guides/"] + \
            [g["path"] for g in __import__("guides").GUIDES.values()] + [f"/{k}/" for k in CATEGORIES] + \
            [f'/{p["category"]}/{p["slug"]}/' for p in pages] + [u for u, _ in lang_urls]
 

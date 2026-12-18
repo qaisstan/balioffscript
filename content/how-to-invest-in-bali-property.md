@@ -12,7 +12,7 @@ youtube: RY85EWK6HKw
 youtube_title: When Your Bali Lease Ends, the Villa You Built Belongs to the Landowner
 youtube_date: 2026-11-16T14:14:32+08:00
 youtube_duration: PT8M19S
-youtube_chapters: 0:00 A villa that loses $12,000 a year|0:41 What foreigners can actually own|2:19 What it really returns|3:33 5 ways people lose their villa|4:44 What your budget buys|5:48 How to buy, in the right order|7:02 Send me your deal|7:14 The sentence in your lease
+youtube_chapters: 0:00 A villa that loses $12,000 a year|0:41 What foreigners can actually own|2:19 What it really returns|3:33 5 ways people lose their villa|4:44 What your budget buys|5:48 How to buy, in the right order|7:02 The last word|7:14 The sentence in your lease
 ---
 
 Bali property works for a certain kind of buyer and lets down nearly everyone else. Luck has little to do with it, and so does timing. What separates the two groups is whether they knew what they were actually buying, whether they did the sums on net instead of gross, and whether the paperwork was checked before a single payment went out.

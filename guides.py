@@ -125,14 +125,13 @@ def doc_page(B, key, pages):
 <p class="kd-brand">Bali Off Script</p>
 <h1 class="kd-title">{g["title"]}</h1>
 <p class="kd-sub">{g["sub"]}</p>
-<p class="kd-by">By Kai, Strategic Investment Advisor<br>balioffscript.com</p>
+<p class="kd-by">By Kai, Bali Off Script<br>balioffscript.com</p>
 </section>
 <main class="kd-body prose">
-<div class="gd-how"><p><b>How to use this guide.</b> Every question buyers ask me about this topic, each with the short answer. The link under each one opens the full answer with the sources. Rules change: check the date on the page, and verify anything before you sign with your own notary, lawyer and tax consultant.</p></div>
+<div class="gd-how"><p><b>How to use this guide.</b> Every question buyers ask about this topic, each with the short answer. The link under each one opens the full answer with the sources. Rules change: check the date on the page, and verify anything before you sign with your own notary, lawyer and tax consultant.</p></div>
 {"".join(sections)}
-<h2>Want a second pair of eyes?</h2>
-<p>I look at deals before people sign: the documents, the zoning, the lease and the numbers. Message me with what you are looking at, and I tell you what it takes and what it costs before I start.</p>
-<p class="kd-cta"><a href="{wa}">WhatsApp Kai</a> · <a href="{B.SITE_URL}/deal-check/">How the deal check works</a></p>
+<h2>Before you sign</h2>
+<p>Take the documents, the zoning, the lease and the numbers to your own notary (PPAT) and your own lawyer, not the seller&rsquo;s.</p>
 </main>
 </body>
 </html>"""

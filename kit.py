@@ -31,7 +31,7 @@ LANGS = ["en", "fr", "de", "nl", "sv", "no"]
 UI = {
  "en": dict(
     kicker="Free PDF", title="The Bali Buyer's Kit",
-    pitch="The checklist, the 20 questions, the 12 lease clauses and the 15 red flags I go through before anyone signs. Plus the worksheet that shows what a villa really returns.",
+    pitch="The checklist, the 20 questions, the 12 lease clauses and the 15 red flags to go through before you sign. Plus the worksheet that shows what a villa really returns.",
     points=["The 9-link chain every Bali deal has to survive", "Documents to request, and what each one proves", "20 questions to ask before you pay a deposit", "12 lease clauses to insist on", "15 red flags", "Net yield worksheet and area cheat sheet"],
     name="First name", email="Email", phone="WhatsApp number", btn="Send me the kit",
     fine="Free. Your details stay with me, never sold or shared.",
@@ -46,12 +46,12 @@ UI = {
     id_done="Thank you. Message me on WhatsApp below and I'll help you directly.",
     land_title="The Bali Buyer's Kit: free due diligence checklist (PDF)",
     land_desc="Free PDF: the documents, 20 questions, 12 lease clauses, 15 red flags and a net yield worksheet to check a Bali villa or land deal before you sign.",
-    land_h="Check a Bali property the way I do, before you sign.",
-    land_p="Most Bali deals do not go wrong on price. They go wrong because one link in the chain was never checked: the certificate, the owner, the zoning, the licence. This kit is the order I check them in, written down.",
-    by="By Kai, Strategic Investment Advisor"),
+    land_h="Check a Bali property before you sign.",
+    land_p="Most Bali deals do not go wrong on price. They go wrong because one link in the chain was never checked: the certificate, the owner, the zoning, the licence. This kit is the order to check them in.",
+    by="By Kai, Bali Off Script"),
  "fr": dict(
     kicker="PDF gratuit", title="Le guide de l'acheteur à Bali",
-    pitch="La checklist, les 20 questions, les 12 clauses du bail et les 15 signaux d'alerte que je vérifie avant toute signature. Et la grille qui montre ce qu'une villa rapporte vraiment, en net.",
+    pitch="La checklist, les 20 questions, les 12 clauses du bail et les 15 signaux d'alerte à vérifier avant de signer. Et la grille qui montre ce qu'une villa rapporte vraiment, en net.",
     points=["Les 9 maillons que chaque achat à Bali doit passer", "Les documents à demander, et ce que chacun prouve", "20 questions à poser avant de verser un acompte", "12 clauses du bail à exiger", "15 signaux d'alerte, dont le prête-nom", "Grille de rendement net et fiche des zones"],
     name="Prénom", email="E-mail", phone="Numéro WhatsApp", btn="Recevoir le guide",
     fine="Gratuit. Vos coordonnées restent chez moi, jamais vendues ni partagées.",
@@ -66,12 +66,12 @@ UI = {
     id_done="Merci. Le guide est ci-dessous.",
     land_title="Guide gratuit : acheter une villa à Bali sans erreur (PDF)",
     land_desc="PDF gratuit : documents, 20 questions, 12 clauses du bail, 15 signaux d'alerte dont le prête-nom, et une grille de rendement net pour acheter à Bali.",
-    land_h="Vérifiez un bien à Bali comme je le fais, avant de signer.",
-    land_p="La plupart des achats à Bali ne ratent pas sur le prix. Ils ratent parce qu'un maillon de la chaîne n'a jamais été vérifié : le titre, le propriétaire, le zonage, la licence. Ce guide, c'est l'ordre dans lequel je les vérifie.",
-    by="Par Kai, conseiller en investissement stratégique"),
+    land_h="Vérifiez un bien à Bali avant de signer.",
+    land_p="La plupart des achats à Bali ne ratent pas sur le prix. Ils ratent parce qu'un maillon de la chaîne n'a jamais été vérifié : le titre, le propriétaire, le zonage, la licence. Ce guide, c'est l'ordre dans lequel les vérifier.",
+    by="Par Kai, Bali Off Script"),
  "de": dict(
     kicker="Kostenloses PDF", title="Der Bali-Käuferleitfaden",
-    pitch="Die Checkliste, die 20 Fragen, die 12 Pachtklauseln und die 15 Warnsignale, die ich prüfe, bevor jemand unterschreibt. Dazu die Rechnung, die zeigt, was eine Villa netto wirklich abwirft.",
+    pitch="Die Checkliste, die 20 Fragen, die 12 Pachtklauseln und die 15 Warnsignale, die Sie vor der Unterschrift prüfen sollten. Dazu die Rechnung, die zeigt, was eine Villa netto wirklich abwirft.",
     points=["Die 9 Glieder der Kette, die jeder Bali-Deal bestehen muss", "Welche Dokumente Sie verlangen sollten, und was jedes beweist", "20 Fragen vor der ersten Anzahlung", "12 Pachtklauseln, auf die Sie bestehen sollten", "15 Warnsignale, inklusive Strohmann", "Netto-Rendite-Rechnung und Regionen-Übersicht"],
     name="Vorname", email="E-Mail", phone="WhatsApp-Nummer", btn="Leitfaden zusenden",
     fine="Kostenlos. Ihre Daten bleiben bei mir, werden nie verkauft oder weitergegeben.",
@@ -86,12 +86,12 @@ UI = {
     id_done="Danke. Der Leitfaden ist unten.",
     land_title="Villa auf Bali kaufen: kostenlose Checkliste (PDF)",
     land_desc="Kostenloses PDF: Dokumente, 20 Fragen, 12 Pachtklauseln, 15 Warnsignale und eine Netto-Rendite-Rechnung für den Kauf einer Villa auf Bali.",
-    land_h="Prüfen Sie eine Bali-Immobilie so wie ich, bevor Sie unterschreiben.",
-    land_p="Die meisten Bali-Käufe scheitern nicht am Preis. Sie scheitern, weil ein Glied der Kette nie geprüft wurde: das Zertifikat, der Eigentümer, die Zonierung, die Lizenz. Dieser Leitfaden ist die Reihenfolge, in der ich prüfe.",
-    by="Von Kai, Strategic Investment Advisor"),
+    land_h="Prüfen Sie eine Bali-Immobilie, bevor Sie unterschreiben.",
+    land_p="Die meisten Bali-Käufe scheitern nicht am Preis. Sie scheitern, weil ein Glied der Kette nie geprüft wurde: das Zertifikat, der Eigentümer, die Zonierung, die Lizenz. Dieser Leitfaden ist die Reihenfolge, in der Sie prüfen sollten.",
+    by="Von Kai, Bali Off Script"),
  "nl": dict(
     kicker="Gratis pdf", title="De Bali-kopersgids",
-    pitch="De checklist, de 20 vragen, de 12 leaseclausules en de 15 rode vlaggen die ik doorloop voordat iemand tekent. Plus de rekensom die laat zien wat een villa netto echt oplevert.",
+    pitch="De checklist, de 20 vragen, de 12 leaseclausules en de 15 rode vlaggen om door te lopen voordat je tekent. Plus de rekensom die laat zien wat een villa netto echt oplevert.",
     points=["De 9 schakels die elke Bali-deal moet doorstaan", "Welke documenten je opvraagt, en wat elk bewijst", "20 vragen voordat je een aanbetaling doet", "12 leaseclausules waar je op staat", "15 rode vlaggen, inclusief de stroman", "Netto-rendementsberekening en gebiedenoverzicht"],
     name="Voornaam", email="E-mail", phone="WhatsApp-nummer", btn="Stuur me de gids",
     fine="Gratis. Je gegevens blijven bij mij, nooit verkocht of gedeeld.",
@@ -106,12 +106,12 @@ UI = {
     id_done="Dank je. De gids staat hieronder.",
     land_title="Villa kopen op Bali: gratis checklist (pdf)",
     land_desc="Gratis pdf: documenten, 20 vragen, 12 leaseclausules, 15 rode vlaggen en een netto-rendementsberekening om een villa op Bali te kopen zonder verrassingen.",
-    land_h="Controleer een woning op Bali zoals ik dat doe, voordat je tekent.",
-    land_p="De meeste aankopen op Bali gaan niet mis op de prijs. Ze gaan mis omdat één schakel in de keten nooit is gecontroleerd: het certificaat, de eigenaar, de bestemming, de vergunning. Deze gids is de volgorde waarin ik ze controleer.",
-    by="Door Kai, Strategic Investment Advisor"),
+    land_h="Controleer een woning op Bali voordat je tekent.",
+    land_p="De meeste aankopen op Bali gaan niet mis op de prijs. Ze gaan mis omdat één schakel in de keten nooit is gecontroleerd: het certificaat, de eigenaar, de bestemming, de vergunning. Deze gids is de volgorde waarin je ze controleert.",
+    by="Door Kai, Bali Off Script"),
  "sv": dict(
     kicker="Gratis pdf", title="Köparguiden för Bali",
-    pitch="Checklistan, de 20 frågorna, de 12 klausulerna i leasingavtalet och de 15 varningssignalerna jag går igenom innan någon skriver på. Plus kalkylen som visar vad en villa ger på riktigt, netto.",
+    pitch="Checklistan, de 20 frågorna, de 12 klausulerna i leasingavtalet och de 15 varningssignalerna att gå igenom innan du skriver på. Plus kalkylen som visar vad en villa ger på riktigt, netto.",
     points=["De 9 länkarna varje Bali-affär måste klara", "Vilka dokument du ska begära, och vad varje dokument bevisar", "20 frågor innan du betalar någon handpenning", "12 klausuler i leasingavtalet att kräva", "15 varningssignaler, bland annat bulvaner", "Kalkyl för nettoavkastning och områdesöversikt"],
     name="Förnamn", email="E-post", phone="WhatsApp-nummer", btn="Skicka guiden",
     fine="Gratis. Dina uppgifter stannar hos mig, säljs aldrig och delas aldrig.",
@@ -126,12 +126,12 @@ UI = {
     id_done="Tack. Guiden finns här nedanför.",
     land_title="Köpa villa på Bali: gratis checklista (pdf)",
     land_desc="Gratis pdf: dokumenten, 20 frågor, 12 klausuler, 15 varningssignaler och en kalkyl för nettoavkastning innan du köper villa eller mark på Bali.",
-    land_h="Granska en fastighet på Bali som jag gör, innan du skriver på.",
-    land_p="De flesta köp på Bali går inte fel på priset. De går fel för att en länk i kedjan aldrig kontrollerades: lagfarten, ägaren, detaljplanen, tillståndet. Den här guiden är ordningen jag kontrollerar dem i.",
-    by="Av Kai, Strategic Investment Advisor"),
+    land_h="Granska en fastighet på Bali innan du skriver på.",
+    land_p="De flesta köp på Bali går inte fel på priset. De går fel för att en länk i kedjan aldrig kontrollerades: lagfarten, ägaren, detaljplanen, tillståndet. Den här guiden är ordningen att kontrollera dem i.",
+    by="Av Kai, Bali Off Script"),
  "no": dict(
     kicker="Gratis pdf", title="Kjøperguiden for Bali",
-    pitch="Sjekklisten, de 20 spørsmålene, de 12 klausulene i leieavtalen og de 15 faresignalene jeg går gjennom før noen signerer. Pluss regnestykket som viser hva en villa faktisk gir, netto.",
+    pitch="Sjekklisten, de 20 spørsmålene, de 12 klausulene i leieavtalen og de 15 faresignalene du bør gå gjennom før du signerer. Pluss regnestykket som viser hva en villa faktisk gir, netto.",
     points=["De 9 leddene hver Bali-handel må tåle", "Hvilke dokumenter du skal be om, og hva hvert av dem beviser", "20 spørsmål før du betaler noe forskudd", "12 klausuler i leieavtalen å kreve", "15 faresignaler, blant annet stråmenn", "Regnestykke for nettoavkastning og områdeoversikt"],
     name="Fornavn", email="E-post", phone="WhatsApp-nummer", btn="Send meg guiden",
     fine="Gratis. Opplysningene dine blir hos meg, aldri solgt eller delt.",
@@ -146,9 +146,9 @@ UI = {
     id_done="Takk. Guiden ligger her nedenfor.",
     land_title="Kjøpe villa på Bali: gratis sjekkliste (pdf)",
     land_desc="Gratis pdf: dokumentene, 20 spørsmål, 12 klausuler, 15 faresignaler og et regnestykke for nettoavkastning før du kjøper villa eller tomt på Bali.",
-    land_h="Sjekk en eiendom på Bali slik jeg gjør, før du signerer.",
-    land_p="De fleste kjøp på Bali går ikke galt på prisen. De går galt fordi ett ledd i kjeden aldri ble sjekket: hjemmelen, eieren, reguleringen, lisensen. Denne guiden er rekkefølgen jeg sjekker dem i.",
-    by="Av Kai, Strategic Investment Advisor"),
+    land_h="Sjekk en eiendom på Bali før du signerer.",
+    land_p="De fleste kjøp på Bali går ikke galt på prisen. De går galt fordi ett ledd i kjeden aldri ble sjekket: hjemmelen, eieren, reguleringen, lisensen. Denne guiden er rekkefølgen du bør sjekke dem i.",
+    by="Av Kai, Bali Off Script"),
 }
 
 # Pre-written message behind the WhatsApp link inside the PDF itself.
@@ -211,7 +211,7 @@ def cfg(B, lang):
     return {"lang": lang, "endpoint": B.LEAD_ENDPOINT, "wa": B.LEAD_WHATSAPP,
             "pdf": pdf_url(B, lang), "dial": DIAL_DEFAULT[lang],
             "e_name": u["e_name"], "e_email": u["e_email"], "e_phone": u["e_phone"],
-            "wa_msg": u["wa_msg"], "wa_budget": u["wa_budget"], "wa_time": u["wa_time"]}
+            "wa_msg": "", "wa_budget": "", "wa_time": ""}   # Kai, 18 Dec 2026: no WhatsApp step after the kit
 
 
 def cover(lang, small=False, title=None, line=None, ed=None):
@@ -238,7 +238,7 @@ def box(B, lang="en", where="", guide=None, ed=None):
     c = cfg(B, lang)
     c["where"] = where
     if ed:
-        c.update(pdf=B.BASE + ed["pdf"], guide=u["title"], wa_msg=u["wa_msg"])
+        c.update(pdf=B.BASE + ed["pdf"], guide=u["title"])
     if guide:
         c["pdf"] = G.pdf_url(B, guide)
         c["guide"] = u["title"]
@@ -272,10 +272,8 @@ def box(B, lang="en", where="", guide=None, ed=None):
 <p class="kit-dh">{u["done_h"]}</p>
 {"" if EMAIL_ON else f'<a class="kit-dl" href="{c["pdf"]}" target="_blank" rel="noopener" download>{B.form_logo("ig")}<span>{u["dl"]}</span></a>'}
 {mailed}
-<div class="kit-q">
-{ask}<a class="kit-wa" href="#" target="_blank" rel="noopener">{first_wa}<span>{u["wa"]}</span></a>
-</div>
-<p class="kit-id" hidden>{u["id_done"]}</p>
+<div class="kit-q" hidden style="display:none"><a class="kit-wa" href="#" target="_blank" rel="noopener"></a></div>
+<p class="kit-id" hidden></p>
 </div>
 </div>
 </div>
@@ -344,7 +342,7 @@ def doc_page(B, lang, ed=None):
 </section>
 <main class="kd-body prose">
 {body}
-<p class="kd-cta"><a href="{wa}">WhatsApp: +44 7441 340188</a> · <a href="{B.SITE_URL}{ed.get("home", "/")}">balioffscript.com{ed.get("home", "/").rstrip("/")}</a></p>
+<p class="kd-cta"><a href="{B.SITE_URL}{ed.get("home", "/")}">balioffscript.com{ed.get("home", "/").rstrip("/")}</a></p>
 </main>
 </body>
 </html>"""

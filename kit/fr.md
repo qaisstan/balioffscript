@@ -1,6 +1,6 @@
 ---
 title: Le guide de l'acheteur à Bali
-subtitle: Tout ce que je vérifie avant qu'on signe. Les documents, les questions, les clauses du bail, les signaux d'alerte et les vrais chiffres.
+subtitle: Tout ce qu'il faut vérifier avant de signer. Les documents, les questions, les clauses du bail, les signaux d'alerte et les vrais chiffres.
 ---
 
 ## Comment utiliser ce guide
@@ -167,11 +167,9 @@ Si vous restez résident fiscal français, Bali entre dans votre déclaration.
 
 ## 9. Et maintenant
 
-Si vous regardez un bien précis, envoyez-le-moi avant de signer : la localisation, le type de titre, le zonage qu'on vous a annoncé et les permis qu'on vous a montrés. Je vous dirai quel maillon casse en premier, et ce qu'il faudrait pour le réparer.
-
-La chose la plus utile que je puisse dire à quelqu'un, c'est souvent « pas celle-là ». Une affaire qui ne survit pas à une vraie vérification ne vaut pas la peine d'être faite, quel que soit le vendeur.
+Si vous regardez un bien précis, parcourez cette chaîne avec votre propre notaire (PPAT) et votre avocat avant de signer : la localisation, le type de titre, le zonage annoncé et les permis qu'on vous a montrés. Vous verrez quel maillon casse en premier.
 
 Kai
-Conseiller en investissement stratégique, Bali Off Script
+Bali Off Script
 
 > Informations générales, pas un conseil juridique, fiscal ou financier. La réglementation indonésienne change souvent et s'applique différemment selon les régences. Vérifiez tout avec votre propre notaire (PPAT), avocat et conseiller fiscal avant d'agir.

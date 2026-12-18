@@ -110,7 +110,7 @@ FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pl
 def cover(title, sub, photo):
     return (f'<section class="pg cv"><img src="{photo}" alt=""><div class="sh"></div><div class="in">'
             f'<span class="tag">Free guide</span><h1>{title}</h1><p>{e(sub)}</p>'
-            f'<div class="by">By Kai, Bali property advisor · balioffscript.com</div></div></section>')
+            f'<div class="by">By Kai, Bali Off Script · balioffscript.com</div></div></section>')
 
 
 def page(body, cls="", photo=None):
@@ -136,16 +136,17 @@ def area(name, price, photo, best, catch):
             f'<p><b>Best for:</b> {best}</p><p class="c"><b>The catch:</b> {catch}</p></div>')
 
 
-def help_page(topic_line, wa_topic):
-    body = (f'<span class="k">What I do for you</span><h2>You don\'t have to do this alone.</h2>'
-            f'<p class="l">{topic_line}</p>'
-            + lst([("I find the land", "In the area and budget that fit your plan, with the zoning checked first."),
-                   ("I find the right property or project", "Built, off-plan or land to build on. I look at all of them, so you see the honest options."),
-                   ("I check everything before you pay", "Certificate, zoning, permits, the lease clauses and the seller."),
-                   ("I stay with you to the notary", "Questions answered straight, in plain words, until the keys are yours.")])
-            + f'<a class="cta" href="{WA}{wa_topic}">WhatsApp me: +44 7441 340188</a>'
-            '<p class="small">Tell me the area, your budget and your timing, and I\'ll tell you what I would check first. '
-            'This guide is general information, not legal or tax advice. Rules change: verify with your own notary before you sign.</p>')
+def help_page(topic_line=None, wa_topic=None):
+    """Kai, 18 Dec 2026: no service offers. The last page says who checks a deal: the buyer's own people.
+    The arguments are kept so the guides below still call it, and ignored."""
+    body = ('<span class="k">Before you sign</span><h2>Check it with your own people.</h2>'
+            '<p class="l">The rules in this guide only protect you if someone on your side checks the papers.</p>'
+            + lst([("Your own notary (PPAT)", "Not the seller&rsquo;s. They check the certificate at the land office and draft the deed."),
+                   ("Your own lawyer", "Reads the lease or the sale contract, clause by clause, before any money moves."),
+                   ("The zoning in writing", "The zoning colour decides what you may build and rent out. Ask the land office, not the listing."),
+                   ("A tax consultant", "Before you sign, so the structure and the taxes are clear from day one.")])
+            + '<p class="small">This guide is general information, not legal or tax advice. Rules change: verify with your own '
+            'notary before you sign. More free guides at balioffscript.com.</p>')
     return page(body, "dark")
 
 
