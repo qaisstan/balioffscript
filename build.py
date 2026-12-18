@@ -2138,7 +2138,7 @@ def _bio_page(path, title, desc, where, brand, feats, books, about):
 
     # Headline, small line, and the end of the WhatsApp message (sendable as it is).
     go_b, go_s = "Message me on WhatsApp", f"Questions about life in {where}? Say hi."
-    ask = f"I have a question about property in {where}."
+    ask = "I have a question."
     msg_ig = f"Hi Kai, I found {brand} on Instagram. {ask}"
     msg_web = f"Hi Kai, I was reading balioffscript.com. {ask}"
     wa = f"https://wa.me/{LEAD_WHATSAPP}?text="
