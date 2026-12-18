@@ -1477,8 +1477,7 @@ ABOUT_FAQ = [
      "Kai lives in Bali and writes Bali Off Script, a free guide to what foreigners can own, build and rent out "
      "in Bali: land certificates, zoning, leases, rental licences and the real return after costs."),
     ("Is Bali Off Script a real estate agency?",
-     "No. Bali Off Script is an independent guide to buying, building and living in Bali, written by Kai. "
-     "It doesn't sell property."),
+     "No. Bali Off Script is a guide to buying, building and living in Bali, written by Kai."),
     ("Can a foreigner buy a villa in Bali?",
      "Yes, but not as freehold. Foreigners can hold a leasehold, Hak Pakai with residency, or HGB through "
      "a PT PMA company. Nominee arrangements are void."),
