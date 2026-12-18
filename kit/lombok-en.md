@@ -7,7 +7,7 @@ subtitle: Everything to check before you sign for land or a villa in Lombok. The
 
 You're standing on a hill above Selong Belanak. The bay is empty and the price sounds like a typing error. That's the moment to open this kit.
 
-The view can't tell you who owns the land, whether you can build on it, or whether you can rent out what you build. The documents can, as long as they agree with each other. This is the order I check them in.
+The view can't tell you who owns the land, whether you can build on it, or whether you can rent out what you build. The documents can, as long as they agree with each other. This is the order to check them in.
 
 Keep the real property in front of you while you read: the certificate, the zoning, the draft lease, the rental figures you were shown. Where you can't tick a line, you've found your next question.
 
@@ -118,7 +118,7 @@ The other way to hold a house in your own name is Hak Pakai. You need a stay per
 
 ## 5. Fifteen red flags
 
-One of these is a reason to slow down. With two or more, I'd usually walk away.
+One of these is a reason to slow down. With two or more, walking away is usually the safer call.
 
 - "Freehold in your name." No foreigner can hold Hak Milik, whatever structure they draw for you.
 - An Indonesian who holds the land "for you", with a private agreement on the side.

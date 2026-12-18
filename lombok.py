@@ -60,7 +60,7 @@ KIT = dict(
 .kit-land{padding-bottom:0}.foot{margin-top:2.5rem}
 </style>
 """,
-    doc_wa="Hi Kai, I read the Lombok Buyer's Kit and I would like your help with a property.",
+    doc_wa="",
     # Web: Kai's own Lombok photos. PDF: his beach on the cover, free-licence Lombok photos above the chapters.
     web_cover="o:lombok-beach-loungers-empty",
     strip=["o:lombok-beach-loungers-empty", "o:lombok-mosque-rinjani-drone-a"],
@@ -85,14 +85,14 @@ KIT = dict(
         mailed="I've sent you a short email. Reply YES to it and the kit comes straight back to you. "
                "If you can't see it, look in spam.",
         wa="Message me on WhatsApp",
-        wa_msg="Hi Kai, I'm {name}. I just asked for the Lombok Buyer's Kit. Could you help me?",
+        wa_msg="",
         id_done="",
         land_title="The Lombok Buyer's Kit: free PDF",
         land_desc="Free PDF: the documents, 20 questions, 12 lease clauses and 15 red flags to go through before you "
                   "sign for land or a villa in Lombok, and what a villa there really earns.",
         land_h="Check a Lombok property before you sign.",
         land_p="The view sells the plot. The paperwork decides whether you can build on it, rent it out or sell it "
-               "again. This is the order I check it in.",
+               "again. This is the order to check it in.",
         by="By Kai, Lombok Off Script"),
 )
 
