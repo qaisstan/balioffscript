@@ -1474,7 +1474,7 @@ CHECK_ITEMS = [
 
 ABOUT_FAQ = [
     ("Who is Kai from Bali Off Script?",
-     "Kai lives in Bali and writes Bali Off Script, a free guide to what foreigners can own, build and rent out "
+     "Kai writes Bali Off Script, a free guide to what foreigners can own, build and rent out "
      "in Bali: land certificates, zoning, leases, rental licences and the real return after costs."),
     ("Is Bali Off Script a real estate agency?",
      "No. Bali Off Script is a guide to buying, building and living in Bali, written by Kai."),
@@ -1495,7 +1495,7 @@ def about_page():
     """The entity page. Search engines and answer engines both need one place
     that states plainly who publishes this and what they do, otherwise a
     'who is X' question has nothing to resolve against."""
-    desc = ("Kai lives in Bali and writes Bali Off Script: plain answers on what foreigners can own, build "
+    desc = ("Kai writes Bali Off Script: plain answers on what foreigners can own, build "
             "and rent out in Bali, with the regulation behind each one.")
     n_pages = len(ALL_PAGES)
     faq_entities = [{"@type": "Question", "name": q,
@@ -1544,7 +1544,7 @@ def about_page():
 {portrait("who-photo")}
 <div>
 <h2 class="who-h">{AUTHOR}</h2>
-<p class="who-b">Based in Bali. The site answers the questions foreigners ask before they buy here. What can you actually own? What can you legally build and rent out? What does the deal return once every cost is in? And which setups fall apart the moment someone looks at them closely?</p>
+<p class="who-b">The site answers the questions foreigners ask before they buy here. What can you actually own? What can you legally build and rent out? What does the deal return once every cost is in? And which setups fall apart the moment someone looks at them closely?</p>
 </div>
 </div>
 
@@ -1726,7 +1726,7 @@ def home(pages):
 {portrait("who-photo")}
 <div>
 <h2 class="who-h">I'm {AUTHOR}.</h2>
-<p class="who-b">I live in Bali and write Bali Off Script. This site exists because the honest answers to these questions are not what gets published. The market runs on optimism, and buyers find out afterwards. Everything here carries the regulation it comes from and the date I last checked it.</p>
+<p class="who-b">I write Bali Off Script. This site exists because the honest answers to these questions are not what gets published. The market runs on optimism, and buyers find out afterwards. Everything here carries the regulation it comes from and the date I last checked it.</p>
 </div>
 </div>
 </section>
@@ -2170,7 +2170,7 @@ def _bio_page(path, title, desc, where, brand, feats, books, about):
 
 <section class="me rise">
   <div class="ph"><img src="{BASE}/kai/kai-round.jpg" alt="Kai" width="90" height="90"></div>
-  <h1 class="nm">Kai <span>&middot; Living in {where}</span></h1>
+  <h1 class="nm">Kai <span>&middot; {brand}</span></h1>
   <p class="ln">Straight answers on owning, building and living in {where}.</p>
 </section>
 
@@ -2244,7 +2244,7 @@ def opportunities_page():
     areas = _bio_feat("areas", "Where to Buy in Bali", "Where to Buy in Bali",
                       "Land prices, who rents there and the catch in every area worth buying in.",
                       "guide_areas", G.GUIDES["areas"]["path"], .2)
-    about = ("  <p>I&rsquo;m Kai. Swedish, living in Bali.</p>\n"
+    about = ("  <p>I&rsquo;m Kai.</p>\n"
              "  <p>I write Bali Off Script: plain answers on what foreigners can own, build and rent out here, "
              "with the rule behind each one. The guides above are free.</p>")
     return _bio_page(
@@ -2275,7 +2275,7 @@ def lombok_page():
     kit = _bio_feat(cov, name, name,
                     "The checklist, 20 questions, 12 lease clauses and 15 red flags. What to check before you sign.",
                     "guide_kit", kit_path, .2)
-    about = ("  <p>I&rsquo;m Kai. Swedish, living in Indonesia.</p>\n"
+    about = ("  <p>I&rsquo;m Kai.</p>\n"
              "  <p>I write about Bali and Lombok: plain answers on what foreigners can own, build and rent out, "
              "with the rule behind each one. The guides above are free.</p>")
     return _bio_page(
@@ -2808,7 +2808,7 @@ def write_llms(pages, lang_urls):
     """llms.txt: a plain map of the site for answer engines (ChatGPT, Claude,
     Perplexity). AI assistants already send more visitors than Google does."""
     lines = [f"# {SITE_NAME}", "",
-             f"> {TAGLINE} Written by {AUTHOR}, {AUTHOR_ROLE}, based in Bali. Every answer names the "
+             f"> {TAGLINE} Written by {AUTHOR}, {AUTHOR_ROLE}. Every answer names the "
              "regulation it relies on and the date it was last checked. General information, not legal "
              "or tax advice.", "",
              "Foreigners cannot hold freehold (Hak Milik) in Indonesia. The lawful routes are leasehold, "
