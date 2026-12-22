@@ -728,11 +728,13 @@ def redirect_page(new):
             f'<body><p>This page has moved: <a href="{BASE}{new}">{url}</a></p></body></html>')
 
 
-# Kai, 22 Dec 2026 ("can you make the url shorter?", then "not 2, like 3 or 4 ... something short"): one short bio link per
-# Instagram account, so the sheet shows which account a lead came from. balioffscript.com/free is K1, /start is K2, /guide is K3.
-# Each one opens the link page with ?a=k1 ... ?a=k3 in front of whatever Instagram put on the address, and remembers the tag
-# for the visit (kit.js reads it). K4 keeps balioffscript.com/lombok: its leads are known by the Lombok page they sign up on.
-BIO_LINKS = {"free": ("/opportunities/", "k1"), "start": ("/opportunities/", "k2"), "guide": ("/opportunities/", "k3")}
+# Kai, 22 Dec 2026 ("can you make the url shorter?", "not 2, like 3 or 4 ... something short", then for the bio line
+# "Where I'd buy right now": "url for this? areas or something"): one short bio link per Instagram account, so the sheet shows
+# which account a lead came from. balioffscript.com/where is K1, /now is K2 (both words from that bio line; /areas/ is the
+# articles page, so it could not be used), /guide is K3. Each one opens the link page with ?a=k1 ... ?a=k3 in front of whatever
+# Instagram put on the address, and remembers the tag for the visit (kit.js reads it). K4 keeps balioffscript.com/lombok: its
+# leads are known by the Lombok page they sign up on.
+BIO_LINKS = {"where": ("/opportunities/", "k1"), "now": ("/opportunities/", "k2"), "guide": ("/opportunities/", "k3")}
 
 
 def bio_link_page(to, tag):
@@ -2736,7 +2738,7 @@ def main():
         write(g["path"], G.landing(me, gk, head, nav(), footer(), K.box(me, "en", "landing-" + gk, gk)))
     write("/guides/", G.index_page(me, head, nav(), footer()))
     __import__("lombok").build(me)               # the Lombok guides: unlisted, like /lombok/
-    for word, (to, tag) in BIO_LINKS.items():     # the short bio links: /free/, /start/, /guide/
+    for word, (to, tag) in BIO_LINKS.items():     # the short bio links: /where/, /now/, /guide/
         write(f"/{word}/", bio_link_page(to, tag))
     # Kai's Studio from anywhere (14 Oct 2026): studio.balioffscript.com, behind Cloudflare Access (his email only).
     # /studio and /crm are just short ways in.
