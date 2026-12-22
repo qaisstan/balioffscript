@@ -2713,7 +2713,8 @@ def main():
             write(f"/kit/{K.TOKEN}/{lang}/", K.doc_page(me, lang))
     import guides as G
     for gk, g in G.GUIDES.items():
-        write(G.doc_path(gk), G.doc_page(me, gk, pages))
+        if g["cats"]:                              # a story guide with no category has no question list to print
+            write(G.doc_path(gk), G.doc_page(me, gk, pages))
         write(g["path"], G.landing(me, gk, head, nav(), footer(), K.box(me, "en", "landing-" + gk, gk)))
     write("/guides/", G.index_page(me, head, nav(), footer()))
     __import__("lombok").build(me)               # the Lombok guides: unlisted, like /lombok/
@@ -2741,7 +2742,7 @@ def main():
 
     urls = ["/", "/about/", "/all/", "/calculator/", "/check/", "/search/", "/opportunities/",
             "/checklist/", "/disclaimer/", "/privacy/", K.LANDING["en"], "/guides/"] + \
-           [g["path"] for g in __import__("guides").GUIDES.values()] + [f"/{k}/" for k in CATEGORIES] + \
+           [g["path"] for g in __import__("guides").GUIDES.values() if not g.get("unlisted")] + [f"/{k}/" for k in CATEGORIES] + \
            [f'/{p["category"]}/{p["slug"]}/' for p in pages] + [u for u, _ in lang_urls]
 
     # lastmod is how Google decides what is worth recrawling. Articles carry

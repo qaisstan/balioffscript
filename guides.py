@@ -62,6 +62,21 @@ GUIDES["visa"] = dict(cats=["visas"], title="The Bali Visa Guide",
                       points=["Which visa fits your plan", "Retirement visas from age 55", "Remote work, second home and golden visas", "The visa you need to own in your own name"],
                       path="/guides/bali-visas/", land_title="Bali visa guide for retirees, remote workers and buyers: free PDF",
                       land_desc="Free PDF: every Bali visa that matters for living here, from visit visas to retirement, remote work, second home and golden visas, with the official requirements and costs.")
+# Kai, 22 Dec 2026 ("Yes, go live"): two new guides, written as stories (tools/story_guides.py). No category: they are not
+# offered inside the articles. Their titles are in TOPIC_PDF (apps-script/Code.gs, live as Version 17 since 22 Dec 2026).
+# unlisted=True keeps them off /guides/ and out of the sitemap until Kai has tested each one and says to link them: then remove it.
+GUIDES["cases"] = dict(cats=[], unlisted=True, title="The Bali Case Files",
+                       sub="Ten real cases of people who lost a home in Bali, or nearly did, and the one check for each.",
+                       pitch="Ten real cases from court reports and the Bali press. One page each: what happened, what it cost, and the one check that would have stopped it.",
+                       points=["Ten real cases, one page each", "What each one cost", "The one check for each", "All the checks on one page"],
+                       path="/guides/case-files/", land_title="The Bali Case Files: ten real cases (free PDF)",
+                       land_desc="Free PDF: ten real cases of people losing a home in Bali, what each cost and the one check that would have stopped it.")
+GUIDES["costs"] = dict(cats=[], unlisted=True, title="What a Bali Villa Really Costs Per Year",
+                       sub="Staff, power, booking fees, upkeep, taxes and the lease running down: the yearly bill, line by line.",
+                       pitch="The yearly bill of a Bali villa, line by line: staff, power, what every booking loses on the way to you, upkeep, taxes and the lease running down. With a sheet to fill in for your own villa.",
+                       points=["Staff, counted as 13 months", "What every booking loses on the way to you", "The lease running down, per year", "A one-page sheet for your own villa"],
+                       path="/guides/yearly-costs/", land_title="What a Bali villa really costs per year (free PDF)",
+                       land_desc="Free PDF: the yearly cost of owning a villa in Bali, line by line, with a sheet to fill in for your own.")
 
 
 def for_category(cat):
@@ -159,7 +174,7 @@ def landing(B, key, head_fn, nav_html, footer_html, box_html):
 def index_page(B, head_fn, nav_html, footer_html):
     cards = "".join(
         f'<a class="gd-card" href="{B.BASE}{g["path"]}"><b>{g["title"]}</b><span>{g["sub"]}</span></a>'
-        for g in GUIDES.values())
+        for g in GUIDES.values() if not g.get("unlisted"))
     kit_card = (f'<a class="gd-card" href="{B.BASE}{K.LANDING["en"]}"><b>{K.UI["en"]["title"]}</b>'
                 f'<span>The checklist, 20 questions, 12 lease clauses and 15 red flags before you sign.</span></a>')
     return f"""{head_fn("Free Bali property guides (PDF)", "Free PDF guides for buying property in Bali: ownership, building, rental income, areas and moving here.", "/guides/")}
