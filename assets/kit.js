@@ -1,7 +1,8 @@
 // The Bali Buyer's Kit opt-in. Name, email and WhatsApp are required.
-// On submit: the row goes to the sheet, the download appears straight away,
-// and two optional taps (budget, timing) build a pre-written WhatsApp message
-// to Kai. Indonesian numbers get the download only: no WhatsApp handoff.
+// On submit: the row goes to the sheet and the guide is on its way by email.
+// Then (Kai, 22 Dec 2026: "yes") two optional taps, budget and timing, for his 13 picks: they go to the
+// sheet as a second row with the type "kit-qualify", and Kai sends the picks on WhatsApp himself.
+// English Bali guides only for now. Indonesian numbers never see the two taps ("we skip all the +62 numbers").
 
 (function () {
   // Default country code from the visitor's own time zone, so nobody gets labelled Australian by
@@ -54,6 +55,70 @@
     var dialTouched = false;
     var lead = null;
     var picks = { budget: "", timeline: "" };
+    var sentAt = 0, qTimer = null, qSent = "";
+
+    // The two taps are drawn here, not in the page, so every page has them without a rebuild.
+    var ASK = {
+      h: "One more thing. Want my 13 hand-picked places in Bali, with prices?",
+      p: "Two taps and I\u2019ll send them to your WhatsApp.",
+      b: "Your budget", t: "When",
+      budgets: ["Under $150k", "$150k to $300k", "$300k and above", "Still working it out"],
+      times: ["Ready now", "Within 3 months", "This year", "Just looking"],
+      ok: "Got it. I\u2019ll send them to your WhatsApp."
+    };
+
+    function el(tag, cls, text) {
+      var n = document.createElement(tag);
+      n.className = cls;
+      if (text) n.textContent = text;
+      return n;
+    }
+
+    function showAsk() {
+      var q = box.querySelector(".kit-q");
+      if (!q || q.querySelector(".kit-chip") || cfg.lang !== "en") return;
+      if (/lombok/i.test((cfg.guide || "") + " " + (cfg.where || ""))) return;   // the picks are Bali
+      var wa = q.querySelector(".kit-wa");
+      if (wa) wa.style.display = "none";
+      var add = function (n) { q.insertBefore(n, wa || null); };
+      add(el("p", "kit-qh", ASK.h));
+      var line = el("p", "", ASK.p);
+      line.style.cssText = "color:#b9c0c9;font-size:.92rem;margin:0 0 .5rem";
+      add(line);
+      [["budget", ASK.b, ASK.budgets], ["timeline", ASK.t, ASK.times]].forEach(function (g) {
+        add(el("p", "kit-ql", g[1]));
+        var row = el("div", "kit-chips");
+        g[2].forEach(function (v) {
+          var b = el("button", "kit-chip", v);
+          b.type = "button"; b.setAttribute("data-k", g[0]); b.setAttribute("data-v", v);
+          row.appendChild(b);
+        });
+        add(row);
+      });
+      var okLine = el("p", "kit-qok", ASK.ok);
+      okLine.style.cssText = "color:#FFD60A;font-weight:600;margin:1rem 0 0";
+      okLine.hidden = true;
+      add(okLine);
+      q.hidden = false;
+      q.style.display = "";
+    }
+
+    // One row per person: it waits a moment after the last tap (a changed mind gives one row, not two), and at
+    // least 10 seconds after the first row, so the email script has finished with that one. Leaving the page sends it now.
+    function sendQualify() {
+      qTimer = null;
+      var key = picks.budget + "|" + picks.timeline;
+      if (!lead || !picks.budget || !picks.timeline || key === qSent) return;
+      qSent = key;
+      var q = {};
+      for (var k in lead) q[k] = lead[k];
+      q.type = "kit-qualify"; q.budget = picks.budget; q.timeline = picks.timeline;
+      q.ms = Date.now() - loaded;
+      post(cfg.endpoint, q);
+    }
+    function flushQualify() { if (qTimer) { clearTimeout(qTimer); sendQualify(); } }
+    window.addEventListener("pagehide", flushQualify);
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") flushQualify(); });
 
     DIAL.forEach(function (c) {
       var o = document.createElement("option");
@@ -112,12 +177,15 @@
         page: location.href.slice(0, 200)
       };
       post(cfg.endpoint, lead);
+      sentAt = Date.now();
 
       form.hidden = true;
       done.hidden = false;
       if (indo) {
         var m = box.querySelector(".kit-mailed"); if (m) m.hidden = true;
         box.querySelector(".kit-id").hidden = false;
+      } else {
+        showAsk();
       }
       box.querySelector(".kit-wa").href = waHref();
       if (window.gtag) {
@@ -135,11 +203,10 @@
       picks[k] = chip.getAttribute("data-v");
       box.querySelector(".kit-wa").href = waHref();
       if (picks.budget && picks.timeline) {
-        var q = {};
-        for (var key in lead) q[key] = lead[key];
-        q.type = "kit-qualify"; q.budget = picks.budget; q.timeline = picks.timeline;
-        q.ms = Date.now() - loaded;
-        post(cfg.endpoint, q);
+        var okLine = box.querySelector(".kit-qok");
+        if (okLine) okLine.hidden = false;
+        clearTimeout(qTimer);
+        qTimer = setTimeout(sendQualify, Math.max(1500, 10000 - (Date.now() - sentAt)));
       }
     });
 

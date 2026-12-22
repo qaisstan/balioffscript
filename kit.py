@@ -243,6 +243,8 @@ def box(B, lang="en", where="", guide=None, ed=None):
         c["pdf"] = G.pdf_url(B, guide)
         c["guide"] = u["title"]
     pts = "".join(f"<li>{p}</li>" for p in u["points"][:4])
+    # Kai, 22 Dec 2026 ("yes"): the two taps (budget, when) are back for his 13 picks. They are drawn by assets/kit.js
+    # (ASK), inside the empty kit-q block below, so no page had to be rebuilt. `ask` here is the old, unused version.
     ask = ""
     if u.get("budgets"):
         bud = "".join(f'<button type="button" class="kit-chip" data-k="budget" data-v="{b}">{b}</button>' for b in u["budgets"])
