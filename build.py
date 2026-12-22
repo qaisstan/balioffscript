@@ -728,6 +728,23 @@ def redirect_page(new):
             f'<body><p>This page has moved: <a href="{BASE}{new}">{url}</a></p></body></html>')
 
 
+# Kai, 22 Dec 2026 ("can you make the url shorter?"): one short bio link per Instagram account, so the sheet shows which
+# account a lead came from. balioffscript.com/1 is K1, /2 is K2, /3 is K3, /4 is K4 (Lombok). Each one opens its link page
+# with ?a=k1 ... ?a=k4 in front of whatever Instagram put on the address, and remembers the tag for the visit (kit.js reads it).
+BIO_LINKS = {"1": "/opportunities/", "2": "/opportunities/", "3": "/opportunities/", "4": "/lombok/"}
+
+
+def bio_link_page(to, tag):
+    go = f"{BASE}{to}?a={tag}"
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>Bali Off Script</title>'
+            f'<link rel="canonical" href="{SITE_URL}{to}">'
+            f'<script>try{{sessionStorage.setItem("a","{tag}")}}catch(e){{}}'
+            f'location.replace("{go}"+(location.search?"&"+location.search.slice(1):"")+location.hash)</script>'
+            f'<noscript><meta http-equiv="refresh" content="0; url={go}"></noscript></head>'
+            f'<body style="font-family:sans-serif;padding:24px"><a href="{go}">Bali Off Script</a></body></html>')
+
+
 # The pages every property article points to, with the words people search.
 KEY_GUIDES = [
     ("/rental/how-to-invest-in-bali-property/", "Bali property investment: the complete guide"),
@@ -2718,6 +2735,8 @@ def main():
         write(g["path"], G.landing(me, gk, head, nav(), footer(), K.box(me, "en", "landing-" + gk, gk)))
     write("/guides/", G.index_page(me, head, nav(), footer()))
     __import__("lombok").build(me)               # the Lombok guides: unlisted, like /lombok/
+    for n, to in BIO_LINKS.items():               # the short bio links, /1/ to /4/
+        write(f"/{n}/", bio_link_page(to, "k" + n))
     # Kai's Studio from anywhere (14 Oct 2026): studio.balioffscript.com, behind Cloudflare Access (his email only).
     # /studio and /crm are just short ways in.
     studio = "https://studio.balioffscript.com/"

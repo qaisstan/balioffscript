@@ -31,6 +31,24 @@
     ["🇺🇦", "380"], ["🇰🇿", "7"], ["🇳🇬", "234"], ["🇰🇪", "254"], ["🇪🇬", "20"]
   ];
 
+  // Which Instagram account sent this visitor: the bio links /1 to /4 add ?a=k1 ... ?a=k4. The tag is kept for the visit,
+  // so it still reaches the sheet (in the Page column) when someone clicks around before asking for a guide.
+  function tag() {
+    var a = "";
+    try { a = new URLSearchParams(location.search).get("a") || ""; } catch (e) {}
+    if (!/^[a-z0-9]{1,12}$/i.test(a)) a = "";
+    try { if (a) sessionStorage.setItem("a", a); else a = sessionStorage.getItem("a") || ""; } catch (e) {}
+    return /^[a-z0-9]{1,12}$/i.test(a) ? a : "";
+  }
+  function pageUrl() {
+    var a = tag(), u = location.href;
+    if (a && !/[?&]a=/.test(location.search)) {
+      u = location.origin + location.pathname + "?a=" + a + (location.search ? "&" + location.search.slice(1) : "");
+    }
+    return u.slice(0, 200);
+  }
+  tag();
+
   function post(endpoint, data) {
     if (!endpoint) return;
     try {
@@ -174,7 +192,7 @@
         hp: form.elements.company.value,
         ms: Date.now() - loaded,
         ref: document.referrer.slice(0, 200),
-        page: location.href.slice(0, 200)
+        page: pageUrl()
       };
       post(cfg.endpoint, lead);
       sentAt = Date.now();
