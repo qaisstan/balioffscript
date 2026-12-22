@@ -31,14 +31,20 @@
     ["🇺🇦", "380"], ["🇰🇿", "7"], ["🇳🇬", "234"], ["🇰🇪", "254"], ["🇪🇬", "20"]
   ];
 
-  // Which Instagram account sent this visitor: the bio links /1 to /4 add ?a=k1 ... ?a=k4. The tag is kept for the visit,
-  // so it still reaches the sheet (in the Page column) when someone clicks around before asking for a guide.
+  // Which Instagram account sent this visitor. K1 and K2 have their own short bio links (/where, /now), which add ?a=k1
+  // and ?a=k2. K3's bio opens /kai/ and K4's opens /lombok/ (Kai, 22 Dec 2026: "for k3 we already have kai", "for lombok we
+  // already have lombok"), so a visitor who comes from /kai/ counts as k3 and one on a Lombok page as k4. The tag is kept for
+  // the visit, so it still reaches the sheet (in the Page column) when someone clicks around before asking for a guide.
   function tag() {
-    var a = "";
+    var a = "", ok = /^[a-z0-9]{1,12}$/i;
     try { a = new URLSearchParams(location.search).get("a") || ""; } catch (e) {}
-    if (!/^[a-z0-9]{1,12}$/i.test(a)) a = "";
-    try { if (a) sessionStorage.setItem("a", a); else a = sessionStorage.getItem("a") || ""; } catch (e) {}
-    return /^[a-z0-9]{1,12}$/i.test(a) ? a : "";
+    if (!ok.test(a)) a = "";
+    try { if (!a) a = sessionStorage.getItem("a") || ""; } catch (e) {}
+    if (!ok.test(a)) a = "";
+    if (!a && (document.referrer || "").indexOf(location.origin + "/kai/") === 0) a = "k3";
+    if (!a && location.pathname.indexOf("/lombok/") === 0) a = "k4";
+    try { if (a) sessionStorage.setItem("a", a); } catch (e) {}
+    return a;
   }
   function pageUrl() {
     var a = tag(), u = location.href;
